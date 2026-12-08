@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPRoc</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPRoc</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryRocP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryRocM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryRocM</module>        
+
+        <module>../data/DataTableInterfacesRocM</module>
+        
+        <module>../QueueJavaLibraryRocM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryRocM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryRocM</module>
+
+        <module>../JavaUtilLibraryRocM</module>
+        <module>../NullInitInfoJavaLibraryRocM</module>        
+        <module>../InitInfoJavaLibraryRocM</module>
+        <module>../PreLoaderHttpJavaLibraryRocM</module>
+        
+        <module>../TagsBaseJavaLibraryRocM</module>
+        <module>../CustomLoaderJavaLibraryRocM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryRocM</module>
+        <module>../logic/data/file/FileJavaLibraryRocM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryRocM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryRocM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryRocM</module>
+
+        <module>../VisualStyleJavaLibraryRocM</module>
+
+        <module>../ConfigurationJavaLibraryRocM</module>
+
+        <module>../VisualTransformBaseJavaLibraryRocM</module>
+
+        <module>../CategoryBaseJavaLibraryRocM</module>
+        <module>../CategoryJavaLibraryRocM</module>
+
+        <module>../UserJavaLibraryRocM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryRocM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryRocM</module>
+        <module>../PaymentGatewayJavaLibraryRocM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryRocM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryRocM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryRocM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryRocM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryRocM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryRocM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryRocM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryRocM</module>
+        <module>../data/EntityVisualTransformJavaLibraryRocM</module>
+        <module>../data/EntityUserJavaLibraryRocM</module>
+        <module>../data/EntityWorkflowJavaLibraryRocM</module>
+
+        <module>../SMTPConfigurationJavaLibraryRocM</module>
+        <module>../SMTPBaseJavaLibraryRocM</module>
+
+        <module>../VisualTransformJavaLibraryRocM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryRocM</module>
+        <module>../GatewayJavaLibraryRocM</module>
+        
+        <module>../WorkflowBaseJavaLibraryRocM</module>
+        <module>../WorkflowJavaLibraryRocM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryRocM</module>
+        <module>../BlisketPreVOJavaLibraryRocM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryRocM</module>
+
+        <module>../UserCommerceJavaLibraryRocM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryRocM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryRocM</module>
+        <module>../BlisketBaseJavaLibraryRocM</module>
+
+        <module>../logging/LoggingGAEAllRocM</module>
+        <module>../BlisketJavaLibraryRocM</module>
+        
+    </modules>
+
+</project>
+

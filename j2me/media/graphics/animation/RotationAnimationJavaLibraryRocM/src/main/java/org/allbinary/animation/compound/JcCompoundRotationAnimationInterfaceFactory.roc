@@ -1,0 +1,122 @@
+# Generated Code Do Not Modify
+# package org.allbinary.animation.compound
+import JR exposing [JV, Heap, JClass]
+
+JcCompoundRotationAnimationInterfaceFactory := [].{
+
+    # class CompoundRotationAnimationInterfaceFactory
+
+    jf_CompoundRotationAnimationInterfaceFactory : Heap, JV -> (Heap, JV)
+    jf_CompoundRotationAnimationInterfaceFactory = |jh0, this| {
+var $h = jh0
+($h, JNull)
+    }
+
+    jc_CompoundRotationAnimationInterfaceFactory : Heap, JV -> (Heap, JV)
+    jc_CompoundRotationAnimationInterfaceFactory = |jh0, _jthis| {
+var $h = jh0
+($h, JNull)
+    }
+
+    jm_CompoundRotationAnimationInterfaceFactory_createArray_1 : Heap, JV, List(JV) -> (Heap, JV)
+    jm_CompoundRotationAnimationInterfaceFactory_createArray_1 = |jh0, this, jargs| {
+var $h = jh0
+var $l_size = JR.as_i(JR.arg(jargs, 0))
+jrN68018 = {
+(jh1, jv1) = JR.new_array($h, "L", 1, [$l_size])
+$h = jh1
+jv1
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN68018)
+    }
+
+    jm_CompoundRotationAnimationInterfaceFactory_createAnimation_1 : Heap, JV, List(JV) -> (Heap, JV)
+    jm_CompoundRotationAnimationInterfaceFactory_createAnimation_1 = |jh0, this, jargs| {
+var $h = jh0
+var $l_animationInterfaceArray = JR.arg(jargs, 0)
+jrN68118 = {
+ja4_1 = [$l_animationInterfaceArray, {
+ja3_0 = {
+(jh2, jv2) = JR.get_inherited($h, this, "CompoundRotationAnimationInterfaceFactory", "animationBehaviorFactory")
+$h = jh2
+jv2
+}
+(jh3, jv3) = JR.call($h, ja3_0, "getOrCreateInstance_0", [])
+$h = jh3
+jv3
+}]
+(jh4, jv4) = JR.new($h, "CompoundRotationAnimation", ja4_1)
+$h = jh4
+jv4
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN68118)
+    }
+
+    jinit_CompoundRotationAnimationInterfaceFactory_2 : Heap, JV, List(JV) -> (Heap, JV)
+    jinit_CompoundRotationAnimationInterfaceFactory_2 = |jh0, this, jargs| {
+var $h = jh0
+var $l_basicAnimationInterfaceFactoryInterfaceArray = JR.arg(jargs, 0)
+var $l_animationBehaviorFactory = JR.arg(jargs, 1)
+_ = {
+(jh5, jv5) = JR.super_init($h, "CompoundAnimationInterfaceFactory", this, [$l_basicAnimationInterfaceFactoryInterfaceArray, $l_animationBehaviorFactory])
+$h = jh5
+jv5
+}
+if JR.pend($h) {
+return ($h, this)
+}
+_ = {
+(jh6, jv6) = jf_CompoundRotationAnimationInterfaceFactory($h, this)
+$h = jh6
+jv6
+}
+if JR.pend($h) {
+return ($h, this)
+}
+jcN67870 = JR.eq($l_animationBehaviorFactory, {
+(jh7, jv7) = JR.call_static($h, "AnimationBehaviorFactory", "getInstance_0", [])
+$h = jh7
+jv7
+})
+if JR.pend($h) {
+return ($h, this)
+}
+if JR.truth(jcN67870) {
+_ = {
+(jh8, jv8) = JR.call_static($h, "ForcedLogUtil", "log_2", [JR.s("Using default AnimationBehaviorFactory with IndexedAnimationFactory"), this])
+$h = jh8
+jv8
+}
+if JR.pend($h) {
+return ($h, this)
+}
+}
+($h, this)
+    }
+
+    jclasses : List(JClass)
+    jclasses = [
+        JR.class_def({
+            name: "CompoundRotationAnimationInterfaceFactory",
+            java: "org.allbinary.animation.compound.CompoundRotationAnimationInterfaceFactory",
+            sup: "CompoundAnimationInterfaceFactory",
+            ifaces: [],
+            iface: Bool.False,
+            fields: [],
+            statics: [],
+            methods: [
+                JR.m("createArray_1", ["int"], Bool.False, jm_CompoundRotationAnimationInterfaceFactory_createArray_1), 
+                JR.m("createAnimation_1", ["AnimationArr"], Bool.False, jm_CompoundRotationAnimationInterfaceFactory_createAnimation_1), 
+                JR.m("jinit_2", ["AnimationInterfaceFactoryInterfaceArr", "AnimationBehaviorFactory"], Bool.False, jinit_CompoundRotationAnimationInterfaceFactory_2)],
+            init: jf_CompoundRotationAnimationInterfaceFactory,
+            clinit: jc_CompoundRotationAnimationInterfaceFactory,
+        }),
+    ]
+}
+

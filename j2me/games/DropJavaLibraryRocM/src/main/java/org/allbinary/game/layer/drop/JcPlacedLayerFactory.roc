@@ -1,0 +1,200 @@
+# Generated Code Do Not Modify
+# package org.allbinary.game.layer.drop
+import JR exposing [JV, Heap, JClass]
+
+JcPlacedLayerFactory := [].{
+
+    # class PlacedLayerFactory
+
+    jf_PlacedLayerFactory : Heap, JV -> (Heap, JV)
+    jf_PlacedLayerFactory = |jh0, this| {
+var $h = jh0
+_ = {
+ja2_2 = {
+(jh1, jv1) = JR.new($h, "BasicArrayListD", [])
+$h = jh1
+jv1
+}
+(jh2, jv2) = JR.set_field($h, this, "list", ja2_2)
+$h = jh2
+jv2
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+ja4_2 = {
+(jh3, jv3) = JR.call_static($h, "BasicArrayListUtil", "getInstance_0", [])
+$h = jh3
+jv3
+}
+(jh4, jv4) = JR.set_field($h, this, "basicArrayListUtil", ja4_2)
+$h = jh4
+jv4
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+($h, JNull)
+    }
+
+    jc_PlacedLayerFactory : Heap, JV -> (Heap, JV)
+    jc_PlacedLayerFactory = |jh0, _jthis| {
+var $h = jh0
+_ = {
+ja6_2 = {
+(jh5, jv5) = JR.new($h, "PlacedLayerFactory", [])
+$h = jh5
+jv5
+}
+(jh6, jv6) = JR.set_static($h, "PlacedLayerFactory", "instance", ja6_2)
+$h = jh6
+jv6
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+($h, JNull)
+    }
+
+    jm_PlacedLayerFactory_clear_0 : Heap, JV, List(JV) -> (Heap, JV)
+    jm_PlacedLayerFactory_clear_0 = |jh0, this, jargs| {
+var $h = jh0
+_ = {
+ja8_0 = {
+(jh7, jv7) = JR.get_field($h, this, "list")
+$h = jh7
+jv7
+}
+(jh8, jv8) = JR.call($h, ja8_0, "clear_0", [])
+$h = jh8
+jv8
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+($h, JNull)
+    }
+
+    jm_PlacedLayerFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
+    jm_PlacedLayerFactory_getInstance_0 = |jh0, this, jargs| {
+var $h = jh0
+jrN67339 = {
+(jh9, jv9) = JR.get_static($h, "PlacedLayerFactory", "instance")
+$h = jh9
+jv9
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN67339)
+    }
+
+    jm_PlacedLayerFactory_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
+    jm_PlacedLayerFactory_getSize_0 = |jh0, this, jargs| {
+var $h = jh0
+jrN67393 = JR.as_i({
+ja11_0 = {
+(jh10, jv10) = JR.get_field($h, this, "list")
+$h = jh10
+jv10
+}
+(jh11, jv11) = JR.call($h, ja11_0, "size_0", [])
+$h = jh11
+jv11
+})
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN67393)
+    }
+
+    jm_PlacedLayerFactory_getRandomInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
+    jm_PlacedLayerFactory_getRandomInstance_0 = |jh0, this, jargs| {
+var $h = jh0
+jrN67492 = {
+ja14_0 = {
+(jh12, jv12) = JR.get_field($h, this, "basicArrayListUtil")
+$h = jh12
+jv12
+}
+ja14_2 = [{
+(jh13, jv13) = JR.get_field($h, this, "list")
+$h = jh13
+jv13
+}]
+(jh14, jv14) = JR.call($h, ja14_0, "getRandom_1", ja14_2)
+$h = jh14
+jv14
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN67492)
+    }
+
+    jm_PlacedLayerFactory_add_1 : Heap, JV, List(JV) -> (Heap, JV)
+    jm_PlacedLayerFactory_add_1 = |jh0, this, jargs| {
+var $h = jh0
+var $l_layerInterfaceFactoryInterface = JR.arg(jargs, 0)
+_ = {
+ja16_0 = {
+(jh15, jv15) = JR.get_field($h, this, "list")
+$h = jh15
+jv15
+}
+(jh16, jv16) = JR.call($h, ja16_0, "add_1", [$l_layerInterfaceFactoryInterface])
+$h = jh16
+jv16
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+($h, JNull)
+    }
+
+    jinit_PlacedLayerFactory_0 : Heap, JV, List(JV) -> (Heap, JV)
+    jinit_PlacedLayerFactory_0 = |jh0, this, jargs| {
+var $h = jh0
+_ = {
+(jh17, jv17) = JR.super_init($h, "Object", this, [])
+$h = jh17
+jv17
+}
+if JR.pend($h) {
+return ($h, this)
+}
+_ = {
+(jh18, jv18) = jf_PlacedLayerFactory($h, this)
+$h = jh18
+jv18
+}
+if JR.pend($h) {
+return ($h, this)
+}
+($h, this)
+    }
+
+    jclasses : List(JClass)
+    jclasses = [
+        JR.class_def({
+            name: "PlacedLayerFactory",
+            java: "org.allbinary.game.layer.drop.PlacedLayerFactory",
+            sup: "Object",
+            ifaces: [],
+            iface: Bool.False,
+            fields: [("list", JNull), ("basicArrayListUtil", JNull)],
+            statics: [("instance", JNull)],
+            methods: [
+                JR.m("clear_0", [], Bool.False, jm_PlacedLayerFactory_clear_0), 
+                JR.m("getInstance_0", [], Bool.True, jm_PlacedLayerFactory_getInstance_0), 
+                JR.m("getSize_0", [], Bool.False, jm_PlacedLayerFactory_getSize_0), 
+                JR.m("getRandomInstance_0", [], Bool.False, jm_PlacedLayerFactory_getRandomInstance_0), 
+                JR.m("add_1", ["AllBinaryLayerFactoryInterface"], Bool.False, jm_PlacedLayerFactory_add_1), 
+                JR.m("jinit_0", [], Bool.False, jinit_PlacedLayerFactory_0)],
+            init: jf_PlacedLayerFactory,
+            clinit: jc_PlacedLayerFactory,
+        }),
+    ]
+}
+

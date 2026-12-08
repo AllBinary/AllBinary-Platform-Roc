@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMRoc</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMRoc</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryRocM</module>
+        <module>../TempBaseJavaLibraryRocM</module>
+        
+        <module>../../allbinary_src/LogRocM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcRocM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryRocM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryRocM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryRocM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryRocM</module>
+
+        <module>../ExceptionHTMLJavaLibraryRocM</module>
+        <module>../J2MEExceptionLibraryRocM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryRocM</module>
+        <module>../J2MEUtilJavaLibraryRocM</module>
+        <module>../J2MEColorJavaLibraryRocM</module>
+        <module>../EventJ2MELibraryRocM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryRocM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryRocM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryRocM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryRocM</module>-->
+        <module>../logging/LoggingNoneRocM</module>
+        <module>../logging/LoggingJ2MEAllRocM</module>
+        <module>../logging/LoggingJ2MEExceptionRocM</module>
+        <!--<module>../logging/LoggingAndroidAllRocM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionRocM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryRocM</module>
+        
+        <module>../lib/BaseMathLibraryRocM</module>
+        <module>../lib/BasicMathLibraryRocM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryRocM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryRocM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryRocM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryRocM</module>
+        <module>../time/TimeJavaLibraryRocM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryRocM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryRocM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryRocM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryRocM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryRocM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPORocM</module>
+
+        <module>../lib/TrigBaseLibraryRocM</module>
+
+    </modules>
+
+</project>
+
