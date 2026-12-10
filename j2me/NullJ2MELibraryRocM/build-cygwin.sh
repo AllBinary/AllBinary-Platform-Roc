@@ -43,7 +43,8 @@ cp -R "$source_dir/." "$output_dir/src/"
 # have (a platform variant and its No*/Null*/None* stub) is only told apart there
 cp -R "$source_dir/." "$output_dir/modules/$artifact/"
 # The runtime: JR.roc and the Java library modules (not its javasrc / typesrc Java sources)
-(cd "$runtime_dir" && find . -name '*.roc' | while read -r f; do mkdir -p "$tree/$(dirname "$f")"; cp "$f" "$tree/$f"; done)
+# (2026-12-09 speed: one cp --parents per xargs batch, was a mkdir and a cp per file, ~15 s)
+(cd "$runtime_dir" && find . -name '*.roc' -print0 | xargs -0 -r sh -c 'mkdir -p "$0" && exec cp --parents -t "$0" "$@"' "$tree")
 if [ -d "$dependency_dir/src" ]; then
     cp -R "$dependency_dir/src/." "$tree/"
 fi
@@ -106,7 +107,13 @@ echo "roc files: $(find "$source_dir" -type f -name '*.roc' | wc -l)"
 short_tree="$(mktemp -d /tmp/rocXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 duplicates="$(find "$tree" -type f -name '*.roc' | sed 's#.*/##' | sort | uniq -d)"
-find "$tree" -type f -name '*.roc' -exec cp {} "$short_tree/" \;
+# One cp per find batch when no name repeats (2026-12-09 speed, ~6 s); with a repeated name the per file copies keep the
+# last file found, as before
+if [ -z "$duplicates" ]; then
+    find "$tree" -type f -name '*.roc' -exec cp -t "$short_tree/" {} +
+else
+    find "$tree" -type f -name '*.roc' -exec cp {} "$short_tree/" \;
+fi
 cd "$short_tree" || exit 1
 generated="$(java -Xmx1g "$generator" . JProgram.roc)" || { echo "$generated"; exit 1; }
 echo "$generated"
