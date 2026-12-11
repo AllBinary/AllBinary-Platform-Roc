@@ -26,7 +26,7 @@
    <properties>
         <cygwin.home>G:/cygwin64</cygwin.home>
         <planned.language>roc</planned.language>
-        <planned.compiler>G:/c/Users/User/AppData/Local/Temp/claude/allbinary_scratch/tools/roc_nightly_2026-12-06/x/roc_nightly-windows_x86_64-2026-12-06-c26ff89/roc.exe</planned.compiler>
+        <planned.compiler>C:/roc/roc_nightly-windows_x86_64-2026-12-06-c26ff89/roc.exe</planned.compiler>
         <planned.compiler.flags>900</planned.compiler.flags>
         <planned.runtime.directory>G:/mnt/bc/mydev/workroc/j2me/J2SEForRocLibraryRocM/src/main/java</planned.runtime.directory>
         <planned.fail.on.error>true</planned.fail.on.error>
