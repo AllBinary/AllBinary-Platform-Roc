@@ -66,7 +66,7 @@ var $l_completeMotionGestureInputEvent = JR.arg(jargs, 0)
     jm_NoCompleteMotionGestureInputEventListener_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoCompleteMotionGestureInputEventListener_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66754 = {
+jrN66757 = {
 (jh6, jv6) = JR.get_static($h, "NoCompleteMotionGestureInputEventListener", "instance")
 $h = jh6
 jv6
@@ -74,7 +74,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66754)
+return ($h, jrN66757)
     }
 
     jinit_NoCompleteMotionGestureInputEventListener_0 : Heap, JV, List(JV) -> (Heap, JV)

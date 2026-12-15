@@ -22,12 +22,12 @@ var $h = jh0
     jm_RTSLayerFormFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_rtsLayer = JR.arg(jargs, 0)
-jtN77868 = {
+jtN77951 = {
 (jh1, jv1) = JR.new($h, "RuntimeException", [])
 $h = jh1
 jv1
 }
-$h = JR.throw($h, jtN77868)
+$h = JR.throw($h, jtN77951)
 return ($h, JNull)
     }
 

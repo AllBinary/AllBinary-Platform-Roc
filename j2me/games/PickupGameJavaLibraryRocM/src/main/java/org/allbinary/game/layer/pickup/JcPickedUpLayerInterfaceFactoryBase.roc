@@ -34,36 +34,36 @@ return ($h, JNull)
     jm_PickedUpLayerInterfaceFactoryBase_getIconLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PickedUpLayerInterfaceFactoryBase_getIconLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN68809 = {
+jtN68816 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN68809)
+$h = JR.throw($h, jtN68816)
 return ($h, JNull)
     }
 
     jm_PickedUpLayerInterfaceFactoryBase_getAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PickedUpLayerInterfaceFactoryBase_getAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN68866 = {
+jtN68873 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN68866)
+$h = JR.throw($h, jtN68873)
 return ($h, JNull)
     }
 
     jm_PickedUpLayerInterfaceFactoryBase_getPickedUpLayerType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PickedUpLayerInterfaceFactoryBase_getPickedUpLayerType_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN68923 = {
+jtN68930 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN68923)
+$h = JR.throw($h, jtN68930)
 return ($h, JNull)
     }
 

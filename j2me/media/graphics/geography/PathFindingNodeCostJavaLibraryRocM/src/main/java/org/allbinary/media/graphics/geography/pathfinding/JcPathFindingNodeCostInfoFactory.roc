@@ -131,7 +131,7 @@ return ($h, $l_pathFindingNodeCostInfo)
 var $h = jh0
 var $l_goingToFromGeographicMapCellPosition = JR.arg(jargs, 0)
 var $l_geographicMapCellPosition = JR.arg(jargs, 1)
-jrN68953 = {
+jrN68959 = {
 ja17_0 = {
 ja15_0 = {
 (jh13, jv13) = JR.get_field($h, this, "pathFindingNodeCostInfoAdjacencyList")
@@ -159,7 +159,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68953)
+return ($h, jrN68959)
     }
 
     jm_PathFindingNodeCostInfoFactory_getTotalCost_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -168,7 +168,7 @@ var $h = jh0
 var $l_geographicMapInterface = JR.arg(jargs, 0)
 var $l_comingFromGeographicMapCellPosition = JR.arg(jargs, 1)
 var $l_geographicMapCellPosition = JR.arg(jargs, 2)
-jrN69093 = JR.as_j({
+jrN69099 = JR.as_j({
 ja19_0 = {
 (jh18, jv18) = JR.call($h, this, "getInstance_2", [$l_comingFromGeographicMapCellPosition, $l_geographicMapCellPosition])
 $h = jh18
@@ -181,7 +181,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69093)
+return ($h, jrN69099)
     }
 
     jinit_PathFindingNodeCostInfoFactory_1 : Heap, JV, List(JV) -> (Heap, JV)

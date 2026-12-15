@@ -50,7 +50,7 @@ var $h = jh0
 var $jj = 0
 var $l_sound = JR.arg(jargs, 0)
 while Bool.True {
-jcN67775 = JR.not({
+jcN67779 = JR.not({
 ja6_0 = {
 (jh5, jv5) = JR.get_field($h, this, "list")
 $h = jh5
@@ -63,7 +63,7 @@ jv6
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN67775) {
+if JR.truth(jcN67779) {
 _ = {
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, this, "list")
@@ -81,9 +81,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN67863, jxN67863) = JR.take_exc($h)
-$h = jhN67863
-var $l_e = jxN67863
+(jhN67867, jxN67867) = JR.take_exc($h)
+$h = jhN67867
+var $l_e = jxN67867
 _ = {
 ja13_2 = [{
 ja10_0 = {
@@ -132,7 +132,7 @@ return ($h, JNull)
 }
 while Bool.True {
 var $l_played = JZ(Bool.False)
-jcN68080 = JR.gt({
+jcN68084 = JR.gt({
 ja16_0 = {
 (jh15, jv15) = JR.get_field($h, this, "list")
 $h = jh15
@@ -145,7 +145,7 @@ jv16
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN68080) {
+if JR.truth(jcN68084) {
 $l_sound = {
 ja18_0 = {
 (jh17, jv17) = JR.get_field($h, this, "list")
@@ -175,7 +175,7 @@ break
 }
 }
 while Bool.True {
-jcN68274 = JR.gt({
+jcN68278 = JR.gt({
 ja22_0 = {
 (jh21, jv21) = JR.get_field($h, this, "list")
 $h = jh21
@@ -192,7 +192,7 @@ jv23
 if JR.pend($h) {
 break
 }
-if !JR.truth(jcN68274) {
+if !JR.truth(jcN68278) {
 break
 }
 _ = {
@@ -224,9 +224,9 @@ return ($h, $l_played)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68350, jxN68350) = JR.take_exc($h)
-$h = jhN68350
-var $l_e = jxN68350
+(jhN68354, jxN68354) = JR.take_exc($h)
+$h = jhN68354
+var $l_e = jxN68354
 var $l_resource = {
 ja27_0 = {
 (jh26, jv26) = JR.call_static($h, "StringUtil", "getInstance_0", [])
@@ -327,7 +327,7 @@ return ($h, JNull)
     jm_PlayerQueue_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerQueue_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68691 = {
+jrN68695 = {
 ja46_0 = {
 ja45_0 = {
 ja42_0 = {
@@ -365,7 +365,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68691)
+return ($h, jrN68695)
     }
 
     jinit_PlayerQueue_1 : Heap, JV, List(JV) -> (Heap, JV)

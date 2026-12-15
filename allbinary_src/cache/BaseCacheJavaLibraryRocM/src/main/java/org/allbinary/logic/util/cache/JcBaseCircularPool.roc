@@ -161,7 +161,7 @@ $jj = 0
     jm_BaseCircularPool_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jrN66888 = {
+jrN66889 = {
 ja20_0 = {
 (jh19, jv19) = JR.get_field($h, this, "OBJECT_ARRAY")
 $h = jh19
@@ -174,7 +174,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66888)
+return ($h, jrN66889)
     }
 
     jinit_BaseCircularPool_0 : Heap, JV, List(JV) -> (Heap, JV)

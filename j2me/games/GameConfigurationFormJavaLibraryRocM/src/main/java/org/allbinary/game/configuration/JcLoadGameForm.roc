@@ -125,7 +125,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80077 = JR.gt({
+jcN80471 = JR.gt({
 (jh15, jv15) = JR.call($h, $l_list, "size_0", [])
 $h = jh15
 jv15
@@ -133,7 +133,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80077) {
+if JR.truth(jcN80471) {
 _ = {
 ja17_2 = [$l_list, JR.s("Select A Saved Game"), {
 (jh16, jv16) = JR.get_static($h, "Choice", "EXCLUSIVE")
@@ -222,7 +222,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80429 = JR.gt({
+jcN80823 = JR.gt({
 (jh28, jv28) = JR.call($h, $l_list, "size_0", [])
 $h = jh28
 jv28
@@ -230,7 +230,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80429) {
+if JR.truth(jcN80823) {
 _ = {
 (jh29, jv29) = JR.call($h, $l_choiceGroup, "setSelectedIndex_2", [JI(0), JZ(Bool.True)])
 $h = jh29
@@ -372,7 +372,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 5770 {
+if $jj == 5904 {
 $jj = 0
 }
 {}
@@ -383,7 +383,7 @@ return ($h, $l_choiceGroup)
     jm_LoadGameForm_getSelectedId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LoadGameForm_getSelectedId_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN81256 = {
+jcN81650 = {
 (jh49, jv49) = JR.get_field($h, this, "areChoices")
 $h = jh49
 jv49
@@ -391,7 +391,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81256) {
+if JR.truth(jcN81650) {
 var $l_choiceGroup = {
 (jh50, jv50) = JR.call_inherited($h, this, "LoadGameForm", "get_1", [JI(0)])
 $h = jh50
@@ -400,7 +400,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN81359 = JR.as_i({
+jrN81753 = JR.as_i({
 (jh51, jv51) = JR.call($h, $l_choiceGroup, "getSelectedIndex_0", [])
 $h = jh51
 jv51
@@ -408,7 +408,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81359)
+return ($h, jrN81753)
 } else {
 return ($h, JR.as_i(JI(-1)))
 }
@@ -418,7 +418,7 @@ return ($h, JR.as_i(JI(-1)))
     jm_LoadGameForm_getSelectedText_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LoadGameForm_getSelectedText_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN81408 = {
+jcN81802 = {
 (jh52, jv52) = JR.get_field($h, this, "areChoices")
 $h = jh52
 jv52
@@ -426,7 +426,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81408) {
+if JR.truth(jcN81802) {
 var $l_choiceGroup = {
 (jh53, jv53) = JR.call_inherited($h, this, "LoadGameForm", "get_1", [JI(0)])
 $h = jh53

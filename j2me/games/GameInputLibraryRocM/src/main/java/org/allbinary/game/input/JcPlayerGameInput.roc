@@ -201,7 +201,7 @@ return ($h, JNull)
     jm_PlayerGameInput_getPlayerInputId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerGameInput_getPlayerInputId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68811 = JR.as_i({
+jrN68813 = JR.as_i({
 (jh22, jv22) = JR.get_field($h, this, "playerInputId")
 $h = jh22
 jv22
@@ -209,7 +209,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68811)
+return ($h, jrN68813)
     }
 
     jinit_PlayerGameInput_3 : Heap, JV, List(JV) -> (Heap, JV)

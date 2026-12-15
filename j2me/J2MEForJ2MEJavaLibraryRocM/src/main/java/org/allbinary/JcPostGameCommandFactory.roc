@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_PostGameCommandFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PostGameCommandFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74210 = {
+jrN74222 = {
 (jh3, jv3) = JR.get_static($h, "PostGameCommandFactory", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74210)
+return ($h, jrN74222)
     }
 
     jm_PostGameCommandFactory_addCommands_1 : Heap, JV, List(JV) -> (Heap, JV)

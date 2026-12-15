@@ -109,7 +109,7 @@ return ($h, JNull)
     jm_GameNotificationHud_onGameNotificationEvent_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameNotificationEvent = JR.arg(jargs, 0)
-jcN69923 = JR.ne({
+jcN69927 = JR.ne({
 (jh15, jv15) = JR.get_field($h, this, "lastGameNotificationEvent")
 $h = jh15
 jv15
@@ -117,7 +117,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69923) {
+if JR.truth(jcN69927) {
 _ = {
 (jh16, jv16) = JR.set_field($h, this, "lastGameNotificationEvent", $l_gameNotificationEvent)
 $h = jh16

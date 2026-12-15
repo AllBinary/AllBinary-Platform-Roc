@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_NullAnimationFactory_getFactoryInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullAnimationFactory_getFactoryInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67626 = {
+jrN67628 = {
 (jh9, jv9) = JR.get_static($h, "NullAnimationFactory", "NULL_ANIMATION_FACTORY")
 $h = jh9
 jv9
@@ -81,14 +81,14 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67626)
+return ($h, jrN67628)
     }
 
     jm_NullAnimationFactory_getInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullAnimationFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_instanceId = JR.as_i(JR.arg(jargs, 0))
-jrN67680 = {
+jrN67682 = {
 (jh10, jv10) = JR.get_field($h, this, "NULL_ANIMATION")
 $h = jh10
 jv10
@@ -96,14 +96,14 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67680)
+return ($h, jrN67682)
     }
 
     jm_NullAnimationFactory_getInstanceAnimation_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullAnimationFactory_getInstanceAnimation_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_animationInterface = JR.arg(jargs, 0)
-jrN67759 = {
+jrN67761 = {
 (jh11, jv11) = JR.get_field($h, this, "NULL_ANIMATION")
 $h = jh11
 jv11
@@ -111,7 +111,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67759)
+return ($h, jrN67761)
     }
 
     jm_NullAnimationFactory_setInitialScale_1 : Heap, JV, List(JV) -> (Heap, JV)

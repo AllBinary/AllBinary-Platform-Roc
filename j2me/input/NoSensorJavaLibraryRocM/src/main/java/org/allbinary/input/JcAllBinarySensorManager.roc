@@ -94,7 +94,7 @@ return ($h, JNull)
     jm_AllBinarySensorManager_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinarySensorManager_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68536 = JR.eq({
+jcN68540 = JR.eq({
 (jh12, jv12) = JR.get_static($h, "AllBinarySensorManager", "instance")
 $h = jh12
 jv12
@@ -111,7 +111,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68536) {
+if JR.truth(jcN68540) {
 _ = {
 ja16_2 = {
 (jh15, jv15) = JR.new($h, "AllBinarySensorManager", [])
@@ -126,7 +126,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN68629 = {
+jrN68633 = {
 (jh17, jv17) = JR.get_static($h, "AllBinarySensorManager", "instance")
 $h = jh17
 jv17
@@ -134,7 +134,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68629)
+return ($h, jrN68633)
     }
 
     jm_AllBinarySensorManager_init_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -146,7 +146,7 @@ var $h = jh0
     jm_AllBinarySensorManager_getSensorNamesList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinarySensorManager_getSensorNamesList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69121 = {
+jrN69125 = {
 (jh18, jv18) = JR.get_field($h, this, "list")
 $h = jh18
 jv18
@@ -154,7 +154,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69121)
+return ($h, jrN69125)
     }
 
     jm_AllBinarySensorManager_shutdown_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -203,9 +203,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68923, jxN68923) = JR.take_exc($h)
-$h = jhN68923
-var $l_e = jxN68923
+(jhN68927, jxN68927) = JR.take_exc($h)
+$h = jhN68927
+var $l_e = jxN68927
 _ = {
 ja28_0 = {
 (jh23, jv23) = JR.get_field($h, this, "logUtil")

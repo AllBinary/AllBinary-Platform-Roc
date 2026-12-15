@@ -115,7 +115,7 @@ var $l_image = JR.arg(jargs, 0)
 var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
 var $l_animationBehaviorFactory = JR.arg(jargs, 3)
-jrN74145 = {
+jrN74159 = {
 ja14_1 = [$l_image, {
 (jh13, jv13) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh13
@@ -128,7 +128,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74145)
+return ($h, jrN74159)
     }
 
     jm_OneRowSpriteIndexedAnimationFactory_createFactory_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -136,7 +136,7 @@ return ($h, jrN74145)
 var $h = jh0
 var $l_image = JR.arg(jargs, 0)
 var $l_animationBehaviorFactory = JR.arg(jargs, 1)
-jrN74360 = {
+jrN74374 = {
 ja18_1 = [$l_image, {
 (jh15, jv15) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh15
@@ -157,7 +157,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74360)
+return ($h, jrN74374)
     }
 
     jm_OneRowSpriteIndexedAnimationFactory_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -308,7 +308,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75280 = (if JR.truth(JR.ne({
+jcN75294 = (if JR.truth(JR.ne({
 ja44_0 = {
 (jh43, jv43) = JR.get_inherited($h, this, "OneRowSpriteIndexedAnimationFactory", "animationFactoryInitializationVisitor")
 $h = jh43
@@ -334,8 +334,8 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75280) {
-jrN75437 = {
+if JR.truth(jcN75294) {
+jrN75451 = {
 ja56_1 = [$l_sprite, {
 (jh47, jv47) = JR.call_inherited($h, this, "OneRowSpriteIndexedAnimationFactory", "getImage_0", [])
 $h = jh47
@@ -384,9 +384,9 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75437)
+return ($h, jrN75451)
 } else {
-jrN75349 = {
+jrN75363 = {
 ja62_1 = [$l_sprite, {
 (jh57, jv57) = JR.call_inherited($h, this, "OneRowSpriteIndexedAnimationFactory", "getImage_0", [])
 $h = jh57
@@ -417,7 +417,7 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75349)
+return ($h, jrN75363)
 }
 ($h, JNull)
     }

@@ -52,7 +52,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71379 = JR.eq($l_collisionType, {
+jcN71409 = JR.eq($l_collisionType, {
 (jh5, jv5) = JR.get_field($h, $l_collisionTypeFactory, "PICKUP")
 $h = jh5
 jv5
@@ -60,7 +60,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71379) {
+if JR.truth(jcN71409) {
 var $l_collidableDestroyableDamageableLayer = ($l_ownerLayer)
 _ = {
 ja7_0 = {
@@ -76,7 +76,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN71411 = JR.eq($l_collisionType, {
+jcN71441 = JR.eq($l_collisionType, {
 (jh8, jv8) = JR.get_field($h, $l_collisionTypeFactory, "COLLISION")
 $h = jh8
 jv8
@@ -84,7 +84,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71411) {
+if JR.truth(jcN71441) {
 _ = {
 (jh9, jv9) = JR.call_super($h, "CollidableDestroyableDamageableBehavior", this, "collide_2", [$l_ownerLayer, $l_collidableInterfaceCompositeInterface])
 $h = jh9

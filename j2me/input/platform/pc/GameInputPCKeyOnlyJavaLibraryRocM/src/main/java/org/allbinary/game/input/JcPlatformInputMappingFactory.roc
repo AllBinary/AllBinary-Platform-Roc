@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_PlatformInputMappingFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformInputMappingFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68067 = {
+jrN68073 = {
 (jh7, jv7) = JR.get_static($h, "PlatformInputMappingFactory", "instance")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68067)
+return ($h, jrN68073)
     }
 
     jm_PlatformInputMappingFactory_getPersistentInputMappingInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -76,7 +76,7 @@ return ($h, jrN68067)
 var $h = jh0
 var $jj = 0
 while Bool.True {
-jcN68225 = JR.eq({
+jcN68231 = JR.eq({
 (jh8, jv8) = JR.get_field($h, this, "inputToGameKeyMapping")
 $h = jh8
 jv8
@@ -88,7 +88,7 @@ jv9
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN68225) {
+if JR.truth(jcN68231) {
 _ = {
 ja11_2 = {
 (jh10, jv10) = JR.new($h, "LaptopGameInputMapping", [])
@@ -106,9 +106,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68304, jxN68304) = JR.take_exc($h)
-$h = jhN68304
-var $l_e = jxN68304
+(jhN68310, jxN68310) = JR.take_exc($h)
+$h = jhN68310
+var $l_e = jxN68310
 var $l_commonStrings = {
 (jh12, jv12) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh12
@@ -143,7 +143,7 @@ return ($h, JNull)
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68453 = {
+jrN68459 = {
 (jh17, jv17) = JR.get_field($h, this, "inputToGameKeyMapping")
 $h = jh17
 jv17
@@ -151,7 +151,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68453)
+return ($h, jrN68459)
     }
 
     jinit_PlatformInputMappingFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

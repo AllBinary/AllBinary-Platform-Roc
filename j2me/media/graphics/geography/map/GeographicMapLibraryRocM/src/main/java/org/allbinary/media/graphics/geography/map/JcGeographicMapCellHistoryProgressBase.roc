@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_GeographicMapCellHistoryProgressBase_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellHistoryProgressBase_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66016 = {
+jrN66018 = {
 (jh3, jv3) = JR.get_static($h, "GeographicMapCellHistoryProgressBase", "instance")
 $h = jh3
 jv3
@@ -42,30 +42,30 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66016)
+return ($h, jrN66018)
     }
 
     jm_GeographicMapCellHistoryProgressBase_init_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellHistoryProgressBase_init_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN66092 = {
+jtN66094 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN66092)
+$h = JR.throw($h, jtN66094)
 return ($h, JNull)
     }
 
     jm_GeographicMapCellHistoryProgressBase_isAnyProgress_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellHistoryProgressBase_isAnyProgress_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN66133 = {
+jtN66135 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN66133)
+$h = JR.throw($h, jtN66135)
 return ($h, JNull)
     }
 

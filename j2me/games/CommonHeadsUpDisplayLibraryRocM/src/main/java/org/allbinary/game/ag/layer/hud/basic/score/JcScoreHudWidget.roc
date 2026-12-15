@@ -24,7 +24,7 @@ var $h = jh0
 var $l_maxscore = JR.as_i(JR.arg(jargs, 0))
 var $l_location = JR.as_i(JR.arg(jargs, 1))
 var $l_direction = JR.as_i(JR.arg(jargs, 2))
-jrN69584 = {
+jrN69589 = {
 ja3_1 = [$l_maxscore, $l_location, $l_direction, JI(2), {
 ja2_0 = {
 (jh1, jv1) = JR.call_static($h, "BasicColorFactory", "getInstance_0", [])
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69584)
+return ($h, jrN69589)
     }
 
     jm_ScoreHudWidget_updateMeasurement_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_BasicBuildGameInitializerFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicBuildGameInitializerFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65861 = {
+jrN65862 = {
 (jh3, jv3) = JR.get_static($h, "BaseGameInitialization", "NULL_BASE_GAME_INITIALIZATION")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65861)
+return ($h, jrN65862)
     }
 
     jinit_BasicBuildGameInitializerFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

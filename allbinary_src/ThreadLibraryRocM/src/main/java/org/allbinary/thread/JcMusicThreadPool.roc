@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_MusicThreadPool_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MusicThreadPool_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68218 = {
+jrN68222 = {
 (jh4, jv4) = JR.get_static($h, "MusicThreadPool", "THREAD_POOL")
 $h = jh4
 jv4
@@ -47,7 +47,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68218)
+return ($h, jrN68222)
     }
 
     jm_MusicThreadPool_runTask_1 : Heap, JV, List(JV) -> (Heap, JV)

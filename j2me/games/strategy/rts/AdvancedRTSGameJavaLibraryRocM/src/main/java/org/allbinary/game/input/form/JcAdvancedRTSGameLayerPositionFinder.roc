@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_AdvancedRTSGameLayerPositionFinder_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedRTSGameLayerPositionFinder_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68827 = {
+jrN68849 = {
 (jh3, jv3) = JR.get_static($h, "AdvancedRTSGameLayerPositionFinder", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68827)
+return ($h, jrN68849)
     }
 
     jm_AdvancedRTSGameLayerPositionFinder_getLayerInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -62,7 +62,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68965 = JR.eq($l_layerInterface, {
+jcN68987 = JR.eq($l_layerInterface, {
 (jh6, jv6) = JR.get_static($h, "AllBinaryLayer", "NULL_ALLBINARY_LAYER")
 $h = jh6
 jv6
@@ -70,7 +70,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68965) {
+if JR.truth(jcN68987) {
 $l_layerInterface = {
 ja8_0 = {
 (jh7, jv7) = JR.call_static($h, "WaypointCellPositionHistory", "getInstance_0", [])

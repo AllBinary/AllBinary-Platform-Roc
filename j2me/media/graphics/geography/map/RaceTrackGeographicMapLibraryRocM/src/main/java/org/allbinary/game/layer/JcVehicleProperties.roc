@@ -21,7 +21,7 @@ var $h = jh0
     jm_VehicleProperties_getVehicleFrictionProperties_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VehicleProperties_getVehicleFrictionProperties_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66971 = {
+jrN66973 = {
 (jh1, jv1) = JR.get_field($h, this, "vehicleFrictionProperties")
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66971)
+return ($h, jrN66973)
     }
 
     jm_VehicleProperties_setVehicleFrictionProperties_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -50,7 +50,7 @@ return ($h, JNull)
     jm_VehicleProperties_getVelocityProperties_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VehicleProperties_getVelocityProperties_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67089 = {
+jrN67091 = {
 (jh3, jv3) = JR.get_field($h, this, "velocityProperties")
 $h = jh3
 jv3
@@ -58,7 +58,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67089)
+return ($h, jrN67091)
     }
 
     jinit_VehicleProperties_2 : Heap, JV, List(JV) -> (Heap, JV)

@@ -83,7 +83,7 @@ var $h = jh0
     jm_SimpleGeographicMap_getId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleGeographicMap_getId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69070 = {
+jrN69075 = {
 (jh11, jv11) = JR.get_field($h, this, "id")
 $h = jh11
 jv11
@@ -91,13 +91,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69070)
+return ($h, jrN69075)
     }
 
     jm_SimpleGeographicMap_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleGeographicMap_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69115 = {
+jrN69120 = {
 (jh12, jv12) = JR.get_field($h, this, "name")
 $h = jh12
 jv12
@@ -105,7 +105,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69115)
+return ($h, jrN69120)
     }
 
     jm_SimpleGeographicMap_reset_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -117,7 +117,7 @@ var $h = jh0
     jm_SimpleGeographicMap_getAllBinaryTiledLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleGeographicMap_getAllBinaryTiledLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69181 = {
+jrN69186 = {
 (jh13, jv13) = JR.get_field($h, this, "tiledLayer")
 $h = jh13
 jv13
@@ -125,7 +125,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69181)
+return ($h, jrN69186)
     }
 
     jm_SimpleGeographicMap_getCellTypeAt_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -176,7 +176,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN69504 = {
+jrN69509 = {
 ja23_0 = {
 (jh20, jv20) = JR.get_field($h, this, "geographicMapCellTypeFactory")
 $h = jh20
@@ -199,14 +199,14 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69504)
+return ($h, jrN69509)
     }
 
     jm_SimpleGeographicMap_getCellTypeFromMapCellTypeInt_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleGeographicMap_getCellTypeFromMapCellTypeInt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellTypeId = JR.as_i(JR.arg(jargs, 0))
-jrN69621 = JR.as_i({
+jrN69626 = JR.as_i({
 ja25_0 = {
 (jh24, jv24) = JR.get_field($h, this, "cellTypeIdToGeographicMapCellType")
 $h = jh24
@@ -219,13 +219,13 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69621)
+return ($h, jrN69626)
     }
 
     jm_SimpleGeographicMap_getForegroundBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleGeographicMap_getForegroundBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69697 = {
+jrN69702 = {
 (jh26, jv26) = JR.get_field($h, this, "foregroundBasicColor")
 $h = jh26
 jv26
@@ -233,7 +233,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69697)
+return ($h, jrN69702)
     }
 
     jm_SimpleGeographicMap_setForegroundBasicColor_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -254,7 +254,7 @@ return ($h, JNull)
     jm_SimpleGeographicMap_getBackgroundBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleGeographicMap_getBackgroundBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69822 = {
+jrN69827 = {
 (jh28, jv28) = JR.get_field($h, this, "backgroundBasicColor")
 $h = jh28
 jv28
@@ -262,7 +262,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69822)
+return ($h, jrN69827)
     }
 
     jm_SimpleGeographicMap_setBackgroundBasicColor_1 : Heap, JV, List(JV) -> (Heap, JV)

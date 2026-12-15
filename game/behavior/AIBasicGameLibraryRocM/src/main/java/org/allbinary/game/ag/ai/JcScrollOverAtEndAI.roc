@@ -70,7 +70,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71037 = JR.gt($l_x, {
+jcN71049 = JR.gt($l_x, {
 (jh7, jv7) = JR.call($h, $l_displayInfo, "getLastWidth_0", [])
 $h = jh7
 jv7
@@ -78,7 +78,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71037) {
+if JR.truth(jcN71049) {
 _ = {
 ja9_0 = $l_ownerLayerInterface
 ja9_2 = [JI(0), $l_y, {
@@ -94,7 +94,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN71132 = JR.gt($l_y, {
+jcN71144 = JR.gt($l_y, {
 (jh10, jv10) = JR.call($h, $l_displayInfo, "getLastHeight_0", [])
 $h = jh10
 jv10
@@ -102,7 +102,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71132) {
+if JR.truth(jcN71144) {
 _ = {
 ja12_0 = $l_ownerLayerInterface
 ja12_2 = [$l_x, JI(0), {

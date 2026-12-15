@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_OpenGLThreadUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLThreadUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66686 = {
+jrN66687 = {
 (jh3, jv3) = JR.get_static($h, "OpenGLThreadUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66686)
+return ($h, jrN66687)
     }
 
     jm_OpenGLThreadUtil_set_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -71,7 +71,7 @@ var $l_dxArray = JR.arg(jargs, 2)
 var $l_dyArray = JR.arg(jargs, 3)
 var $l_y = JR.as_i(JR.arg(jargs, 4))
 var $l_width = JR.as_i(JR.arg(jargs, 5))
-jrN69772 = {
+jrN69778 = {
 ja9_1 = [$l_animationInterfaceArray, $l_basicColorArray, $l_dxArray, $l_dyArray, $l_y, $l_width, {
 (jh8, jv8) = JR.new($h, "IndexedAnimationBehavior", [JI(1), JI(250)])
 $h = jh8
@@ -84,7 +84,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69772)
+return ($h, jrN69778)
     }
 
     jm_TitleAnimation_nextFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -119,7 +119,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70685 = JR.gt($l_totalTimeElapsed, {
+jcN70691 = JR.gt($l_totalTimeElapsed, {
 (jh14, jv14) = JR.get_field($h, $l_indexedAnimationBehavior, "frameDelayTime")
 $h = jh14
 jv14
@@ -127,7 +127,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70685) {
+if JR.truth(jcN70691) {
 _ = {
 (jh15, jv15) = JR.call($h, this, "previousFrame_0", [])
 $h = jh15
@@ -145,7 +145,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN70772 = JR.eq({
+jcN70778 = JR.eq({
 ja19_0 = {
 ja18_0 = {
 (jh17, jv17) = JR.get_field($h, this, "animationInterfaceArray")
@@ -163,7 +163,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70772) {
+if JR.truth(jcN70778) {
 _ = {
 ja21_0 = $l_indexedAnimationBehavior
 ja21_2 = JR.inc({
@@ -193,7 +193,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70937 = (if JR.truth((if JR.truth(JR.eq({
+jcN70943 = (if JR.truth((if JR.truth(JR.eq({
 (jh23, jv23) = JR.get_field($h, $l_indexedAnimationBehavior, "loopTotal")
 $h = jh23
 jv23
@@ -221,7 +221,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70937) {
+if JR.truth(jcN70943) {
 return ($h, JZ(Bool.False))
 } else {
 return ($h, JZ(Bool.True))
@@ -239,7 +239,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_TitleAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TitleAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71165 = {
+jrN71171 = {
 (jh27, jv27) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh27
 jv27
@@ -247,13 +247,13 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71165)
+return ($h, jrN71171)
     }
 
     jm_TitleAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TitleAnimation_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71227 = JR.as_i({
+jrN71233 = JR.as_i({
 ja30_0 = {
 ja29_0 = {
 (jh28, jv28) = JR.get_field($h, this, "animationInterfaceArray")
@@ -271,13 +271,13 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71227)
+return ($h, jrN71233)
     }
 
     jm_TitleAnimation_getFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TitleAnimation_getFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71295 = JR.as_i({
+jrN71301 = JR.as_i({
 ja33_0 = {
 ja32_0 = {
 (jh31, jv31) = JR.get_field($h, this, "animationInterfaceArray")
@@ -295,7 +295,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71295)
+return ($h, jrN71301)
     }
 
     jm_TitleAnimation_setFrame_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -306,7 +306,7 @@ var $l_frame = JR.as_i(JR.arg(jargs, 0))
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN71419 = JR.lt($l_index, {
+jcN71425 = JR.lt($l_index, {
 (jh34, jv34) = JR.get_field($h, this, "sizeP")
 $h = jh34
 jv34
@@ -314,7 +314,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71419) {
+if !JR.truth(jcN71425) {
 break
 }
 _ = {
@@ -401,7 +401,7 @@ var $jj = 0
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN71800 = JR.lt($l_index, {
+jcN71806 = JR.lt($l_index, {
 (jh43, jv43) = JR.get_field($h, this, "sizeP")
 $h = jh43
 jv43
@@ -409,7 +409,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71800) {
+if !JR.truth(jcN71806) {
 break
 }
 _ = {
@@ -474,7 +474,7 @@ var $l_graphics = JR.arg(jargs, 0)
 var $l_ax = JR.as_i(JR.arg(jargs, 1))
 var $l_ay = JR.as_i(JR.arg(jargs, 2))
 var $l_x = JR.as_i(JI(0))
-jcN72176 = JR.ne({
+jcN72182 = JR.ne({
 (jh49, jv49) = JR.get_field($h, this, "widthP")
 $h = jh49
 jv49
@@ -486,7 +486,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72176) {
+if JR.truth(jcN72182) {
 $l_x = JR.as_i(({
 ja54_0 = (JR.sub({
 ja52_0 = {
@@ -515,7 +515,7 @@ var $l_deltaY = JR.as_i(JI(0))
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN72630 = JR.lt($l_index, {
+jcN72636 = JR.lt($l_index, {
 (jh55, jv55) = JR.get_field($h, this, "sizeP")
 $h = jh55
 jv55
@@ -523,7 +523,7 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN72630) {
+if !JR.truth(jcN72636) {
 break
 }
 $l_deltaX = JR.as_i(JR.add({
@@ -556,7 +556,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72455 = JR.ne({
+jcN72461 = JR.ne({
 ja62_0 = {
 (jh61, jv61) = JR.get_field($h, this, "basicColorArray")
 $h = jh61
@@ -573,7 +573,7 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72455) {
+if JR.truth(jcN72461) {
 _ = {
 ja67_0 = {
 (jh64, jv64) = JR.get_inherited($h, this, "TitleAnimation", "basicSetColorUtil")

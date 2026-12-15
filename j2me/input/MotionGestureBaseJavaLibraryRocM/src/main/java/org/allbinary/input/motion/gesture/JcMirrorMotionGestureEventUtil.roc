@@ -172,7 +172,7 @@ return ($h, JR.as_i($l_newX))
     jm_MirrorMotionGestureEventUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MirrorMotionGestureEventUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67842 = {
+jrN67846 = {
 (jh21, jv21) = JR.get_static($h, "MirrorMotionGestureEventUtil", "instance")
 $h = jh21
 jv21
@@ -180,7 +180,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67842)
+return ($h, jrN67846)
     }
 
     jinit_MirrorMotionGestureEventUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

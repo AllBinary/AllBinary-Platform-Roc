@@ -211,7 +211,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78110 = JR.gt($l_totalDistance, {
+jcN78128 = JR.gt($l_totalDistance, {
 (jh29, jv29) = JR.get_field($h, this, "currentDistance")
 $h = jh29
 jv29
@@ -219,7 +219,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78110) {
+if JR.truth(jcN78128) {
 _ = {
 (jh30, jv30) = JR.call($h, this, "nextDirection_0", [])
 $h = jh30
@@ -235,7 +235,7 @@ return ($h, JNull)
     jm_BasePatrolAI_nextDirection_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasePatrolAI_nextDirection_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN78189 = JR.eq({
+jcN78207 = JR.eq({
 (jh31, jv31) = JR.get_field($h, this, "lastKeyDirection")
 $h = jh31
 jv31
@@ -247,7 +247,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78189) {
+if JR.truth(jcN78207) {
 _ = {
 ja34_2 = JR.as_i({
 (jh33, jv33) = JR.get_static($h, "Canvas", "RIGHT")
@@ -283,7 +283,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN78224 = JR.eq({
+jcN78242 = JR.eq({
 (jh38, jv38) = JR.get_field($h, this, "lastKeyDirection")
 $h = jh38
 jv38
@@ -295,7 +295,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78224) {
+if JR.truth(jcN78242) {
 _ = {
 ja41_2 = JR.as_i({
 (jh40, jv40) = JR.get_static($h, "Canvas", "LEFT")

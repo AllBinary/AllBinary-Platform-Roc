@@ -34,7 +34,7 @@ var $h = jh0
     jm_Log_getSpecialMessage_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Log_getSpecialMessage_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67714 = {
+jrN67716 = {
 (jh3, jv3) = JR.get_field($h, this, "specialMessage")
 $h = jh3
 jv3
@@ -42,13 +42,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67714)
+return ($h, jrN67716)
     }
 
     jm_Log_getObject_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Log_getObject_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67759 = {
+jrN67761 = {
 (jh4, jv4) = JR.get_field($h, this, "anyType")
 $h = jh4
 jv4
@@ -56,13 +56,13 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67759)
+return ($h, jrN67761)
     }
 
     jm_Log_getFunctionName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Log_getFunctionName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67804 = {
+jrN67806 = {
 (jh5, jv5) = JR.get_field($h, this, "functionName")
 $h = jh5
 jv5
@@ -70,13 +70,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67804)
+return ($h, jrN67806)
     }
 
     jm_Log_getThrowable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Log_getThrowable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67849 = {
+jrN67851 = {
 (jh6, jv6) = JR.get_field($h, this, "exception")
 $h = jh6
 jv6
@@ -84,7 +84,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67849)
+return ($h, jrN67851)
     }
 
     jm_Log_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -116,7 +116,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67991 = JR.ne({
+jcN67993 = JR.ne({
 (jh11, jv11) = JR.call($h, $l_clazz, "getName_0", [])
 $h = jh11
 jv11
@@ -124,7 +124,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67991) {
+if JR.truth(jcN67993) {
 $l_className = {
 (jh12, jv12) = JR.call($h, $l_clazz, "getName_0", [])
 $h = jh12
@@ -134,7 +134,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN68059 = {
+jrN68061 = {
 ja17_0 = {
 (jh13, jv13) = JR.get_field($h, this, "logFormatUtil")
 $h = jh13
@@ -160,7 +160,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68059)
+return ($h, jrN68061)
     }
 
     jinit_Log_4 : Heap, JV, List(JV) -> (Heap, JV)

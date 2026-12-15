@@ -22,7 +22,7 @@ var $h = jh0
     jm_AutoCompoundRotationAnimationInterfaceFactory_createArray_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_size = JR.as_i(JR.arg(jargs, 0))
-jrN67899 = {
+jrN67903 = {
 (jh1, jv1) = JR.new_array($h, "L", 1, [$l_size])
 $h = jh1
 jv1
@@ -30,14 +30,14 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67899)
+return ($h, jrN67903)
     }
 
     jm_AutoCompoundRotationAnimationInterfaceFactory_createAnimation_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AutoCompoundRotationAnimationInterfaceFactory_createAnimation_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_animationInterfaceArray = JR.arg(jargs, 0)
-jrN67999 = {
+jrN68003 = {
 ja4_1 = [$l_animationInterfaceArray, {
 ja3_0 = {
 (jh2, jv2) = JR.get_inherited($h, this, "AutoCompoundRotationAnimationInterfaceFactory", "animationBehaviorFactory")
@@ -55,7 +55,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67999)
+return ($h, jrN68003)
     }
 
     jinit_AutoCompoundRotationAnimationInterfaceFactory_2 : Heap, JV, List(JV) -> (Heap, JV)

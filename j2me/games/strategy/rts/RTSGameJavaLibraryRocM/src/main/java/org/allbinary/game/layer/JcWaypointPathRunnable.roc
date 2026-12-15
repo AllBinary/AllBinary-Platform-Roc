@@ -86,12 +86,12 @@ if JR.pend($h) {
 break
 }
 if JR.truth(JR.eq($l_geographicMapCellPosition, JNull)) {
-jtN71798 = {
+jtN71808 = {
 (jh11, jv11) = JR.new($h, "Exception", [JR.s("Should never be running here")])
 $h = jh11
 jv11
 }
-$h = JR.throw($h, jtN71798)
+$h = JR.throw($h, jtN71808)
 break
 }
 _ = {
@@ -162,9 +162,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN72010, jxN72010) = JR.take_exc($h)
-$h = jhN72010
-var $l_e = jxN72010
+(jhN72020, jxN72020) = JR.take_exc($h)
+$h = jhN72020
+var $l_e = jxN72020
 var $l_commonStrings = {
 (jh23, jv23) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh23

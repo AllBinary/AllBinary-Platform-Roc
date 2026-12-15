@@ -85,7 +85,7 @@ return ($h, JNull)
     jm_DownGameKeyEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DownGameKeyEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67086 = {
+jrN67088 = {
 (jh13, jv13) = JR.get_static($h, "DownGameKeyEventHandler", "instance")
 $h = jh13
 jv13
@@ -93,7 +93,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67086)
+return ($h, jrN67088)
     }
 
     jm_DownGameKeyEventHandler_getInstanceForDevice_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -113,7 +113,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67250 = {
+jrN67252 = {
 ja17_0 = {
 (jh16, jv16) = JR.get_static($h, "DownGameKeyEventHandler", "instanceArray")
 $h = jh16
@@ -126,14 +126,14 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67250)
+return ($h, jrN67252)
     }
 
     jm_DownGameKeyEventHandler_getInstanceForPlayer_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DownGameKeyEventHandler_getInstanceForPlayer_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_playerInputId = JR.as_i(JR.arg(jargs, 0))
-jrN67328 = {
+jrN67330 = {
 ja19_0 = {
 (jh18, jv18) = JR.get_static($h, "DownGameKeyEventHandler", "instanceArray")
 $h = jh18
@@ -146,7 +146,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67328)
+return ($h, jrN67330)
     }
 
     jm_DownGameKeyEventHandler_removeAllListeners_0 : Heap, JV, List(JV) -> (Heap, JV)

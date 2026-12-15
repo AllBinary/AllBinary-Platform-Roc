@@ -21,7 +21,7 @@ var $h = jh0
     jm_NoGyroSensor_getOrientation_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoGyroSensor_getOrientation_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66864 = {
+jrN66867 = {
 (jh1, jv1) = JR.get_static($h, "Orientation", "NONE")
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66864)
+return ($h, jrN66867)
     }
 
     jm_NoGyroSensor_onSensorChange_0 : Heap, JV, List(JV) -> (Heap, JV)

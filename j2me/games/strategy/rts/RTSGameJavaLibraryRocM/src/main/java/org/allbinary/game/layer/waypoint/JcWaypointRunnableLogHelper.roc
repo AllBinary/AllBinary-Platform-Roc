@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_WaypointRunnableLogHelper_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointRunnableLogHelper_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68153 = {
+jrN68175 = {
 (jh3, jv3) = JR.get_static($h, "WaypointRunnableLogHelper", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68153)
+return ($h, jrN68175)
     }
 
     jm_WaypointRunnableLogHelper_start_1 : Heap, JV, List(JV) -> (Heap, JV)

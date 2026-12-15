@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_GeographicMapCellType_getType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellType_getType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67903 = JR.as_i({
+jrN67905 = JR.as_i({
 (jh8, jv8) = JR.get_field($h, this, "type")
 $h = jh8
 jv8
@@ -73,13 +73,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67903)
+return ($h, jrN67905)
     }
 
     jm_GeographicMapCellType_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellType_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67944 = {
+jrN67946 = {
 ja12_0 = {
 ja11_0 = {
 (jh9, jv9) = JR.call_static($h, "SmallIntegerSingletonFactory", "getInstance_0", [])
@@ -102,7 +102,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67944)
+return ($h, jrN67946)
     }
 
     jinit_GeographicMapCellType_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -134,7 +134,7 @@ jv15
 if JR.pend($h) {
 return ($h, this)
 }
-jcN67536 = JR.ne($l_type, {
+jcN67538 = JR.ne($l_type, {
 (jh16, jv16) = JR.get_static($h, "Integer", "MIN_VALUE")
 $h = jh16
 jv16
@@ -142,7 +142,7 @@ jv16
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN67536) {
+if JR.truth(jcN67538) {
 var $l_geographicMapCellTypeFactory = {
 (jh17, jv17) = JR.call_static($h, "GeographicMapCellTypeFactory", "getInstance_0", [])
 $h = jh17
@@ -159,7 +159,7 @@ jv18
 if JR.pend($h) {
 return ($h, this)
 }
-jcN67682 = (if JR.truth(JR.eq({
+jcN67684 = (if JR.truth(JR.eq({
 (jh19, jv19) = JR.aget($h, $l_geographicMapCellTypeArray, $l_type)
 $h = jh19
 jv19
@@ -171,7 +171,7 @@ JR.eq($l_reset, JI(1))
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN67682) {
+if JR.truth(jcN67684) {
 _ = {
 (jh20, jv20) = JR.aset($h, $l_geographicMapCellTypeArray, $l_type, this)
 $h = jh20
@@ -182,12 +182,12 @@ return ($h, this)
 }
 } else {
 if JR.truth(JR.ne($l_reset, JI(-1))) {
-jtN67770 = {
+jtN67772 = {
 (jh21, jv21) = JR.new($h, "RuntimeException", [])
 $h = jh21
 jv21
 }
-$h = JR.throw($h, jtN67770)
+$h = JR.throw($h, jtN67772)
 return ($h, this)
 }
 }

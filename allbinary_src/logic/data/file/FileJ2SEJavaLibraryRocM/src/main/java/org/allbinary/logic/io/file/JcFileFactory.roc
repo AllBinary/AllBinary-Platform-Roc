@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_FileFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FileFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67258 = {
+jrN67260 = {
 (jh3, jv3) = JR.get_static($h, "FileFactory", "instance")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67258)
+return ($h, jrN67260)
     }
 
     jm_FileFactory_getInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FileFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_filePath = JR.arg(jargs, 0)
-jrN67316 = {
+jrN67318 = {
 (jh4, jv4) = JR.call_static($h, "AbFile", "createAbFileFromRawPath_1", [$l_filePath])
 $h = jh4
 jv4
@@ -57,7 +57,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67316)
+return ($h, jrN67318)
     }
 
     jm_FileFactory_getInstance_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -65,7 +65,7 @@ return ($h, jrN67316)
 var $h = jh0
 var $l_file = JR.arg(jargs, 0)
 var $l_childFilePath = JR.arg(jargs, 1)
-jrN67408 = {
+jrN67410 = {
 (jh5, jv5) = JR.call_static($h, "AbFile", "createAbFileWithChild_2", [$l_file, $l_childFilePath])
 $h = jh5
 jv5
@@ -73,7 +73,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67408)
+return ($h, jrN67410)
     }
 
     jm_FileFactory_isFile_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -88,7 +88,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67579 = {
+jcN67581 = {
 (jh7, jv7) = JR.call($h, $l_file, "exists_0", [])
 $h = jh7
 jv7
@@ -96,7 +96,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67579) {
+if JR.truth(jcN67581) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))

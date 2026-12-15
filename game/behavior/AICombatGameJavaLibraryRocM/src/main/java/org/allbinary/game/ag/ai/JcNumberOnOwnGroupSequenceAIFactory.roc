@@ -63,7 +63,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN71427 = JR.lt($l_index, {
+jcN71441 = JR.lt($l_index, {
 (jh6, jv6) = JR.alen($h, $l_integerArray)
 $h = jh6
 jv6
@@ -71,7 +71,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71427) {
+if !JR.truth(jcN71441) {
 break
 }
 var $l_integerCanBeNull = {
@@ -196,7 +196,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71815 = JR.gt(JR.sub({
+jcN71829 = JR.gt(JR.sub({
 (jh23, jv23) = JR.alen($h, $l_artificialIntelligenceInterface)
 $h = jh23
 jv23
@@ -208,16 +208,16 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71815) {
-jtN71869 = {
+if JR.truth(jcN71829) {
+jtN71883 = {
 (jh25, jv25) = JR.new($h, "Exception", [JR.s("Not enough AI properties.")])
 $h = jh25
 jv25
 }
-$h = JR.throw($h, jtN71869)
+$h = JR.throw($h, jtN71883)
 return ($h, JNull)
 }
-jcN71895 = JR.lt(JR.sub({
+jcN71909 = JR.lt(JR.sub({
 (jh26, jv26) = JR.alen($h, $l_artificialIntelligenceInterface)
 $h = jh26
 jv26
@@ -229,13 +229,13 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71895) {
-jtN71949 = {
+if JR.truth(jcN71909) {
+jtN71963 = {
 (jh28, jv28) = JR.new($h, "Exception", [JR.s("Too Many AI properties.")])
 $h = jh28
 jv28
 }
-$h = JR.throw($h, jtN71949)
+$h = JR.throw($h, jtN71963)
 return ($h, JNull)
 }
 var $l_numberOnSameTeam = {
@@ -254,7 +254,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN72121 = JR.lt($l_index, {
+jcN72135 = JR.lt($l_index, {
 (jh31, jv31) = JR.alen($h, $l_numberOnSameTeam)
 $h = jh31
 jv31
@@ -262,7 +262,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN72121) {
+if !JR.truth(jcN72135) {
 break
 }
 _ = {
@@ -292,7 +292,7 @@ $jj = 0
 }
 {}
 }
-jrN72193 = {
+jrN72207 = {
 (jh35, jv35) = JR.new($h, "NumberOnOwnGroupSequenceAI", [$l_numberOnSameTeam, $l_artificialIntelligenceInterface, $l_ownerLayerInterface, $l_gameInput])
 $h = jh35
 jv35
@@ -300,7 +300,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72193)
+return ($h, jrN72207)
     }
 
     jinit_NumberOnOwnGroupSequenceAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

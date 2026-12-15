@@ -104,7 +104,7 @@ return ($h, JNull)
     jm_RaceTrackAdjacentDropCellPositionGenerator_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackAdjacentDropCellPositionGenerator_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74671 = {
+jrN74756 = {
 (jh14, jv14) = JR.get_static($h, "RaceTrackAdjacentDropCellPositionGenerator", "SINGLETON")
 $h = jh14
 jv14
@@ -112,7 +112,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74671)
+return ($h, jrN74756)
     }
 
     jm_RaceTrackAdjacentDropCellPositionGenerator_getFirstNonRoadAdjacentCellPosition_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -283,7 +283,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75577 = JR.not({
+jcN75662 = JR.not({
 (jh38, jv38) = JR.call($h, $l_raceTrackGeographicMapCellTypeFactory, "isPath_1", [$l_raceTrackGeographicMapCellType])
 $h = jh38
 jv38
@@ -291,12 +291,12 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75577) {
+if JR.truth(jcN75662) {
 $l_nonRoadGeographicMapCellPosition = $l_geographicMapCellPosition
 break
 }
 }
-if $jj == 3696 {
+if $jj == 3720 {
 $jj = 0
 }
 {}
@@ -385,7 +385,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76363 = JR.not({
+jcN76448 = JR.not({
 (jh49, jv49) = JR.call($h, $l_dropCellPositionHistory, "isCellPositionWithDrop_1", [$l_geographicMapCellPosition])
 $h = jh49
 jv49
@@ -393,7 +393,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76363) {
+if JR.truth(jcN76448) {
 var $l_direction = {
 ja51_0 = {
 (jh50, jv50) = JR.get_field($h, this, "geographicMapDirectionUtil")
@@ -569,7 +569,7 @@ jv77
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77153 = {
+jcN77238 = {
 (jh78, jv78) = JR.call($h, $l_dropCellPositionHistory, "anyCellPositionWithDrop_1", [$l_list])
 $h = jh78
 jv78
@@ -577,7 +577,7 @@ jv78
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77153) {
+if JR.truth(jcN77238) {
 return ($h, JNull)
 }
 var $l_geographicMapCellType = JNull
@@ -615,7 +615,7 @@ jv82
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77312 = {
+jcN77397 = {
 ja84_0 = {
 (jh83, jv83) = JR.get_inherited($h, this, "RaceTrackAdjacentDropCellPositionGenerator", "raceTrackGeographicMapCellTypeFactory")
 $h = jh83
@@ -628,11 +628,11 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77312) {
+if JR.truth(jcN77397) {
 return ($h, JNull)
 }
 }
-if $jj == 4612 {
+if $jj == 4636 {
 $jj = 0
 }
 {}

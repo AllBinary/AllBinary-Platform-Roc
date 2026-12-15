@@ -121,7 +121,7 @@ return ($h, JNull)
 }
 $l_index2 = JR.dec($l_index2)
 }
-if $jj == 4296 {
+if $jj == 4302 {
 $jj = 0
 }
 if $jj != 0 {
@@ -131,7 +131,7 @@ break
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 4290 {
+if $jj == 4296 {
 $jj = 0
 }
 {}
@@ -179,7 +179,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77981 = {
+jcN78031 = {
 ja21_0 = {
 (jh20, jv20) = JR.get_field($h, this, "dropCellPositionHistory")
 $h = jh20
@@ -192,7 +192,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77981) {
+if JR.truth(jcN78031) {
 var $l_layer = {
 ja23_0 = {
 (jh22, jv22) = JR.get_field($h, this, "dropCellPositionHistory")
@@ -206,7 +206,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78083 = JR.eq($l_layer, {
+jcN78133 = JR.eq($l_layer, {
 (jh24, jv24) = JR.get_static($h, "AllBinaryLayer", "NULL_ALLBINARY_LAYER")
 $h = jh24
 jv24
@@ -214,11 +214,11 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78083) {
+if JR.truth(jcN78133) {
 return ($h, JR.as_i($l_emptyType))
 }
 var $l_rtsLayer = $l_layer
-jcN78189 = JR.not((JR.eq({
+jcN78239 = JR.not((JR.eq({
 (jh25, jv25) = JR.call($h, $l_rtsLayer, "getType_0", [])
 $h = jh25
 jv25
@@ -230,7 +230,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78189) {
+if JR.truth(jcN78239) {
 return ($h, JR.as_i($l_emptyType))
 }
 }
@@ -240,7 +240,7 @@ return ($h, JR.as_i($l_currentType))
     jm_CustomMapGenerator_getCustomMapArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomMapGenerator_getCustomMapArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78384 = {
+jrN78434 = {
 (jh27, jv27) = JR.get_field($h, this, "customMapArray")
 $h = jh27
 jv27
@@ -248,7 +248,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78384)
+return ($h, jrN78434)
     }
 
     jinit_CustomMapGenerator_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -341,7 +341,7 @@ jv40
 if JR.pend($h) {
 return ($h, this)
 }
-jcN77123 = (if JR.truth(JR.ne({
+jcN77173 = (if JR.truth(JR.ne({
 (jh41, jv41) = JR.alen($h, $l_mapArray)
 $h = jh41
 jv41
@@ -385,13 +385,13 @@ jv48
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN77123) {
-jtN77232 = {
+if JR.truth(jcN77173) {
+jtN77282 = {
 (jh49, jv49) = JR.new($h, "Exception", [JR.s("Array Incorrect")])
 $h = jh49
 jv49
 }
-$h = JR.throw($h, jtN77232)
+$h = JR.throw($h, jtN77282)
 return ($h, this)
 }
 ($h, this)

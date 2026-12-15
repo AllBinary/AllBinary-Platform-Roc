@@ -37,7 +37,7 @@ var $h = jh0
 var $l_hashtable = JR.arg(jargs, 0)
 var $l_ownerLayerInterface = JR.arg(jargs, 1)
 var $l_gameInput = JR.arg(jargs, 2)
-jrN69695 = {
+jrN69703 = {
 (jh3, jv3) = JR.get_static($h, "NullAIFactory", "NULL_AI")
 $h = jh3
 jv3
@@ -45,13 +45,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69695)
+return ($h, jrN69703)
     }
 
     jm_NullAIFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullAIFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69854 = {
+jrN69862 = {
 (jh4, jv4) = JR.get_static($h, "NullAIFactory", "NULL_AI")
 $h = jh4
 jv4
@@ -59,7 +59,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69854)
+return ($h, jrN69862)
     }
 
     jinit_NullAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

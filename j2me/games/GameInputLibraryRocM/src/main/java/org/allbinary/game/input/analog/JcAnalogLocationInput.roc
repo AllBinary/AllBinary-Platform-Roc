@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_AnalogLocationInput_getPlayerId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnalogLocationInput_getPlayerId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66444 = JR.as_i({
+jrN66445 = JR.as_i({
 (jh3, jv3) = JR.get_field($h, this, "playerId")
 $h = jh3
 jv3
@@ -42,13 +42,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66444)
+return ($h, jrN66445)
     }
 
     jm_AnalogLocationInput_getCustomGPoint_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnalogLocationInput_getCustomGPoint_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66485 = {
+jrN66486 = {
 (jh4, jv4) = JR.get_field($h, this, "customGPoint")
 $h = jh4
 jv4
@@ -56,13 +56,13 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66485)
+return ($h, jrN66486)
     }
 
     jm_AnalogLocationInput_getRz_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnalogLocationInput_getRz_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66530 = JR.as_i({
+jrN66531 = JR.as_i({
 (jh5, jv5) = JR.get_field($h, this, "rz")
 $h = jh5
 jv5
@@ -70,7 +70,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66530)
+return ($h, jrN66531)
     }
 
     jm_AnalogLocationInput_setRz_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -91,7 +91,7 @@ return ($h, JNull)
     jm_AnalogLocationInput_getRightTrigger_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnalogLocationInput_getRightTrigger_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66640 = JR.as_i({
+jrN66641 = JR.as_i({
 (jh7, jv7) = JR.get_field($h, this, "rightTrigger")
 $h = jh7
 jv7
@@ -99,7 +99,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66640)
+return ($h, jrN66641)
     }
 
     jm_AnalogLocationInput_setRightTrigger_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -120,7 +120,7 @@ return ($h, JNull)
     jm_AnalogLocationInput_getLeftTrigger_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnalogLocationInput_getLeftTrigger_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66758 = JR.as_i({
+jrN66759 = JR.as_i({
 (jh9, jv9) = JR.get_field($h, this, "leftTrigger")
 $h = jh9
 jv9
@@ -128,7 +128,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66758)
+return ($h, jrN66759)
     }
 
     jm_AnalogLocationInput_setLeftTrigger_1 : Heap, JV, List(JV) -> (Heap, JV)

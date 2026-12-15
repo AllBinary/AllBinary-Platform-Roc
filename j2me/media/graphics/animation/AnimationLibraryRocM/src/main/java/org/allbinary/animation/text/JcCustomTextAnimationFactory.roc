@@ -105,7 +105,7 @@ return ($h, $l_customTextAnimationFactory)
 var $h = jh0
 var $l_instanceId = JR.as_i(JR.arg(jargs, 0))
 var $l_customTextAnimation = JNull
-jcN71132 = (if JR.truth(JR.ne({
+jcN71140 = (if JR.truth(JR.ne({
 (jh11, jv11) = JR.get_field($h, this, "dx")
 $h = jh11
 jv11
@@ -121,7 +121,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71132) {
+if JR.truth(jcN71140) {
 $l_customTextAnimation = {
 ja20_1 = [{
 (jh13, jv13) = JR.get_field($h, this, "text")
@@ -221,7 +221,7 @@ var $l_scaleProperties = JR.arg(jargs, 0)
     jm_CustomTextAnimationFactory_getWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomTextAnimationFactory_getWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71559 = JR.as_i({
+jrN71567 = JR.as_i({
 ja31_0 = {
 (jh29, jv29) = JR.get_field($h, this, "font")
 $h = jh29
@@ -239,13 +239,13 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71559)
+return ($h, jrN71567)
     }
 
     jm_CustomTextAnimationFactory_getHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomTextAnimationFactory_getHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71626 = JR.as_i({
+jrN71634 = JR.as_i({
 ja33_0 = {
 (jh32, jv32) = JR.get_field($h, this, "font")
 $h = jh32
@@ -258,7 +258,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71626)
+return ($h, jrN71634)
     }
 
     jinit_CustomTextAnimationFactory_3 : Heap, JV, List(JV) -> (Heap, JV)

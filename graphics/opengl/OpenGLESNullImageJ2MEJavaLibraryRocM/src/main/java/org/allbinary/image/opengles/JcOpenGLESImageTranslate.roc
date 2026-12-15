@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_OpenGLESImageTranslate_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLESImageTranslate_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73089 = {
+jrN73097 = {
 (jh3, jv3) = JR.get_static($h, "OpenGLESImageTranslate", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73089)
+return ($h, jrN73097)
     }
 
     jm_OpenGLESImageTranslate_translate_4 : Heap, JV, List(JV) -> (Heap, JV)

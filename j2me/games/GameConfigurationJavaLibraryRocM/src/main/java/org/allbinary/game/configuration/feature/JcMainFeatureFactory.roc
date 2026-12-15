@@ -99,7 +99,7 @@ return ($h, JNull)
     jm_MainFeatureFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MainFeatureFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66344 = {
+jrN66346 = {
 (jh13, jv13) = JR.get_static($h, "MainFeatureFactory", "instance")
 $h = jh13
 jv13
@@ -107,7 +107,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66344)
+return ($h, jrN66346)
     }
 
     jinit_MainFeatureFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

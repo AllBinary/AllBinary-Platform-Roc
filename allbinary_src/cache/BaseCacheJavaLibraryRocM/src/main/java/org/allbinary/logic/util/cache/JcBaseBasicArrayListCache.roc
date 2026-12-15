@@ -69,7 +69,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN66679 = {
+jrN66681 = {
 (jh8, jv8) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh8
 jv8
@@ -77,7 +77,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66679)
+return ($h, jrN66681)
     }
 
     jinit_BaseBasicArrayListCache_0 : Heap, JV, List(JV) -> (Heap, JV)

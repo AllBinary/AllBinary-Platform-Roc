@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_WindowsOperatingSystemFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WindowsOperatingSystemFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68991 = {
+jrN68995 = {
 (jh5, jv5) = JR.get_static($h, "WindowsOperatingSystemFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68991)
+return ($h, jrN68995)
     }
 
     jm_WindowsOperatingSystemFactory_getOperatingSystemInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -85,7 +85,7 @@ if JR.pend($h) {
 break
 }
 var $l_operatingSystemInterface = JNull
-jcN69206 = JR.eq({
+jcN69210 = JR.eq({
 ja10_0 = $l_osName
 ja10_2 = [{
 (jh9, jv9) = JR.get_field($h, $l_operatingSystems, "WINDOWS_NT")
@@ -99,7 +99,7 @@ jv10
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69206) {
+if JR.truth(jcN69210) {
 $l_operatingSystemInterface = {
 (jh11, jv11) = JR.new($h, "WindowsOS", [])
 $h = jh11
@@ -109,7 +109,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN69253 = JR.eq({
+jcN69257 = JR.eq({
 ja13_0 = $l_osName
 ja13_2 = [{
 (jh12, jv12) = JR.get_field($h, $l_operatingSystems, "WINDOWS_10")
@@ -123,7 +123,7 @@ jv13
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69253) {
+if JR.truth(jcN69257) {
 $l_operatingSystemInterface = {
 (jh14, jv14) = JR.new($h, "WindowsOS", [])
 $h = jh14
@@ -133,7 +133,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN69300 = JR.eq({
+jcN69304 = JR.eq({
 ja16_0 = $l_osName
 ja16_2 = [{
 (jh15, jv15) = JR.get_field($h, $l_operatingSystems, "WINDOWS_11")
@@ -147,7 +147,7 @@ jv16
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69300) {
+if JR.truth(jcN69304) {
 $l_operatingSystemInterface = {
 (jh17, jv17) = JR.new($h, "WindowsOS", [])
 $h = jh17
@@ -157,7 +157,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN69347 = JR.eq({
+jcN69351 = JR.eq({
 ja19_0 = $l_osName
 ja19_2 = [{
 (jh18, jv18) = JR.get_field($h, $l_operatingSystems, "WINDOWS2000")
@@ -171,7 +171,7 @@ jv19
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69347) {
+if JR.truth(jcN69351) {
 $l_operatingSystemInterface = {
 (jh20, jv20) = JR.new($h, "WindowsOS", [])
 $h = jh20
@@ -181,7 +181,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN69394 = JR.eq({
+jcN69398 = JR.eq({
 ja22_0 = $l_osName
 ja22_2 = [{
 (jh21, jv21) = JR.get_field($h, $l_operatingSystems, "WINDOWS_XP")
@@ -195,7 +195,7 @@ jv22
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69394) {
+if JR.truth(jcN69398) {
 $l_operatingSystemInterface = {
 (jh23, jv23) = JR.new($h, "WindowsOS", [])
 $h = jh23
@@ -205,7 +205,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN69441 = JR.eq({
+jcN69445 = JR.eq({
 ja25_0 = $l_osName
 ja25_2 = [{
 (jh24, jv24) = JR.get_field($h, $l_operatingSystems, "WINDOWS_VISTA")
@@ -219,7 +219,7 @@ jv25
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69441) {
+if JR.truth(jcN69445) {
 $l_operatingSystemInterface = {
 (jh26, jv26) = JR.new($h, "WindowsOS", [])
 $h = jh26
@@ -229,7 +229,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN69493 = {
+jcN69497 = {
 (jh27, jv27) = JR.call($h, $l_operatingSystems, "isUnknownSpecificOSAllowed_0", [])
 $h = jh27
 jv27
@@ -237,7 +237,7 @@ jv27
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69493) {
+if JR.truth(jcN69497) {
 $l_operatingSystemInterface = {
 (jh28, jv28) = JR.new($h, "WindowsOS", [])
 $h = jh28
@@ -247,7 +247,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jtN69517 = {
+jtN69521 = {
 ja30_1 = [{
 (jh29, jv29) = JR.concat($h, JR.s("Specific Windows OS Not Supported: "), $l_osName)
 $h = jh29
@@ -257,7 +257,7 @@ jv29
 $h = jh30
 jv30
 }
-$h = JR.throw($h, jtN69517)
+$h = JR.throw($h, jtN69521)
 break
 }
 }
@@ -270,10 +270,10 @@ return ($h, $l_operatingSystemInterface)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69832, jxN69832) = JR.take_exc($h)
-$h = jhN69832
-var $l_e = jxN69832
-jcN69840 = {
+(jhN69836, jxN69836) = JR.take_exc($h)
+$h = jhN69836
+var $l_e = jxN69836
+jcN69844 = {
 ja34_0 = {
 (jh31, jv31) = JR.get_static($h, "LogConfigTypes", "LOGGING")
 $h = jh31
@@ -296,7 +296,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69840) {
+if JR.truth(jcN69844) {
 var $l_commonStrings = {
 (jh35, jv35) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh35
@@ -328,7 +328,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN70021 = {
+jrN70025 = {
 (jh40, jv40) = JR.get_static($h, "NoOperatingSystem", "NO_OPERATING_SYSTEM")
 $h = jh40
 jv40
@@ -336,7 +336,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70021)
+return ($h, jrN70025)
 }
 if JR.pend($h) {
 return ($h, JNull)

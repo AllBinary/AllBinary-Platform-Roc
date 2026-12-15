@@ -97,7 +97,7 @@ var $h = jh0
     jm_ClientInformation_getOperatingSystemInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ClientInformation_getOperatingSystemInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88296 = {
+jrN88305 = {
 (jh12, jv12) = JR.get_field($h, this, "operatingSystemInterface")
 $h = jh12
 jv12
@@ -105,13 +105,13 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88296)
+return ($h, jrN88305)
     }
 
     jm_ClientInformation_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ClientInformation_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88356 = {
+jrN88365 = {
 (jh13, jv13) = JR.get_field($h, this, "name")
 $h = jh13
 jv13
@@ -119,13 +119,13 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88356)
+return ($h, jrN88365)
     }
 
     jm_ClientInformation_getSpecialName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ClientInformation_getSpecialName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88416 = {
+jrN88425 = {
 (jh14, jv14) = JR.get_field($h, this, "specialName")
 $h = jh14
 jv14
@@ -133,13 +133,13 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88416)
+return ($h, jrN88425)
     }
 
     jm_ClientInformation_getVersion_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ClientInformation_getVersion_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88476 = {
+jrN88485 = {
 (jh15, jv15) = JR.get_field($h, this, "version")
 $h = jh15
 jv15
@@ -147,13 +147,13 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88476)
+return ($h, jrN88485)
     }
 
     jm_ClientInformation_getLicenseId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ClientInformation_getLicenseId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88536 = {
+jrN88545 = {
 (jh16, jv16) = JR.get_field($h, this, "licenseId")
 $h = jh16
 jv16
@@ -161,13 +161,13 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88536)
+return ($h, jrN88545)
     }
 
     jm_ClientInformation_getLicenseServers_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ClientInformation_getLicenseServers_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88596 = {
+jrN88605 = {
 (jh17, jv17) = JR.get_field($h, this, "licenseServers")
 $h = jh17
 jv17
@@ -175,14 +175,14 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88596)
+return ($h, jrN88605)
     }
 
     jm_ClientInformation_getLicenseServer_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ClientInformation_getLicenseServer_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jrN88656 = {
+jrN88665 = {
 ja20_0 = {
 ja19_0 = {
 (jh18, jv18) = JR.get_field($h, this, "licenseServers")
@@ -200,13 +200,13 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88656)
+return ($h, jrN88665)
     }
 
     jm_ClientInformation_getNumberOfLicenseServers_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ClientInformation_getNumberOfLicenseServers_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88764 = JR.as_i({
+jrN88773 = JR.as_i({
 ja22_0 = {
 (jh21, jv21) = JR.get_field($h, this, "licenseServers")
 $h = jh21
@@ -219,7 +219,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88764)
+return ($h, jrN88773)
     }
 
     jm_ClientInformation_toHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -440,7 +440,7 @@ return ($h, $l_clientInfoHashtable)
     jm_ClientInformation_isSameId_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_alicenseId = JR.arg(jargs, 0)
-jcN89655 = JR.eq({
+jcN89664 = JR.eq({
 ja58_0 = {
 (jh56, jv56) = JR.get_field($h, this, "tsUtil")
 $h = jh56
@@ -458,7 +458,7 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN89655) {
+if JR.truth(jcN89664) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -538,7 +538,7 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN90116 = JR.ne({
+jcN90125 = JR.ne({
 ja68_0 = {
 (jh67, jv67) = JR.get_field($h, this, "tsUtil")
 $h = jh67
@@ -551,7 +551,7 @@ jv68
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90116) {
+if JR.truth(jcN90125) {
 return ($h, JZ(Bool.True))
 }
 $l_index2 = JR.dec($l_index2)
@@ -592,7 +592,7 @@ return ($h, JNull)
     jm_ClientInformation_isHardSale_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ClientInformation_isHardSale_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN90448 = {
+jrN90457 = {
 (jh70, jv70) = JR.get_field($h, this, "hardSale")
 $h = jh70
 jv70
@@ -600,7 +600,7 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN90448)
+return ($h, jrN90457)
     }
 
     jm_ClientInformation_setOperatingSystemInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -651,7 +651,7 @@ return ($h, JNull)
     jm_ClientInformation_toShortString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ClientInformation_toShortString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN90719 = {
+jrN90728 = {
 (jh74, jv74) = JR.get_field($h, this, "shortName")
 $h = jh74
 jv74
@@ -659,7 +659,7 @@ jv74
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN90719)
+return ($h, jrN90728)
     }
 
     jinit_ClientInformation_4 : Heap, JV, List(JV) -> (Heap, JV)

@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_CustomItemUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomItemUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71094 = {
+jrN71100 = {
 (jh5, jv5) = JR.get_static($h, "CustomItemUtil", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71094)
+return ($h, jrN71100)
     }
 
     jinit_CustomItemUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

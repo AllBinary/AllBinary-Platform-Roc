@@ -21,7 +21,7 @@ var $h = jh0
     jm_IndexedAnimationBehaviorFactory_getOrCreateInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_IndexedAnimationBehaviorFactory_getOrCreateInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65886 = {
+jrN65888 = {
 ja3_1 = [{
 (jh1, jv1) = JR.get_field($h, this, "loopTotal")
 $h = jh1
@@ -38,7 +38,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65886)
+return ($h, jrN65888)
     }
 
     jinit_IndexedAnimationBehaviorFactory_2 : Heap, JV, List(JV) -> (Heap, JV)

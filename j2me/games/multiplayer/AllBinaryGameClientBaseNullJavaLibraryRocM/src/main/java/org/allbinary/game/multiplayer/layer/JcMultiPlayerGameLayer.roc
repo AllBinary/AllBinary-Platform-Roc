@@ -21,7 +21,7 @@ var $h = jh0
     jm_MultiPlayerGameLayer_getMultiplayerBehavior_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MultiPlayerGameLayer_getMultiplayerBehavior_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72399 = {
+jrN72413 = {
 (jh1, jv1) = JR.get_static($h, "MultiplayerBehavior", "NULL_MULTIPLAYER_BEHAVIOR")
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72399)
+return ($h, jrN72413)
     }
 
     jm_MultiPlayerGameLayer_setPingInfo_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -94,7 +94,7 @@ return ($h, JNull)
 }
 if JR.truth(JR.ne($l_listCanBeNull, JNull)) {
 var $l_list = $l_listCanBeNull
-jcN82814 = {
+jcN83211 = {
 ja12_0 = $l_list
 ja12_2 = [{
 ja11_0 = {
@@ -113,7 +113,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82814) {
+if JR.truth(jcN83211) {
 _ = {
 (jh13, jv13) = JR.call($h, this, "addTextFields_0", [])
 $h = jh13
@@ -219,7 +219,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 6560 {
+if $jj == 6694 {
 $jj = 0
 }
 {}
@@ -388,7 +388,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 6890 {
+if $jj == 7024 {
 $jj = 0
 }
 {}
@@ -481,7 +481,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84583 = {
+jcN84980 = {
 (jh57, jv57) = JR.instance_of($h, $l_item, "GameConfigurationGauge")
 $h = jh57
 jv57
@@ -489,7 +489,7 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84583) {
+if JR.truth(jcN84980) {
 _ = {
 ja59_0 = {
 (jh58, jv58) = JR.call_static($h, "GameConfigurationUtil", "getInstance_0", [])
@@ -504,7 +504,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN84606 = {
+jcN85003 = {
 (jh60, jv60) = JR.instance_of($h, $l_item, "TextField")
 $h = jh60
 jv60
@@ -512,7 +512,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84606) {
+if JR.truth(jcN85003) {
 _ = {
 (jh61, jv61) = JR.call_static($h, "GameConfigurationTextInput", "update_1", [$l_item])
 $h = jh61
@@ -525,7 +525,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 7278 {
+if $jj == 7412 {
 $jj = 0
 }
 {}
@@ -681,7 +681,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 7678 {
+if $jj == 7812 {
 $jj = 0
 }
 {}

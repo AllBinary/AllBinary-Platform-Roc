@@ -49,7 +49,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 790 {
+if $jj == 1210 {
 $jj = 0
 }
 {}
@@ -102,7 +102,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67858 = {
+jrN69074 = {
 ja11_0 = {
 (jh10, jv10) = JR.get_static($h, "CapitalEventHandlerFactory", "capitalEventHandlerArray")
 $h = jh10
@@ -115,7 +115,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67858)
+return ($h, jrN69074)
     }
 
     jm_CapitalEventHandlerFactory_removeAll_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -160,7 +160,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 942 {
+if $jj == 1362 {
 $jj = 0
 }
 {}

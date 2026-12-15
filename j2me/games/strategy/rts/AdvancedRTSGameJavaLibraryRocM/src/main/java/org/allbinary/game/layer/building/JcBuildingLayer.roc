@@ -50,7 +50,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN85455 = {
+jrN86760 = {
 ja18_1 = [{
 (jh5, jv5) = JR.get_static($h, "RemoteInfo", "REMOTE_INFO")
 $h = jh5
@@ -114,7 +114,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85455)
+return ($h, jrN86760)
     }
 
     jm_BuildingLayer_initVisibility_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -122,7 +122,7 @@ return ($h, jrN85455)
 var $h = jh0
 var $l_rtsPlayerLayerInterface = JR.arg(jargs, 0)
 var $l_advancedRTSPlayerLayerInterface = $l_rtsPlayerLayerInterface
-jcN87189 = {
+jcN88494 = {
 (jh19, jv19) = JR.call($h, $l_advancedRTSPlayerLayerInterface, "isLocalPlayer_0", [])
 $h = jh19
 jv19
@@ -130,7 +130,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87189) {
+if JR.truth(jcN88494) {
 _ = {
 (jh20, jv20) = JR.set_field($h, this, "local", JZ(Bool.True))
 $h = jh20
@@ -210,7 +210,7 @@ jv27
 if JR.pend($h) {
 break
 }
-jcN87579 = JR.ne({
+jcN88884 = JR.ne({
 ja29_0 = {
 (jh28, jv28) = JR.call($h, $l_layerInterface, "getGroupInterface_0", [])
 $h = jh28
@@ -232,7 +232,7 @@ jv31
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN87579) {
+if JR.truth(jcN88884) {
 _ = {
 ja33_0 = $l_layerInterface
 ja33_2 = [{
@@ -251,9 +251,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN87684, jxN87684) = JR.take_exc($h)
-$h = jhN87684
-var $l_e = jxN87684
+(jhN88989, jxN88989) = JR.take_exc($h)
+$h = jhN88989
+var $l_e = jxN88989
 _ = {
 ja37_0 = {
 (jh34, jv34) = JR.get_inherited($h, this, "BuildingLayer", "logUtil")
@@ -288,7 +288,7 @@ return ($h, JNull)
     jm_BuildingLayer_processBuiltTick_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jcN87890 = {
+jcN89195 = {
 ja39_0 = {
 (jh38, jv38) = JR.call_inherited($h, this, "BuildingLayer", "getHealthInterface_0", [])
 $h = jh38
@@ -301,7 +301,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87890) {
+if JR.truth(jcN89195) {
 _ = {
 ja41_3 = [{
 (jh40, jv40) = JR.get_inherited($h, this, "BuildingLayer", "destroyAnimationInterface")
@@ -316,7 +316,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN87949 = JR.not({
+jcN89254 = JR.not({
 ja43_0 = {
 (jh42, jv42) = JR.call_inherited($h, this, "BuildingLayer", "getHealthInterface_0", [])
 $h = jh42
@@ -329,8 +329,8 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87949) {
-jcN88014 = {
+if JR.truth(jcN89254) {
+jcN89319 = {
 (jh44, jv44) = JR.call_inherited($h, this, "BuildingLayer", "isReadyForExplosion_0", [])
 $h = jh44
 jv44
@@ -338,7 +338,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88014) {
+if JR.truth(jcN89319) {
 var $l_currentFrame = JR.as_i({
 ja46_0 = {
 (jh45, jv45) = JR.get_inherited($h, this, "BuildingLayer", "destroyAnimationInterface")
@@ -365,7 +365,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN88344 = (if JR.truth(JR.eq($l_currentFrame, $l_size)) {
+jcN89649 = (if JR.truth(JR.eq($l_currentFrame, $l_size)) {
 JR.not({
 ja50_0 = {
 (jh49, jv49) = JR.get_field($h, this, "timeDelayHelper")
@@ -382,8 +382,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88344) {
-jcN88436 = JR.not({
+if JR.truth(jcN89649) {
+jcN89741 = JR.not({
 ja52_0 = {
 (jh51, jv51) = JR.call_inherited($h, this, "BuildingLayer", "getHealthInterface_0", [])
 $h = jh51
@@ -396,7 +396,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88436) {
+if JR.truth(jcN89741) {
 _ = {
 (jh53, jv53) = JR.call($h, this, "setDestroyed_1", [JZ(Bool.True)])
 $h = jh53
@@ -535,7 +535,7 @@ return ($h, JNull)
     jm_BuildingLayer_calculateEfficiency_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingLayer_calculateEfficiency_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88604 = JR.as_i({
+jrN89909 = JR.as_i({
 (jh72, jv72) = JR.get_field($h, this, "efficiencyPerLevel")
 $h = jh72
 jv72
@@ -543,7 +543,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88604)
+return ($h, jrN89909)
     }
 
     jm_BuildingLayer_getCost_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -617,7 +617,7 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN88961 = JR.as_i({
+jrN90266 = JR.as_i({
 (jh84, jv84) = JR.div($h, JR.mul(JR.to_i($l_downgradeCost), JI(9)), JI(10))
 $h = jh84
 jv84
@@ -625,7 +625,7 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88961)
+return ($h, jrN90266)
     }
 
     jm_BuildingLayer_getUpgradeCost_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -801,7 +801,7 @@ return ($h, JNull)
     jm_BuildingLayer_getBuildingLevelCost_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingLayer_getBuildingLevelCost_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89635 = JR.as_i({
+jrN90940 = JR.as_i({
 (jh111, jv111) = JR.get_field($h, this, "buildingLevelCost")
 $h = jh111
 jv111
@@ -809,7 +809,7 @@ jv111
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89635)
+return ($h, jrN90940)
     }
 
     jm_BuildingLayer_setBuildingLevelCost_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -830,7 +830,7 @@ return ($h, JNull)
     jm_BuildingLayer_getProductivity_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingLayer_getProductivity_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89753 = JR.as_i({
+jrN91058 = JR.as_i({
 (jh113, jv113) = JR.get_field($h, this, "productivity")
 $h = jh113
 jv113
@@ -838,7 +838,7 @@ jv113
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89753)
+return ($h, jrN91058)
     }
 
     jm_BuildingLayer_setProductivity_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -859,7 +859,7 @@ return ($h, JNull)
     jm_BuildingLayer_getEfficiency_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingLayer_getEfficiency_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89871 = JR.as_i({
+jrN91176 = JR.as_i({
 (jh115, jv115) = JR.get_field($h, this, "efficiency")
 $h = jh115
 jv115
@@ -867,7 +867,7 @@ jv115
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89871)
+return ($h, jrN91176)
     }
 
     jm_BuildingLayer_setEfficiency_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -990,7 +990,7 @@ jv128
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN90472 = JR.ne({
+jcN91777 = JR.ne({
 (jh129, jv129) = JR.call($h, $l_geographicMapDirectionUtil, "getEightDirectionFromCellPositionToAdjacentCellPosition_2", [$l_surroundGeographicMapCellPosition, $l_occupyGeographicMapCellPosition])
 $h = jh129
 jv129
@@ -998,7 +998,7 @@ jv129
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90472) {
+if JR.truth(jcN91777) {
 $l_list = {
 (jh130, jv130) = JR.new($h, "BasicArrayListS", [JI(1)])
 $h = jh130
@@ -1026,7 +1026,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 9656 {
+if $jj == 10092 {
 $jj = 0
 }
 if $jj != 0 {
@@ -1049,7 +1049,7 @@ return ($h, JNull)
 }
 $l_index2 = JR.dec($l_index2)
 }
-if $jj == 9608 {
+if $jj == 10044 {
 $jj = 0
 }
 {}
@@ -1080,7 +1080,7 @@ return ($h, $l_pathsList)
     jm_BuildingLayer_getEndGeographicMapCellPositionList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingLayer_getEndGeographicMapCellPositionList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN91037 = {
+jrN92342 = {
 ja138_0 = {
 (jh137, jv137) = JR.get_inherited($h, this, "BuildingLayer", "geographicMapCellPositionAreaBase")
 $h = jh137
@@ -1093,7 +1093,7 @@ jv138
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN91037)
+return ($h, jrN92342)
     }
 
     jm_BuildingLayer_shouldHandleStartSameAsEnd_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1106,7 +1106,7 @@ return ($h, JZ(Bool.False))
     jm_BuildingLayer_paint_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_graphics = JR.arg(jargs, 0)
-jcN91146 = {
+jcN92451 = {
 (jh139, jv139) = JR.call_inherited($h, this, "BuildingLayer", "isVisible_0", [])
 $h = jh139
 jv139
@@ -1114,7 +1114,7 @@ jv139
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN91146) {
+if JR.truth(jcN92451) {
 _ = {
 (jh140, jv140) = JR.call_super($h, "AdvancedRTSGameLayer", this, "paint_1", [$l_graphics])
 $h = jh140
@@ -1330,7 +1330,7 @@ jv165
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN92097 = {
+jcN93402 = {
 (jh166, jv166) = JR.call_inherited($h, this, "BuildingLayer", "isDestroyed_0", [])
 $h = jh166
 jv166
@@ -1338,7 +1338,7 @@ jv166
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN92097) {
+if JR.truth(jcN93402) {
 _ = {
 ja168_0 = {
 (jh167, jv167) = JR.call_static($h, "DropCellPositionHistory", "getInstance_0", [])
@@ -1365,7 +1365,7 @@ jv170
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN92184 = {
+jcN93489 = {
 (jh171, jv171) = JR.get_field($h, this, "local")
 $h = jh171
 jv171
@@ -1373,7 +1373,7 @@ jv171
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN92184) {
+if JR.truth(jcN93489) {
 _ = {
 (jh172, jv172) = JR.call($h, this, "removeVisibility_0", [])
 $h = jh172
@@ -1383,7 +1383,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN92221 = JR.not({
+jcN93526 = JR.not({
 ja174_0 = {
 (jh173, jv173) = JR.call_inherited($h, this, "BuildingLayer", "getHealthInterface_0", [])
 $h = jh173
@@ -1396,7 +1396,7 @@ jv174
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN92221) {
+if JR.truth(jcN93526) {
 var $l_damage = JR.as_i({
 ja176_0 = {
 (jh175, jv175) = JR.call_inherited($h, this, "BuildingLayer", "getHealthInterface_0", [])
@@ -1594,7 +1594,7 @@ return ($h, $l_buildingInfoHudPaintable)
     jm_BuildingLayer_getType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingLayer_getType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN93030 = JR.as_i({
+jrN94335 = JR.as_i({
 (jh201, jv201) = JR.call_static($h, "BuildingLayer", "getStaticType_0", [])
 $h = jh201
 jv201
@@ -1602,7 +1602,7 @@ jv201
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN93030)
+return ($h, jrN94335)
     }
 
     jm_BuildingLayer_getStaticType_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1614,7 +1614,7 @@ return ($h, JR.as_i(JI(2)))
     jm_BuildingLayer_getRotationAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingLayer_getRotationAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN93125 = {
+jrN94430 = {
 (jh202, jv202) = JR.call_super($h, "AdvancedRTSGameLayer", this, "getRotationAnimationInterface_0", [])
 $h = jh202
 jv202
@@ -1622,7 +1622,7 @@ jv202
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN93125)
+return ($h, jrN94430)
     }
 
     jm_BuildingLayer_setFrame_1 : Heap, JV, List(JV) -> (Heap, JV)

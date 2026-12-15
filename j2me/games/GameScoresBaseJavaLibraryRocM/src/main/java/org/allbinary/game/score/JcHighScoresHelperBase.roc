@@ -147,7 +147,7 @@ return ($h, JNull)
     jm_HighScoresHelperBase_getNextHighScores_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScoresHelperBase_getNextHighScores_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68273 = {
+jrN68275 = {
 (jh20, jv20) = JR.call_static($h, "NullHighScoresSingletonFactory", "getInstance_0", [])
 $h = jh20
 jv20
@@ -155,18 +155,18 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68273)
+return ($h, jrN68275)
     }
 
     jm_HighScoresHelperBase_isAnyHighScores_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScoresHelperBase_isAnyHighScores_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN68323 = {
+jtN68325 = {
 (jh21, jv21) = JR.new($h, "RuntimeException", [])
 $h = jh21
 jv21
 }
-$h = JR.throw($h, jtN68323)
+$h = JR.throw($h, jtN68325)
 return ($h, JNull)
     }
 
@@ -180,7 +180,7 @@ var $l_selectedHighScores = JR.arg(jargs, 0)
     jm_HighScoresHelperBase_getSelectedHighScores_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScoresHelperBase_getSelectedHighScores_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68424 = {
+jrN68426 = {
 (jh22, jv22) = JR.call_static($h, "NullHighScoresSingletonFactory", "getInstance_0", [])
 $h = jh22
 jv22
@@ -188,13 +188,13 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68424)
+return ($h, jrN68426)
     }
 
     jm_HighScoresHelperBase_getHighScoresArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScoresHelperBase_getHighScoresArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68485 = {
+jrN68487 = {
 (jh23, jv23) = JR.get_field($h, this, "highScoresArrayP")
 $h = jh23
 jv23
@@ -202,7 +202,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68485)
+return ($h, jrN68487)
     }
 
     jm_HighScoresHelperBase_selectHighScores_0 : Heap, JV, List(JV) -> (Heap, JV)

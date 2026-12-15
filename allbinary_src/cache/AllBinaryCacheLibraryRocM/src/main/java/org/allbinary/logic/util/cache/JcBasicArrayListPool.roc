@@ -55,7 +55,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.gt($l_size, JI(0))) {
-jrN67051 = {
+jrN67056 = {
 ja6_0 = {
 (jh5, jv5) = JR.get_inherited($h, this, "BasicArrayListPool", "buffers")
 $h = jh5
@@ -68,9 +68,9 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67051)
+return ($h, jrN67056)
 } else {
-jrN67010 = {
+jrN67015 = {
 ja8_0 = {
 (jh7, jv7) = JR.get_inherited($h, this, "BasicArrayListPool", "cacheableInterfaceFactoryInterface")
 $h = jh7
@@ -83,7 +83,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67010)
+return ($h, jrN67015)
 }
 ($h, JNull)
     }
@@ -181,7 +181,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67496 = JR.eq({
+jcN67501 = JR.eq({
 (jh17, jv17) = JR.call($h, $l_list, "size_0", [])
 $h = jh17
 jv17
@@ -189,7 +189,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67496) {
+if JR.truth(jcN67501) {
 _ = {
 (jh18, jv18) = JR.call($h, $l_usedList, "removeAt_1", [$l_index])
 $h = jh18

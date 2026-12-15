@@ -77,7 +77,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN66691 = {
+jrN66692 = {
 (jh9, jv9) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh9
 jv9
@@ -85,13 +85,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66691)
+return ($h, jrN66692)
     }
 
     jm_TerrainEvent_getBasicTerrainInfo_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TerrainEvent_getBasicTerrainInfo_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66741 = {
+jrN66742 = {
 (jh10, jv10) = JR.get_field($h, this, "basicTerrainInfo")
 $h = jh10
 jv10
@@ -99,7 +99,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66741)
+return ($h, jrN66742)
     }
 
     jm_TerrainEvent_setBasicTerrainInfo_1 : Heap, JV, List(JV) -> (Heap, JV)

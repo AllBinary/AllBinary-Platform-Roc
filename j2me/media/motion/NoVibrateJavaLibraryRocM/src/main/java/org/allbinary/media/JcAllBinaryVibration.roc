@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_AllBinaryVibration_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryVibration_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66494 = {
+jrN66496 = {
 (jh3, jv3) = JR.get_static($h, "AllBinaryVibration", "VIBRATION")
 $h = jh3
 jv3
@@ -42,13 +42,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66494)
+return ($h, jrN66496)
     }
 
     jm_AllBinaryVibration_init_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryVibration_init_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN66548 = JR.eq({
+jcN66550 = JR.eq({
 ja7_0 = {
 ja6_0 = {
 ja5_0 = {
@@ -71,7 +71,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66548) {
+if JR.truth(jcN66550) {
 _ = {
 ja9_2 = {
 (jh8, jv8) = JR.get_static($h, "AllBinaryNoVibration", "NO_VIBRATION")

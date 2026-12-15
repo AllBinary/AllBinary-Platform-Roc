@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_CollidableNeverCollideBehaviorFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableNeverCollideBehaviorFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66591 = {
+jrN66593 = {
 (jh5, jv5) = JR.get_static($h, "CollidableNeverCollideBehaviorFactory", "instanceC")
 $h = jh5
 jv5
@@ -55,13 +55,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66591)
+return ($h, jrN66593)
     }
 
     jm_CollidableNeverCollideBehaviorFactory_createBehavior_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableNeverCollideBehaviorFactory_createBehavior_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66702 = {
+jrN66704 = {
 (jh6, jv6) = JR.get_field($h, this, "instance")
 $h = jh6
 jv6
@@ -69,7 +69,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66702)
+return ($h, jrN66704)
     }
 
     jinit_CollidableNeverCollideBehaviorFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

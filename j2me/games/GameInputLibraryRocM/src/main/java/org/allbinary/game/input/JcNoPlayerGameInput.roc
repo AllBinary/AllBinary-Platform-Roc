@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NoPlayerGameInput_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoPlayerGameInput_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67224 = {
+jrN67229 = {
 (jh3, jv3) = JR.get_static($h, "NoPlayerGameInput", "SINGLETON")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67224)
+return ($h, jrN67229)
     }
 
     jm_NoPlayerGameInput_onDownGameKeyEvent_1 : Heap, JV, List(JV) -> (Heap, JV)

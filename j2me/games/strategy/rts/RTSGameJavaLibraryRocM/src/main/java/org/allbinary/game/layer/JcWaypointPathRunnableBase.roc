@@ -73,7 +73,7 @@ var $h = jh0
     jm_WaypointPathRunnableBase_isRunning_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointPathRunnableBase_isRunning_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72085 = {
+jrN72114 = {
 (jh9, jv9) = JR.get_field($h, this, "runningP")
 $h = jh9
 jv9
@@ -81,7 +81,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72085)
+return ($h, jrN72114)
     }
 
     jm_WaypointPathRunnableBase_setRunning_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -185,7 +185,7 @@ return ($h, JNull)
     jm_WaypointPathRunnableBase_getTargetLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointPathRunnableBase_getTargetLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72702 = {
+jrN72731 = {
 (jh19, jv19) = JR.get_field($h, this, "targetPathFindingLayer")
 $h = jh19
 jv19
@@ -193,7 +193,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72702)
+return ($h, jrN72731)
     }
 
     jm_WaypointPathRunnableBase_setUnitLayer_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -214,7 +214,7 @@ return ($h, JNull)
     jm_WaypointPathRunnableBase_getPriority_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointPathRunnableBase_getPriority_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72824 = JR.as_i({
+jrN72853 = JR.as_i({
 (jh21, jv21) = JR.get_field($h, this, "priorityP")
 $h = jh21
 jv21
@@ -222,7 +222,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72824)
+return ($h, jrN72853)
     }
 
     jm_WaypointPathRunnableBase_isDone_0 : Heap, JV, List(JV) -> (Heap, JV)

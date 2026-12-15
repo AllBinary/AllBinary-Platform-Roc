@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_AnalogLocationInputFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnalogLocationInputFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66615 = {
+jrN66618 = {
 (jh5, jv5) = JR.get_static($h, "AnalogLocationInputFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66615)
+return ($h, jrN66618)
     }
 
     jm_AnalogLocationInputFactory_addPlayer_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -70,7 +70,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN66776 = JR.lt($l_playerInputId, {
+jcN66779 = JR.lt($l_playerInputId, {
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, this, "list")
 $h = jh7
@@ -83,7 +83,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66776) {
+if JR.truth(jcN66779) {
 $l_analogLocationInput = {
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "list")
@@ -98,7 +98,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN66878 = JR.eq($l_analogLocationInput, {
+jcN66881 = JR.eq($l_analogLocationInput, {
 (jh11, jv11) = JR.get_static($h, "AnalogLocationInput", "NULL_ANALOG_LOCATION_INPUT")
 $h = jh11
 jv11
@@ -106,7 +106,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66878) {
+if JR.truth(jcN66881) {
 $l_analogLocationInput = {
 (jh12, jv12) = JR.new($h, "AnalogLocationInput", [$l_playerInputId])
 $h = jh12
@@ -136,7 +136,7 @@ return ($h, JNull)
     jm_AnalogLocationInputFactory_getInstanceForPlayer_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_playerInputId = JR.as_i(JR.arg(jargs, 0))
-jrN67033 = {
+jrN67036 = {
 ja16_0 = {
 (jh15, jv15) = JR.get_field($h, this, "list")
 $h = jh15
@@ -149,13 +149,13 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67033)
+return ($h, jrN67036)
     }
 
     jm_AnalogLocationInputFactory_getList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnalogLocationInputFactory_getList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67125 = {
+jrN67128 = {
 (jh17, jv17) = JR.get_field($h, this, "list")
 $h = jh17
 jv17
@@ -163,7 +163,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67125)
+return ($h, jrN67128)
     }
 
     jinit_AnalogLocationInputFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -249,7 +249,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80658 = {
+jcN80712 = {
 ja35_0 = {
 (jh34, jv34) = JR.get_field($h, this, "associatedAdvancedRTSGameLayer")
 $h = jh34
@@ -262,7 +262,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80658) {
+if JR.truth(jcN80712) {
 _ = {
 (jh36, jv36) = JR.call($h, this, "addWaypointFromUser_1", [$l_advancedRTSGameLayer])
 $h = jh36
@@ -272,7 +272,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN80680 = {
+jcN80734 = {
 (jh37, jv37) = JR.call($h, $l_advancedRTSGameLayer, "shouldAddWaypointFromBuilding_0", [])
 $h = jh37
 jv37
@@ -280,7 +280,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80680) {
+if JR.truth(jcN80734) {
 _ = {
 (jh38, jv38) = JR.call($h, this, "addWaypointFromBuilding_1", [$l_advancedRTSGameLayer])
 $h = jh38
@@ -305,7 +305,7 @@ var $l_advancedRTSGameLayer = JR.arg(jargs, 0)
     jm_UnitWaypointBehavior_addWaypointFromBuilding_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_advancedRTSGameLayer = JR.arg(jargs, 0)
-jcN80904 = (if JR.truth(JR.eq($l_advancedRTSGameLayer, {
+jcN80958 = (if JR.truth(JR.eq($l_advancedRTSGameLayer, {
 ja40_0 = {
 (jh39, jv39) = JR.call_static($h, "PrimaryWaypointHelper", "getInstance_0", [])
 $h = jh39
@@ -335,8 +335,8 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80904) {
-jcN80994 = JR.not({
+if JR.truth(jcN80958) {
+jcN81048 = JR.not({
 ja45_0 = {
 (jh44, jv44) = JR.get_field($h, this, "targetList")
 $h = jh44
@@ -349,7 +349,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80994) {
+if JR.truth(jcN81048) {
 _ = {
 ja49_0 = {
 ja47_0 = {
@@ -373,7 +373,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81090 = {
+jcN81144 = {
 (jh50, jv50) = JR.call($h, $l_advancedRTSGameLayer, "isDestroyed_0", [])
 $h = jh50
 jv50
@@ -381,8 +381,8 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81090) {
-jtN81114 = {
+if JR.truth(jcN81144) {
+jtN81168 = {
 ja52_1 = [{
 (jh51, jv51) = JR.concat($h, JR.s("Trying to add a dead: "), $l_advancedRTSGameLayer)
 $h = jh51
@@ -392,7 +392,7 @@ jv51
 $h = jh52
 jv52
 }
-$h = JR.throw($h, jtN81114)
+$h = JR.throw($h, jtN81168)
 return ($h, JNull)
 }
 _ = {
@@ -451,7 +451,7 @@ return ($h, JZ(Bool.False))
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
 var $l_rtsLayer = JR.arg(jargs, 1)
-jcN81365 = {
+jcN81419 = {
 (jh60, jv60) = JR.call($h, this, "canInsertWaypoint_2", [$l_index, $l_rtsLayer])
 $h = jh60
 jv60
@@ -459,7 +459,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81365) {
+if JR.truth(jcN81419) {
 _ = {
 ja65_0 = {
 ja62_0 = {
@@ -487,7 +487,7 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81475 = {
+jcN81529 = {
 (jh66, jv66) = JR.call($h, $l_rtsLayer, "isDestroyed_0", [])
 $h = jh66
 jv66
@@ -495,8 +495,8 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81475) {
-jtN81499 = {
+if JR.truth(jcN81529) {
+jtN81553 = {
 ja68_1 = [{
 (jh67, jv67) = JR.concat($h, JR.s("Trying to add a dead: "), $l_rtsLayer)
 $h = jh67
@@ -506,7 +506,7 @@ jv67
 $h = jh68
 jv68
 }
-$h = JR.throw($h, jtN81499)
+$h = JR.throw($h, jtN81553)
 return ($h, JNull)
 }
 _ = {
@@ -561,7 +561,7 @@ return ($h, JZ(Bool.False))
     jm_UnitWaypointBehavior_move_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_move_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN81766 = {
+jcN81820 = {
 (jh77, jv77) = JR.call($h, this, "isMoving_0", [])
 $h = jh77
 jv77
@@ -569,7 +569,7 @@ jv77
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81766) {
+if JR.truth(jcN81820) {
 _ = {
 (jh78, jv78) = JR.call($h, this, "setMovingFromStopped_1", [JZ(Bool.False)])
 $h = jh78
@@ -677,7 +677,7 @@ jv90
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82219 = {
+jcN82273 = {
 ja92_0 = {
 (jh91, jv91) = JR.get_field($h, this, "associatedAdvancedRTSGameLayer")
 $h = jh91
@@ -690,7 +690,7 @@ jv92
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82219) {
+if JR.truth(jcN82273) {
 _ = {
 ja99_0 = {
 ja94_0 = {
@@ -789,7 +789,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
 var $l_rtsLayer = JR.arg(jargs, 1)
-jcN82502 = JR.gt({
+jcN82556 = JR.gt({
 ja109_0 = {
 (jh108, jv108) = JR.get_field($h, this, "targetList")
 $h = jh108
@@ -802,9 +802,9 @@ jv109
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82502) {
+if JR.truth(jcN82556) {
 } else {
-jcN82533 = {
+jcN82587 = {
 ja111_0 = {
 (jh110, jv110) = JR.get_field($h, this, "targetList")
 $h = jh110
@@ -817,7 +817,7 @@ jv111
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82533) {
+if JR.truth(jcN82587) {
 } else {
 return ($h, JZ(Bool.True))
 }
@@ -863,7 +863,7 @@ jv115
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82864 = {
+jcN82918 = {
 (jh116, jv116) = JR.call($h, $l_list, "contains_1", [$l_geographicMapCellPosition])
 $h = jh116
 jv116
@@ -871,8 +871,8 @@ jv116
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82864) {
-jcN82899 = {
+if JR.truth(jcN82918) {
+jcN82953 = {
 ja118_2 = [JI(0), {
 (jh117, jv117) = JR.get_field($h, this, "FAKE_WAYPOINT_LAYER")
 $h = jh117
@@ -885,7 +885,7 @@ jv118
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82899) {
+if JR.truth(jcN82953) {
 _ = {
 ja122_0 = {
 ja120_0 = {
@@ -974,7 +974,7 @@ jv131
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83291 = (if JR.truth((if JR.truth({
+jcN83345 = (if JR.truth((if JR.truth({
 (jh132, jv132) = JR.call($h, this, "isTrackingWaypoint_0", [])
 $h = jh132
 jv132
@@ -1032,7 +1032,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83291) {
+if JR.truth(jcN83345) {
 _ = {
 ja143_0 = {
 (jh142, jv142) = JR.get_field($h, this, "repeatedToLong")
@@ -1048,7 +1048,7 @@ return ($h, JNull)
 }
 return ($h, JZ(Bool.True))
 }
-jcN83486 = {
+jcN83540 = {
 ja145_0 = {
 (jh144, jv144) = JR.get_field($h, this, "repeatedToLong")
 $h = jh144
@@ -1061,7 +1061,7 @@ jv145
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83486) {
+if JR.truth(jcN83540) {
 var $l_message = {
 ja147_0 = JR.s("Repeating too long: ")
 ja147_1 = {
@@ -1185,7 +1185,7 @@ jv162
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83921 = JR.ne({
+jcN83975 = JR.ne({
 (jh163, jv163) = JR.get_field($h, this, "currentTargetLayerInterfaceP")
 $h = jh163
 jv163
@@ -1197,7 +1197,7 @@ jv164
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83921) {
+if JR.truth(jcN83975) {
 _ = {
 (jh165, jv165) = JR.call($h, $l_stringBuffer, "append_1", [JR.s(" Target Range: ")])
 $h = jh165
@@ -1252,7 +1252,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN84110 = {
+jrN84164 = {
 (jh173, jv173) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh173
 jv173
@@ -1260,13 +1260,13 @@ jv173
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84110)
+return ($h, jrN84164)
     }
 
     jm_UnitWaypointBehavior_isMovingFromStopped_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_isMovingFromStopped_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84171 = {
+jrN84225 = {
 (jh174, jv174) = JR.get_field($h, this, "movingFromStopped")
 $h = jh174
 jv174
@@ -1274,7 +1274,7 @@ jv174
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84171)
+return ($h, jrN84225)
     }
 
     jm_UnitWaypointBehavior_setMovingFromStopped_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1310,7 +1310,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior_getWaypointPathsList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_getWaypointPathsList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84369 = {
+jrN84423 = {
 (jh177, jv177) = JR.get_field($h, this, "waypointPathsListP")
 $h = jh177
 jv177
@@ -1318,13 +1318,13 @@ jv177
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84369)
+return ($h, jrN84423)
     }
 
     jm_UnitWaypointBehavior_isMoving_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_isMoving_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84425 = {
+jrN84479 = {
 (jh178, jv178) = JR.get_field($h, this, "moving")
 $h = jh178
 jv178
@@ -1332,7 +1332,7 @@ jv178
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84425)
+return ($h, jrN84479)
     }
 
     jm_UnitWaypointBehavior_setMoving_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1353,7 +1353,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior_isTrackingWaypoint_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_isTrackingWaypoint_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84543 = {
+jrN84597 = {
 (jh180, jv180) = JR.get_field($h, this, "trackingWaypoint")
 $h = jh180
 jv180
@@ -1361,13 +1361,13 @@ jv180
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84543)
+return ($h, jrN84597)
     }
 
     jm_UnitWaypointBehavior_getPossibleTargetList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_getPossibleTargetList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84599 = {
+jrN84653 = {
 (jh181, jv181) = JR.get_field($h, this, "possibleTargetList")
 $h = jh181
 jv181
@@ -1375,7 +1375,7 @@ jv181
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84599)
+return ($h, jrN84653)
     }
 
     jm_UnitWaypointBehavior_setLastPathGeographicMapCellPosition_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1396,7 +1396,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior_getLastPathGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_getLastPathGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84717 = {
+jrN84771 = {
 (jh183, jv183) = JR.get_field($h, this, "lastPathGeographicMapCellPosition")
 $h = jh183
 jv183
@@ -1404,7 +1404,7 @@ jv183
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84717)
+return ($h, jrN84771)
     }
 
     jm_UnitWaypointBehavior_setCurrentPathGeographicMapCellPosition_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1425,7 +1425,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior_getCurrentPathGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_getCurrentPathGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84835 = {
+jrN84889 = {
 (jh185, jv185) = JR.get_field($h, this, "currentPathGeographicMapCellPosition")
 $h = jh185
 jv185
@@ -1433,7 +1433,7 @@ jv185
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84835)
+return ($h, jrN84889)
     }
 
     jm_UnitWaypointBehavior_setSensorAction_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1454,7 +1454,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior_getSensorAction_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_getSensorAction_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84964 = {
+jrN85018 = {
 (jh187, jv187) = JR.get_field($h, this, "sensorAction")
 $h = jh187
 jv187
@@ -1462,7 +1462,7 @@ jv187
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84964)
+return ($h, jrN85018)
     }
 
     jm_UnitWaypointBehavior_setCurrentTargetLayerInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1483,7 +1483,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior_getCurrentTargetLayerInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_getCurrentTargetLayerInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN85086 = {
+jrN85140 = {
 (jh189, jv189) = JR.get_field($h, this, "currentTargetLayerInterfaceP")
 $h = jh189
 jv189
@@ -1491,7 +1491,7 @@ jv189
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85086)
+return ($h, jrN85140)
     }
 
     jm_UnitWaypointBehavior_setCurrentTargetDistance_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1512,7 +1512,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior_getCurrentTargetDistance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_getCurrentTargetDistance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN85211 = JR.as_i({
+jrN85265 = JR.as_i({
 (jh191, jv191) = JR.get_field($h, this, "currentTargetDistance")
 $h = jh191
 jv191
@@ -1520,13 +1520,13 @@ jv191
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85211)
+return ($h, jrN85265)
     }
 
     jm_UnitWaypointBehavior_getCompleteTimeDelayHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_getCompleteTimeDelayHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN85252 = {
+jrN85306 = {
 (jh192, jv192) = JR.get_field($h, this, "completeTimeDelayHelper")
 $h = jh192
 jv192
@@ -1534,13 +1534,13 @@ jv192
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85252)
+return ($h, jrN85306)
     }
 
     jm_UnitWaypointBehavior_getCurrentGeographicMapCellHistory_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior_getCurrentGeographicMapCellHistory_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN85297 = {
+jrN85351 = {
 (jh193, jv193) = JR.get_field($h, this, "currentGeographicMapCellHistoryP")
 $h = jh193
 jv193
@@ -1548,7 +1548,7 @@ jv193
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85297)
+return ($h, jrN85351)
     }
 
     jm_UnitWaypointBehavior_setTrackingWaypoint_1 : Heap, JV, List(JV) -> (Heap, JV)

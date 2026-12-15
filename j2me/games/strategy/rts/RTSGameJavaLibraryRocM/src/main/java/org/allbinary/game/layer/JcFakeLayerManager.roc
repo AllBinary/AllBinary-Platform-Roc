@@ -47,7 +47,7 @@ var $h = jh0
     jm_FakeLayerManager_getGeographicMapInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FakeLayerManager_getGeographicMapInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70322 = {
+jrN70333 = {
 (jh5, jv5) = JR.get_field($h, this, "geographicMapInterfaceArray")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70322)
+return ($h, jrN70333)
     }
 
     jm_FakeLayerManager_setGeographicMapInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -99,7 +99,7 @@ return ($h, JNull)
     jm_FakeLayerManager_geographicMapCellTypeArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FakeLayerManager_geographicMapCellTypeArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70537 = {
+jrN70548 = {
 (jh11, jv11) = JR.get_field($h, this, "cachedGeographicMapCellTypes")
 $h = jh11
 jv11
@@ -107,7 +107,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70537)
+return ($h, jrN70548)
     }
 
     jinit_FakeLayerManager_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -41,7 +41,7 @@ var $l_columns = JR.as_i(JR.arg(jargs, 3))
 var $l_rows = JR.as_i(JR.arg(jargs, 4))
 var $l_width = JR.as_i(JR.arg(jargs, 5))
 var $l_height = JR.as_i(JR.arg(jargs, 6))
-jrN67936 = {
+jrN67940 = {
 (jh3, jv3) = JR.new($h, "GeographicMapCellPosition", [$l_i_column, $l_i_row, $l_columns, $l_rows, $l_width, $l_height])
 $h = jh3
 jv3
@@ -49,7 +49,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67936)
+return ($h, jrN67940)
     }
 
     jinit_SimpleGeographicMapCellPositionFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

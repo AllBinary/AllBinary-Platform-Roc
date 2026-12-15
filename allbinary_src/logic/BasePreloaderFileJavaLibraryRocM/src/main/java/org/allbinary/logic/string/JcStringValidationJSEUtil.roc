@@ -45,7 +45,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN66226 = JR.eq({
+jcN66227 = JR.eq({
 (jh3, jv3) = JR.call_static($h, "Character", "isWhitespace_1", [$l_c])
 $h = jh3
 jv3
@@ -53,7 +53,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66226) {
+if JR.truth(jcN66227) {
 return ($h, JZ(Bool.False))
 }
 $l_i = JR.inc($l_i)

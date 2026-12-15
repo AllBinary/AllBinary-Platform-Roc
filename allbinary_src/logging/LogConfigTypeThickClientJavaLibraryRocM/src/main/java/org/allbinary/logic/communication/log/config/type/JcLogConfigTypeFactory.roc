@@ -186,7 +186,7 @@ return ($h, JNull)
     jm_LogConfigTypeFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LogConfigTypeFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84786 = {
+jrN84788 = {
 (jh28, jv28) = JR.get_static($h, "LogConfigTypeFactory", "instance")
 $h = jh28
 jv28
@@ -194,7 +194,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84786)
+return ($h, jrN84788)
     }
 
     jinit_LogConfigTypeFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

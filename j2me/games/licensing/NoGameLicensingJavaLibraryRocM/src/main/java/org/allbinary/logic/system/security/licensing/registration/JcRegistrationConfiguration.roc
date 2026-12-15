@@ -50,7 +50,7 @@ return ($h, JNull)
     jm_RegistrationConfiguration_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RegistrationConfiguration_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66401 = {
+jrN66402 = {
 (jh5, jv5) = JR.get_static($h, "RegistrationConfiguration", "SINGLETON")
 $h = jh5
 jv5
@@ -58,7 +58,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66401)
+return ($h, jrN66402)
     }
 
     jm_RegistrationConfiguration_read_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -76,7 +76,7 @@ var $h = jh0
     jm_RegistrationConfiguration_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RegistrationConfiguration_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66519 = {
+jrN66520 = {
 ja10_0 = {
 ja9_0 = {
 ja7_0 = {
@@ -104,7 +104,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66519)
+return ($h, jrN66520)
     }
 
     jm_RegistrationConfiguration_setRegistrationCode_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -125,7 +125,7 @@ return ($h, JNull)
     jm_RegistrationConfiguration_getRegistrationCode_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RegistrationConfiguration_getRegistrationCode_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66683 = {
+jrN66684 = {
 (jh12, jv12) = JR.get_field($h, this, "registrationCode")
 $h = jh12
 jv12
@@ -133,7 +133,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66683)
+return ($h, jrN66684)
     }
 
     jinit_RegistrationConfiguration_0 : Heap, JV, List(JV) -> (Heap, JV)

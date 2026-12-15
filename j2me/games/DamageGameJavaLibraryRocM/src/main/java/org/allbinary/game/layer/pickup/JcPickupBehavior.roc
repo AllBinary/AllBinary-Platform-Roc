@@ -52,7 +52,7 @@ return ($h, JNull)
     jm_PickupBehavior_getNullInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PickupBehavior_getNullInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN72486 = JR.eq({
+jcN72500 = JR.eq({
 (jh6, jv6) = JR.get_static($h, "PickupBehavior", "NULL_PICKUP_BEHAVIOR")
 $h = jh6
 jv6
@@ -69,7 +69,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72486) {
+if JR.truth(jcN72500) {
 _ = {
 ja11_2 = {
 ja10_1 = [{
@@ -89,7 +89,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN72602 = {
+jrN72616 = {
 (jh12, jv12) = JR.get_static($h, "PickupBehavior", "NULL_PICKUP_BEHAVIOR")
 $h = jh12
 jv12
@@ -97,7 +97,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72602)
+return ($h, jrN72616)
     }
 
     jm_PickupBehavior_doPickup_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -114,7 +114,7 @@ jv13
 if JR.pend($h) {
 break
 }
-jcN72980 = {
+jcN72994 = {
 ja15_0 = {
 (jh14, jv14) = JR.call($h, $l_healthInterfaceCompositeInterface, "getHealthInterface_0", [])
 $h = jh14
@@ -127,7 +127,7 @@ jv15
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN72980) {
+if JR.truth(jcN72994) {
 _ = {
 ja17_0 = $l_pickupProcessorInterface
 ja17_2 = [{
@@ -146,9 +146,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN73057, jxN73057) = JR.take_exc($h)
-$h = jhN73057
-var $l_e = jxN73057
+(jhN73071, jxN73071) = JR.take_exc($h)
+$h = jhN73071
+var $l_e = jxN73071
 var $l_commonStrings = {
 (jh18, jv18) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh18
@@ -212,7 +212,7 @@ jv24
 if JR.pend($h) {
 break
 }
-jcN73415 = (if JR.truth((if JR.truth((if JR.truth(JR.eq($l_pickedUpLayerType, {
+jcN73429 = (if JR.truth((if JR.truth((if JR.truth(JR.eq($l_pickedUpLayerType, {
 (jh25, jv25) = JR.get_field($h, $l_pickedUpLayerTypeFactory, "BEAM")
 $h = jh25
 jv25
@@ -244,7 +244,7 @@ jv28
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN73415) {
+if JR.truth(jcN73429) {
 _ = {
 (jh29, jv29) = JR.call($h, this, "add_1", [$l_pickedUpLayerInterfaceFactoryInterface])
 $h = jh29
@@ -254,7 +254,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN73549 = JR.eq({
+jcN73563 = JR.eq({
 (jh30, jv30) = JR.call($h, $l_pickedUpLayerInterfaceFactoryInterface, "getPickedUpLayerType_0", [])
 $h = jh30
 jv30
@@ -266,7 +266,7 @@ jv31
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN73549) {
+if JR.truth(jcN73563) {
 var $l_collidableDestroyableDamageableLayer = {
 (jh32, jv32) = JR.get_field($h, this, "ownerLayerInterface")
 $h = jh32
@@ -284,7 +284,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN73589 = JR.eq($l_pickedUpLayerType, {
+jcN73603 = JR.eq($l_pickedUpLayerType, {
 (jh34, jv34) = JR.get_field($h, $l_pickedUpLayerTypeFactory, "NONE")
 $h = jh34
 jv34
@@ -292,7 +292,7 @@ jv34
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN73589) {
+if JR.truth(jcN73603) {
 } else {
 var $l_pickupProcessorInterface = $l_pickedUpLayerInterfaceFactoryInterface
 _ = {
@@ -317,9 +317,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN73882, jxN73882) = JR.take_exc($h)
-$h = jhN73882
-var $l_e = jxN73882
+(jhN73896, jxN73896) = JR.take_exc($h)
+$h = jhN73896
+var $l_e = jxN73896
 var $l_commonStrings = {
 (jh37, jv37) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh37
@@ -503,7 +503,7 @@ $l_index2
 }, JI(0))) {
 break
 }
-jcN74798 = JR.eq({
+jcN74812 = JR.eq({
 (jh57, jv57) = JR.call($h, $l_countedPickedUpLayerInterfaceFactory, "getPickedUpLayerType_0", [])
 $h = jh57
 jv57
@@ -515,8 +515,8 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74798) {
-jcN74847 = JR.gt({
+if JR.truth(jcN74812) {
+jcN74861 = JR.gt({
 (jh59, jv59) = JR.call($h, $l_nextCountedLayerInterfaceFactory, "getTotal_0", [])
 $h = jh59
 jv59
@@ -524,7 +524,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74847) {
+if JR.truth(jcN74861) {
 return ($h, $l_nextCountedLayerInterfaceFactory)
 }
 }
@@ -544,7 +544,7 @@ $jj = 0
 }
 {}
 }
-jrN75038 = {
+jrN75052 = {
 (jh60, jv60) = JR.get_static($h, "CountedLayerInterfaceFactoryPart", "NULL_COUNTED_LAYER_INTERFACE_FACTORY")
 $h = jh60
 jv60
@@ -552,7 +552,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75038)
+return ($h, jrN75052)
     }
 
     jm_PickupBehavior_getCountedLayerInterfaceFactoryForSlot_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -612,7 +612,7 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75390 = JR.gt({
+jcN75404 = JR.gt({
 (jh67, jv67) = JR.call($h, $l_nextCountedLayerInterfaceFactory, "getTotal_0", [])
 $h = jh67
 jv67
@@ -620,7 +620,7 @@ jv67
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75390) {
+if JR.truth(jcN75404) {
 if JR.truth(JR.eq($l_currentSlot, $l_slotIndex)) {
 return ($h, $l_nextCountedLayerInterfaceFactory)
 } else {
@@ -634,7 +634,7 @@ $jj = 0
 }
 {}
 }
-jrN75567 = {
+jrN75581 = {
 (jh68, jv68) = JR.get_static($h, "CountedLayerInterfaceFactoryPart", "NULL_COUNTED_LAYER_INTERFACE_FACTORY")
 $h = jh68
 jv68
@@ -642,13 +642,13 @@ jv68
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75567)
+return ($h, jrN75581)
     }
 
     jm_PickupBehavior_getCountedIndex_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PickupBehavior_getCountedIndex_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN75644 = JR.as_i({
+jrN75658 = JR.as_i({
 (jh69, jv69) = JR.get_field($h, this, "countedIndex")
 $h = jh69
 jv69
@@ -656,7 +656,7 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75644)
+return ($h, jrN75658)
     }
 
     jinit_PickupBehavior_2 : Heap, JV, List(JV) -> (Heap, JV)

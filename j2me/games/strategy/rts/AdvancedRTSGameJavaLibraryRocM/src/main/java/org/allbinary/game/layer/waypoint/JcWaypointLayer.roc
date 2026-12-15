@@ -45,7 +45,7 @@ return ($h, JNull)
     jm_WaypointLayer_paint_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_graphics = JR.arg(jargs, 0)
-jcN79744 = {
+jcN80985 = {
 (jh3, jv3) = JR.call_inherited($h, this, "WaypointLayer", "isVisible_0", [])
 $h = jh3
 jv3
@@ -53,7 +53,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79744) {
+if JR.truth(jcN80985) {
 _ = {
 (jh4, jv4) = JR.call_super($h, "AdvancedRTSGameLayer", this, "paint_1", [$l_graphics])
 $h = jh4
@@ -88,9 +88,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN79883, jxN79883) = JR.take_exc($h)
-$h = jhN79883
-var $l_e = jxN79883
+(jhN81124, jxN81124) = JR.take_exc($h)
+$h = jhN81124
+var $l_e = jxN81124
 _ = {
 ja10_0 = {
 (jh7, jv7) = JR.get_inherited($h, this, "WaypointLayer", "logUtil")
@@ -148,7 +148,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80188 = {
+jcN81429 = {
 (jh12, jv12) = JR.call_inherited($h, this, "WaypointLayer", "isDestroyed_0", [])
 $h = jh12
 jv12
@@ -156,7 +156,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80188) {
+if JR.truth(jcN81429) {
 _ = {
 ja14_0 = {
 (jh13, jv13) = JR.call_static($h, "WaypointCellPositionHistory", "getInstance_0", [])
@@ -177,7 +177,7 @@ return ($h, JNull)
     jm_WaypointLayer_getType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointLayer_getType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80307 = JR.as_i({
+jrN81548 = JR.as_i({
 (jh15, jv15) = JR.call_static($h, "WaypointLayer", "getStaticType_0", [])
 $h = jh15
 jv15
@@ -185,7 +185,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80307)
+return ($h, jrN81548)
     }
 
     jm_WaypointLayer_getStaticType_0 : Heap, JV, List(JV) -> (Heap, JV)

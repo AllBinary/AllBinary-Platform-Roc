@@ -21,7 +21,7 @@ var $h = jh0
     jm_BoundsChangeEvent_getRectangle_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BoundsChangeEvent_getRectangle_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66315 = {
+jrN66316 = {
 (jh1, jv1) = JR.call_inherited($h, this, "BoundsChangeEvent", "getSource_0", [])
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66315)
+return ($h, jrN66316)
     }
 
     jinit_BoundsChangeEvent_1 : Heap, JV, List(JV) -> (Heap, JV)

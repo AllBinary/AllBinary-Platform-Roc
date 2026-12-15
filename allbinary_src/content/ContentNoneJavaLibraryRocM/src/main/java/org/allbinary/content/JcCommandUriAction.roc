@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_CommandUriAction_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CommandUriAction_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69650 = {
+jrN69653 = {
 (jh5, jv5) = JR.get_static($h, "CommandUriAction", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69650)
+return ($h, jrN69653)
     }
 
     jm_CommandUriAction_add_2 : Heap, JV, List(JV) -> (Heap, JV)

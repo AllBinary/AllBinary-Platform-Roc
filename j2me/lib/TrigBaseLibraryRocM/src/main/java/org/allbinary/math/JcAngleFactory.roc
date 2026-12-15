@@ -129,7 +129,7 @@ return ($h, JNull)
     jm_AngleFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AngleFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67774 = {
+jrN67777 = {
 (jh18, jv18) = JR.get_static($h, "AngleFactory", "instance")
 $h = jh18
 jv18
@@ -137,7 +137,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67774)
+return ($h, jrN67777)
     }
 
     jm_AngleFactory_getAt_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -157,7 +157,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69522 = {
+jrN69525 = {
 ja22_0 = {
 (jh21, jv21) = JR.get_field($h, this, "angleArray")
 $h = jh21
@@ -170,7 +170,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69522)
+return ($h, jrN69525)
     }
 
     jm_AngleFactory_getClosestDirection_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -190,7 +190,7 @@ JR.lt($l_angle, JI(45))
 JZ(Bool.False)
 }))
 })) {
-jrN69907 = {
+jrN69910 = {
 (jh23, jv23) = JR.get_field($h, this, "UP")
 $h = jh23
 jv23
@@ -198,14 +198,14 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69907)
+return ($h, jrN69910)
 } else {
 if JR.truth((if JR.truth(JR.ge($l_angle, JI(45))) {
 JR.lt($l_angle, JI(135))
 } else {
 JZ(Bool.False)
 })) {
-jrN69884 = {
+jrN69887 = {
 (jh24, jv24) = JR.get_field($h, this, "RIGHT")
 $h = jh24
 jv24
@@ -213,14 +213,14 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69884)
+return ($h, jrN69887)
 } else {
 if JR.truth((if JR.truth(JR.ge($l_angle, JI(135))) {
 JR.lt($l_angle, JI(225))
 } else {
 JZ(Bool.False)
 })) {
-jrN69861 = {
+jrN69864 = {
 (jh25, jv25) = JR.get_field($h, this, "DOWN")
 $h = jh25
 jv25
@@ -228,14 +228,14 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69861)
+return ($h, jrN69864)
 } else {
 if JR.truth((if JR.truth(JR.ge($l_angle, JI(225))) {
 JR.lt($l_angle, JI(315))
 } else {
 JZ(Bool.False)
 })) {
-jrN69838 = {
+jrN69841 = {
 (jh26, jv26) = JR.get_field($h, this, "LEFT")
 $h = jh26
 jv26
@@ -243,24 +243,24 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69838)
+return ($h, jrN69841)
 }
 }
 }
 }
-jtN69925 = {
+jtN69928 = {
 (jh27, jv27) = JR.new($h, "RuntimeException", [])
 $h = jh27
 jv27
 }
-$h = JR.throw($h, jtN69925)
+$h = JR.throw($h, jtN69928)
 return ($h, JNull)
     }
 
     jm_AngleFactory_getGeneralDirection_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AngleFactory_getGeneralDirection_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69998 = {
+jrN70001 = {
 (jh28, jv28) = JR.get_field($h, this, "NOT_ANGLE")
 $h = jh28
 jv28
@@ -268,7 +268,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69998)
+return ($h, jrN70001)
     }
 
     jm_AngleFactory_main_1 : Heap, JV, List(JV) -> (Heap, JV)

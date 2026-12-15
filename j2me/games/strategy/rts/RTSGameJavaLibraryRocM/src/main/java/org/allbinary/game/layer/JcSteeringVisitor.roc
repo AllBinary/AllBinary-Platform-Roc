@@ -34,7 +34,7 @@ var $h = jh0
     jm_SteeringVisitor_getList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SteeringVisitor_getList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66490 = {
+jrN66493 = {
 (jh3, jv3) = JR.get_field($h, this, "list")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66490)
+return ($h, jrN66493)
     }
 
     jinit_SteeringVisitor_0 : Heap, JV, List(JV) -> (Heap, JV)

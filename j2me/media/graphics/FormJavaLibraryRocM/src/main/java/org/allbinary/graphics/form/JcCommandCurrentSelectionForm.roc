@@ -285,7 +285,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76320 = (if JR.truth({
+jcN76342 = (if JR.truth({
 (jh29, jv29) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh29
 jv29
@@ -301,7 +301,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76320) {
+if JR.truth(jcN76342) {
 _ = {
 ja33_0 = {
 (jh31, jv31) = JR.get_field($h, this, "selectedAnimationArray")
@@ -343,7 +343,7 @@ return ($h, JNull)
 }
 }
 $l_adjustedBorder = JR.as_i(JI(4))
-jcN76574 = (if JR.truth({
+jcN76596 = (if JR.truth({
 (jh37, jv37) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh37
 jv37
@@ -359,7 +359,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76574) {
+if JR.truth(jcN76596) {
 _ = {
 ja41_0 = {
 (jh39, jv39) = JR.get_field($h, this, "unSelectedAnimationArray")
@@ -530,7 +530,7 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77586 = (if JR.truth({
+jcN77608 = (if JR.truth({
 (jh58, jv58) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh58
 jv58
@@ -546,7 +546,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77586) {
+if JR.truth(jcN77608) {
 var $l_rectangleAdjustedAnimation = {
 ja61_0 = {
 (jh60, jv60) = JR.get_field($h, this, "selectedAnimationArray")
@@ -656,7 +656,7 @@ return ($h, JNull)
 }
 }
 $l_adjustedBorder = JR.as_i(JI(4))
-jcN78114 = (if JR.truth({
+jcN78136 = (if JR.truth({
 (jh74, jv74) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh74
 jv74
@@ -672,7 +672,7 @@ jv75
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78114) {
+if JR.truth(jcN78136) {
 var $l_rectangleAdjustedAnimation = {
 ja77_0 = {
 (jh76, jv76) = JR.get_field($h, this, "unSelectedAnimationArray")
@@ -803,7 +803,7 @@ jv91
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN78802 = {
+jrN78824 = {
 (jh92, jv92) = JR.call($h, $l_commandTextItem, "getCommand_0", [])
 $h = jh92
 jv92
@@ -811,7 +811,7 @@ jv92
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78802)
+return ($h, jrN78824)
     }
 
     jm_CommandCurrentSelectionForm_append_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -960,7 +960,7 @@ jv105
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN79577 = JR.as_i({
+jrN79599 = JR.as_i({
 (jh106, jv106) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "paintItem_5", [$l_graphics, $l_index, $l_item, $l_x, $l_y])
 $h = jh106
 jv106
@@ -968,7 +968,7 @@ jv106
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79577)
+return ($h, jrN79599)
     }
 
     jm_CommandCurrentSelectionForm_paintUnselectedItem_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -997,7 +997,7 @@ jv109
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN79856 = JR.as_i({
+jrN79878 = JR.as_i({
 (jh110, jv110) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "paintUnselectedItem_5", [$l_graphics, $l_index, $l_item, $l_x, $l_y])
 $h = jh110
 jv110
@@ -1005,7 +1005,7 @@ jv110
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79856)
+return ($h, jrN79878)
     }
 
     jinit_CommandCurrentSelectionForm_6 : Heap, JV, List(JV) -> (Heap, JV)

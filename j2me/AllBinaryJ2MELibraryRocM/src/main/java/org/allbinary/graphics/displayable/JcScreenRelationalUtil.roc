@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ScreenRelationalUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScreenRelationalUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71345 = {
+jrN71351 = {
 (jh3, jv3) = JR.get_static($h, "ScreenRelationalUtil", "instance")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71345)
+return ($h, jrN71351)
     }
 
     jm_ScreenRelationalUtil_getScaleImage_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScreenRelationalUtil_getScaleImage_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_image = JR.arg(jargs, 0)
-jrN71399 = JR.as_f({
+jrN71405 = JR.as_f({
 ja6_2 = [{
 (jh4, jv4) = JR.call($h, $l_image, "getWidth_0", [])
 $h = jh4
@@ -66,7 +66,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71399)
+return ($h, jrN71405)
     }
 
     jm_ScreenRelationalUtil_getScaleWH_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -74,7 +74,7 @@ return ($h, jrN71399)
 var $h = jh0
 var $l_aWidth = JR.as_i(JR.arg(jargs, 0))
 var $l_aHeight = JR.as_i(JR.arg(jargs, 1))
-jrN71502 = JR.as_f({
+jrN71508 = JR.as_f({
 (jh7, jv7) = JR.call($h, this, "getScaleWHA_3", [$l_aWidth, $l_aHeight, JI(20)])
 $h = jh7
 jv7
@@ -82,7 +82,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71502)
+return ($h, jrN71508)
     }
 
     jm_ScreenRelationalUtil_getScaleWHA_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -155,7 +155,7 @@ return ($h, JR.as_f($l_scale))
 var $h = jh0
 var $l_aWidth = JR.as_i(JR.arg(jargs, 0))
 var $l_aHeight = JR.as_i(JR.arg(jargs, 1))
-jrN72083 = JR.as_i(JR.to_i((JR.mul({
+jrN72089 = JR.as_i(JR.to_i((JR.mul({
 (jh15, jv15) = JR.call($h, this, "getScaleWH_2", [$l_aWidth, $l_aHeight])
 $h = jh15
 jv15
@@ -163,7 +163,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72083)
+return ($h, jrN72089)
     }
 
     jm_ScreenRelationalUtil_getScaledHeightAdd_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -172,7 +172,7 @@ var $h = jh0
 var $l_aWidth = JR.as_i(JR.arg(jargs, 0))
 var $l_aHeight = JR.as_i(JR.arg(jargs, 1))
 var $l_add = JR.as_i(JR.arg(jargs, 2))
-jrN72211 = JR.as_i(JR.to_i((JR.mul({
+jrN72217 = JR.as_i(JR.to_i((JR.mul({
 (jh16, jv16) = JR.call($h, this, "getScaleWHA_3", [$l_aWidth, $l_aHeight, $l_add])
 $h = jh16
 jv16
@@ -180,7 +180,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72211)
+return ($h, jrN72217)
     }
 
     jinit_ScreenRelationalUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

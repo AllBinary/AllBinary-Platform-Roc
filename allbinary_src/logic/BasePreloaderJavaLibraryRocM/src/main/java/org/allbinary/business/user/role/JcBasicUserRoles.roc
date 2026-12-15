@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_BasicUserRoles_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicUserRoles_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66496 = {
+jrN66499 = {
 (jh5, jv5) = JR.get_static($h, "BasicUserRoles", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66496)
+return ($h, jrN66499)
     }
 
     jm_BasicUserRoles_getRole_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -93,7 +93,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN66765 = JR.eq({
+jcN66768 = JR.eq({
 ja10_0 = $l_role
 ja10_2 = [{
 (jh9, jv9) = JR.call($h, $l_userRole, "toString_0", [])
@@ -107,7 +107,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66765) {
+if JR.truth(jcN66768) {
 return ($h, $l_userRole)
 }
 $l_index = JR.inc($l_index)
@@ -117,19 +117,19 @@ $jj = 0
 }
 {}
 }
-jtN66898 = {
+jtN66901 = {
 (jh11, jv11) = JR.new($h, "Exception", [JR.s("Unable to get role - Unknown Role")])
 $h = jh11
 jv11
 }
-$h = JR.throw($h, jtN66898)
+$h = JR.throw($h, jtN66901)
 return ($h, JNull)
     }
 
     jm_BasicUserRoles_getAll_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicUserRoles_getAll_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66982 = {
+jrN66985 = {
 (jh12, jv12) = JR.get_field($h, this, "roleVector")
 $h = jh12
 jv12
@@ -137,7 +137,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66982)
+return ($h, jrN66985)
     }
 
     jinit_BasicUserRoles_0 : Heap, JV, List(JV) -> (Heap, JV)

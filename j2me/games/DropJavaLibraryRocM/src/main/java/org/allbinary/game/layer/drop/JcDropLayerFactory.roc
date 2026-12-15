@@ -79,7 +79,7 @@ return ($h, JNull)
     jm_DropLayerFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DropLayerFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67612 = {
+jrN67615 = {
 (jh9, jv9) = JR.get_static($h, "DropLayerFactory", "DROP_LAYER_FACTORY")
 $h = jh9
 jv9
@@ -87,13 +87,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67612)
+return ($h, jrN67615)
     }
 
     jm_DropLayerFactory_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DropLayerFactory_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67666 = JR.as_i({
+jrN67669 = JR.as_i({
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "list")
 $h = jh10
@@ -106,13 +106,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67666)
+return ($h, jrN67669)
     }
 
     jm_DropLayerFactory_getRandomInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DropLayerFactory_getRandomInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67769 = {
+jrN67772 = {
 ja14_0 = {
 (jh12, jv12) = JR.get_field($h, this, "basicArrayListUtil")
 $h = jh12
@@ -130,7 +130,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67769)
+return ($h, jrN67772)
     }
 
     jm_DropLayerFactory_add_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -156,7 +156,7 @@ return ($h, JNull)
     jm_DropLayerFactory_getList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DropLayerFactory_getList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67927 = {
+jrN67930 = {
 (jh17, jv17) = JR.get_field($h, this, "list")
 $h = jh17
 jv17
@@ -164,7 +164,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67927)
+return ($h, jrN67930)
     }
 
     jinit_DropLayerFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

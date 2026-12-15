@@ -62,7 +62,7 @@ return ($h, JNull)
     jm_CancelTouchButtonInputFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CancelTouchButtonInputFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67289 = JR.eq({
+jcN67291 = JR.eq({
 (jh8, jv8) = JR.get_static($h, "CancelTouchButtonInputFactory", "instance")
 $h = jh8
 jv8
@@ -79,7 +79,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67289) {
+if JR.truth(jcN67291) {
 _ = {
 ja12_2 = {
 (jh11, jv11) = JR.new($h, "CancelTouchButtonInputFactory", [])
@@ -94,7 +94,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN67382 = {
+jrN67384 = {
 (jh13, jv13) = JR.get_static($h, "CancelTouchButtonInputFactory", "instance")
 $h = jh13
 jv13
@@ -102,14 +102,14 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67382)
+return ($h, jrN67384)
     }
 
     jm_CancelTouchButtonInputFactory_getCancel_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CancelTouchButtonInputFactory_getCancel_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_touchButtonInput = JR.arg(jargs, 0)
-jrN68004 = {
+jrN68006 = {
 ja16_0 = {
 (jh14, jv14) = JR.get_field($h, this, "cancelInputArray")
 $h = jh14
@@ -127,7 +127,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68004)
+return ($h, jrN68006)
     }
 
     jinit_CancelTouchButtonInputFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

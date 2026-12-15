@@ -71,7 +71,7 @@ var $l_modifiers = JR.as_i(JR.arg(jargs, 3))
     jm_AllMotionRecognizer_getId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllMotionRecognizer_getId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66987 = JR.as_i({
+jrN66990 = JR.as_i({
 (jh1, jv1) = JR.get_field($h, this, "id")
 $h = jh1
 jv1
@@ -79,7 +79,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66987)
+return ($h, jrN66990)
     }
 
     jinit_AllMotionRecognizer_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -103,17 +103,17 @@ return ($h, this)
 }
 _ = {
 ja6_2 = JR.as_i({
-jtN66479 = {
+jtN66482 = {
 (jh4, jv4) = JR.get_static($h, "AllMotionRecognizer", "index")
 $h = jh4
 jv4
 }
 _ = {
-(jh5, jv5) = JR.set_static($h, "AllMotionRecognizer", "index", JR.inc(jtN66479))
+(jh5, jv5) = JR.set_static($h, "AllMotionRecognizer", "index", JR.inc(jtN66482))
 $h = jh5
 jv5
 }
-jtN66479
+jtN66482
 })
 (jh6, jv6) = JR.set_field($h, this, "id", ja6_2)
 $h = jh6

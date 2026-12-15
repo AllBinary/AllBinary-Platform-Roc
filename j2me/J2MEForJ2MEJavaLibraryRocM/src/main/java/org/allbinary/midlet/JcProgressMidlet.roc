@@ -70,9 +70,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN72037, jxN72037) = JR.take_exc($h)
-$h = jhN72037
-var $l_e = jxN72037
+(jhN72047, jxN72047) = JR.take_exc($h)
+$h = jhN72047
+var $l_e = jxN72047
 _ = {
 ja9_0 = {
 (jh6, jv6) = JR.get_inherited($h, this, "ProgressMidlet", "logUtil")
@@ -108,9 +108,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN72137, jxN72137) = JR.take_exc($h)
-$h = jhN72137
-var $l_e2 = jxN72137
+(jhN72147, jxN72147) = JR.take_exc($h)
+$h = jhN72147
+var $l_e2 = jxN72147
 _ = {
 ja14_0 = {
 (jh11, jv11) = JR.get_inherited($h, this, "ProgressMidlet", "logUtil")

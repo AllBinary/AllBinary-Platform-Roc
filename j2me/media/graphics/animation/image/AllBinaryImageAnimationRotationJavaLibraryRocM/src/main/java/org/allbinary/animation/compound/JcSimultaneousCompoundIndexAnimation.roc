@@ -74,7 +74,7 @@ $jj = 0
     jm_SimultaneousCompoundIndexAnimation_getFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimultaneousCompoundIndexAnimation_getFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68327 = JR.as_i({
+jrN68331 = JR.as_i({
 ja8_0 = {
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "animationInterfaceArray")
@@ -92,13 +92,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68327)
+return ($h, jrN68331)
     }
 
     jm_SimultaneousCompoundIndexAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimultaneousCompoundIndexAnimation_getAnimationSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68395 = JR.as_i({
+jrN68399 = JR.as_i({
 ja11_0 = {
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "animationInterfaceArray")
@@ -116,13 +116,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68395)
+return ($h, jrN68399)
     }
 
     jm_SimultaneousCompoundIndexAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimultaneousCompoundIndexAnimation_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68474 = JR.as_i({
+jrN68478 = JR.as_i({
 ja14_0 = {
 ja13_0 = {
 (jh12, jv12) = JR.get_field($h, this, "animationInterfaceArray")
@@ -140,7 +140,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68474)
+return ($h, jrN68478)
     }
 
     jm_SimultaneousCompoundIndexAnimation_previousFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -257,7 +257,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_SimultaneousCompoundIndexAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimultaneousCompoundIndexAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68903 = {
+jrN68907 = {
 (jh25, jv25) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh25
 jv25
@@ -265,7 +265,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68903)
+return ($h, jrN68907)
     }
 
     jm_SimultaneousCompoundIndexAnimation_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -435,7 +435,7 @@ $jj = 0
     jm_SimultaneousCompoundIndexAnimation_getAnimationInterfaceArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimultaneousCompoundIndexAnimation_getAnimationInterfaceArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69665 = {
+jrN69669 = {
 (jh41, jv41) = JR.get_field($h, this, "animationInterfaceArray")
 $h = jh41
 jv41
@@ -443,7 +443,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69665)
+return ($h, jrN69669)
     }
 
     jm_SimultaneousCompoundIndexAnimation_setAnimationInterfaceArray_1 : Heap, JV, List(JV) -> (Heap, JV)

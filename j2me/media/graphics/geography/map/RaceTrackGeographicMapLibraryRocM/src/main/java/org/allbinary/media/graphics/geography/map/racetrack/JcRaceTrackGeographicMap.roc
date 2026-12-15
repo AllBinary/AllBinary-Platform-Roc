@@ -21,7 +21,7 @@ var $h = jh0
     jm_RaceTrackGeographicMap_getCustomMapGenerator_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackGeographicMap_getCustomMapGenerator_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70043 = {
+jrN70051 = {
 (jh1, jv1) = JR.get_field($h, this, "customMapGenerator")
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70043)
+return ($h, jrN70051)
     }
 
     jm_RaceTrackGeographicMap_isValid_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -49,7 +49,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70147 = JR.ge({
+jcN70155 = JR.ge({
 (jh4, jv4) = JR.call($h, $l_geographicMapCellPosition, "getColumn_0", [])
 $h = jh4
 jv4
@@ -66,7 +66,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70147) {
+if JR.truth(jcN70155) {
 var $l_stringBuffer = {
 (jh7, jv7) = JR.new($h, "StringMaker", [])
 $h = jh7
@@ -151,7 +151,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70811 = JR.eq({
+jcN70819 = JR.eq({
 (jh20, jv20) = JR.call($h, $l_geographicMapCellPosition, "getColumn_0", [])
 $h = jh20
 jv20
@@ -168,13 +168,13 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70811) {
+if JR.truth(jcN70819) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
 }
 } else {
-jcN70195 = JR.gt({
+jcN70203 = JR.gt({
 (jh23, jv23) = JR.call($h, $l_geographicMapCellPosition, "getRow_0", [])
 $h = jh23
 jv23
@@ -186,7 +186,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70195) {
+if JR.truth(jcN70203) {
 var $l_stringBuffer = {
 (jh25, jv25) = JR.new($h, "StringMaker", [])
 $h = jh25
@@ -266,7 +266,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70482 = JR.eq({
+jcN70490 = JR.eq({
 (jh37, jv37) = JR.call($h, $l_geographicMapCellPosition, "getRow_0", [])
 $h = jh37
 jv37
@@ -278,7 +278,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70482) {
+if JR.truth(jcN70490) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))

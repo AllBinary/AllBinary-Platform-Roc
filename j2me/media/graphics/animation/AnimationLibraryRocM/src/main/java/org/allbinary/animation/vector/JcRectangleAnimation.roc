@@ -106,7 +106,7 @@ return ($h, JNull)
     jm_RectangleAnimation_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RectangleAnimation_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67856 = {
+jrN67858 = {
 (jh10, jv10) = JR.call_super($h, "Animation", this, "getBasicColorP_0", [])
 $h = jh10
 jv10
@@ -114,7 +114,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67856)
+return ($h, jrN67858)
     }
 
     jm_RectangleAnimation_setBasicColorP_1 : Heap, JV, List(JV) -> (Heap, JV)

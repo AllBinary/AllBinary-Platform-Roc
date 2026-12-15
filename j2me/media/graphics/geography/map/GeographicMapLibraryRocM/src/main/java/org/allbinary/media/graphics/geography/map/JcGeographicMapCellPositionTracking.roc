@@ -82,7 +82,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70390 = JR.ne($l_geographicMapCellPosition, {
+jcN70417 = JR.ne($l_geographicMapCellPosition, {
 (jh10, jv10) = JR.get_field($h, this, "previousGeographicMapCellPosition")
 $h = jh10
 jv10
@@ -90,7 +90,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70390) {
+if JR.truth(jcN70417) {
 _ = {
 ja12_2 = {
 (jh11, jv11) = JR.call($h, $l_geographicMap, "getCellTypeAt_1", [$l_geographicMapCellPosition])
@@ -105,7 +105,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN70480 = {
+jrN70507 = {
 (jh13, jv13) = JR.get_field($h, this, "currentCellType")
 $h = jh13
 jv13
@@ -113,7 +113,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70480)
+return ($h, jrN70507)
     }
 
     jm_GeographicMapCellPositionTracking_updateStart_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -121,7 +121,7 @@ return ($h, jrN70480)
 var $h = jh0
 var $l_gameCanvasInterface = JR.arg(jargs, 0)
 var $l_layer = JR.arg(jargs, 1)
-jcN70563 = JR.ne($l_gameCanvasInterface, {
+jcN70590 = JR.ne($l_gameCanvasInterface, {
 (jh14, jv14) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh14
 jv14
@@ -129,7 +129,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70563) {
+if JR.truth(jcN70590) {
 var $l_geographicMapCompositeInterface = {
 (jh15, jv15) = JR.call($h, $l_gameCanvasInterface, "getLayerManager_0", [])
 $h = jh15
@@ -182,7 +182,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70833 = JR.ne({
+jcN70860 = JR.ne({
 (jh24, jv24) = JR.get_field($h, this, "newGeographicMapCellPosition")
 $h = jh24
 jv24
@@ -194,7 +194,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70833) {
+if JR.truth(jcN70860) {
 _ = {
 ja27_2 = {
 (jh26, jv26) = JR.get_field($h, this, "newGeographicMapCellPosition")
@@ -217,7 +217,7 @@ return ($h, JZ(Bool.False))
     jm_GeographicMapCellPositionTracking_updateEnd_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPositionTracking_updateEnd_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN71013 = JR.ne({
+jcN71040 = JR.ne({
 (jh28, jv28) = JR.get_field($h, this, "currentGeographicMapCellPosition")
 $h = jh28
 jv28
@@ -229,7 +229,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71013) {
+if JR.truth(jcN71040) {
 _ = {
 ja31_2 = {
 (jh30, jv30) = JR.get_field($h, this, "currentGeographicMapCellPosition")
@@ -251,7 +251,7 @@ return ($h, JZ(Bool.False))
     jm_GeographicMapCellPositionTracking_getPreviousGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPositionTracking_getPreviousGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71124 = {
+jrN71151 = {
 (jh32, jv32) = JR.get_field($h, this, "previousGeographicMapCellPosition")
 $h = jh32
 jv32
@@ -259,13 +259,13 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71124)
+return ($h, jrN71151)
     }
 
     jm_GeographicMapCellPositionTracking_getCurrentGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPositionTracking_getCurrentGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71169 = {
+jrN71196 = {
 (jh33, jv33) = JR.get_field($h, this, "currentGeographicMapCellPosition")
 $h = jh33
 jv33
@@ -273,7 +273,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71169)
+return ($h, jrN71196)
     }
 
     jinit_GeographicMapCellPositionTracking_0 : Heap, JV, List(JV) -> (Heap, JV)

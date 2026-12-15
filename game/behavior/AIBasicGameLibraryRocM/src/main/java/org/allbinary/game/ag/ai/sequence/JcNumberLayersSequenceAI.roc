@@ -22,7 +22,7 @@ var $h = jh0
     jm_NumberLayersSequenceAI_processAI_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jcN70235 = JR.eq({
+jcN70248 = JR.eq({
 (jh1, jv1) = JR.call_inherited($h, this, "NumberLayersSequenceAI", "getIndex_0", [])
 $h = jh1
 jv1
@@ -30,8 +30,8 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70235) {
-jcN70263 = JR.lt({
+if JR.truth(jcN70248) {
+jcN70276 = JR.lt({
 (jh2, jv2) = JR.call($h, $l_allBinaryLayerManager, "getSize_0", [])
 $h = jh2
 jv2
@@ -43,7 +43,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70263) {
+if JR.truth(jcN70276) {
 _ = {
 (jh4, jv4) = JR.call_inherited($h, this, "NumberLayersSequenceAI", "setIndex_1", [JI(1)])
 $h = jh4

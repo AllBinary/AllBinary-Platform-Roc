@@ -115,7 +115,7 @@ return ($h, JNull)
     jm_PreGameSelectorPaintable_getPreGameSelectionForm_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PreGameSelectorPaintable_getPreGameSelectionForm_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73137 = {
+jrN73265 = {
 (jh14, jv14) = JR.get_field($h, this, "preGameScrollSelectionForm")
 $h = jh14
 jv14
@@ -123,7 +123,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73137)
+return ($h, jrN73265)
     }
 
     jinit_PreGameSelectorPaintable_2 : Heap, JV, List(JV) -> (Heap, JV)

@@ -91,7 +91,7 @@ return ($h, JNull)
 }
 } else {
 var $l_inGameExclusiveOrientationSensorVector = $l_inGameExclusiveOrientationSensorVectorCanBeNull
-jcN68209 = JR.eq({
+jcN68216 = JR.eq({
 (jh11, jv11) = JR.call($h, $l_inGameExclusiveOrientationSensorVector, "size_0", [])
 $h = jh11
 jv11
@@ -99,7 +99,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68209) {
+if JR.truth(jcN68216) {
 _ = {
 (jh12, jv12) = JR.call($h, this, "addToInGameMenu_0", [])
 $h = jh12
@@ -119,7 +119,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68338 = (if JR.truth((if JR.truth({
+jcN68345 = (if JR.truth((if JR.truth({
 ja16_0 = $l_features
 ja16_2 = [{
 ja15_0 = {
@@ -176,7 +176,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68338) {
+if JR.truth(jcN68345) {
 var $l_exclusiveScreenButtonsVector = {
 (jh23, jv23) = JR.new($h, "BasicArrayListD", [])
 $h = jh23
@@ -344,7 +344,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69146 = (if JR.truth((if JR.truth({
+jcN69153 = (if JR.truth((if JR.truth({
 ja46_0 = $l_features
 ja46_2 = [{
 (jh45, jv45) = JR.get_field($h, $l_touchFeatureFactory, "SHOW_SCREEN_BUTTONS")
@@ -386,7 +386,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69146) {
+if JR.truth(jcN69153) {
 return ($h, JZ(Bool.True))
 }
 var $l_exclusiveOrientationSensorVector = {

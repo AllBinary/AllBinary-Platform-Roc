@@ -200,7 +200,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_gl = JR.arg(jargs, 0)
 var $l_gl10 = $l_gl
-jcN79406 = {
+jcN79442 = {
 (jh28, jv28) = JR.call_super($h, "OpenGLESImage", this, "initTexture_1", [$l_gl10])
 $h = jh28
 jv28
@@ -208,7 +208,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79406) {
+if JR.truth(jcN79442) {
 _ = {
 ja31_0 = {
 (jh29, jv29) = JR.get_inherited($h, this, "OpenGLESGL10Image", "textureFactory")

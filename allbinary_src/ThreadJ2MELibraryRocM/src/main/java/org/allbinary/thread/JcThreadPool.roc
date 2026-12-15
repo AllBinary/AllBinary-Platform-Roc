@@ -126,7 +126,7 @@ return ($h, JNull)
     jm_ThreadPool_init_0 = |jh0, this, jargs| {
 var $h = jh0
 var $jj = 0
-jcN70610 = JR.not({
+jcN70619 = JR.not({
 (jh17, jv17) = JR.get_field($h, this, "isAlive")
 $h = jh17
 jv17
@@ -134,7 +134,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70610) {
+if JR.truth(jcN70619) {
 _ = {
 (jh18, jv18) = JR.set_field($h, this, "isAlive", JZ(Bool.True))
 $h = jh18
@@ -160,7 +160,7 @@ var $l_pooledThread = JNull
 _ = {
 var $l_i = JR.as_i(JI(0))
 while Bool.True {
-jcN70820 = JR.lt($l_i, {
+jcN70829 = JR.lt($l_i, {
 (jh21, jv21) = JR.get_field($h, this, "numThreads")
 $h = jh21
 jv21
@@ -168,7 +168,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN70820) {
+if !JR.truth(jcN70829) {
 break
 }
 $l_pooledThread = {
@@ -215,12 +215,12 @@ $jj = 0
     jm_ThreadPool_runAPriorityTask_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThreadPool_runAPriorityTask_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN70915 = {
+jtN70924 = {
 (jh26, jv26) = JR.new($h, "RuntimeException", [])
 $h = jh26
 jv26
 }
-$h = JR.throw($h, jtN70915)
+$h = JR.throw($h, jtN70924)
 return ($h, JNull)
     }
 
@@ -231,7 +231,7 @@ var $jj = 0
 var $l_task = JR.arg(jargs, 0)
 _ = this
 _ = {
-jcN70975 = JR.not({
+jcN70984 = JR.not({
 (jh27, jv27) = JR.get_field($h, this, "isAlive")
 $h = jh27
 jv27
@@ -239,7 +239,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70975) {
+if JR.truth(jcN70984) {
 _ = {
 (jh28, jv28) = JR.call($h, this, "init_0", [])
 $h = jh28
@@ -296,7 +296,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71234 = JR.gt({
+jcN71243 = JR.gt({
 (jh35, jv35) = JR.call($h, $l_runnable, "getPriority_0", [])
 $h = jh35
 jv35
@@ -308,7 +308,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71234) {
+if JR.truth(jcN71243) {
 $l_lowerPriorityRunnable = $l_runnable
 break
 }
@@ -319,7 +319,7 @@ $jj = 0
 }
 {}
 }
-jcN71380 = JR.eq($l_lowerPriorityRunnable, {
+jcN71389 = JR.eq($l_lowerPriorityRunnable, {
 ja38_0 = {
 (jh37, jv37) = JR.get_field($h, this, "threadObjectUtil")
 $h = jh37
@@ -332,7 +332,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71380) {
+if JR.truth(jcN71389) {
 _ = {
 ja40_0 = {
 (jh39, jv39) = JR.get_field($h, this, "taskQueue")
@@ -394,7 +394,7 @@ var $h = jh0
 var $l_task = JR.arg(jargs, 0)
 _ = this
 _ = {
-jcN71662 = JR.not({
+jcN71671 = JR.not({
 (jh46, jv46) = JR.get_field($h, this, "isAlive")
 $h = jh46
 jv46
@@ -402,7 +402,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71662) {
+if JR.truth(jcN71671) {
 _ = {
 (jh47, jv47) = JR.call($h, this, "init_0", [])
 $h = jh47
@@ -447,7 +447,7 @@ var $jj = 0
 _ = this
 _ = {
 while Bool.True {
-jcN71917 = JR.eq({
+jcN71926 = JR.eq({
 ja52_0 = {
 (jh51, jv51) = JR.get_field($h, this, "taskQueue")
 $h = jh51
@@ -460,10 +460,10 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71917) {
+if !JR.truth(jcN71926) {
 break
 }
-jcN71858 = JR.not({
+jcN71867 = JR.not({
 (jh53, jv53) = JR.get_field($h, this, "isAlive")
 $h = jh53
 jv53
@@ -471,8 +471,8 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71858) {
-jrN71882 = {
+if JR.truth(jcN71867) {
+jrN71891 = {
 (jh54, jv54) = JR.get_field($h, this, "NULL_RUNNABLE")
 $h = jh54
 jv54
@@ -480,7 +480,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71882)
+return ($h, jrN71891)
 }
 _ = {
 (jh55, jv55) = JR.call_inherited($h, this, "ThreadPool", "wait_0", [])
@@ -518,7 +518,7 @@ return ($h, $l_runnable)
 var $h = jh0
 _ = this
 _ = {
-jcN72085 = {
+jcN72094 = {
 (jh58, jv58) = JR.get_field($h, this, "isAlive")
 $h = jh58
 jv58
@@ -526,7 +526,7 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72085) {
+if JR.truth(jcN72094) {
 _ = {
 ja60_0 = {
 (jh59, jv59) = JR.get_field($h, this, "taskQueue")
@@ -551,7 +551,7 @@ return ($h, JNull)
 var $h = jh0
 _ = this
 _ = {
-jcN72173 = {
+jcN72182 = {
 (jh61, jv61) = JR.get_field($h, this, "isAlive")
 $h = jh61
 jv61
@@ -559,7 +559,7 @@ jv61
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72173) {
+if JR.truth(jcN72182) {
 _ = {
 (jh62, jv62) = JR.set_field($h, this, "isAlive", JZ(Bool.False))
 $h = jh62
@@ -629,7 +629,7 @@ return ($h, JNull)
     jm_ThreadPool_isBusy_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThreadPool_isBusy_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN72382 = JR.not({
+jcN72391 = JR.not({
 (jh69, jv69) = JR.get_field($h, this, "isAlive")
 $h = jh69
 jv69
@@ -637,10 +637,10 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72382) {
+if JR.truth(jcN72391) {
 return ($h, JZ(Bool.False))
 }
-jcN72417 = JR.gt({
+jcN72426 = JR.gt({
 ja71_0 = {
 (jh70, jv70) = JR.get_field($h, this, "taskQueue")
 $h = jh70
@@ -653,10 +653,10 @@ jv71
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72417) {
+if JR.truth(jcN72426) {
 return ($h, JZ(Bool.True))
 }
-jcN72464 = {
+jcN72473 = {
 (jh72, jv72) = JR.get_field($h, this, "runningTask")
 $h = jh72
 jv72
@@ -664,7 +664,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72464) {
+if JR.truth(jcN72473) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -679,7 +679,7 @@ var $h = jh0
     jm_ThreadPool_threadStopped_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThreadPool_threadStopped_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN72549 = JR.eq({
+jcN72558 = JR.eq({
 (jh73, jv73) = JR.get_field($h, this, "numThreads")
 $h = jh73
 jv73
@@ -687,7 +687,7 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72549) {
+if JR.truth(jcN72558) {
 _ = {
 (jh74, jv74) = JR.set_field($h, this, "isAlive", JZ(Bool.False))
 $h = jh74
@@ -730,7 +730,7 @@ var $l_task = JR.arg(jargs, 0)
     jm_ThreadPool_createName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThreadPool_createName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72748 = {
+jrN72757 = {
 ja85_0 = {
 ja84_0 = {
 ja81_0 = {
@@ -758,17 +758,17 @@ $h = jh81
 jv81
 }
 ja84_2 = [{
-jtN72828 = {
+jtN72837 = {
 (jh82, jv82) = JR.get_field($h, this, "threadID")
 $h = jh82
 jv82
 }
 _ = {
-(jh83, jv83) = JR.set_field($h, this, "threadID", JR.inc(jtN72828))
+(jh83, jv83) = JR.set_field($h, this, "threadID", JR.inc(jtN72837))
 $h = jh83
 jv83
 }
-jtN72828
+jtN72837
 }]
 (jh84, jv84) = JR.call($h, ja84_0, "appendint_1", ja84_2)
 $h = jh84
@@ -781,7 +781,7 @@ jv85
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72748)
+return ($h, jrN72757)
     }
 
     jinit_ThreadPool_3 : Heap, JV, List(JV) -> (Heap, JV)

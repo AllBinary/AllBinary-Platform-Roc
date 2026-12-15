@@ -86,7 +86,7 @@ return ($h, JNull)
     jm_TouchFeatureFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchFeatureFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66353 = {
+jrN66356 = {
 (jh11, jv11) = JR.get_static($h, "TouchFeatureFactory", "instance")
 $h = jh11
 jv11
@@ -94,7 +94,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66353)
+return ($h, jrN66356)
     }
 
     jinit_TouchFeatureFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

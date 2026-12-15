@@ -53,7 +53,7 @@ return ($h, JNull)
     jm_GyroSensorFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GyroSensorFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66713 = {
+jrN66716 = {
 (jh5, jv5) = JR.get_static($h, "GyroSensorFactory", "allBinaryGyroSensor")
 $h = jh5
 jv5
@@ -61,7 +61,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66713)
+return ($h, jrN66716)
     }
 
     jinit_GyroSensorFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_PathGenerator_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PathGenerator_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69193 = {
+jrN69199 = {
 (jh3, jv3) = JR.get_static($h, "PathGenerator", "SINGLETON")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69193)
+return ($h, jrN69199)
     }
 
     jm_PathGenerator_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -77,12 +77,12 @@ var $l_geographicMapInterface = JR.arg(jargs, 0)
 var $l_geographicMapCellHistory = JR.arg(jargs, 1)
 var $l_pathFindingInfo = JR.arg(jargs, 2)
 var $l_totalPaths = JR.as_i(JR.arg(jargs, 3))
-jtN69548 = {
+jtN69554 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN69548)
+$h = JR.throw($h, jtN69554)
 return ($h, JNull)
     }
 
@@ -174,12 +174,12 @@ return ($h, $l_geographicMapCellPositionBasicArrayList)
 var $h = jh0
 var $l_pathList = JR.arg(jargs, 0)
 var $l_geographicMapCellHistory = JR.arg(jargs, 1)
-jtN70453 = {
+jtN70459 = {
 (jh14, jv14) = JR.new($h, "RuntimeException", [])
 $h = jh14
 jv14
 }
-$h = JR.throw($h, jtN70453)
+$h = JR.throw($h, jtN70459)
 return ($h, JNull)
     }
 

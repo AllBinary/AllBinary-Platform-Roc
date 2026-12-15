@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_SystemHardwareFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SystemHardwareFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68328 = {
+jrN68331 = {
 (jh9, jv9) = JR.get_static($h, "SystemHardwareFactory", "instance")
 $h = jh9
 jv9
@@ -81,7 +81,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68328)
+return ($h, jrN68331)
     }
 
     jm_SystemHardwareFactory_getInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -90,7 +90,7 @@ var $h = jh0
 var $jj = 0
 var $l_operatingSystemInterface = JR.arg(jargs, 0)
 while Bool.True {
-jcN68508 = JR.eq({
+jcN68511 = JR.eq({
 (jh10, jv10) = JR.get_field($h, this, "hardwareInterface")
 $h = jh10
 jv10
@@ -102,7 +102,7 @@ jv11
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN68508) {
+if JR.truth(jcN68511) {
 _ = {
 ja14_2 = {
 ja13_0 = {
@@ -148,9 +148,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68666, jxN68666) = JR.take_exc($h)
-$h = jhN68666
-var $l_e = jxN68666
+(jhN68669, jxN68669) = JR.take_exc($h)
+$h = jhN68669
+var $l_e = jxN68669
 _ = {
 ja24_0 = {
 (jh19, jv19) = JR.get_field($h, this, "logUtil")
@@ -187,7 +187,7 @@ return ($h, JNull)
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68775 = {
+jrN68778 = {
 (jh25, jv25) = JR.get_field($h, this, "hardwareInterface")
 $h = jh25
 jv25
@@ -195,7 +195,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68775)
+return ($h, jrN68778)
     }
 
     jm_SystemHardwareFactory_static_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -225,7 +225,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68963 = JR.ne({
+jcN68966 = JR.ne({
 (jh29, jv29) = JR.get_field($h, $l_systemHardwareFactory, "hardwareInterface")
 $h = jh29
 jv29
@@ -233,7 +233,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68963) {
+if JR.truth(jcN68966) {
 _ = {
 ja32_0 = $l_osBuffer
 ja32_2 = [{
@@ -274,7 +274,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN69099 = {
+jrN69102 = {
 (jh36, jv36) = JR.call($h, $l_osBuffer, "toString_0", [])
 $h = jh36
 jv36
@@ -282,7 +282,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69099)
+return ($h, jrN69102)
     }
 
     jinit_SystemHardwareFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

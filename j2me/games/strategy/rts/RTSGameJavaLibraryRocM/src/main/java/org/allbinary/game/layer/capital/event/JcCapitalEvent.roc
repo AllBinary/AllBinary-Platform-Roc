@@ -51,7 +51,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN66455 = {
+jrN66456 = {
 (jh5, jv5) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh5
 jv5
@@ -59,13 +59,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66455)
+return ($h, jrN66456)
     }
 
     jm_CapitalEvent_getValue_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CapitalEvent_getValue_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66505 = JR.as_i({
+jrN66506 = JR.as_i({
 (jh6, jv6) = JR.get_field($h, this, "value")
 $h = jh6
 jv6
@@ -73,7 +73,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66505)
+return ($h, jrN66506)
     }
 
     jm_CapitalEvent_setValue_1 : Heap, JV, List(JV) -> (Heap, JV)

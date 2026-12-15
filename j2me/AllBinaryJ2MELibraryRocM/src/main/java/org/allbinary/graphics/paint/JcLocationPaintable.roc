@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_LocationPaintable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LocationPaintable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66417 = {
+jrN66418 = {
 (jh3, jv3) = JR.get_static($h, "LocationPaintable", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66417)
+return ($h, jrN66418)
     }
 
     jm_LocationPaintable_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)

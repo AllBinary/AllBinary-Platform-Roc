@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_DecalAnimationInterfaceFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DecalAnimationInterfaceFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68218 = {
+jrN68250 = {
 (jh3, jv3) = JR.get_static($h, "DecalAnimationInterfaceFactory", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68218)
+return ($h, jrN68250)
     }
 
     jm_DecalAnimationInterfaceFactory_getAnimationFactory_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -51,7 +51,7 @@ var $h = jh0
 var $l_basicGameResources = JR.arg(jargs, 0)
 var $l_basicColor = JR.arg(jargs, 1)
 var $l_animationInterfaceFactoryInterface = JNull
-jcN68299 = JR.eq($l_basicColor, {
+jcN68331 = JR.eq($l_basicColor, {
 ja5_0 = {
 (jh4, jv4) = JR.call_static($h, "BasicColorFactory", "getInstance_0", [])
 $h = jh4
@@ -64,7 +64,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68299) {
+if JR.truth(jcN68331) {
 $l_animationInterfaceFactoryInterface = {
 ja8_0 = {
 (jh6, jv6) = JR.call_static($h, "FeaturedAnimationInterfaceFactoryInterfaceFactory", "getInstance_0", [])

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_SpecialMessageUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SpecialMessageUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67747 = {
+jrN67750 = {
 (jh3, jv3) = JR.get_static($h, "SpecialMessageUtil", "SINGLETON")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67747)
+return ($h, jrN67750)
     }
 
     jm_SpecialMessageUtil_get_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -135,7 +135,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68070 = {
+jcN68073 = {
 ja20_0 = {
 (jh17, jv17) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh17
@@ -158,7 +158,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68070) {
+if JR.truth(jcN68073) {
 _ = {
 ja24_0 = $l_stringBuffer
 ja24_2 = [{
@@ -209,7 +209,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN68249 = {
+jrN68252 = {
 (jh29, jv29) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh29
 jv29
@@ -217,7 +217,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68249)
+return ($h, jrN68252)
     }
 
     jinit_SpecialMessageUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NullRTSGameLayerPositionFinder_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSGameLayerPositionFinder_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68715 = {
+jrN68737 = {
 (jh3, jv3) = JR.get_static($h, "NullRTSGameLayerPositionFinder", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68715)
+return ($h, jrN68737)
     }
 
     jm_NullRTSGameLayerPositionFinder_getLayerInterface_1 : Heap, JV, List(JV) -> (Heap, JV)

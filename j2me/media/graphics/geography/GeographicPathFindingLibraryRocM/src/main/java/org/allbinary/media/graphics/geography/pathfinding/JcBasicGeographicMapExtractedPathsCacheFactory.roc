@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_BasicGeographicMapExtractedPathsCacheFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGeographicMapExtractedPathsCacheFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66480 = {
+jrN66483 = {
 (jh3, jv3) = JR.get_static($h, "BasicGeographicMapExtractedPathsCacheFactory", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66480)
+return ($h, jrN66483)
     }
 
     jm_BasicGeographicMapExtractedPathsCacheFactory_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -51,7 +51,7 @@ var $h = jh0
 var $jj = 0
 var $l_maxConcurrentPaths = JR.as_i(JR.arg(jargs, 0))
 var $l_maxPaths = JR.as_i(JR.arg(jargs, 1))
-jcN66608 = JR.ne($l_maxConcurrentPaths, {
+jcN66611 = JR.ne($l_maxConcurrentPaths, {
 (jh4, jv4) = JR.get_field($h, this, "maxConcurrentPaths")
 $h = jh4
 jv4
@@ -59,11 +59,11 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66608) {
+if JR.truth(jcN66611) {
 _ = {
 var $l_index = JR.as_i($l_maxConcurrentPaths)
 while Bool.True {
-jcN66699 = JR.ge($l_index, {
+jcN66702 = JR.ge($l_index, {
 (jh5, jv5) = JR.get_field($h, this, "maxConcurrentPaths")
 $h = jh5
 jv5
@@ -71,7 +71,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN66699) {
+if !JR.truth(jcN66702) {
 break
 }
 _ = {
@@ -122,7 +122,7 @@ return ($h, JNull)
     jm_BasicGeographicMapExtractedPathsCacheFactory_getPaths_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGeographicMapExtractedPathsCacheFactory_getPaths_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN66887 = JR.gt({
+jcN66890 = JR.gt({
 ja12_0 = {
 (jh11, jv11) = JR.get_inherited($h, this, "BasicGeographicMapExtractedPathsCacheFactory", "list")
 $h = jh11
@@ -135,8 +135,8 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66887) {
-jrN66960 = {
+if JR.truth(jcN66890) {
+jrN66963 = {
 ja14_0 = {
 (jh13, jv13) = JR.get_inherited($h, this, "BasicGeographicMapExtractedPathsCacheFactory", "list")
 $h = jh13
@@ -149,9 +149,9 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66960)
+return ($h, jrN66963)
 } else {
-jrN66923 = {
+jrN66926 = {
 ja16_1 = [{
 (jh15, jv15) = JR.get_field($h, this, "maxPaths")
 $h = jh15
@@ -164,7 +164,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66923)
+return ($h, jrN66926)
 }
 ($h, JNull)
     }

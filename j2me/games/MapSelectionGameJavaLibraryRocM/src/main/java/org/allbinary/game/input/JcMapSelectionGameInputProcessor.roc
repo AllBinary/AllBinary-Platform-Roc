@@ -111,7 +111,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86073 = (if JR.truth((if JR.truth((if JR.truth(JR.eq($l_key, {
+jcN86123 = (if JR.truth((if JR.truth((if JR.truth(JR.eq($l_key, {
 (jh12, jv12) = JR.get_static($h, "Canvas", "LEFT")
 $h = jh12
 jv12
@@ -143,8 +143,8 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86073) {
-jcN86519 = {
+if JR.truth(jcN86123) {
+jcN86569 = {
 ja17_0 = {
 (jh16, jv16) = JR.get_field($h, this, "inputTimeHelper")
 $h = jh16
@@ -157,7 +157,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86519) {
+if JR.truth(jcN86569) {
 _ = {
 ja20_0 = {
 (jh18, jv18) = JR.call_static($h, "SecondaryPlayerQueueFactory", "getInstance_0", [])
@@ -197,7 +197,7 @@ return ($h, JNull)
 break
 }
 } else {
-jcN86207 = JR.eq($l_key, {
+jcN86257 = JR.eq($l_key, {
 (jh24, jv24) = JR.get_static($h, "Canvas", "KEY_NUM0")
 $h = jh24
 jv24
@@ -205,7 +205,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86207) {
+if JR.truth(jcN86257) {
 var $l_selectedIndex = JR.as_i({
 ja27_0 = {
 ja26_0 = {
@@ -224,7 +224,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86298 = (if JR.truth(JR.lt($l_selectedIndex, {
+jcN86348 = (if JR.truth(JR.lt($l_selectedIndex, {
 (jh28, jv28) = JR.get_field($h, this, "lockedIndex")
 $h = jh28
 jv28
@@ -245,8 +245,8 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86298) {
-jcN86399 = JR.not({
+if JR.truth(jcN86348) {
+jcN86449 = JR.not({
 ja32_0 = {
 (jh31, jv31) = JR.get_field($h, this, "abRunnable")
 $h = jh31
@@ -259,7 +259,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86399) {
+if JR.truth(jcN86449) {
 _ = {
 ja34_0 = {
 (jh33, jv33) = JR.get_field($h, this, "abRunnable")
@@ -344,7 +344,7 @@ var $h = jh0
     jm_MapSelectionGameInputProcessor_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MapSelectionGameInputProcessor_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN86892 = {
+jrN86942 = {
 (jh41, jv41) = JR.call_inherited($h, this, "MapSelectionGameInputProcessor", "toString_0", [])
 $h = jh41
 jv41
@@ -352,13 +352,13 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN86892)
+return ($h, jrN86942)
     }
 
     jm_MapSelectionGameInputProcessor_getPlayerGameInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MapSelectionGameInputProcessor_getPlayerGameInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN86948 = {
+jrN86998 = {
 (jh42, jv42) = JR.get_field($h, this, "playerGameInput")
 $h = jh42
 jv42
@@ -366,7 +366,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN86948)
+return ($h, jrN86998)
     }
 
     jinit_MapSelectionGameInputProcessor_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -606,9 +606,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN85297, jxN85297) = JR.take_exc($h)
-$h = jhN85297
-var $l_e = jxN85297
+(jhN85347, jxN85347) = JR.take_exc($h)
+$h = jhN85347
+var $l_e = jxN85347
 _ = {
 (jh75, jv75) = JR.call_inherited($h, this, "MapSelectionGameInputProcessor_MapSelectionRunnable", "setRunning_1", [JZ(Bool.False)])
 $h = jh75

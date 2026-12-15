@@ -62,7 +62,7 @@ return ($h, JNull)
     jm_AllBinaryOrientationSensor_getOrientation_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryOrientationSensor_getOrientation_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN67052 = {
+jtN67055 = {
 ja8_1 = [{
 ja7_0 = {
 (jh6, jv6) = JR.get_inherited($h, this, "AllBinaryOrientationSensor", "commonStrings")
@@ -77,7 +77,7 @@ jv7
 $h = jh8
 jv8
 }
-$h = JR.throw($h, jtN67052)
+$h = JR.throw($h, jtN67055)
 return ($h, JNull)
     }
 

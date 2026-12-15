@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_FrameUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FrameUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65994 = {
+jrN65995 = {
 (jh3, jv3) = JR.get_static($h, "FrameUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65994)
+return ($h, jrN65995)
     }
 
     jm_FrameUtil_getFrameForAngle_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -50,7 +50,7 @@ return ($h, jrN65994)
 var $h = jh0
 var $l_angle = JR.as_s(JR.arg(jargs, 0))
 var $l_angleIncrement = JR.as_i(JR.arg(jargs, 1))
-jrN66092 = JR.as_i({
+jrN66093 = JR.as_i({
 ja5_0 = {
 (jh4, jv4) = JR.call($h, this, "adjustAngleToFrameAngle_1", [JR.to_i($l_angle)])
 $h = jh4
@@ -63,7 +63,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66092)
+return ($h, jrN66093)
     }
 
     jm_FrameUtil_getFrameAngle_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -72,7 +72,7 @@ var $h = jh0
 var $l_frame = JR.as_i(JR.arg(jargs, 0))
 var $l_angleIncrement = JR.as_i(JR.arg(jargs, 1))
 var $l_frameAngle = JR.as_i(JR.sub(JR.mul($l_angleIncrement, $l_frame), JI(90)))
-jrN66283 = JR.as_i({
+jrN66284 = JR.as_i({
 (jh6, jv6) = JR.call($h, this, "adjustAngleToFrameAngle_1", [$l_frameAngle])
 $h = jh6
 jv6
@@ -80,7 +80,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66283)
+return ($h, jrN66284)
     }
 
     jm_FrameUtil_adjustAngleToFrameAngle_1 : Heap, JV, List(JV) -> (Heap, JV)

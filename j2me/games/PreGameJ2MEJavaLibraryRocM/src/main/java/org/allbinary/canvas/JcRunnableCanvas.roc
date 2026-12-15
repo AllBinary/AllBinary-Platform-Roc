@@ -271,7 +271,7 @@ return ($h, JNull)
     jm_RunnableCanvas_isMainCanvas_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RunnableCanvas_isMainCanvas_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN78918 = JR.ne({
+jcN78939 = JR.ne({
 (jh37, jv37) = JR.call_inherited($h, this, "RunnableCanvas", "getCustomCommandListener_0", [])
 $h = jh37
 jv37
@@ -279,7 +279,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78918) {
+if JR.truth(jcN78939) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -314,7 +314,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN79113 = JR.not({
+jcN79134 = JR.not({
 (jh40, jv40) = JR.get_field($h, this, "running")
 $h = jh40
 jv40
@@ -322,7 +322,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79113) {
+if JR.truth(jcN79134) {
 _ = {
 ja42_2 = {
 (jh41, jv41) = JR.get_static($h, "NullThread", "NULL_THREAD")
@@ -407,7 +407,7 @@ return ($h, JNull)
     jm_RunnableCanvas_isRunning_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RunnableCanvas_isRunning_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN79375 = JR.eq({
+jcN79396 = JR.eq({
 (jh54, jv54) = JR.get_field($h, this, "thread")
 $h = jh54
 jv54
@@ -419,8 +419,8 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79375) {
-jrN79758 = {
+if JR.truth(jcN79396) {
+jrN79779 = {
 (jh56, jv56) = JR.get_field($h, this, "running")
 $h = jh56
 jv56
@@ -428,7 +428,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79758)
+return ($h, jrN79779)
 } else {
 var $l_stringBuffer = {
 (jh57, jv57) = JR.new($h, "StringMaker", [])
@@ -452,7 +452,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN79490 = JR.ne({
+jcN79511 = JR.ne({
 (jh60, jv60) = JR.get_field($h, this, "thread")
 $h = jh60
 jv60
@@ -460,7 +460,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79490) {
+if JR.truth(jcN79511) {
 _ = {
 ja63_0 = $l_stringBuffer
 ja63_2 = [{
@@ -495,7 +495,7 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN79596 = JR.ne({
+jcN79617 = JR.ne({
 (jh66, jv66) = JR.get_field($h, this, "currentThread")
 $h = jh66
 jv66
@@ -503,7 +503,7 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79596) {
+if JR.truth(jcN79617) {
 _ = {
 ja70_0 = $l_stringBuffer
 ja70_2 = [{
@@ -559,7 +559,7 @@ return ($h, JZ(Bool.False))
     jm_RunnableCanvas_getLoopTimeHelperP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RunnableCanvas_getLoopTimeHelperP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79821 = {
+jrN79842 = {
 (jh75, jv75) = JR.get_field($h, this, "loopTimeHelper")
 $h = jh75
 jv75
@@ -567,7 +567,7 @@ jv75
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79821)
+return ($h, jrN79842)
     }
 
     jm_RunnableCanvas_setWait_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -653,7 +653,7 @@ return ($h, JNull)
     jm_RunnableCanvas_getWait_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RunnableCanvas_getWait_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80135 = JR.as_i({
+jrN80156 = JR.as_i({
 ja90_0 = {
 (jh89, jv89) = JR.get_field($h, this, "loopTimeHelper")
 $h = jh89
@@ -666,7 +666,7 @@ jv90
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80135)
+return ($h, jrN80156)
     }
 
     jm_RunnableCanvas_setCurrentThread_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -723,9 +723,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN80328, jxN80328) = JR.take_exc($h)
-$h = jhN80328
-var $l_e = jxN80328
+(jhN80349, jxN80349) = JR.take_exc($h)
+$h = jhN80349
+var $l_e = jxN80349
 _ = {
 ja99_0 = {
 (jh96, jv96) = JR.get_inherited($h, this, "RunnableCanvas", "logUtil")
@@ -799,7 +799,7 @@ return ($h, JNull)
     jm_RunnableCanvas_waitOnNotify_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_wait = JR.as_j(JR.arg(jargs, 0))
-jcN80606 = JR.not({
+jcN80627 = JR.not({
 (jh104, jv104) = JR.get_field($h, this, "notified")
 $h = jh104
 jv104
@@ -807,7 +807,7 @@ jv104
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80606) {
+if JR.truth(jcN80627) {
 if JR.truth(JR.gt($l_wait, JJ(0))) {
 _ = {
 ja106_0 = {
@@ -898,7 +898,7 @@ jv113
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81024 = {
+jcN81045 = {
 (jh114, jv114) = JR.call_inherited($h, this, "RunnableCanvas", "isPaused_0", [])
 $h = jh114
 jv114
@@ -906,7 +906,7 @@ jv114
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81024) {
+if JR.truth(jcN81045) {
 var $l_stringMaker = {
 (jh115, jv115) = JR.new($h, "StringMaker", [])
 $h = jh115
@@ -915,7 +915,7 @@ jv115
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81089 = (if JR.truth({
+jcN81110 = (if JR.truth({
 (jh116, jv116) = JR.call($h, this, "isRunning_0", [])
 $h = jh116
 jv116
@@ -931,7 +931,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81089) {
+if JR.truth(jcN81110) {
 _ = {
 ja119_0 = $l_stringMaker
 ja119_2 = [JI(0), {
@@ -1018,7 +1018,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN81557 = (if JR.truth((if JR.truth({
+jcN81578 = (if JR.truth((if JR.truth({
 (jh133, jv133) = JR.call_inherited($h, this, "RunnableCanvas", "isPaused_0", [])
 $h = jh133
 jv133
@@ -1042,7 +1042,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN81557) {
+if !JR.truth(jcN81578) {
 break
 }
 _ = {
@@ -1053,7 +1053,7 @@ jv136
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81385 = JR.not({
+jcN81406 = JR.not({
 (jh137, jv137) = JR.call($h, this, "isPausable_0", [])
 $h = jh137
 jv137
@@ -1061,7 +1061,7 @@ jv137
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81385) {
+if JR.truth(jcN81406) {
 _ = {
 ja139_0 = $l_stringMaker
 ja139_2 = [JI(0), {

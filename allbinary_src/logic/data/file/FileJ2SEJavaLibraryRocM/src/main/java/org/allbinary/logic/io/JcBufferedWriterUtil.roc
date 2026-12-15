@@ -81,7 +81,7 @@ return ($h, JNull)
     jm_BufferedWriterUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BufferedWriterUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68810 = {
+jrN68812 = {
 (jh10, jv10) = JR.get_static($h, "BufferedWriterUtil", "instance")
 $h = jh10
 jv10
@@ -89,7 +89,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68810)
+return ($h, jrN68812)
     }
 
     jm_BufferedWriterUtil_overwrite_2_String_String : Heap, JV, List(JV) -> (Heap, JV)
@@ -105,7 +105,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69117 = {
+jcN69119 = {
 (jh12, jv12) = JR.call($h, $l_abFile, "exists_0", [])
 $h = jh12
 jv12
@@ -113,7 +113,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69117) {
+if JR.truth(jcN69119) {
 _ = {
 ja18_0 = {
 (jh13, jv13) = JR.get_field($h, this, "logUtil")
@@ -176,7 +176,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69275 = {
+jcN69277 = {
 (jh23, jv23) = JR.call($h, $l_abFileDirectory, "exists_0", [])
 $h = jh23
 jv23
@@ -184,7 +184,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69275) {
+if JR.truth(jcN69277) {
 } else {
 var $l_stringBuilder = {
 (jh24, jv24) = JR.new($h, "StringMaker", [])
@@ -345,7 +345,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_abFile = JR.arg(jargs, 0)
 var $l_data = JR.arg(jargs, 1)
-jcN69912 = {
+jcN69914 = {
 (jh50, jv50) = JR.call($h, $l_abFile, "exists_0", [])
 $h = jh50
 jv50
@@ -353,7 +353,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69912) {
+if JR.truth(jcN69914) {
 _ = {
 ja57_0 = {
 (jh51, jv51) = JR.get_field($h, this, "logUtil")
@@ -426,7 +426,7 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70078 = {
+jcN70080 = {
 (jh63, jv63) = JR.call($h, $l_abFileDirectory, "exists_0", [])
 $h = jh63
 jv63
@@ -434,7 +434,7 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70078) {
+if JR.truth(jcN70080) {
 } else {
 var $l_stringBuilder = {
 (jh64, jv64) = JR.new($h, "StringMaker", [])

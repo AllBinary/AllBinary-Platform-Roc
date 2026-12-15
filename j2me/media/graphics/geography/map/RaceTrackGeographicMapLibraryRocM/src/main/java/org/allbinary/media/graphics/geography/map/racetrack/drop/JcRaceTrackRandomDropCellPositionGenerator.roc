@@ -98,7 +98,7 @@ return ($h, JNull)
     jm_RaceTrackRandomDropCellPositionGenerator_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackRandomDropCellPositionGenerator_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74027 = {
+jrN74067 = {
 (jh13, jv13) = JR.get_static($h, "RaceTrackRandomDropCellPositionGenerator", "SINGLETON")
 $h = jh13
 jv13
@@ -106,7 +106,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74027)
+return ($h, jrN74067)
     }
 
     jm_RaceTrackRandomDropCellPositionGenerator_update_2 : Heap, JV, List(JV) -> (Heap, JV)

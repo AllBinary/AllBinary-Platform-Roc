@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_GroupLayerManagerListener_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GroupLayerManagerListener_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72288 = {
+jrN72303 = {
 (jh7, jv7) = JR.get_static($h, "GroupLayerManagerListener", "SINGLETON")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72288)
+return ($h, jrN72303)
     }
 
     jm_GroupLayerManagerListener_clear_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -143,7 +143,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN72810 = JR.as_i({
+jrN72825 = JR.as_i({
 ja16_2 = [{
 (jh15, jv15) = JR.aget($h, $l_groupInterfaceArray, JI(0))
 $h = jh15
@@ -156,7 +156,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72810)
+return ($h, jrN72825)
     }
 
     jm_GroupLayerManagerListener_getGroupSize_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -171,7 +171,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN72951 = JR.as_i({
+jrN72966 = JR.as_i({
 (jh18, jv18) = JR.call($h, this, "getGroupSizeById_1", [$l_id])
 $h = jh18
 jv18
@@ -179,7 +179,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72951)
+return ($h, jrN72966)
     }
 
     jm_GroupLayerManagerListener_getList_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -194,7 +194,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN73084 = {
+jrN73099 = {
 (jh20, jv20) = JR.call($h, this, "getListById_1", [$l_id])
 $h = jh20
 jv20
@@ -202,7 +202,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73084)
+return ($h, jrN73099)
     }
 
     jm_GroupLayerManagerListener_getListById_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -465,7 +465,7 @@ while Bool.True {
 if !JR.truth(JR.ge($l_index, JI(0))) {
 break
 }
-jcN74597 = JR.not({
+jcN74612 = JR.not({
 (jh46, jv46) = JR.call($h, this, "isIdInList_2", [$l_index, $l_excludeGroupList])
 $h = jh46
 jv46
@@ -473,7 +473,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74597) {
+if JR.truth(jcN74612) {
 var $l_groupSize = JR.as_i({
 (jh47, jv47) = JR.call($h, this, "getGroupSizeById_1", [$l_index])
 $h = jh47
@@ -502,7 +502,7 @@ var $h = jh0
 var $jj = 0
 var $l_total = JR.as_i(JR.arg(jargs, 0))
 while Bool.True {
-jcN74940 = JR.le({
+jcN74955 = JR.le({
 ja49_0 = {
 (jh48, jv48) = JR.get_field($h, this, "list")
 $h = jh48
@@ -515,7 +515,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN74940) {
+if !JR.truth(jcN74955) {
 break
 }
 _ = {
@@ -671,7 +671,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN75576 = JR.not({
+jcN75591 = JR.not({
 (jh70, jv70) = JR.call($h, $l_groupList, "contains_1", [$l_layerInterface])
 $h = jh70
 jv70
@@ -679,7 +679,7 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75576) {
+if JR.truth(jcN75591) {
 _ = {
 (jh71, jv71) = JR.call($h, $l_groupList, "add_1", [$l_layerInterface])
 $h = jh71

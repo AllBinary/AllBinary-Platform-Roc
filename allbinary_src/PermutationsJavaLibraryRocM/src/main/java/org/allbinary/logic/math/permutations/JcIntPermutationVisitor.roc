@@ -75,7 +75,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67097 = {
+jrN67100 = {
 ja11_0 = {
 (jh10, jv10) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh10
@@ -88,7 +88,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67097)
+return ($h, jrN67100)
     }
 
     jm_IntPermutationVisitor_print_1 : Heap, JV, List(JV) -> (Heap, JV)

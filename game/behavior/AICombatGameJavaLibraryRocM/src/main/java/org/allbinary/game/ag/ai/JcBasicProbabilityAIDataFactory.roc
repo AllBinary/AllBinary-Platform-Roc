@@ -551,7 +551,7 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN75498 = {
+jrN75509 = {
 (jh85, jv85) = JR.call($h, $l_inputProbability, "toHashtable_0", [])
 $h = jh85
 jv85
@@ -559,7 +559,7 @@ jv85
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75498)
+return ($h, jrN75509)
     }
 
     jinit_BasicProbabilityAIDataFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

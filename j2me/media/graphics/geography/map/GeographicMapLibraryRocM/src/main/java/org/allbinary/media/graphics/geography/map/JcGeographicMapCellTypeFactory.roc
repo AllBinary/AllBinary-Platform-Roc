@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_GeographicMapCellTypeFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellTypeFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67121 = {
+jrN67123 = {
 (jh7, jv7) = JR.get_static($h, "GeographicMapCellTypeFactory", "instance")
 $h = jh7
 jv7
@@ -68,14 +68,14 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67121)
+return ($h, jrN67123)
     }
 
     jm_GeographicMapCellTypeFactory_get_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellTypeFactory_get_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_type = JR.as_i(JR.arg(jargs, 0))
-jrN67241 = {
+jrN67243 = {
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "geographicMapCellTypeArray")
 $h = jh8
@@ -88,13 +88,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67241)
+return ($h, jrN67243)
     }
 
     jm_GeographicMapCellTypeFactory_getGeographicMapCellTypeArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellTypeFactory_getGeographicMapCellTypeArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67318 = {
+jrN67320 = {
 (jh10, jv10) = JR.get_field($h, this, "geographicMapCellTypeArray")
 $h = jh10
 jv10
@@ -102,42 +102,42 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67318)
+return ($h, jrN67320)
     }
 
     jm_GeographicMapCellTypeFactory_getStartType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellTypeFactory_getStartType_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN67368 = {
+jtN67370 = {
 (jh11, jv11) = JR.new($h, "RuntimeException", [])
 $h = jh11
 jv11
 }
-$h = JR.throw($h, jtN67368)
+$h = JR.throw($h, jtN67370)
 return ($h, JNull)
     }
 
     jm_GeographicMapCellTypeFactory_getEndType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellTypeFactory_getEndType_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN67410 = {
+jtN67412 = {
 (jh12, jv12) = JR.new($h, "RuntimeException", [])
 $h = jh12
 jv12
 }
-$h = JR.throw($h, jtN67410)
+$h = JR.throw($h, jtN67412)
 return ($h, JNull)
     }
 
     jm_GeographicMapCellTypeFactory_getEmptyType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellTypeFactory_getEmptyType_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN67452 = {
+jtN67454 = {
 (jh13, jv13) = JR.new($h, "RuntimeException", [])
 $h = jh13
 jv13
 }
-$h = JR.throw($h, jtN67452)
+$h = JR.throw($h, jtN67454)
 return ($h, JNull)
     }
 
@@ -145,12 +145,12 @@ return ($h, JNull)
     jm_GeographicMapCellTypeFactory_isPath_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellType = JR.arg(jargs, 0)
-jtN67494 = {
+jtN67496 = {
 (jh14, jv14) = JR.new($h, "RuntimeException", [])
 $h = jh14
 jv14
 }
-$h = JR.throw($h, jtN67494)
+$h = JR.throw($h, jtN67496)
 return ($h, JNull)
     }
 

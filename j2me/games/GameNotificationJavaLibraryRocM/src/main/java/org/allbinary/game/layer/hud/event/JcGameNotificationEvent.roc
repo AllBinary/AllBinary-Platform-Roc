@@ -57,7 +57,7 @@ var $h = jh0
     jm_GameNotificationEvent_getString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameNotificationEvent_getString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67209 = {
+jrN67210 = {
 (jh7, jv7) = JR.get_field($h, this, "string")
 $h = jh7
 jv7
@@ -65,13 +65,13 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67209)
+return ($h, jrN67210)
     }
 
     jm_GameNotificationEvent_getSeconds_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameNotificationEvent_getSeconds_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67254 = {
+jrN67255 = {
 (jh8, jv8) = JR.get_field($h, this, "seconds")
 $h = jh8
 jv8
@@ -79,13 +79,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67254)
+return ($h, jrN67255)
     }
 
     jm_GameNotificationEvent_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameNotificationEvent_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67299 = {
+jrN67300 = {
 (jh9, jv9) = JR.get_field($h, this, "basicColor")
 $h = jh9
 jv9
@@ -93,13 +93,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67299)
+return ($h, jrN67300)
     }
 
     jm_GameNotificationEvent_getPermanent_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameNotificationEvent_getPermanent_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67344 = {
+jrN67345 = {
 (jh10, jv10) = JR.get_field($h, this, "removeable")
 $h = jh10
 jv10
@@ -107,7 +107,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67344)
+return ($h, jrN67345)
     }
 
     jm_GameNotificationEvent_setString_1 : Heap, JV, List(JV) -> (Heap, JV)

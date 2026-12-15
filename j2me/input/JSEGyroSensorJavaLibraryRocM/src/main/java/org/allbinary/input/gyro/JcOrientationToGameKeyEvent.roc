@@ -44,7 +44,7 @@ return ($h, JNull)
     jm_OrientationToGameKeyEvent_getAllBinaryGyroSensor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OrientationToGameKeyEvent_getAllBinaryGyroSensor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67570 = {
+jrN67574 = {
 (jh3, jv3) = JR.get_field($h, this, "allBinaryGyroSensor")
 $h = jh3
 jv3
@@ -52,7 +52,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67570)
+return ($h, jrN67574)
     }
 
     jm_OrientationToGameKeyEvent_process_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -90,7 +90,7 @@ jv5
 if JR.pend($h) {
 return ($h, this)
 }
-jcN67340 = {
+jcN67344 = {
 ja9_0 = {
 (jh6, jv6) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh6
@@ -113,7 +113,7 @@ jv9
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN67340) {
+if JR.truth(jcN67344) {
 _ = {
 ja11_2 = {
 (jh10, jv10) = JR.new($h, "NoGyroSensor", [])
@@ -128,12 +128,12 @@ if JR.pend($h) {
 return ($h, this)
 }
 } else {
-jtN67399 = {
+jtN67403 = {
 (jh12, jv12) = JR.new($h, "Exception", [JR.s("Not Such Feature")])
 $h = jh12
 jv12
 }
-$h = JR.throw($h, jtN67399)
+$h = JR.throw($h, jtN67403)
 return ($h, this)
 }
 ($h, this)

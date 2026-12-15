@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_SWTJOGLProcessor_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SWTJOGLProcessor_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78526 = {
+jrN78539 = {
 (jh5, jv5) = JR.get_static($h, "SWTJOGLProcessor", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78526)
+return ($h, jrN78539)
     }
 
     jm_SWTJOGLProcessor_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -69,7 +69,7 @@ var $l_comp = JR.arg(jargs, 1)
     jm_SWTJOGLProcessor_isHolderCreated_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SWTJOGLProcessor_isHolderCreated_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78753 = {
+jrN78766 = {
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "glHolder")
 $h = jh6
@@ -82,7 +82,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78753)
+return ($h, jrN78766)
     }
 
     jm_SWTJOGLProcessor_setRenderer_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -177,12 +177,12 @@ var $l_ratioProcessor = JR.arg(jargs, 0)
 var $h = jh0
 var $l_font = JR.arg(jargs, 0)
 var $l_ch = JR.as_c(JR.arg(jargs, 1))
-jtN79303 = {
+jtN79316 = {
 (jh8, jv8) = JR.new($h, "RuntimeException", [])
 $h = jh8
 jv8
 }
-$h = JR.throw($h, jtN79303)
+$h = JR.throw($h, jtN79316)
 return ($h, JNull)
     }
 
@@ -193,12 +193,12 @@ var $l_font = JR.arg(jargs, 0)
 var $l_ch = JR.arg(jargs, 1)
 var $l_offset = JR.as_i(JR.arg(jargs, 2))
 var $l_length = JR.as_i(JR.arg(jargs, 3))
-jtN79378 = {
+jtN79391 = {
 (jh9, jv9) = JR.new($h, "RuntimeException", [])
 $h = jh9
 jv9
 }
-$h = JR.throw($h, jtN79378)
+$h = JR.throw($h, jtN79391)
 return ($h, JNull)
     }
 
@@ -207,12 +207,12 @@ return ($h, JNull)
 var $h = jh0
 var $l_font = JR.arg(jargs, 0)
 var $l_str = JR.arg(jargs, 1)
-jtN79484 = {
+jtN79497 = {
 (jh10, jv10) = JR.new($h, "RuntimeException", [])
 $h = jh10
 jv10
 }
-$h = JR.throw($h, jtN79484)
+$h = JR.throw($h, jtN79497)
 return ($h, JNull)
     }
 
@@ -223,12 +223,12 @@ var $l_font = JR.arg(jargs, 0)
 var $l_str = JR.arg(jargs, 1)
 var $l_offset = JR.as_i(JR.arg(jargs, 2))
 var $l_len = JR.as_i(JR.arg(jargs, 3))
-jtN79563 = {
+jtN79576 = {
 (jh11, jv11) = JR.new($h, "RuntimeException", [])
 $h = jh11
 jv11
 }
-$h = JR.throw($h, jtN79563)
+$h = JR.throw($h, jtN79576)
 return ($h, JNull)
     }
 

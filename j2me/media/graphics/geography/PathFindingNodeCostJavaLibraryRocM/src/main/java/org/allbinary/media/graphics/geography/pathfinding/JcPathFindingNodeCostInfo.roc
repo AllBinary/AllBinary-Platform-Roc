@@ -81,7 +81,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN66815 = JR.gt({
+jcN66816 = JR.gt({
 (jh8, jv8) = JR.get_field($h, this, "totalCostP")
 $h = jh8
 jv8
@@ -98,13 +98,13 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66815) {
-jtN66858 = {
+if JR.truth(jcN66816) {
+jtN66859 = {
 (jh11, jv11) = JR.new($h, "Exception", [JR.s("Max Cost Exceeded")])
 $h = jh11
 jv11
 }
-$h = JR.throw($h, jtN66858)
+$h = JR.throw($h, jtN66859)
 return ($h, JNull)
 }
 ($h, JNull)
@@ -153,7 +153,7 @@ return ($h, JNull)
     jm_PathFindingNodeCostInfo_compareTo_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_pathFindingNodeCostInfo = JR.arg(jargs, 0)
-jcN67080 = JR.lt({
+jcN67081 = JR.lt({
 (jh16, jv16) = JR.get_field($h, this, "totalCostP")
 $h = jh16
 jv16
@@ -165,10 +165,10 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67080) {
+if JR.truth(jcN67081) {
 return ($h, JR.as_i(JI(-1)))
 } else {
-jcN67115 = JR.gt({
+jcN67116 = JR.gt({
 (jh18, jv18) = JR.get_field($h, this, "totalCostP")
 $h = jh18
 jv18
@@ -180,7 +180,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67115) {
+if JR.truth(jcN67116) {
 return ($h, JR.as_i(JI(1)))
 }
 }
@@ -302,7 +302,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67574 = {
+jrN67575 = {
 (jh36, jv36) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh36
 jv36
@@ -310,7 +310,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67574)
+return ($h, jrN67575)
     }
 
     jinit_PathFindingNodeCostInfo_2 : Heap, JV, List(JV) -> (Heap, JV)

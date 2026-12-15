@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_SelectBuildingSound_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectBuildingSound_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66360 = {
+jrN66362 = {
 (jh3, jv3) = JR.get_static($h, "SelectBuildingSound", "soundInterface")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66360)
+return ($h, jrN66362)
     }
 
     jinit_SelectBuildingSound_0 : Heap, JV, List(JV) -> (Heap, JV)

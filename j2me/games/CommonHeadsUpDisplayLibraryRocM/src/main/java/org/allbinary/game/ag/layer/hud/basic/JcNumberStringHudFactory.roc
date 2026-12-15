@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_NumberStringHudFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NumberStringHudFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN69281 = JR.eq({
+jcN69284 = JR.eq({
 (jh5, jv5) = JR.get_static($h, "NumberStringHudFactory", "instance")
 $h = jh5
 jv5
@@ -59,7 +59,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69281) {
+if JR.truth(jcN69284) {
 _ = {
 ja8_2 = {
 (jh7, jv7) = JR.new($h, "NumberStringHudFactory", [])
@@ -74,7 +74,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN69366 = {
+jrN69369 = {
 (jh9, jv9) = JR.get_static($h, "NumberStringHudFactory", "instance")
 $h = jh9
 jv9
@@ -82,7 +82,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69366)
+return ($h, jrN69369)
     }
 
     jm_NumberStringHudFactory_createHud_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -90,7 +90,7 @@ return ($h, jrN69366)
 var $h = jh0
 var $jj = 0
 while Bool.True {
-jrN69440 = {
+jrN69443 = {
 ja16_1 = [{
 ja11_0 = {
 (jh10, jv10) = JR.call_static($h, "StringUtil", "getInstance_0", [])
@@ -126,13 +126,13 @@ jv16
 if JR.pend($h) {
 break
 }
-return ($h, jrN69440)
+return ($h, jrN69443)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69547, jxN69547) = JR.take_exc($h)
-$h = jhN69547
-var $l_e = jxN69547
+(jhN69550, jxN69550) = JR.take_exc($h)
+$h = jhN69550
+var $l_e = jxN69550
 var $l_logUtil = {
 (jh17, jv17) = JR.call_static($h, "LogUtil", "getInstance_0", [])
 $h = jh17
@@ -167,12 +167,12 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN69721 = {
+jtN69724 = {
 (jh22, jv22) = JR.new($h, "RuntimeException", [])
 $h = jh22
 jv22
 }
-$h = JR.throw($h, jtN69721)
+$h = JR.throw($h, jtN69724)
 return ($h, JNull)
 }
 if JR.pend($h) {

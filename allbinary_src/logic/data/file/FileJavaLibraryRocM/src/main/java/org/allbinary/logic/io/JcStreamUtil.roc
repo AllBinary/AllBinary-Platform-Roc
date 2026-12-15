@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_StreamUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StreamUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68793 = {
+jrN68796 = {
 (jh5, jv5) = JR.get_static($h, "StreamUtil", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68793)
+return ($h, jrN68796)
     }
 
     jm_StreamUtil_get_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -120,7 +120,7 @@ jv9
 if JR.pend($h) {
 break
 }
-jrN69316 = {
+jrN69319 = {
 (jh10, jv10) = JR.call($h, $l_outputStream, "toByteArray_0", [])
 $h = jh10
 jv10
@@ -128,19 +128,19 @@ jv10
 if JR.pend($h) {
 break
 }
-return ($h, jrN69316)
+return ($h, jrN69319)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69340, jxN69340) = JR.take_exc($h)
-$h = jhN69340
-var $l_e = jxN69340
-jtN69348 = $l_e
-$h = JR.throw($h, jtN69348)
+(jhN69343, jxN69343) = JR.take_exc($h)
+$h = jhN69343
+var $l_e = jxN69343
+jtN69351 = $l_e
+$h = JR.throw($h, jtN69351)
 return ($h, JNull)
 }
-(jhN69233, jvN69233) = JR.take_exc($h)
-$h = jhN69233
+(jhN69236, jvN69236) = JR.take_exc($h)
+$h = jhN69236
 _ = {
 _ = {
 (jh11, jv11) = JR.call($h, this, "close_1", [$l_outputStream])
@@ -152,7 +152,7 @@ return ($h, JNull)
 }
 {}
 }
-$h = JR.restore_exc($h, jvN69233)
+$h = JR.restore_exc($h, jvN69236)
 if JR.pend($h) {
 return ($h, JNull)
 }
@@ -179,9 +179,9 @@ return ($h, JZ(Bool.True))
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69575, jxN69575) = JR.take_exc($h)
-$h = jhN69575
-var $l_e = jxN69575
+(jhN69578, jxN69578) = JR.take_exc($h)
+$h = jhN69578
+var $l_e = jxN69578
 var $l_commonStrings = {
 (jh13, jv13) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh13

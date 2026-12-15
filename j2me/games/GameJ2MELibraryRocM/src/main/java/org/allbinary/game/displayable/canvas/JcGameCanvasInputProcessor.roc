@@ -162,7 +162,7 @@ jv22
 if JR.pend($h) {
 break
 }
-jcN84026 = JR.ne($l_gameKey, {
+jcN84067 = JR.ne($l_gameKey, {
 (jh23, jv23) = JR.get_field($h, this, "NONE")
 $h = jh23
 jv23
@@ -170,7 +170,7 @@ jv23
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN84026) {
+if JR.truth(jcN84067) {
 var $l_gameKeyEvent = {
 ja26_0 = {
 (jh24, jv24) = JR.get_field($h, this, "gameKeyEventFactory")
@@ -321,9 +321,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN84506, jxN84506) = JR.take_exc($h)
-$h = jhN84506
-var $l_e = jxN84506
+(jhN84547, jxN84547) = JR.take_exc($h)
+$h = jhN84547
+var $l_e = jxN84547
 _ = {
 ja52_0 = {
 (jh49, jv49) = JR.get_field($h, this, "logUtil")
@@ -393,7 +393,7 @@ jv55
 if JR.pend($h) {
 break
 }
-jcN84912 = JR.ne($l_gameKey, {
+jcN84953 = JR.ne($l_gameKey, {
 (jh56, jv56) = JR.get_field($h, this, "NONE")
 $h = jh56
 jv56
@@ -401,7 +401,7 @@ jv56
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN84912) {
+if JR.truth(jcN84953) {
 var $l_gameKeyEventSourceInterface = $l_canvas
 var $l_gameKeyEvent = {
 ja58_0 = {
@@ -504,9 +504,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN85296, jxN85296) = JR.take_exc($h)
-$h = jhN85296
-var $l_e = jxN85296
+(jhN85337, jxN85337) = JR.take_exc($h)
+$h = jhN85337
+var $l_e = jxN85337
 _ = {
 ja77_0 = {
 (jh74, jv74) = JR.get_field($h, this, "logUtil")

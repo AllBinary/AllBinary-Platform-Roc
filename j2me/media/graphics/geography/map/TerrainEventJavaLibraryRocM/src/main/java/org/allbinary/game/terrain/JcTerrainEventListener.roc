@@ -92,7 +92,7 @@ return ($h, JNull)
     jm_TerrainEventListener_getList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TerrainEventListener_getList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66869 = {
+jrN66872 = {
 (jh10, jv10) = JR.get_field($h, this, "list")
 $h = jh10
 jv10
@@ -100,7 +100,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66869)
+return ($h, jrN66872)
     }
 
     jinit_TerrainEventListener_0 : Heap, JV, List(JV) -> (Heap, JV)

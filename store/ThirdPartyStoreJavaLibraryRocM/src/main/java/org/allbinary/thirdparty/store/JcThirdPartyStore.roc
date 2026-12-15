@@ -28,7 +28,7 @@ var $l_clientInformationInterface = JR.arg(jargs, 0)
     jm_ThirdPartyStore_isAuthorized_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThirdPartyStore_isAuthorized_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66882 = {
+jrN66884 = {
 (jh1, jv1) = JR.get_field($h, this, "authorized")
 $h = jh1
 jv1
@@ -36,7 +36,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66882)
+return ($h, jrN66884)
     }
 
     jm_ThirdPartyStore_setAuthorized_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -57,7 +57,7 @@ return ($h, JNull)
     jm_ThirdPartyStore_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThirdPartyStore_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67000 = {
+jrN67002 = {
 (jh3, jv3) = JR.get_field($h, this, "name")
 $h = jh3
 jv3
@@ -65,7 +65,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67000)
+return ($h, jrN67002)
     }
 
     jinit_ThirdPartyStore_1 : Heap, JV, List(JV) -> (Heap, JV)

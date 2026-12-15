@@ -86,7 +86,7 @@ return ($h, JNull)
     jm_BuildingAdvancedRTSFormInput_isPositionBlocked_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingAdvancedRTSFormInput_isPositionBlocked_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN83003 = (if JR.truth({
+jcN84272 = (if JR.truth({
 ja12_0 = {
 (jh10, jv10) = JR.call_static($h, "DropCellPositionHistory", "getInstance_0", [])
 $h = jh10
@@ -122,7 +122,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83003) {
+if JR.truth(jcN84272) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -157,7 +157,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83292 = (if JR.truth(JR.lt($l_totalHouses, JI(1))) {
+jcN84561 = (if JR.truth(JR.lt($l_totalHouses, JI(1))) {
 JR.lt({
 ja20_0 = {
 (jh19, jv19) = JR.call($h, $l_layerInterface, "getName_0", [])
@@ -174,7 +174,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83292) {
+if JR.truth(jcN84561) {
 _ = {
 ja22_0 = $l_rtsPlayerLayerInterface
 ja22_2 = [{
@@ -189,7 +189,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83401 = JR.not({
+jcN84670 = JR.not({
 (jh23, jv23) = JR.call($h, $l_rtsPlayerLayerInterface, "implmentsArtificialIntelligenceCompositeInterface_0", [])
 $h = jh23
 jv23
@@ -197,7 +197,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83401) {
+if JR.truth(jcN84670) {
 _ = {
 ja26_0 = {
 (jh24, jv24) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
@@ -219,7 +219,7 @@ return ($h, JNull)
 }
 return ($h, JZ(Bool.False))
 }
-jrN83490 = {
+jrN84759 = {
 (jh27, jv27) = JR.call_super($h, "BuildingRTSFormInput", this, "isBuildAttemptValid_2", [$l_rtsPlayerLayerInterface, $l_layerInterface])
 $h = jh27
 jv27
@@ -227,7 +227,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN83490)
+return ($h, jrN84759)
     }
 
     jm_BuildingAdvancedRTSFormInput_add_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -267,7 +267,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83754 = {
+jcN85023 = {
 (jh33, jv33) = JR.call($h, ($l_rtsPlayerLayerInterface), "isLocalPlayer_0", [])
 $h = jh33
 jv33
@@ -275,7 +275,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83754) {
+if JR.truth(jcN85023) {
 _ = {
 ja36_0 = {
 (jh34, jv34) = JR.call_static($h, "LocalPlayerBuildingEventHandler", "getInstance_0", [])

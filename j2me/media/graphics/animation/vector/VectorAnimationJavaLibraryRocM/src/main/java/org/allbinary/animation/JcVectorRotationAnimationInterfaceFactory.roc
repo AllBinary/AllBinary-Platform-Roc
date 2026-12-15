@@ -58,7 +58,7 @@ var $h = jh0
     jm_VectorRotationAnimationInterfaceFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_instanceId = JR.as_i(JR.arg(jargs, 0))
-jrN68592 = {
+jrN68597 = {
 ja11_1 = [{
 (jh7, jv7) = JR.get_field($h, this, "currentPoints")
 $h = jh7
@@ -84,7 +84,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68592)
+return ($h, jrN68597)
     }
 
     jm_VectorRotationAnimationInterfaceFactory_setBasicColorP_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -105,7 +105,7 @@ return ($h, JNull)
     jm_VectorRotationAnimationInterfaceFactory_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorRotationAnimationInterfaceFactory_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68800 = {
+jrN68805 = {
 (jh13, jv13) = JR.get_field($h, this, "basicColor")
 $h = jh13
 jv13
@@ -113,7 +113,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68800)
+return ($h, jrN68805)
     }
 
     jm_VectorRotationAnimationInterfaceFactory_setInitialScale_1 : Heap, JV, List(JV) -> (Heap, JV)

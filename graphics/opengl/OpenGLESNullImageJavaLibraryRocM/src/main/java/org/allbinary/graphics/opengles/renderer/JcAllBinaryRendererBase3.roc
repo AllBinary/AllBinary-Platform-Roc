@@ -37,7 +37,7 @@ var $h = jh0
 var $jj = 0
 var $l_gl = JR.arg(jargs, 0)
 while Bool.True {
-jcN73265 = JR.gt({
+jcN73275 = JR.gt({
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "list")
 $h = jh3
@@ -50,7 +50,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN73265) {
+if !JR.truth(jcN73275) {
 break
 }
 var $l_openGLESImage = {

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_AdvancedRTSLayerUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedRTSLayerUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70934 = {
+jrN70989 = {
 (jh3, jv3) = JR.get_static($h, "AdvancedRTSLayerUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70934)
+return ($h, jrN70989)
     }
 
     jm_AdvancedRTSLayerUtil_createFakeRTSLayerHashtable_1 : Heap, JV, List(JV) -> (Heap, JV)

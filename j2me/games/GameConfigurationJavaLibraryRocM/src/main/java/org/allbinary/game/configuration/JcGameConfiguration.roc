@@ -133,7 +133,7 @@ return ($h, JNull)
     jm_GameConfiguration_setValue_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_value = JR.arg(jargs, 0)
-jcN68730 = JR.ne({
+jcN68735 = JR.ne({
 (jh19, jv19) = JR.get_field($h, this, "value")
 $h = jh19
 jv19
@@ -141,7 +141,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68730) {
+if JR.truth(jcN68735) {
 var $l_oldValue = {
 (jh20, jv20) = JR.get_field($h, this, "value")
 $h = jh20
@@ -238,7 +238,7 @@ return ($h, JNull)
     jm_GameConfiguration_getValue_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfiguration_getValue_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69079 = {
+jrN69084 = {
 (jh36, jv36) = JR.get_field($h, this, "value")
 $h = jh36
 jv36
@@ -246,7 +246,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69079)
+return ($h, jrN69084)
     }
 
     jm_GameConfiguration_setMaxValue_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -267,7 +267,7 @@ return ($h, JNull)
     jm_GameConfiguration_getMaxValue_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfiguration_getMaxValue_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69204 = {
+jrN69209 = {
 (jh38, jv38) = JR.get_field($h, this, "maxValue")
 $h = jh38
 jv38
@@ -275,7 +275,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69204)
+return ($h, jrN69209)
     }
 
     jm_GameConfiguration_setMinValue_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -296,7 +296,7 @@ return ($h, JNull)
     jm_GameConfiguration_getMinValue_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfiguration_getMinValue_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69329 = {
+jrN69334 = {
 (jh40, jv40) = JR.get_field($h, this, "minValue")
 $h = jh40
 jv40
@@ -304,7 +304,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69329)
+return ($h, jrN69334)
     }
 
     jm_GameConfiguration_setName_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -325,7 +325,7 @@ return ($h, JNull)
     jm_GameConfiguration_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfiguration_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69454 = {
+jrN69459 = {
 (jh42, jv42) = JR.get_field($h, this, "name")
 $h = jh42
 jv42
@@ -333,7 +333,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69454)
+return ($h, jrN69459)
     }
 
     jm_GameConfiguration_setDefaultValue_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -354,7 +354,7 @@ return ($h, JNull)
     jm_GameConfiguration_getDefaultValue_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfiguration_getDefaultValue_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69579 = {
+jrN69584 = {
 (jh44, jv44) = JR.get_field($h, this, "defaultValue")
 $h = jh44
 jv44
@@ -362,7 +362,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69579)
+return ($h, jrN69584)
     }
 
     jm_GameConfiguration_setDefault_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -552,7 +552,7 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN70141 = {
+jrN70146 = {
 (jh71, jv71) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh71
 jv71
@@ -560,7 +560,7 @@ jv71
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70141)
+return ($h, jrN70146)
     }
 
     jm_GameConfiguration_setModifiable_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -581,7 +581,7 @@ return ($h, JNull)
     jm_GameConfiguration_isModifiable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfiguration_isModifiable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70264 = {
+jrN70269 = {
 (jh73, jv73) = JR.get_field($h, this, "modifiable")
 $h = jh73
 jv73
@@ -589,7 +589,7 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70264)
+return ($h, jrN70269)
     }
 
     jinit_GameConfiguration_4 : Heap, JV, List(JV) -> (Heap, JV)

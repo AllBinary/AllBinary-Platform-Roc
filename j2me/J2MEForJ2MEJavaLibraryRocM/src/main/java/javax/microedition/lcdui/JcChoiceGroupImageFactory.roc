@@ -309,7 +309,7 @@ return ($h, JNull)
     jm_ChoiceGroupImageFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ChoiceGroupImageFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70188 = {
+jrN70193 = {
 (jh51, jv51) = JR.get_static($h, "ChoiceGroupImageFactory", "instance")
 $h = jh51
 jv51
@@ -317,13 +317,13 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70188)
+return ($h, jrN70193)
     }
 
     jm_ChoiceGroupImageFactory_getImageArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ChoiceGroupImageFactory_getImageArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73697 = {
+jrN73702 = {
 (jh52, jv52) = JR.get_field($h, this, "imageArray")
 $h = jh52
 jv52
@@ -331,7 +331,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73697)
+return ($h, jrN73702)
     }
 
     jm_ChoiceGroupImageFactory_init_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -36,7 +36,7 @@ var $l_thread = JR.arg(jargs, 0)
     jm_ABRunnable_isRunning_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABRunnable_isRunning_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67660 = {
+jrN67662 = {
 (jh2, jv2) = JR.get_field($h, this, "running")
 $h = jh2
 jv2
@@ -44,7 +44,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67660)
+return ($h, jrN67662)
     }
 
     jm_ABRunnable_setRunning_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -79,7 +79,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71603 = {
+jcN71617 = {
 (jh8, jv8) = JR.call_inherited($h, this, "MultiKeyPressesAI", "isOn_0", [])
 $h = jh8
 jv8
@@ -87,7 +87,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71603) {
+if JR.truth(jcN71617) {
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
@@ -190,7 +190,7 @@ $jj = 0
     jm_MultiKeyPressesAI_toggle_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MultiKeyPressesAI_toggle_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN72096 = {
+jcN72110 = {
 ja22_0 = {
 (jh19, jv19) = JR.get_field($h, this, "toggleTimeHelper")
 $h = jh19
@@ -213,7 +213,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72096) {
+if JR.truth(jcN72110) {
 _ = {
 (jh23, jv23) = JR.call_super($h, "KeyPressesAI", this, "toggle_0", [])
 $h = jh23
@@ -237,7 +237,7 @@ return ($h, JNull)
     jm_MultiKeyPressesAI_disable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MultiKeyPressesAI_disable_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN72225 = {
+jcN72239 = {
 ja28_0 = {
 (jh25, jv25) = JR.get_field($h, this, "toggleTimeHelper")
 $h = jh25
@@ -260,7 +260,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72225) {
+if JR.truth(jcN72239) {
 _ = {
 (jh29, jv29) = JR.call_super($h, "KeyPressesAI", this, "disable_0", [])
 $h = jh29
@@ -284,7 +284,7 @@ return ($h, JNull)
     jm_MultiKeyPressesAI_enable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MultiKeyPressesAI_enable_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN72354 = {
+jcN72368 = {
 ja34_0 = {
 (jh31, jv31) = JR.get_field($h, this, "toggleTimeHelper")
 $h = jh31
@@ -307,7 +307,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72354) {
+if JR.truth(jcN72368) {
 _ = {
 (jh35, jv35) = JR.call_super($h, "KeyPressesAI", this, "enable_0", [])
 $h = jh35

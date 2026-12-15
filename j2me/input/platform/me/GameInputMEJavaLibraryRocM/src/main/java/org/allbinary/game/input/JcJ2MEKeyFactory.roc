@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_J2MEKeyFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_J2MEKeyFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66723 = {
+jrN66724 = {
 (jh5, jv5) = JR.get_static($h, "J2MEKeyFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66723)
+return ($h, jrN66724)
     }
 
     jm_J2MEKeyFactory_init_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -347,7 +347,7 @@ $jj = 0
     jm_J2MEKeyFactory_isSubmission_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN67554 = JR.eq($l_input, {
+jcN67555 = JR.eq($l_input, {
 ja62_0 = {
 (jh61, jv61) = JR.get_field($h, this, "gameKeyFactory")
 $h = jh61
@@ -360,7 +360,7 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67554) {
+if JR.truth(jcN67555) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -370,7 +370,7 @@ return ($h, JZ(Bool.False))
     jm_J2MEKeyFactory_isDelete_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN67659 = JR.eq($l_input, {
+jcN67660 = JR.eq($l_input, {
 ja64_0 = {
 (jh63, jv63) = JR.get_field($h, this, "gameKeyFactory")
 $h = jh63
@@ -383,7 +383,7 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67659) {
+if JR.truth(jcN67660) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -400,7 +400,7 @@ return ($h, JZ(Bool.False))
     jm_J2MEKeyFactory_isUp_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN67818 = JR.eq($l_input, {
+jcN67819 = JR.eq($l_input, {
 ja66_0 = {
 (jh65, jv65) = JR.get_field($h, this, "gameKeyFactory")
 $h = jh65
@@ -413,7 +413,7 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67818) {
+if JR.truth(jcN67819) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -423,7 +423,7 @@ return ($h, JZ(Bool.False))
     jm_J2MEKeyFactory_isDown_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN67923 = JR.eq($l_input, {
+jcN67924 = JR.eq($l_input, {
 ja68_0 = {
 (jh67, jv67) = JR.get_field($h, this, "gameKeyFactory")
 $h = jh67
@@ -436,7 +436,7 @@ jv68
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67923) {
+if JR.truth(jcN67924) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -446,7 +446,7 @@ return ($h, JZ(Bool.False))
     jm_J2MEKeyFactory_isLeft_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN68028 = JR.eq($l_input, {
+jcN68029 = JR.eq($l_input, {
 ja70_0 = {
 (jh69, jv69) = JR.get_field($h, this, "gameKeyFactory")
 $h = jh69
@@ -459,7 +459,7 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68028) {
+if JR.truth(jcN68029) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -469,7 +469,7 @@ return ($h, JZ(Bool.False))
     jm_J2MEKeyFactory_isRight_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN68133 = JR.eq($l_input, {
+jcN68134 = JR.eq($l_input, {
 ja72_0 = {
 (jh71, jv71) = JR.get_field($h, this, "gameKeyFactory")
 $h = jh71
@@ -482,7 +482,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68133) {
+if JR.truth(jcN68134) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -492,7 +492,7 @@ return ($h, JZ(Bool.False))
     jm_J2MEKeyFactory_isEnter_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN68238 = JR.eq($l_input, {
+jcN68239 = JR.eq($l_input, {
 ja74_0 = {
 (jh73, jv73) = JR.get_field($h, this, "gameKeyFactory")
 $h = jh73
@@ -505,7 +505,7 @@ jv74
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68238) {
+if JR.truth(jcN68239) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))

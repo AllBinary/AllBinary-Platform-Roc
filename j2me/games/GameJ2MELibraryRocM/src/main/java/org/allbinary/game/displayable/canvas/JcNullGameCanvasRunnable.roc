@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_NullGameCanvasRunnable_getTitle_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullGameCanvasRunnable_getTitle_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70491 = {
+jrN70871 = {
 ja6_0 = {
 (jh5, jv5) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh5
@@ -60,7 +60,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70491)
+return ($h, jrN70871)
     }
 
     jm_NullGameCanvasRunnable_isInitialized_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -122,7 +122,7 @@ var $l_cmdListener = JR.arg(jargs, 0)
     jm_NullGameCanvasRunnable_getCurrentStateHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullGameCanvasRunnable_getCurrentStateHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70958 = {
+jrN71338 = {
 ja8_0 = {
 (jh7, jv7) = JR.call_static($h, "StdUtil", "getInstance_0", [])
 $h = jh7
@@ -135,13 +135,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70958)
+return ($h, jrN71338)
     }
 
     jm_NullGameCanvasRunnable_getLoadStateHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullGameCanvasRunnable_getLoadStateHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71057 = {
+jrN71437 = {
 ja10_0 = {
 (jh9, jv9) = JR.call_static($h, "StdUtil", "getInstance_0", [])
 $h = jh9
@@ -154,7 +154,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71057)
+return ($h, jrN71437)
     }
 
     jm_NullGameCanvasRunnable_setLoadStateHashtable_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -180,7 +180,7 @@ var $l_gameState = JR.arg(jargs, 0)
     jm_NullGameCanvasRunnable_getGameState_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullGameCanvasRunnable_getGameState_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71351 = {
+jrN71731 = {
 ja12_0 = {
 (jh11, jv11) = JR.get_field($h, this, "gameStateFactory")
 $h = jh11
@@ -193,7 +193,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71351)
+return ($h, jrN71731)
     }
 
     jm_NullGameCanvasRunnable_itemStateChanged_1 : Heap, JV, List(JV) -> (Heap, JV)

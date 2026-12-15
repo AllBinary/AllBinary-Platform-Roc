@@ -22,7 +22,7 @@ var $h = jh0
     jm_CollidableAlwaysPickupNeverCollideBehavior_getCollisionTypeWith_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jrN68650 = {
+jrN68657 = {
 ja2_0 = {
 (jh1, jv1) = JR.call_static($h, "CollisionTypeFactory", "getInstance_0", [])
 $h = jh1
@@ -35,7 +35,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68650)
+return ($h, jrN68657)
     }
 
     jinit_CollidableAlwaysPickupNeverCollideBehavior_0 : Heap, JV, List(JV) -> (Heap, JV)

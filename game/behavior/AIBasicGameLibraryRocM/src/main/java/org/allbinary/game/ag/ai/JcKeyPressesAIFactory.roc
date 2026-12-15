@@ -38,7 +38,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth($l_isSingleKeyProcessing) {
-jrN70395 = {
+jrN70407 = {
 (jh3, jv3) = JR.new($h, "KeyPressesAI", [$l_hashtable, $l_ownerLayerInterface, $l_gameInput])
 $h = jh3
 jv3
@@ -46,9 +46,9 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70395)
+return ($h, jrN70407)
 } else {
-jrN70345 = {
+jrN70357 = {
 (jh4, jv4) = JR.new($h, "MultiKeyPressesAI", [$l_hashtable, $l_ownerLayerInterface, $l_gameInput])
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70345)
+return ($h, jrN70357)
 }
 ($h, JNull)
     }

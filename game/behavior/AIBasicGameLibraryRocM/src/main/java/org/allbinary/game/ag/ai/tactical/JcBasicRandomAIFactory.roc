@@ -39,12 +39,12 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_visitor, JNull)) {
-jtN70501 = {
+jtN70511 = {
 (jh3, jv3) = JR.new($h, "Exception", [JR.s("No Visitor Provided")])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN70501)
+$h = JR.throw($h, jtN70511)
 return ($h, JNull)
 }
 var $l_inputProbability = {
@@ -61,7 +61,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN70620 = {
+jrN70630 = {
 (jh6, jv6) = JR.new($h, "BasicRandomAI", [$l_ownerLayerInterface, $l_gameInput, $l_inputProbability, $l_visitor])
 $h = jh6
 jv6
@@ -69,7 +69,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70620)
+return ($h, jrN70630)
     }
 
     jinit_BasicRandomAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

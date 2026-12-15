@@ -22,12 +22,12 @@ var $h = jh0
     jm_ArtificialIntelligenceFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_anyType = JR.arg(jargs, 0)
-jtN66156 = {
+jtN66158 = {
 (jh1, jv1) = JR.new($h, "RuntimeException", [])
 $h = jh1
 jv1
 }
-$h = JR.throw($h, jtN66156)
+$h = JR.throw($h, jtN66158)
 return ($h, JNull)
     }
 

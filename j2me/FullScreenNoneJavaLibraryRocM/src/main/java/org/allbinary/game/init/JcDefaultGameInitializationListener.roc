@@ -111,7 +111,7 @@ if JR.pend($h) {
 break
 }
 while Bool.True {
-jcN77520 = JR.not({
+jcN77531 = JR.not({
 ja14_0 = {
 (jh13, jv13) = JR.get_field($h, this, "swtJOGLProcessor")
 $h = jh13
@@ -124,7 +124,7 @@ jv14
 if JR.pend($h) {
 break
 }
-if !JR.truth(jcN77520) {
+if !JR.truth(jcN77531) {
 break
 }
 _ = {
@@ -181,7 +181,7 @@ jv21
 if JR.pend($h) {
 break
 }
-jcN77592 = {
+jcN77603 = {
 (jh22, jv22) = JR.get_field($h, this, "firstTime")
 $h = jh22
 jv22
@@ -189,7 +189,7 @@ jv22
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN77592) {
+if JR.truth(jcN77603) {
 _ = {
 (jh23, jv23) = JR.set_field($h, this, "firstTime", JZ(Bool.False))
 $h = jh23
@@ -216,9 +216,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN77672, jxN77672) = JR.take_exc($h)
-$h = jhN77672
-var $l_e = jxN77672
+(jhN77683, jxN77683) = JR.take_exc($h)
+$h = jhN77683
+var $l_e = jxN77683
 _ = {
 ja28_0 = {
 (jh26, jv26) = JR.get_field($h, this, "logUtil")

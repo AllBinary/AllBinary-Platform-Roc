@@ -57,7 +57,7 @@ return ($h, JNull)
     jm_LastFetchHighScoresFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LastFetchHighScoresFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67008 = JR.eq({
+jcN67009 = JR.eq({
 (jh7, jv7) = JR.get_static($h, "LastFetchHighScoresFactory", "instance")
 $h = jh7
 jv7
@@ -74,7 +74,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67008) {
+if JR.truth(jcN67009) {
 _ = {
 ja11_2 = {
 (jh10, jv10) = JR.new($h, "LastFetchHighScoresFactory", [])
@@ -89,7 +89,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN67101 = {
+jrN67102 = {
 (jh12, jv12) = JR.get_static($h, "LastFetchHighScoresFactory", "instance")
 $h = jh12
 jv12
@@ -97,7 +97,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67101)
+return ($h, jrN67102)
     }
 
     jinit_LastFetchHighScoresFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

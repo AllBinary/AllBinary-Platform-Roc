@@ -111,7 +111,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN85291 = (if JR.truth((if JR.truth((if JR.truth(JR.eq($l_key, {
+jcN85338 = (if JR.truth((if JR.truth((if JR.truth(JR.eq($l_key, {
 (jh12, jv12) = JR.get_static($h, "Canvas", "LEFT")
 $h = jh12
 jv12
@@ -143,8 +143,8 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85291) {
-jcN85737 = {
+if JR.truth(jcN85338) {
+jcN85784 = {
 ja17_0 = {
 (jh16, jv16) = JR.get_field($h, this, "inputTimeHelper")
 $h = jh16
@@ -157,7 +157,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85737) {
+if JR.truth(jcN85784) {
 _ = {
 ja20_0 = {
 (jh18, jv18) = JR.call_static($h, "SecondaryPlayerQueueFactory", "getInstance_0", [])
@@ -197,7 +197,7 @@ return ($h, JNull)
 break
 }
 } else {
-jcN85425 = JR.eq($l_key, {
+jcN85472 = JR.eq($l_key, {
 (jh24, jv24) = JR.get_static($h, "Canvas", "KEY_NUM0")
 $h = jh24
 jv24
@@ -205,7 +205,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85425) {
+if JR.truth(jcN85472) {
 var $l_selectedIndex = JR.as_i({
 ja27_0 = {
 ja26_0 = {
@@ -224,7 +224,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN85516 = (if JR.truth(JR.lt($l_selectedIndex, {
+jcN85563 = (if JR.truth(JR.lt($l_selectedIndex, {
 (jh28, jv28) = JR.get_field($h, this, "lockedIndex")
 $h = jh28
 jv28
@@ -245,8 +245,8 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85516) {
-jcN85617 = JR.not({
+if JR.truth(jcN85563) {
+jcN85664 = JR.not({
 ja32_0 = {
 (jh31, jv31) = JR.get_field($h, this, "abRunnable")
 $h = jh31
@@ -259,7 +259,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85617) {
+if JR.truth(jcN85664) {
 _ = {
 ja34_0 = {
 (jh33, jv33) = JR.get_field($h, this, "abRunnable")
@@ -331,7 +331,7 @@ return ($h, JNull)
     jm_PreGameSelectionGameInputProcessor_getPreGameSelectorPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PreGameSelectionGameInputProcessor_getPreGameSelectorPaintable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN86015 = {
+jrN86062 = {
 (jh41, jv41) = JR.get_field($h, this, "preGameSelectorPaintable")
 $h = jh41
 jv41
@@ -339,7 +339,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN86015)
+return ($h, jrN86062)
     }
 
     jm_PreGameSelectionGameInputProcessor_processInput_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -358,7 +358,7 @@ var $h = jh0
     jm_PreGameSelectionGameInputProcessor_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PreGameSelectionGameInputProcessor_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN86159 = {
+jrN86206 = {
 (jh42, jv42) = JR.call_inherited($h, this, "PreGameSelectionGameInputProcessor", "toString_0", [])
 $h = jh42
 jv42
@@ -366,13 +366,13 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN86159)
+return ($h, jrN86206)
     }
 
     jm_PreGameSelectionGameInputProcessor_getPlayerGameInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PreGameSelectionGameInputProcessor_getPlayerGameInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN86215 = {
+jrN86262 = {
 (jh43, jv43) = JR.get_field($h, this, "playerGameInput")
 $h = jh43
 jv43
@@ -380,7 +380,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN86215)
+return ($h, jrN86262)
     }
 
     jinit_PreGameSelectionGameInputProcessor_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -561,9 +561,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN84519, jxN84519) = JR.take_exc($h)
-$h = jhN84519
-var $l_e = jxN84519
+(jhN84566, jxN84566) = JR.take_exc($h)
+$h = jhN84566
+var $l_e = jxN84566
 _ = {
 (jh66, jv66) = JR.call_inherited($h, this, "PreGameSelectionGameInputProcessor_PreGameSelectionRunnable", "setRunning_1", [JZ(Bool.False)])
 $h = jh66

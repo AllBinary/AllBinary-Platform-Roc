@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_FullScreenUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FullScreenUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73220 = {
+jrN73229 = {
 (jh3, jv3) = JR.get_static($h, "FullScreenUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73220)
+return ($h, jrN73229)
     }
 
     jm_FullScreenUtil_initOnRun_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -90,7 +90,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73574 = JR.ne({
+jcN73583 = JR.ne({
 ja8_0 = $l_features
 ja8_2 = [{
 (jh7, jv7) = JR.get_field($h, $l_mainFeatureFactory, "FULL_SCREEN")
@@ -104,7 +104,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73574) {
+if JR.truth(jcN73583) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -114,7 +114,7 @@ return ($h, JZ(Bool.False))
     jm_FullScreenUtil_isScreenChangeCanvas_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_fullScreenInterface = JR.arg(jargs, 0)
-jrN73702 = {
+jrN73711 = {
 (jh9, jv9) = JR.call($h, this, "isScreenChange_1", [JZ(Bool.False)])
 $h = jh9
 jv9
@@ -122,7 +122,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73702)
+return ($h, jrN73711)
     }
 
     jinit_FullScreenUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

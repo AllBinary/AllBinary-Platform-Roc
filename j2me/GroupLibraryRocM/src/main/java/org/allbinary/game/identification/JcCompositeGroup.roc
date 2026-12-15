@@ -199,7 +199,7 @@ return ($h, JNull)
     jm_CompositeGroup_isInGroup_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_groupInterface = JR.arg(jargs, 0)
-jcN70701 = {
+jcN70708 = {
 ja27_0 = {
 (jh26, jv26) = JR.get_field($h, this, "list")
 $h = jh26
@@ -212,7 +212,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70701) {
+if JR.truth(jcN70708) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -223,7 +223,7 @@ return ($h, JZ(Bool.False))
     jm_CompositeGroup_getGroup_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompositeGroup_getGroup_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70818 = {
+jrN70825 = {
 (jh28, jv28) = JR.get_field($h, this, "groupInterface")
 $h = jh28
 jv28
@@ -231,7 +231,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70818)
+return ($h, jrN70825)
     }
 
     jinit_CompositeGroup_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -21,7 +21,7 @@ var $h = jh0
     jm_AdvancedRTSProperties_createPropertiesSimulated_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedRTSProperties_createPropertiesSimulated_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68856 = {
+jrN68865 = {
 ja4_1 = [{
 (jh1, jv1) = JR.get_static($h, "NoShakeAnimationListener", "NO_SHAKE_ANIMATION_LISTENER")
 $h = jh1
@@ -42,13 +42,13 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68856)
+return ($h, jrN68865)
     }
 
     jm_AdvancedRTSProperties_createProperties_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedRTSProperties_createProperties_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68957 = {
+jrN68966 = {
 ja12_1 = [{
 (jh5, jv5) = JR.call_static($h, "ShakeAnimationListenerFactory", "getInstance_0", [])
 $h = jh5
@@ -88,7 +88,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68957)
+return ($h, jrN68966)
     }
 
     jinit_AdvancedRTSProperties_4 : Heap, JV, List(JV) -> (Heap, JV)

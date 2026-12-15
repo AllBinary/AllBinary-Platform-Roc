@@ -70,7 +70,7 @@ return ($h, JNull)
     jm_ColorFromEventUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ColorFromEventUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82065 = {
+jrN82177 = {
 (jh9, jv9) = JR.get_static($h, "ColorFromEventUtil", "instance")
 $h = jh9
 jv9
@@ -78,7 +78,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82065)
+return ($h, jrN82177)
     }
 
     jm_ColorFromEventUtil_getForegroundColor_1 : Heap, JV, List(JV) -> (Heap, JV)

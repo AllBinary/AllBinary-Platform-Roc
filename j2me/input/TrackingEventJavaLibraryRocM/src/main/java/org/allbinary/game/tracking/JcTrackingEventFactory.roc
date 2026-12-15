@@ -21,7 +21,7 @@ var $h = jh0
     jm_TrackingEventFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TrackingEventFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67523 = {
+jrN67526 = {
 ja2_1 = [{
 (jh1, jv1) = JR.call_static($h, "TrackingEventHandler", "getInstance_0", [])
 $h = jh1
@@ -34,7 +34,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67523)
+return ($h, jrN67526)
     }
 
     jinit_TrackingEventFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

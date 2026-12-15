@@ -22,7 +22,7 @@ var $h = jh0
     jm_BasicArrayListCacheableInterfaceFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_key = JR.arg(jargs, 0)
-jrN66408 = {
+jrN66412 = {
 (jh1, jv1) = JR.new($h, "BasicArrayListCacheable", [])
 $h = jh1
 jv1
@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66408)
+return ($h, jrN66412)
     }
 
     jinit_BasicArrayListCacheableInterfaceFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

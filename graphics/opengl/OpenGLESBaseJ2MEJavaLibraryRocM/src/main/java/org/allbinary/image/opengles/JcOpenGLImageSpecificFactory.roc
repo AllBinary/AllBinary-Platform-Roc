@@ -55,7 +55,7 @@ return ($h, JNull)
     jm_OpenGLImageSpecificFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLImageSpecificFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67071 = {
+jrN67072 = {
 (jh6, jv6) = JR.get_static($h, "OpenGLImageSpecificFactory", "instance")
 $h = jh6
 jv6
@@ -63,7 +63,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67071)
+return ($h, jrN67072)
     }
 
     jm_OpenGLImageSpecificFactory_setImageFactory_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -127,7 +127,7 @@ return ($h, JNull)
     jm_OpenGLImageSpecificFactory_getImageFactory_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLImageSpecificFactory_getImageFactory_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67312 = {
+jrN67313 = {
 (jh16, jv16) = JR.get_field($h, this, "imageFactory")
 $h = jh16
 jv16
@@ -135,7 +135,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67312)
+return ($h, jrN67313)
     }
 
     jinit_OpenGLImageSpecificFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

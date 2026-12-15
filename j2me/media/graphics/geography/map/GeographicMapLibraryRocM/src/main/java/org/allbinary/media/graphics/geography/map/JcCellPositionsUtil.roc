@@ -93,7 +93,7 @@ return ($h, JNull)
     jm_CellPositionsUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CellPositionsUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69017 = {
+jrN69024 = {
 (jh15, jv15) = JR.get_static($h, "CellPositionsUtil", "instance")
 $h = jh15
 jv15
@@ -101,7 +101,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69017)
+return ($h, jrN69024)
     }
 
     jm_CellPositionsUtil_getAll_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -145,7 +145,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69259 = (if JR.truth(((if JR.truth(JR.gt($l_columns, JI(1))) {
+jcN69266 = (if JR.truth(((if JR.truth(JR.gt($l_columns, JI(1))) {
 JR.gt($l_lastColumn, {
 ja21_0 = {
 (jh20, jv20) = JR.call($h, $l_geographicMapInterface, "getAllBinaryTiledLayer_0", [])
@@ -179,7 +179,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69259) {
+if JR.truth(jcN69266) {
 return ($h, $l_reusableList)
 }
 _ = {
@@ -310,7 +310,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70194 = (if JR.truth(JR.not({
+jcN70201 = (if JR.truth(JR.not({
 (jh35, jv35) = JR.call($h, $l_reusableList, "contains_1", [$l_geographicMapCellPosition])
 $h = jh35
 jv35
@@ -326,7 +326,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70194) {
+if JR.truth(jcN70201) {
 _ = {
 (jh37, jv37) = JR.call($h, $l_reusableList, "add_1", [$l_geographicMapCellPosition])
 $h = jh37
@@ -439,7 +439,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71113 = {
+jcN71120 = {
 (jh49, jv49) = JR.call($h, $l_tiledLayer, "isOnTileLayer_2", [$l_column, $l_row])
 $h = jh49
 jv49
@@ -447,7 +447,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71113) {
+if JR.truth(jcN71120) {
 var $l_geographicMapCellPosition = {
 (jh50, jv50) = JR.call($h, $l_geographicMapCellPositionFactory, "getAt_2", [$l_column, $l_row])
 $h = jh50

@@ -55,7 +55,7 @@ return ($h, JNull)
     jm_NoDecimalTrigTable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoDecimalTrigTable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67222 = {
+jrN67224 = {
 (jh6, jv6) = JR.get_static($h, "NoDecimalTrigTable", "instance")
 $h = jh6
 jv6
@@ -63,14 +63,14 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67222)
+return ($h, jrN67224)
     }
 
     jm_NoDecimalTrigTable_sin_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoDecimalTrigTable_sin_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_angle = JR.as_i(JR.arg(jargs, 0))
-jrN105018 = JR.as_j({
+jrN105020 = JR.as_j({
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, this, "noDecimalSin")
 $h = jh7
@@ -83,14 +83,14 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN105018)
+return ($h, jrN105020)
     }
 
     jm_NoDecimalTrigTable_cos_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoDecimalTrigTable_cos_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_angle = JR.as_i(JR.arg(jargs, 0))
-jrN105098 = JR.as_j({
+jrN105100 = JR.as_j({
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "noDecimalCos")
 $h = jh9
@@ -103,14 +103,14 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN105098)
+return ($h, jrN105100)
     }
 
     jm_NoDecimalTrigTable_tan_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoDecimalTrigTable_tan_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_angle = JR.as_i(JR.arg(jargs, 0))
-jrN105178 = JR.as_j({
+jrN105180 = JR.as_j({
 ja12_0 = {
 (jh11, jv11) = JR.get_field($h, this, "noDecimalTan")
 $h = jh11
@@ -123,7 +123,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN105178)
+return ($h, jrN105180)
     }
 
     jm_NoDecimalTrigTable_antiTan_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -195,7 +195,7 @@ while Bool.True {
 if !JR.truth(JR.gt($l_index, JI(90))) {
 break
 }
-jcN106643 = JR.le($l_ratio, {
+jcN106645 = JR.le($l_ratio, {
 ja20_0 = {
 (jh19, jv19) = JR.get_field($h, this, "noDecimalTan")
 $h = jh19
@@ -208,8 +208,8 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN106643) {
-jcN106687 = JR.gt($l_ratio, {
+if JR.truth(jcN106645) {
+jcN106689 = JR.gt($l_ratio, {
 ja22_0 = {
 (jh21, jv21) = JR.get_field($h, this, "noDecimalTan")
 $h = jh21
@@ -222,10 +222,10 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN106687) {
+if JR.truth(jcN106689) {
 return ($h, JR.as_s((JR.to_s($l_index))))
 } else {
-jcN106735 = (if JR.truth(JR.eq({
+jcN106737 = (if JR.truth(JR.eq({
 ja24_0 = {
 (jh23, jv23) = JR.get_field($h, this, "noDecimalTan")
 $h = jh23
@@ -242,7 +242,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN106735) {
+if JR.truth(jcN106737) {
 return ($h, JR.as_s((JR.to_s($l_index))))
 }
 }
@@ -266,7 +266,7 @@ while Bool.True {
 if !JR.truth(JR.gt($l_index, JI(180))) {
 break
 }
-jcN106440 = (if JR.truth(JR.lt($l_ratio, {
+jcN106442 = (if JR.truth(JR.lt($l_ratio, {
 ja26_0 = {
 (jh25, jv25) = JR.get_field($h, this, "noDecimalTan")
 $h = jh25
@@ -292,7 +292,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN106440) {
+if JR.truth(jcN106442) {
 return ($h, JR.as_s((JR.to_s($l_index))))
 }
 $l_index = JR.dec($l_index)
@@ -326,7 +326,7 @@ while Bool.True {
 if !JR.truth(JR.gt($l_index, JI(270))) {
 break
 }
-jcN106097 = JR.lt($l_ratio, {
+jcN106099 = JR.lt($l_ratio, {
 ja32_0 = {
 (jh31, jv31) = JR.get_field($h, this, "noDecimalTan")
 $h = jh31
@@ -339,8 +339,8 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN106097) {
-jcN106141 = JR.ge($l_ratio, {
+if JR.truth(jcN106099) {
+jcN106143 = JR.ge($l_ratio, {
 ja34_0 = {
 (jh33, jv33) = JR.get_field($h, this, "noDecimalTan")
 $h = jh33
@@ -353,10 +353,10 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN106141) {
+if JR.truth(jcN106143) {
 return ($h, JR.as_s((JR.to_s($l_index))))
 } else {
-jcN106189 = (if JR.truth(JR.eq({
+jcN106191 = (if JR.truth(JR.eq({
 ja36_0 = {
 (jh35, jv35) = JR.get_field($h, this, "noDecimalTan")
 $h = jh35
@@ -373,7 +373,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN106189) {
+if JR.truth(jcN106191) {
 return ($h, JR.as_s((JR.to_s($l_index))))
 }
 }
@@ -397,7 +397,7 @@ while Bool.True {
 if !JR.truth(JR.gt($l_index, JI(0))) {
 break
 }
-jcN105894 = (if JR.truth(JR.lt($l_ratio, {
+jcN105896 = (if JR.truth(JR.lt($l_ratio, {
 ja38_0 = {
 (jh37, jv37) = JR.get_field($h, this, "noDecimalTan")
 $h = jh37
@@ -423,7 +423,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN105894) {
+if JR.truth(jcN105896) {
 return ($h, JR.as_s((JR.to_s($l_index))))
 }
 $l_index = JR.dec($l_index)
@@ -553,7 +553,7 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN107299 = {
+jtN107301 = {
 ja59_1 = [{
 (jh58, jv58) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh58
@@ -563,7 +563,7 @@ jv58
 $h = jh59
 jv59
 }
-$h = JR.throw($h, jtN107299)
+$h = JR.throw($h, jtN107301)
 return ($h, JNull)
     }
 
@@ -735,7 +735,7 @@ var $l_angle = JNull
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN109121 = JR.lt($l_index, {
+jcN109123 = JR.lt($l_index, {
 (jh82, jv82) = JR.alen($h, $l_dx)
 $h = jh82
 jv82
@@ -743,13 +743,13 @@ jv82
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN109121) {
+if !JR.truth(jcN109123) {
 break
 }
 _ = {
 var $l_index2 = JR.as_i(JI(0))
 while Bool.True {
-jcN109047 = JR.lt($l_index2, {
+jcN109049 = JR.lt($l_index2, {
 (jh83, jv83) = JR.alen($h, $l_dy)
 $h = jh83
 jv83
@@ -757,7 +757,7 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN109047) {
+if !JR.truth(jcN109049) {
 break
 }
 $l_angleOfTarget = JR.as_s({

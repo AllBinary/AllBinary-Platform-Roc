@@ -24,7 +24,7 @@ var $h = jh0
 var $l_image = JR.arg(jargs, 0)
 var $l_bitmapFactory = JR.arg(jargs, 1)
 var $l_textureFactory = JR.arg(jargs, 2)
-jrN71065 = {
+jrN71101 = {
 (jh1, jv1) = JR.new($h, "OpenGLESGL10Image", [$l_image, $l_bitmapFactory, $l_textureFactory])
 $h = jh1
 jv1
@@ -32,7 +32,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71065)
+return ($h, jrN71101)
     }
 
     jinit_OpenGLESGL11VBOImageFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

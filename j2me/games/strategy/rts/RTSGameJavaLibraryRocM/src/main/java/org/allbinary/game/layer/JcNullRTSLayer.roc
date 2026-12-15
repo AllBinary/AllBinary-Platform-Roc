@@ -34,12 +34,12 @@ return ($h, JNull)
     jm_NullRTSLayer_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSLayer_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN80647 = {
+jtN80733 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN80647)
+$h = JR.throw($h, jtN80733)
 return ($h, JNull)
     }
 
@@ -47,48 +47,48 @@ return ($h, JNull)
     jm_NullRTSLayer_processInput_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerManager = JR.arg(jargs, 0)
-jtN80704 = {
+jtN80790 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN80704)
+$h = JR.throw($h, jtN80790)
 return ($h, JNull)
     }
 
     jm_NullRTSLayer_initInputProcessors_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSLayer_initInputProcessors_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN80787 = {
+jtN80873 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN80787)
+$h = JR.throw($h, jtN80873)
 return ($h, JNull)
     }
 
     jm_NullRTSLayer_getGameNotificationHud_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSLayer_getGameNotificationHud_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN80839 = {
+jtN80925 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN80839)
+$h = JR.throw($h, jtN80925)
 return ($h, JNull)
     }
 
     jm_NullRTSLayer_getCurrentScrollSelectionForm_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSLayer_getCurrentScrollSelectionForm_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN80896 = {
+jtN80982 = {
 (jh7, jv7) = JR.new($h, "RuntimeException", [])
 $h = jh7
 jv7
 }
-$h = JR.throw($h, jtN80896)
+$h = JR.throw($h, jtN80982)
 return ($h, JNull)
     }
 
@@ -96,36 +96,36 @@ return ($h, JNull)
     jm_NullRTSLayer_setCurrentScrollSelectionForm_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_currentScrollSelectionForm = JR.arg(jargs, 0)
-jtN80953 = {
+jtN81039 = {
 (jh8, jv8) = JR.new($h, "RuntimeException", [])
 $h = jh8
 jv8
 }
-$h = JR.throw($h, jtN80953)
+$h = JR.throw($h, jtN81039)
 return ($h, JNull)
     }
 
     jm_NullRTSLayer_getBuildingScrollSelectionForm_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSLayer_getBuildingScrollSelectionForm_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN81025 = {
+jtN81111 = {
 (jh9, jv9) = JR.new($h, "RuntimeException", [])
 $h = jh9
 jv9
 }
-$h = JR.throw($h, jtN81025)
+$h = JR.throw($h, jtN81111)
 return ($h, JNull)
     }
 
     jm_NullRTSLayer_getPlayerGameInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSLayer_getPlayerGameInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN81082 = {
+jtN81168 = {
 (jh10, jv10) = JR.new($h, "RuntimeException", [])
 $h = jh10
 jv10
 }
-$h = JR.throw($h, jtN81082)
+$h = JR.throw($h, jtN81168)
 return ($h, JNull)
     }
 
@@ -133,12 +133,12 @@ return ($h, JNull)
     jm_NullRTSLayer_onEvent_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_eventObject = JR.arg(jargs, 0)
-jtN81139 = {
+jtN81225 = {
 (jh11, jv11) = JR.new($h, "RuntimeException", [])
 $h = jh11
 jv11
 }
-$h = JR.throw($h, jtN81139)
+$h = JR.throw($h, jtN81225)
 return ($h, JNull)
     }
 
@@ -146,12 +146,12 @@ return ($h, JNull)
     jm_NullRTSLayer_onDestroyed_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_destroyedEvent = JR.arg(jargs, 0)
-jtN81211 = {
+jtN81297 = {
 (jh12, jv12) = JR.new($h, "RuntimeException", [])
 $h = jh12
 jv12
 }
-$h = JR.throw($h, jtN81211)
+$h = JR.throw($h, jtN81297)
 return ($h, JNull)
     }
 
@@ -159,31 +159,31 @@ return ($h, JNull)
     jm_NullRTSLayer_processTick_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jtN81294 = {
+jtN81380 = {
 (jh13, jv13) = JR.new($h, "RuntimeException", [])
 $h = jh13
 jv13
 }
-$h = JR.throw($h, jtN81294)
+$h = JR.throw($h, jtN81380)
 return ($h, JNull)
     }
 
     jm_NullRTSLayer_getCapital_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSLayer_getCapital_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN81377 = {
+jtN81463 = {
 (jh14, jv14) = JR.new($h, "RuntimeException", [])
 $h = jh14
 jv14
 }
-$h = JR.throw($h, jtN81377)
+$h = JR.throw($h, jtN81463)
 return ($h, JNull)
     }
 
     jm_NullRTSLayer_getRTSFormInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSLayer_getRTSFormInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN81434 = {
+jrN81520 = {
 (jh15, jv15) = JR.call_static($h, "NullRTSFormInputFactory", "getInstance_0", [])
 $h = jh15
 jv15
@@ -191,43 +191,43 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81434)
+return ($h, jrN81520)
     }
 
     jm_NullRTSLayer_add_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSLayer_add_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_sound = JR.arg(jargs, 0)
-jtN81495 = {
+jtN81581 = {
 (jh16, jv16) = JR.new($h, "RuntimeException", [])
 $h = jh16
 jv16
 }
-$h = JR.throw($h, jtN81495)
+$h = JR.throw($h, jtN81581)
 return ($h, JNull)
     }
 
     jm_NullRTSLayer_getPlayerOwnedRTSLayers_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSLayer_getPlayerOwnedRTSLayers_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN81567 = {
+jtN81653 = {
 (jh17, jv17) = JR.new($h, "RuntimeException", [])
 $h = jh17
 jv17
 }
-$h = JR.throw($h, jtN81567)
+$h = JR.throw($h, jtN81653)
 return ($h, JNull)
     }
 
     jm_NullRTSLayer_implmentsArtificialIntelligenceCompositeInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSLayer_implmentsArtificialIntelligenceCompositeInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN81624 = {
+jtN81710 = {
 (jh18, jv18) = JR.new($h, "RuntimeException", [])
 $h = jh18
 jv18
 }
-$h = JR.throw($h, jtN81624)
+$h = JR.throw($h, jtN81710)
 return ($h, JNull)
     }
 

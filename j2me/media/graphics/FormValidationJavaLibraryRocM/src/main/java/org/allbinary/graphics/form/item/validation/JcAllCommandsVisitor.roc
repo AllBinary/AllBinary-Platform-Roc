@@ -22,7 +22,7 @@ var $h = jh0
     jm_AllCommandsVisitor_visit_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_anyType = JR.arg(jargs, 0)
-jrN66327 = {
+jrN66328 = {
 ja2_0 = {
 (jh1, jv1) = JR.call_static($h, "BooleanFactory", "getInstance_0", [])
 $h = jh1
@@ -35,7 +35,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66327)
+return ($h, jrN66328)
     }
 
     jinit_AllCommandsVisitor_0 : Heap, JV, List(JV) -> (Heap, JV)

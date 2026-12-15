@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NoSound_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoSound_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70059 = {
+jrN70062 = {
 (jh3, jv3) = JR.get_static($h, "NoSound", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70059)
+return ($h, jrN70062)
     }
 
     jinit_NoSound_0 : Heap, JV, List(JV) -> (Heap, JV)

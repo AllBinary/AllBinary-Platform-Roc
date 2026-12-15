@@ -107,7 +107,7 @@ var $h = jh0
 var $l_terrainTiledLayer = JR.arg(jargs, 0)
 var $l_x = JR.as_i(JR.arg(jargs, 1))
 var $l_y = JR.as_i(JR.arg(jargs, 2))
-jrN72477 = (if JR.truth(((if JR.truth(JR.lt(JR.add({
+jrN72507 = (if JR.truth(((if JR.truth(JR.lt(JR.add({
 (jh9, jv9) = JR.call($h, $l_terrainTiledLayer, "getXP_0", [])
 $h = jh9
 jv9
@@ -144,7 +144,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72477)
+return ($h, jrN72507)
     }
 
     jinit_PlayerTopViewCharacterBehavior_0 : Heap, JV, List(JV) -> (Heap, JV)

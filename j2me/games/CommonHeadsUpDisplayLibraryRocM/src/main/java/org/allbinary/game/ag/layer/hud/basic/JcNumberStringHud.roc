@@ -67,7 +67,7 @@ return ($h, JNull)
     jm_NumberStringHud_get_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NumberStringHud_get_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70597 = JR.as_i({
+jrN70602 = JR.as_i({
 (jh7, jv7) = JR.get_field($h, this, "value")
 $h = jh7
 jv7
@@ -75,7 +75,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70597)
+return ($h, jrN70602)
     }
 
     jm_NumberStringHud_add_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -110,7 +110,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70756 = JR.gt({
+jcN70761 = JR.gt({
 (jh11, jv11) = JR.get_field($h, this, "value")
 $h = jh11
 jv11
@@ -122,7 +122,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70756) {
+if JR.truth(jcN70761) {
 _ = {
 (jh13, jv13) = JR.set_field($h, this, "value", JR.as_i(JI(0)))
 $h = jh13
@@ -442,7 +442,7 @@ if JR.pend($h) {
 return ($h, this)
 }
 if JR.truth(JR.eq($l_direction, JI(0))) {
-jtN70173 = {
+jtN70178 = {
 ja58_1 = [{
 ja57_0 = {
 (jh56, jv56) = JR.call_static($h, "BasicHudFactory", "getInstance_0", [])
@@ -457,7 +457,7 @@ jv57
 $h = jh58
 jv58
 }
-$h = JR.throw($h, jtN70173)
+$h = JR.throw($h, jtN70178)
 return ($h, this)
 }
 ($h, this)

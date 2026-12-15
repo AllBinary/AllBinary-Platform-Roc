@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_GameKeyCompleteMotionGestureInputEventFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyCompleteMotionGestureInputEventFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68281 = {
+jrN68289 = {
 (jh7, jv7) = JR.get_static($h, "GameKeyCompleteMotionGestureInputEventFactory", "SINGLETON")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68281)
+return ($h, jrN68289)
     }
 
     jm_GameKeyCompleteMotionGestureInputEventFactory_add_1 : Heap, JV, List(JV) -> (Heap, JV)

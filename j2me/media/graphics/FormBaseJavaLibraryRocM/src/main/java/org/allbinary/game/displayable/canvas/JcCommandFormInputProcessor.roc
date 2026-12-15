@@ -134,7 +134,7 @@ var $h = jh0
     jm_CommandFormInputProcessor_processInput_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_key = JR.as_i(JR.arg(jargs, 0))
-jcN82398 = (if JR.truth((if JR.truth((if JR.truth(JR.eq($l_key, {
+jcN82433 = (if JR.truth((if JR.truth((if JR.truth(JR.eq($l_key, {
 (jh18, jv18) = JR.get_static($h, "Canvas", "LEFT")
 $h = jh18
 jv18
@@ -166,7 +166,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82398) {
+if JR.truth(jcN82433) {
 _ = {
 ja24_0 = {
 (jh22, jv22) = JR.call_static($h, "PrimaryPlayerQueueFactory", "getInstance_0", [])
@@ -200,7 +200,7 @@ return ($h, JNull)
 }
 return ($h, JR.as_i(JI(1)))
 } else {
-jcN82532 = JR.eq($l_key, {
+jcN82567 = JR.eq($l_key, {
 (jh27, jv27) = JR.get_static($h, "Canvas", "FIRE")
 $h = jh27
 jv27
@@ -208,7 +208,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82532) {
+if JR.truth(jcN82567) {
 _ = {
 ja30_0 = {
 (jh28, jv28) = JR.call_static($h, "PrimaryPlayerQueueFactory", "getInstance_0", [])
@@ -227,7 +227,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN82620 = JR.as_i({
+jrN82655 = JR.as_i({
 (jh31, jv31) = JR.call($h, this, "processCommand_0", [])
 $h = jh31
 jv31
@@ -235,7 +235,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82620)
+return ($h, jrN82655)
 }
 }
 return ($h, JR.as_i(JI(0)))
@@ -298,7 +298,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83124 = (if JR.truth((if JR.truth({
+jcN83159 = (if JR.truth((if JR.truth({
 (jh40, jv40) = JR.get_static($h, "SWTUtil", "isSWT")
 $h = jh40
 jv40
@@ -333,7 +333,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83124) {
+if JR.truth(jcN83159) {
 _ = {
 ja46_0 = {
 (jh45, jv45) = JR.new($h, "CommandRunnable", [this, $l_command])
@@ -367,7 +367,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN83335 = JR.eq($l_command, {
+jcN83370 = JR.eq($l_command, {
 ja51_0 = {
 (jh50, jv50) = JR.call_static($h, "GameCommandsFactory", "getInstance_0", [])
 $h = jh50
@@ -380,7 +380,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83335) {
+if JR.truth(jcN83370) {
 return ($h, JR.as_i(JI(-1)))
 } else {
 return ($h, JR.as_i(JI(1)))
@@ -446,7 +446,7 @@ jv57
 if JR.pend($h) {
 break
 }
-jcN83733 = JR.ne({
+jcN83768 = JR.ne({
 (jh58, jv58) = JR.call($h, $l_gameKeyEvent, "getSourceId_0", [])
 $h = jh58
 jv58
@@ -458,8 +458,8 @@ jv59
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN83733) {
-jcN83773 = JR.eq({
+if JR.truth(jcN83768) {
+jcN83808 = JR.eq({
 (jh60, jv60) = JR.call($h, this, "processInput_1", [$l_key])
 $h = jh60
 jv60
@@ -467,7 +467,7 @@ jv60
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN83773) {
+if JR.truth(jcN83808) {
 break
 }
 }
@@ -504,9 +504,9 @@ return ($h, JR.as_i(JI(-1)))
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN83992, jxN83992) = JR.take_exc($h)
-$h = jhN83992
-var $l_e = jxN83992
+(jhN84027, jxN84027) = JR.take_exc($h)
+$h = jhN84027
+var $l_e = jxN84027
 _ = {
 ja67_0 = {
 (jh62, jv62) = JR.get_inherited($h, this, "CommandFormInputProcessor", "logUtil")
@@ -627,7 +627,7 @@ jv77
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84531 = JR.eq($l_motionGestureInput, {
+jcN84566 = JR.eq($l_motionGestureInput, {
 (jh78, jv78) = JR.get_field($h, $l_touchMotionGestureFactory, "RELEASED")
 $h = jh78
 jv78
@@ -635,7 +635,7 @@ jv78
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84531) {
+if JR.truth(jcN84566) {
 var $l_point = {
 (jh79, jv79) = JR.call($h, $l_motionGestureEvent, "getCurrentPoint_0", [])
 $h = jh79
@@ -644,7 +644,7 @@ jv79
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84718 = {
+jcN84753 = {
 ja81_0 = {
 (jh80, jv80) = JR.get_field($h, this, "form")
 $h = jh80
@@ -657,7 +657,7 @@ jv81
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84718) {
+if JR.truth(jcN84753) {
 var $l_index = JR.as_i({
 ja83_0 = {
 (jh82, jv82) = JR.get_field($h, this, "form")
@@ -690,7 +690,7 @@ jv86
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84900 = JR.eq($l_index, {
+jcN84935 = JR.eq($l_index, {
 ja88_0 = {
 (jh87, jv87) = JR.get_field($h, this, "form")
 $h = jh87
@@ -703,8 +703,8 @@ jv88
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84900) {
-jcN84981 = {
+if JR.truth(jcN84935) {
+jcN85016 = {
 ja90_0 = {
 (jh89, jv89) = JR.get_field($h, this, "clickTimeHelper")
 $h = jh89
@@ -717,7 +717,7 @@ jv90
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84981) {
+if JR.truth(jcN85016) {
 _ = {
 (jh91, jv91) = JR.call($h, this, "processCommand_0", [])
 $h = jh91
@@ -745,7 +745,7 @@ return ($h, JNull)
 } else {
 }
 }
-jcN85035 = {
+jcN85070 = {
 (jh94, jv94) = JR.get_field($h, this, "hasPressed")
 $h = jh94
 jv94
@@ -753,8 +753,8 @@ jv94
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85035) {
-jcN85054 = JR.not({
+if JR.truth(jcN85070) {
+jcN85089 = JR.not({
 ja96_0 = {
 (jh95, jv95) = JR.get_field($h, this, "doubleClickTimeHelper")
 $h = jh95
@@ -767,7 +767,7 @@ jv96
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85054) {
+if JR.truth(jcN85089) {
 _ = {
 ja100_0 = {
 (jh97, jv97) = JR.get_inherited($h, this, "CommandFormInputProcessor", "logUtil")
@@ -841,7 +841,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN84563 = JR.eq($l_motionGestureInput, {
+jcN84598 = JR.eq($l_motionGestureInput, {
 (jh108, jv108) = JR.get_field($h, $l_touchMotionGestureFactory, "PRESSED")
 $h = jh108
 jv108
@@ -849,7 +849,7 @@ jv108
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84563) {
+if JR.truth(jcN84598) {
 _ = {
 ja110_0 = {
 (jh109, jv109) = JR.get_field($h, this, "doubleClickTimeHelper")
@@ -879,7 +879,7 @@ return ($h, JNull)
     jm_CommandFormInputProcessor_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CommandFormInputProcessor_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN85353 = {
+jrN85388 = {
 ja120_0 = {
 ja119_0 = {
 ja116_0 = {
@@ -927,7 +927,7 @@ jv120
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85353)
+return ($h, jrN85388)
     }
 
     jinit_CommandFormInputProcessor_4 : Heap, JV, List(JV) -> (Heap, JV)

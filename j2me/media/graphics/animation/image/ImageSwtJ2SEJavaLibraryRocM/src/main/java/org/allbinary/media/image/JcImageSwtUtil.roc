@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ImageSwtUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageSwtUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71651 = {
+jrN71123 = {
 (jh3, jv3) = JR.get_static($h, "ImageSwtUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71651)
+return ($h, jrN71123)
     }
 
     jinit_ImageSwtUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

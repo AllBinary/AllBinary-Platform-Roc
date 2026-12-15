@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_DemoGameMidletEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DemoGameMidletEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67039 = {
+jrN67042 = {
 (jh3, jv3) = JR.get_static($h, "DemoGameMidletEventHandler", "gameKeyEventHandler")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67039)
+return ($h, jrN67042)
     }
 
     jm_DemoGameMidletEventHandler_process_2 : Heap, JV, List(JV) -> (Heap, JV)

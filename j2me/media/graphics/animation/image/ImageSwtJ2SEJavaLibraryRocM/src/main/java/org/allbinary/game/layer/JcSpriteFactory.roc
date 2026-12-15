@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_SpriteFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SpriteFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72444 = {
+jrN72479 = {
 (jh5, jv5) = JR.get_static($h, "SpriteFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72444)
+return ($h, jrN72479)
     }
 
     jm_SpriteFactory_createSprite_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -64,7 +64,7 @@ var $h = jh0
 var $l_image = JR.arg(jargs, 0)
 var $l_frameWidth = JR.as_i(JR.arg(jargs, 1))
 var $l_frameHeight = JR.as_i(JR.arg(jargs, 2))
-jrN72502 = {
+jrN72537 = {
 (jh6, jv6) = JR.new($h, "Sprite", [$l_image, $l_frameWidth, $l_frameHeight])
 $h = jh6
 jv6
@@ -72,7 +72,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72502)
+return ($h, jrN72537)
     }
 
     jinit_SpriteFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

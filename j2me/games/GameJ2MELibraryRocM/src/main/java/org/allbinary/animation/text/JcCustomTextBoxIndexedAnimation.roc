@@ -176,7 +176,7 @@ return ($h, JNull)
     jm_CustomTextBoxIndexedAnimation_setText_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_text = JR.arg(jargs, 0)
-jcN81935 = JR.ne({
+jcN81970 = JR.ne({
 (jh20, jv20) = JR.get_field($h, this, "lastText")
 $h = jh20
 jv20
@@ -184,7 +184,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81935) {
+if JR.truth(jcN81970) {
 _ = {
 (jh21, jv21) = JR.set_field($h, this, "hasChanged", JZ(Bool.True))
 $h = jh21
@@ -226,7 +226,7 @@ return ($h, JNull)
     jm_CustomTextBoxIndexedAnimation_getText_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomTextBoxIndexedAnimation_getText_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82131 = {
+jrN82166 = {
 ja28_0 = {
 ja27_0 = {
 (jh26, jv26) = JR.get_field($h, this, "customTextBox")
@@ -244,7 +244,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82131)
+return ($h, jrN82166)
     }
 
     jm_CustomTextBoxIndexedAnimation_onEventRaw_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -272,7 +272,7 @@ return ($h, JNull)
     jm_CustomTextBoxIndexedAnimation_getFontHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomTextBoxIndexedAnimation_getFontHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82352 = JR.as_i({
+jrN82387 = JR.as_i({
 ja33_0 = {
 ja32_0 = {
 (jh31, jv31) = JR.get_field($h, this, "customTextBox")
@@ -290,7 +290,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82352)
+return ($h, jrN82387)
     }
 
     jm_CustomTextBoxIndexedAnimation_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -328,7 +328,7 @@ var $l_z = JR.as_i(JR.arg(jargs, 3))
     jm_CustomTextBoxIndexedAnimation_getWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomTextBoxIndexedAnimation_getWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82643 = JR.as_i({
+jrN82678 = JR.as_i({
 (jh36, jv36) = JR.call_super($h, "IndexedAnimation", this, "getWidth_0", [])
 $h = jh36
 jv36
@@ -336,7 +336,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82643)
+return ($h, jrN82678)
     }
 
     jinit_CustomTextBoxIndexedAnimation_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -56,7 +56,7 @@ return ($h, JNull)
     jm_ScoreableAddOnlyForHud_getScoreHudWidget_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScoreableAddOnlyForHud_getScoreHudWidget_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68171 = {
+jrN68174 = {
 (jh4, jv4) = JR.get_field($h, this, "scoreHudWidget")
 $h = jh4
 jv4
@@ -64,7 +64,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68171)
+return ($h, jrN68174)
     }
 
     jinit_ScoreableAddOnlyForHud_1 : Heap, JV, List(JV) -> (Heap, JV)

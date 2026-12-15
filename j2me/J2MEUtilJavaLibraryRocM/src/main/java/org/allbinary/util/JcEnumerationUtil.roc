@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_EnumerationUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_EnumerationUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66453 = {
+jrN66455 = {
 (jh3, jv3) = JR.get_static($h, "EnumerationUtil", "instance")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66453)
+return ($h, jrN66455)
     }
 
     jm_EnumerationUtil_hasMoreElements_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_EnumerationUtil_hasMoreElements_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_enumeration = JR.arg(jargs, 0)
-jrN66522 = {
+jrN66524 = {
 (jh4, jv4) = JR.call($h, $l_enumeration, "hasMoreElements_0", [])
 $h = jh4
 jv4
@@ -57,14 +57,14 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66522)
+return ($h, jrN66524)
     }
 
     jm_EnumerationUtil_nextElement_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_EnumerationUtil_nextElement_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_enumeration = JR.arg(jargs, 0)
-jrN66606 = {
+jrN66608 = {
 (jh5, jv5) = JR.call($h, $l_enumeration, "nextElement_0", [])
 $h = jh5
 jv5
@@ -72,7 +72,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66606)
+return ($h, jrN66608)
     }
 
     jm_EnumerationUtil_getAsArray_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -89,7 +89,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN66795 = {
+jcN66797 = {
 (jh7, jv7) = JR.call($h, this, "hasMoreElements_1", [$l_enumeration])
 $h = jh7
 jv7
@@ -97,7 +97,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN66795) {
+if !JR.truth(jcN66797) {
 break
 }
 _ = {
@@ -118,7 +118,7 @@ return ($h, JNull)
 if $jj == 494 {
 $jj = 0
 }
-jrN66818 = {
+jrN66820 = {
 (jh10, jv10) = JR.call($h, $l_basicArrayList, "toArray_0", [])
 $h = jh10
 jv10
@@ -126,7 +126,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66818)
+return ($h, jrN66820)
     }
 
     jinit_EnumerationUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

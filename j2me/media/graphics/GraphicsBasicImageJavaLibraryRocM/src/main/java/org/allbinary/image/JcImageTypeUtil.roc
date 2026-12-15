@@ -112,7 +112,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN66749 = JR.eq({
+jcN66751 = JR.eq({
 (jh13, jv13) = JR.call($h, $l_mediaFileType, "compareTo_1", [$l_name])
 $h = jh13
 jv13
@@ -120,7 +120,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66749) {
+if JR.truth(jcN66751) {
 return ($h, JZ(Bool.True))
 }
 $l_index = JR.dec($l_index)
@@ -136,7 +136,7 @@ return ($h, JZ(Bool.False))
     jm_ImageTypeUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageTypeUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66948 = {
+jrN66950 = {
 (jh14, jv14) = JR.get_static($h, "ImageTypeUtil", "SINGLETON")
 $h = jh14
 jv14
@@ -144,7 +144,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66948)
+return ($h, jrN66950)
     }
 
     jinit_ImageTypeUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

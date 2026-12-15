@@ -21,7 +21,7 @@ var $h = jh0
     jm_BaseDropCellPositionGenerator_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseDropCellPositionGenerator_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69516 = {
+jrN69525 = {
 ja2_0 = {
 (jh1, jv1) = JR.call_inherited($h, this, "BaseDropCellPositionGenerator", "getClass_0", [])
 $h = jh1
@@ -34,7 +34,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69516)
+return ($h, jrN69525)
     }
 
     jm_BaseDropCellPositionGenerator_update_2 : Heap, JV, List(JV) -> (Heap, JV)

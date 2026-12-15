@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_SelectRTSLayerVisitorFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectRTSLayerVisitorFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68783 = {
+jrN68791 = {
 (jh3, jv3) = JR.get_static($h, "SelectRTSLayerVisitorFactory", "instance")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68783)
+return ($h, jrN68791)
     }
 
     jm_SelectRTSLayerVisitorFactory_create_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectRTSLayerVisitorFactory_create_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_selectedRTSLayersPlayerGameInput = JR.arg(jargs, 0)
-jrN68855 = {
+jrN68863 = {
 (jh4, jv4) = JR.new($h, "SelectRTSLayerVisitor", [])
 $h = jh4
 jv4
@@ -57,7 +57,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68855)
+return ($h, jrN68863)
     }
 
     jinit_SelectRTSLayerVisitorFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -44,7 +44,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69626 = JR.eq($l_collisionType, {
+jcN69651 = JR.eq($l_collisionType, {
 (jh4, jv4) = JR.get_field($h, $l_collisionTypeFactory, "PICKUP")
 $h = jh4
 jv4
@@ -52,9 +52,9 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69626) {
+if JR.truth(jcN69651) {
 } else {
-jcN69658 = JR.eq($l_collisionType, {
+jcN69683 = JR.eq($l_collisionType, {
 (jh5, jv5) = JR.get_field($h, $l_collisionTypeFactory, "COLLISION")
 $h = jh5
 jv5
@@ -62,8 +62,8 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69658) {
-jrN69903 = {
+if JR.truth(jcN69683) {
+jrN69928 = {
 (jh6, jv6) = JR.call_super($h, "CollidableDestroyableDamageableBehavior", this, "isCollision_2", [$l_ownerLayer, $l_collidableInterfaceCompositeInterface])
 $h = jh6
 jv6
@@ -71,9 +71,9 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69903)
+return ($h, jrN69928)
 } else {
-jcN69695 = (if JR.truth((if JR.truth((if JR.truth(JR.le({
+jcN69720 = (if JR.truth((if JR.truth((if JR.truth(JR.le({
 (jh7, jv7) = JR.call($h, $l_collidableInterfaceCompositeInterface, "getX2_0", [])
 $h = jh7
 jv7
@@ -121,7 +121,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69695) {
+if JR.truth(jcN69720) {
 return ($h, JZ(Bool.False))
 } else {
 return ($h, JZ(Bool.True))
@@ -157,7 +157,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70167 = JR.eq($l_collisionType, {
+jcN70192 = JR.eq($l_collisionType, {
 (jh18, jv18) = JR.get_field($h, $l_collisionTypeFactory, "PICKUP")
 $h = jh18
 jv18
@@ -165,9 +165,9 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70167) {
+if JR.truth(jcN70192) {
 } else {
-jcN70199 = JR.eq($l_collisionType, {
+jcN70224 = JR.eq($l_collisionType, {
 (jh19, jv19) = JR.get_field($h, $l_collisionTypeFactory, "COLLISION")
 $h = jh19
 jv19
@@ -175,7 +175,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70199) {
+if JR.truth(jcN70224) {
 _ = {
 (jh20, jv20) = JR.call_super($h, "CollidableDestroyableDamageableBehavior", this, "collide_2", [$l_ownerLayer, $l_collidableInterfaceCompositeInterface])
 $h = jh20

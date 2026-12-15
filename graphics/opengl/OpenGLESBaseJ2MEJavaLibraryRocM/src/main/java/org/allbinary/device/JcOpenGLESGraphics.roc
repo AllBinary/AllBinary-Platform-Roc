@@ -85,7 +85,7 @@ var $h = jh0
     jm_OpenGLESGraphics_getGlP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLESGraphics_getGlP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71081 = {
+jrN71086 = {
 (jh5, jv5) = JR.get_field($h, this, "gl")
 $h = jh5
 jv5
@@ -93,7 +93,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71081)
+return ($h, jrN71086)
     }
 
     jm_OpenGLESGraphics_setFontDebug_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -101,12 +101,12 @@ return ($h, jrN71081)
 var $h = jh0
 var $l_font = JR.arg(jargs, 0)
 var $l_fontDebug = JR.arg(jargs, 1)
-jtN71126 = {
+jtN71131 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN71126)
+$h = JR.throw($h, jtN71131)
 return ($h, JNull)
     }
 

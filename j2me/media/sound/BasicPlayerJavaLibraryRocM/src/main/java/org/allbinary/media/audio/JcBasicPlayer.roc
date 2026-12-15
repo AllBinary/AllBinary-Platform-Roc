@@ -47,7 +47,7 @@ var $h = jh0
     jm_BasicPlayer_getContentType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicPlayer_getContentType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79332 = {
+jrN79351 = {
 ja6_0 = {
 (jh5, jv5) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh5
@@ -60,14 +60,14 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79332)
+return ($h, jrN79351)
     }
 
     jm_BasicPlayer_getControl_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicPlayer_getControl_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_controlType = JR.arg(jargs, 0)
-jrN79401 = {
+jrN79420 = {
 (jh7, jv7) = JR.new($h, "NullControl", [])
 $h = jh7
 jv7
@@ -75,13 +75,13 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79401)
+return ($h, jrN79420)
     }
 
     jm_BasicPlayer_getControls_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicPlayer_getControls_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79478 = {
+jrN79497 = {
 (jh8, jv8) = JR.new_array($h, "L", 1, [JI(0)])
 $h = jh8
 jv8
@@ -89,7 +89,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79478)
+return ($h, jrN79497)
     }
 
     jm_BasicPlayer_close_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -102,7 +102,7 @@ var $h = jh0
     jm_BasicPlayer_addPlayerListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_playerListener = JR.arg(jargs, 0)
-jcN79583 = JR.not({
+jcN79602 = JR.not({
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "listenersList")
 $h = jh9
@@ -115,7 +115,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79583) {
+if JR.truth(jcN79602) {
 _ = {
 ja12_0 = {
 (jh11, jv11) = JR.get_field($h, this, "listenersList")
@@ -156,7 +156,7 @@ return ($h, JNull)
     jm_BasicPlayer_getState_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicPlayer_getState_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79813 = JR.as_i({
+jrN79832 = JR.as_i({
 (jh15, jv15) = JR.get_field($h, this, "stateP")
 $h = jh15
 jv15
@@ -164,7 +164,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79813)
+return ($h, jrN79832)
     }
 
     jm_BasicPlayer_setState_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -230,7 +230,7 @@ return ($h, JNull)
     jm_BasicPlayer_getLoopCount_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicPlayer_getLoopCount_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80234 = JR.as_i({
+jrN80253 = JR.as_i({
 (jh18, jv18) = JR.get_field($h, this, "loopCountP")
 $h = jh18
 jv18
@@ -238,7 +238,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80234)
+return ($h, jrN80253)
     }
 
     jm_BasicPlayer_setMediaTime_1 : Heap, JV, List(JV) -> (Heap, JV)

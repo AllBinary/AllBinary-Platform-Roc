@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_Processor_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Processor_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65980 = {
+jrN65981 = {
 (jh3, jv3) = JR.get_static($h, "Processor", "SINGLETON")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65980)
+return ($h, jrN65981)
     }
 
     jm_Processor_process_0 : Heap, JV, List(JV) -> (Heap, JV)

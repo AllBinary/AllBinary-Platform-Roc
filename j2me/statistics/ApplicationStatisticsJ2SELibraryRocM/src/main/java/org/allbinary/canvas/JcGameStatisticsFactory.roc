@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_GameStatisticsFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameStatisticsFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66563 = {
+jrN66565 = {
 (jh5, jv5) = JR.get_static($h, "GameStatisticsFactory", "instance")
 $h = jh5
 jv5
@@ -55,14 +55,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66563)
+return ($h, jrN66565)
     }
 
     jm_GameStatisticsFactory_add_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameStatisticsFactory_add_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_string = JR.arg(jargs, 0)
-jcN66663 = JR.gt({
+jcN66665 = JR.gt({
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "stringBuffer")
 $h = jh6
@@ -75,7 +75,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66663) {
+if JR.truth(jcN66665) {
 _ = {
 ja11_0 = {
 (jh8, jv8) = JR.get_field($h, this, "stringBuffer")
@@ -132,7 +132,7 @@ return ($h, JNull)
     jm_GameStatisticsFactory_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameStatisticsFactory_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66876 = {
+jrN66878 = {
 ja22_0 = {
 ja21_0 = {
 ja18_0 = {
@@ -170,7 +170,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66876)
+return ($h, jrN66878)
     }
 
     jinit_GameStatisticsFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -58,7 +58,7 @@ return ($h, JNull)
     jm_GeographicMapDirectionUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapDirectionUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66628 = {
+jrN66631 = {
 (jh6, jv6) = JR.get_static($h, "GeographicMapDirectionUtil", "instance")
 $h = jh6
 jv6
@@ -66,7 +66,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66628)
+return ($h, jrN66631)
     }
 
     jm_GeographicMapDirectionUtil_getDirectionFromCellPositionToAdjacentCellPosition_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -115,7 +115,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq(JR.sub($l_fromColumn, JI(1)), $l_goColumn)) {
-jrN67302 = {
+jrN67305 = {
 (jh12, jv12) = JR.get_field($h, $l_directionFactory, "LEFT")
 $h = jh12
 jv12
@@ -123,10 +123,10 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67302)
+return ($h, jrN67305)
 } else {
 if JR.truth(JR.eq(JR.add($l_fromColumn, JI(1)), $l_goColumn)) {
-jrN67274 = {
+jrN67277 = {
 (jh13, jv13) = JR.get_field($h, $l_directionFactory, "RIGHT")
 $h = jh13
 jv13
@@ -134,10 +134,10 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67274)
+return ($h, jrN67277)
 } else {
 if JR.truth(JR.eq(JR.sub($l_fromRow, JI(1)), $l_goRow)) {
-jrN67246 = {
+jrN67249 = {
 (jh14, jv14) = JR.get_field($h, $l_directionFactory, "UP")
 $h = jh14
 jv14
@@ -145,10 +145,10 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67246)
+return ($h, jrN67249)
 } else {
 if JR.truth(JR.eq(JR.add($l_fromRow, JI(1)), $l_goRow)) {
-jrN67218 = {
+jrN67221 = {
 (jh15, jv15) = JR.get_field($h, $l_directionFactory, "DOWN")
 $h = jh15
 jv15
@@ -156,10 +156,10 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67218)
+return ($h, jrN67221)
 } else {
 if JR.truth(JR.eq($l_fromGeographicMapCellPosition, $l_toGeographicMapCellPosition)) {
-jrN67190 = {
+jrN67193 = {
 (jh16, jv16) = JR.get_field($h, $l_directionFactory, "NO_DIRECTION")
 $h = jh16
 jv16
@@ -167,14 +167,14 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67190)
+return ($h, jrN67193)
 } else {
 if JR.truth((if JR.truth(JR.eq($l_fromRow, $l_goRow)) {
 JR.eq($l_fromColumn, $l_goColumn)
 } else {
 JZ(Bool.False)
 })) {
-jtN67148 = {
+jtN67151 = {
 ja18_1 = [{
 (jh17, jv17) = JR.get_field($h, this, "MESSAGE")
 $h = jh17
@@ -184,7 +184,7 @@ jv17
 $h = jh18
 jv18
 }
-$h = JR.throw($h, jtN67148)
+$h = JR.throw($h, jtN67151)
 return ($h, JNull)
 }
 }
@@ -192,7 +192,7 @@ return ($h, JNull)
 }
 }
 }
-jrN67325 = {
+jrN67328 = {
 (jh19, jv19) = JR.get_field($h, $l_directionFactory, "NOT_BORDERED_WITH")
 $h = jh19
 jv19
@@ -200,7 +200,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67325)
+return ($h, jrN67328)
     }
 
     jm_GeographicMapDirectionUtil_getEightDirectionFromCellPositionToAdjacentCellPosition_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -250,7 +250,7 @@ return ($h, JNull)
 }
 if JR.truth(JR.eq($l_fromRow, $l_goRow)) {
 if JR.truth(JR.eq(JR.sub($l_fromColumn, JI(1)), $l_goColumn)) {
-jrN68324 = {
+jrN68327 = {
 (jh25, jv25) = JR.get_field($h, $l_directionFactory, "LEFT")
 $h = jh25
 jv25
@@ -258,10 +258,10 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68324)
+return ($h, jrN68327)
 } else {
 if JR.truth(JR.eq(JR.add($l_fromColumn, JI(1)), $l_goColumn)) {
-jrN68296 = {
+jrN68299 = {
 (jh26, jv26) = JR.get_field($h, $l_directionFactory, "RIGHT")
 $h = jh26
 jv26
@@ -269,13 +269,13 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68296)
+return ($h, jrN68299)
 }
 }
 } else {
 if JR.truth(JR.eq(JR.sub($l_fromRow, JI(1)), $l_goRow)) {
 if JR.truth(JR.eq($l_fromColumn, $l_goColumn)) {
-jrN68072 = {
+jrN68075 = {
 (jh27, jv27) = JR.get_field($h, $l_directionFactory, "UP")
 $h = jh27
 jv27
@@ -283,10 +283,10 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68072)
+return ($h, jrN68075)
 }
 if JR.truth(JR.eq(JR.sub($l_fromColumn, JI(1)), $l_goColumn)) {
-jrN68194 = {
+jrN68197 = {
 (jh28, jv28) = JR.get_field($h, $l_directionFactory, "UP_LEFT")
 $h = jh28
 jv28
@@ -294,10 +294,10 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68194)
+return ($h, jrN68197)
 } else {
 if JR.truth(JR.eq(JR.add($l_fromColumn, JI(1)), $l_goColumn)) {
-jrN68166 = {
+jrN68169 = {
 (jh29, jv29) = JR.get_field($h, $l_directionFactory, "UP_RIGHT")
 $h = jh29
 jv29
@@ -305,13 +305,13 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68166)
+return ($h, jrN68169)
 }
 }
 } else {
 if JR.truth(JR.eq(JR.add($l_fromRow, JI(1)), $l_goRow)) {
 if JR.truth(JR.eq($l_fromColumn, $l_goColumn)) {
-jrN67890 = {
+jrN67893 = {
 (jh30, jv30) = JR.get_field($h, $l_directionFactory, "DOWN")
 $h = jh30
 jv30
@@ -319,10 +319,10 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67890)
+return ($h, jrN67893)
 }
 if JR.truth(JR.eq(JR.sub($l_fromColumn, JI(1)), $l_goColumn)) {
-jrN68012 = {
+jrN68015 = {
 (jh31, jv31) = JR.get_field($h, $l_directionFactory, "DOWN_LEFT")
 $h = jh31
 jv31
@@ -330,10 +330,10 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68012)
+return ($h, jrN68015)
 } else {
 if JR.truth(JR.eq(JR.add($l_fromColumn, JI(1)), $l_goColumn)) {
-jrN67984 = {
+jrN67987 = {
 (jh32, jv32) = JR.get_field($h, $l_directionFactory, "DOWN_RIGHT")
 $h = jh32
 jv32
@@ -341,12 +341,12 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67984)
+return ($h, jrN67987)
 }
 }
 } else {
 if JR.truth(JR.eq($l_fromGeographicMapCellPosition, $l_toGeographicMapCellPosition)) {
-jrN67833 = {
+jrN67836 = {
 (jh33, jv33) = JR.get_field($h, $l_directionFactory, "NO_DIRECTION")
 $h = jh33
 jv33
@@ -354,14 +354,14 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67833)
+return ($h, jrN67836)
 } else {
 if JR.truth((if JR.truth(JR.eq($l_fromRow, $l_goRow)) {
 JR.eq($l_fromColumn, $l_goColumn)
 } else {
 JZ(Bool.False)
 })) {
-jtN67791 = {
+jtN67794 = {
 ja35_1 = [{
 (jh34, jv34) = JR.get_field($h, this, "MESSAGE")
 $h = jh34
@@ -371,14 +371,14 @@ jv34
 $h = jh35
 jv35
 }
-$h = JR.throw($h, jtN67791)
+$h = JR.throw($h, jtN67794)
 return ($h, JNull)
 }
 }
 }
 }
 }
-jrN68350 = {
+jrN68353 = {
 (jh36, jv36) = JR.get_field($h, $l_directionFactory, "NOT_BORDERED_WITH")
 $h = jh36
 jv36
@@ -386,7 +386,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68350)
+return ($h, jrN68353)
     }
 
     jm_GeographicMapDirectionUtil_getDirectionFromCellPositionToCellPosition_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -435,7 +435,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.gt($l_fromColumn, $l_goColumn)) {
-jrN68832 = {
+jrN68835 = {
 (jh42, jv42) = JR.get_field($h, $l_directionFactory, "LEFT")
 $h = jh42
 jv42
@@ -443,10 +443,10 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68832)
+return ($h, jrN68835)
 } else {
 if JR.truth(JR.lt($l_fromColumn, $l_goColumn)) {
-jrN68804 = {
+jrN68807 = {
 (jh43, jv43) = JR.get_field($h, $l_directionFactory, "RIGHT")
 $h = jh43
 jv43
@@ -454,10 +454,10 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68804)
+return ($h, jrN68807)
 } else {
 if JR.truth(JR.gt($l_fromRow, $l_goRow)) {
-jrN68776 = {
+jrN68779 = {
 (jh44, jv44) = JR.get_field($h, $l_directionFactory, "UP")
 $h = jh44
 jv44
@@ -465,10 +465,10 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68776)
+return ($h, jrN68779)
 } else {
 if JR.truth(JR.lt($l_fromRow, $l_goRow)) {
-jrN68748 = {
+jrN68751 = {
 (jh45, jv45) = JR.get_field($h, $l_directionFactory, "DOWN")
 $h = jh45
 jv45
@@ -476,7 +476,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68748)
+return ($h, jrN68751)
 }
 }
 }
@@ -537,7 +537,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN69085 = {
+jtN69088 = {
 ja58_1 = [{
 ja57_0 = {
 ja56_0 = {
@@ -557,7 +557,7 @@ jv57
 $h = jh58
 jv58
 }
-$h = JR.throw($h, jtN69085)
+$h = JR.throw($h, jtN69088)
 return ($h, JNull)
     }
 
@@ -607,7 +607,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_fromGeographicMapCellPosition, $l_toGeographicMapCellPosition)) {
-jrN70052 = {
+jrN70055 = {
 (jh64, jv64) = JR.get_field($h, $l_directionFactory, "NO_DIRECTION")
 $h = jh64
 jv64
@@ -615,11 +615,11 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70052)
+return ($h, jrN70055)
 } else {
 if JR.truth(JR.eq($l_fromRow, $l_goRow)) {
 if JR.truth(JR.gt($l_fromColumn, $l_goColumn)) {
-jrN70021 = {
+jrN70024 = {
 (jh65, jv65) = JR.get_field($h, $l_directionFactory, "LEFT")
 $h = jh65
 jv65
@@ -627,10 +627,10 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70021)
+return ($h, jrN70024)
 } else {
 if JR.truth(JR.lt($l_fromColumn, $l_goColumn)) {
-jrN69993 = {
+jrN69996 = {
 (jh66, jv66) = JR.get_field($h, $l_directionFactory, "RIGHT")
 $h = jh66
 jv66
@@ -638,13 +638,13 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69993)
+return ($h, jrN69996)
 }
 }
 } else {
 if JR.truth(JR.gt($l_fromRow, $l_goRow)) {
 if JR.truth(JR.gt($l_fromColumn, $l_goColumn)) {
-jrN69909 = {
+jrN69912 = {
 (jh67, jv67) = JR.get_field($h, $l_directionFactory, "UP_LEFT")
 $h = jh67
 jv67
@@ -652,10 +652,10 @@ jv67
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69909)
+return ($h, jrN69912)
 } else {
 if JR.truth(JR.lt($l_fromColumn, $l_goColumn)) {
-jrN69881 = {
+jrN69884 = {
 (jh68, jv68) = JR.get_field($h, $l_directionFactory, "UP_RIGHT")
 $h = jh68
 jv68
@@ -663,10 +663,10 @@ jv68
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69881)
+return ($h, jrN69884)
 } else {
 if JR.truth(JR.eq($l_fromColumn, $l_goColumn)) {
-jrN69853 = {
+jrN69856 = {
 (jh69, jv69) = JR.get_field($h, $l_directionFactory, "UP")
 $h = jh69
 jv69
@@ -674,14 +674,14 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69853)
+return ($h, jrN69856)
 }
 }
 }
 } else {
 if JR.truth(JR.lt($l_fromRow, $l_goRow)) {
 if JR.truth(JR.gt($l_fromColumn, $l_goColumn)) {
-jrN69745 = {
+jrN69748 = {
 (jh70, jv70) = JR.get_field($h, $l_directionFactory, "DOWN_LEFT")
 $h = jh70
 jv70
@@ -689,10 +689,10 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69745)
+return ($h, jrN69748)
 } else {
 if JR.truth(JR.lt($l_fromColumn, $l_goColumn)) {
-jrN69717 = {
+jrN69720 = {
 (jh71, jv71) = JR.get_field($h, $l_directionFactory, "DOWN_RIGHT")
 $h = jh71
 jv71
@@ -700,10 +700,10 @@ jv71
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69717)
+return ($h, jrN69720)
 } else {
 if JR.truth(JR.eq($l_fromColumn, $l_goColumn)) {
-jrN69689 = {
+jrN69692 = {
 (jh72, jv72) = JR.get_field($h, $l_directionFactory, "DOWN")
 $h = jh72
 jv72
@@ -711,7 +711,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69689)
+return ($h, jrN69692)
 }
 }
 }
@@ -783,7 +783,7 @@ jv81
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN70282 = {
+jtN70285 = {
 ja83_1 = [{
 (jh82, jv82) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh82
@@ -793,7 +793,7 @@ jv82
 $h = jh83
 jv83
 }
-$h = JR.throw($h, jtN70282)
+$h = JR.throw($h, jtN70285)
 return ($h, JNull)
     }
 

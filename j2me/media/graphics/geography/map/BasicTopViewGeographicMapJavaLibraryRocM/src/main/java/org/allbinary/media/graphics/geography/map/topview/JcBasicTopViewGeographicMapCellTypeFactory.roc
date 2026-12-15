@@ -21,7 +21,7 @@ var $h = jh0
     jm_BasicTopViewGeographicMapCellTypeFactory_getStartType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicTopViewGeographicMapCellTypeFactory_getStartType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70962 = JR.as_i(JR.sub({
+jrN71009 = JR.as_i(JR.sub({
 (jh1, jv1) = JR.get_field($h, this, "maxTileId")
 $h = jh1
 jv1
@@ -29,13 +29,13 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70962)
+return ($h, jrN71009)
     }
 
     jm_BasicTopViewGeographicMapCellTypeFactory_getEndType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicTopViewGeographicMapCellTypeFactory_getEndType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71027 = JR.as_i(JR.sub({
+jrN71074 = JR.as_i(JR.sub({
 (jh2, jv2) = JR.get_field($h, this, "maxTileId")
 $h = jh2
 jv2
@@ -43,13 +43,13 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71027)
+return ($h, jrN71074)
     }
 
     jm_BasicTopViewGeographicMapCellTypeFactory_getEmptyType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicTopViewGeographicMapCellTypeFactory_getEmptyType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71092 = JR.as_i({
+jrN71139 = JR.as_i({
 ja5_0 = {
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "FLOOR_CELL_TYPE")
@@ -67,14 +67,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71092)
+return ($h, jrN71139)
     }
 
     jm_BasicTopViewGeographicMapCellTypeFactory_isPath_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicTopViewGeographicMapCellTypeFactory_isPath_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellType = JR.arg(jargs, 0)
-jcN71160 = {
+jcN71207 = {
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "FLOOR_CELL_TYPE")
 $h = jh6
@@ -87,7 +87,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71160) {
+if JR.truth(jcN71207) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -96,7 +96,7 @@ return ($h, JZ(Bool.False))
     jm_BasicTopViewGeographicMapCellTypeFactory_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicTopViewGeographicMapCellTypeFactory_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71274 = {
+jrN71321 = {
 ja37_0 = {
 ja36_0 = {
 ja33_0 = {
@@ -249,7 +249,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71274)
+return ($h, jrN71321)
     }
 
     jinit_BasicTopViewGeographicMapCellTypeFactory_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -337,7 +337,7 @@ if JR.pend($h) {
 return ($h, this)
 }
 var $l_type = JR.as_i(JI(0))
-jcN68720 = JR.eq({
+jcN68767 = JR.eq({
 (jh49, jv49) = JR.aget($h, $l_geographicMapCellTypeArray, $l_type)
 $h = jh49
 jv49
@@ -345,7 +345,7 @@ jv49
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN68720) {
+if JR.truth(jcN68767) {
 _ = {
 ja52_1 = [{
 ja51_0 = {
@@ -431,7 +431,7 @@ jv59
 if JR.pend($h) {
 return ($h, this)
 }
-jcN69427 = {
+jcN69474 = {
 ja61_0 = $l_key
 ja61_2 = [{
 (jh60, jv60) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "WALL")
@@ -445,7 +445,7 @@ jv61
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN69427) {
+if JR.truth(jcN69474) {
 $l_basicPlatormGeographicMapCellType = {
 ja63_1 = [{
 (jh62, jv62) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "WALL")
@@ -461,7 +461,7 @@ return ($h, this)
 }
 $l_BLOCK_CELL_TYPE = $l_basicPlatormGeographicMapCellType
 } else {
-jcN69465 = {
+jcN69512 = {
 ja65_0 = $l_key
 ja65_2 = [{
 (jh64, jv64) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "OFF_MAP")
@@ -475,7 +475,7 @@ jv65
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN69465) {
+if JR.truth(jcN69512) {
 $l_basicPlatormGeographicMapCellType = {
 ja67_1 = [{
 (jh66, jv66) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "OFF_MAP")
@@ -491,7 +491,7 @@ return ($h, this)
 }
 $l_OFF_MAP_CELL_TYPE = $l_basicPlatormGeographicMapCellType
 } else {
-jcN69503 = {
+jcN69550 = {
 ja69_0 = $l_key
 ja69_2 = [{
 (jh68, jv68) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "FLOOR")
@@ -505,7 +505,7 @@ jv69
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN69503) {
+if JR.truth(jcN69550) {
 $l_basicPlatormGeographicMapCellType = {
 ja71_1 = [{
 (jh70, jv70) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "FLOOR")
@@ -521,7 +521,7 @@ return ($h, this)
 }
 $l_FLOOR_CELL_TYPE = $l_basicPlatormGeographicMapCellType
 } else {
-jcN69541 = {
+jcN69588 = {
 ja73_0 = $l_key
 ja73_2 = [{
 (jh72, jv72) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "DOOR")
@@ -535,7 +535,7 @@ jv73
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN69541) {
+if JR.truth(jcN69588) {
 $l_basicPlatormGeographicMapCellType = {
 ja75_1 = [{
 (jh74, jv74) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "DOOR")
@@ -551,7 +551,7 @@ return ($h, this)
 }
 $l_DOOR_CELL_TYPE = $l_basicPlatormGeographicMapCellType
 } else {
-jcN69579 = {
+jcN69626 = {
 ja77_0 = $l_key
 ja77_2 = [{
 (jh76, jv76) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "STAIRS_UP")
@@ -565,7 +565,7 @@ jv77
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN69579) {
+if JR.truth(jcN69626) {
 $l_basicPlatormGeographicMapCellType = {
 ja79_1 = [{
 (jh78, jv78) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "STAIRS_UP")
@@ -581,7 +581,7 @@ return ($h, this)
 }
 $l_STAIRS_UP_CELL_TYPE = $l_basicPlatormGeographicMapCellType
 } else {
-jcN69617 = {
+jcN69664 = {
 ja81_0 = $l_key
 ja81_2 = [{
 (jh80, jv80) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "STAIRS_DOWN")
@@ -595,7 +595,7 @@ jv81
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN69617) {
+if JR.truth(jcN69664) {
 $l_basicPlatormGeographicMapCellType = {
 ja83_1 = [{
 (jh82, jv82) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "STAIRS_DOWN")
@@ -611,7 +611,7 @@ return ($h, this)
 }
 $l_STAIRS_DOWN_CELL_TYPE = $l_basicPlatormGeographicMapCellType
 } else {
-jcN69655 = {
+jcN69702 = {
 ja85_0 = $l_key
 ja85_2 = [{
 (jh84, jv84) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "OTHER")
@@ -625,7 +625,7 @@ jv85
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN69655) {
+if JR.truth(jcN69702) {
 $l_basicPlatormGeographicMapCellType = {
 ja87_1 = [{
 (jh86, jv86) = JR.get_field($h, $l_basicTopViewGeographicMapStrings, "OTHER")
@@ -649,7 +649,7 @@ $l_OTHER_CELL_TYPE = $l_basicPlatormGeographicMapCellType
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 1564 {
+if $jj == 1582 {
 $jj = 0
 }
 {}
@@ -718,7 +718,7 @@ jv95
 if JR.pend($h) {
 return ($h, this)
 }
-jcN70647 = JR.eq({
+jcN70694 = JR.eq({
 (jh96, jv96) = JR.aget($h, $l_geographicMapCellTypeArray, $l_type)
 $h = jh96
 jv96
@@ -726,7 +726,7 @@ jv96
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN70647) {
+if JR.truth(jcN70694) {
 _ = {
 ja98_1 = [{
 (jh97, jv97) = JR.get_field($h, $l_commonStrings, "START")
@@ -750,7 +750,7 @@ jv99
 if JR.pend($h) {
 return ($h, this)
 }
-jcN70777 = JR.eq({
+jcN70824 = JR.eq({
 (jh100, jv100) = JR.aget($h, $l_geographicMapCellTypeArray, $l_type)
 $h = jh100
 jv100
@@ -758,7 +758,7 @@ jv100
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN70777) {
+if JR.truth(jcN70824) {
 _ = {
 ja102_1 = [{
 (jh101, jv101) = JR.get_field($h, $l_commonStrings, "START")

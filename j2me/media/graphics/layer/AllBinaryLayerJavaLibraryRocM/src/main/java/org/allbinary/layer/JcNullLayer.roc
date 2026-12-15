@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NullLayer_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullLayer_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67413 = {
+jrN67416 = {
 (jh3, jv3) = JR.get_static($h, "NullLayer", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67413)
+return ($h, jrN67416)
     }
 
     jm_NullLayer_paint_1 : Heap, JV, List(JV) -> (Heap, JV)

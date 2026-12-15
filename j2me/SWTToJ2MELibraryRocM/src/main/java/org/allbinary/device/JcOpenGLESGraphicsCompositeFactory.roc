@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_OpenGLESGraphicsCompositeFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLESGraphicsCompositeFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66104 = {
+jrN66105 = {
 (jh5, jv5) = JR.get_static($h, "OpenGLESGraphicsCompositeFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66104)
+return ($h, jrN66105)
     }
 
     jm_OpenGLESGraphicsCompositeFactory_set_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -76,7 +76,7 @@ return ($h, JNull)
     jm_OpenGLESGraphicsCompositeFactory_get_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLESGraphicsCompositeFactory_get_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66277 = {
+jrN66278 = {
 (jh7, jv7) = JR.get_field($h, this, "openGLESGraphicsFactory")
 $h = jh7
 jv7
@@ -84,7 +84,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66277)
+return ($h, jrN66278)
     }
 
     jinit_OpenGLESGraphicsCompositeFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

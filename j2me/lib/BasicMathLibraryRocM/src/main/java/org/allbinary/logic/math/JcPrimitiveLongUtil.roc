@@ -66,7 +66,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67711 = JR.ne({
+jcN67712 = JR.ne({
 (jh8, jv8) = JR.rem($h, $l_powerOfTen, JI(10))
 $h = jh8
 jv8
@@ -74,7 +74,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67711) {
+if JR.truth(jcN67712) {
 var $l_logUtil = {
 (jh9, jv9) = JR.call_static($h, "LogUtil", "getInstance_0", [])
 $h = jh9
@@ -131,7 +131,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68516 = {
+jrN68517 = {
 ja18_0 = {
 ja17_0 = {
 (jh16, jv16) = JR.get_field($h, this, "primitiveLongSingleton")
@@ -149,9 +149,9 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68516)
+return ($h, jrN68517)
 }
-jcN68554 = JR.gt($l_value, {
+jcN68555 = JR.gt($l_value, {
 (jh19, jv19) = JR.get_field($h, this, "maxValue")
 $h = jh19
 jv19
@@ -159,7 +159,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68554) {
+if JR.truth(jcN68555) {
 _ = {
 (jh20, jv20) = JR.call($h, this, "setCurrentTotalDigits_1", [JI(3)])
 $h = jh20
@@ -168,7 +168,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68608 = {
+jrN68609 = {
 ja22_0 = {
 (jh21, jv21) = JR.get_field($h, this, "primitiveLongSingleton")
 $h = jh21
@@ -181,7 +181,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68608)
+return ($h, jrN68609)
 }
 var $l_index = JR.as_i(JI(0))
 var $l_div = JR.as_i({
@@ -223,9 +223,9 @@ $h = jh25
 jv25
 }
 ja29_1 = {
-jtN68895 = $l_index
-$l_index = JR.inc(jtN68895)
-jtN68895
+jtN68896 = $l_index
+$l_index = JR.inc(jtN68896)
+jtN68896
 }
 ja29_2 = JR.as_c({
 ja28_0 = {
@@ -272,7 +272,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69080 = {
+jrN69081 = {
 (jh32, jv32) = JR.get_field($h, this, "charArray")
 $h = jh32
 jv32
@@ -280,7 +280,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69080)
+return ($h, jrN69081)
     }
 
     jm_PrimitiveLongUtil_setCurrentTotalDigits_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -301,7 +301,7 @@ return ($h, JNull)
     jm_PrimitiveLongUtil_getCurrentTotalDigits_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PrimitiveLongUtil_getCurrentTotalDigits_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69219 = JR.as_i({
+jrN69220 = JR.as_i({
 (jh34, jv34) = JR.get_field($h, this, "currentTotalDigits")
 $h = jh34
 jv34
@@ -309,13 +309,13 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69219)
+return ($h, jrN69220)
     }
 
     jm_PrimitiveLongUtil_getMaxDigits_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PrimitiveLongUtil_getMaxDigits_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69260 = JR.as_i({
+jrN69261 = JR.as_i({
 (jh35, jv35) = JR.get_field($h, this, "maxDigits")
 $h = jh35
 jv35
@@ -323,7 +323,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69260)
+return ($h, jrN69261)
     }
 
     jinit_PrimitiveLongUtil_2 : Heap, JV, List(JV) -> (Heap, JV)

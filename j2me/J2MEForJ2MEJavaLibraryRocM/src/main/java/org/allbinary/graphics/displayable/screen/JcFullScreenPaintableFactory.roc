@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_FullScreenPaintableFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FullScreenPaintableFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65803 = {
+jrN65804 = {
 (jh5, jv5) = JR.get_static($h, "FullScreenPaintableFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65803)
+return ($h, jrN65804)
     }
 
     jinit_FullScreenPaintableFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

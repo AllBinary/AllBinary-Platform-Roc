@@ -74,7 +74,7 @@ var $h = jh0
     jm_RTSLayerCompositePaintable_update_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_rtsLayer = JR.arg(jargs, 0)
-jcN76188 = {
+jcN76233 = {
 (jh9, jv9) = JR.call($h, $l_rtsLayer, "isUpgradeable_0", [])
 $h = jh9
 jv9
@@ -82,7 +82,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76188) {
+if JR.truth(jcN76233) {
 _ = {
 ja16_2 = [{
 ja15_0 = {
@@ -141,7 +141,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN76351 = {
+jcN76396 = {
 (jh20, jv20) = JR.call($h, $l_rtsLayer, "isDowngradeable_0", [])
 $h = jh20
 jv20
@@ -149,7 +149,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76351) {
+if JR.truth(jcN76396) {
 _ = {
 ja27_2 = [{
 ja26_0 = {
@@ -300,7 +300,7 @@ return ($h, JNull)
     jm_RTSLayerCompositePaintable_getUpgradeCost_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayerCompositePaintable_getUpgradeCost_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76840 = {
+jrN76885 = {
 (jh44, jv44) = JR.get_field($h, this, "upgradeCost")
 $h = jh44
 jv44
@@ -308,7 +308,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76840)
+return ($h, jrN76885)
     }
 
     jm_RTSLayerCompositePaintable_setDownGradeCost_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -329,7 +329,7 @@ return ($h, JNull)
     jm_RTSLayerCompositePaintable_getDownGradeCost_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayerCompositePaintable_getDownGradeCost_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76958 = {
+jrN77003 = {
 (jh46, jv46) = JR.get_field($h, this, "downGradeCost")
 $h = jh46
 jv46
@@ -337,7 +337,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76958)
+return ($h, jrN77003)
     }
 
     jinit_RTSLayerCompositePaintable_1 : Heap, JV, List(JV) -> (Heap, JV)

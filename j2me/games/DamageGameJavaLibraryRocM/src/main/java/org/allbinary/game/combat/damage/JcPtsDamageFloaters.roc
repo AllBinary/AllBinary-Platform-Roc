@@ -307,7 +307,7 @@ while Bool.True {
 if !JR.truth(JR.ge($l_index, JI(0))) {
 break
 }
-jcN71339 = JR.ne({
+jcN71348 = JR.ne({
 ja47_0 = {
 (jh46, jv46) = JR.get_field($h, this, "lastDamage")
 $h = jh46
@@ -320,7 +320,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71339) {
+if JR.truth(jcN71348) {
 var $l_delta = JR.as_i(JR.mul(JI(10), (JR.add($l_index, JI(2)))))
 _ = {
 ja51_0 = {

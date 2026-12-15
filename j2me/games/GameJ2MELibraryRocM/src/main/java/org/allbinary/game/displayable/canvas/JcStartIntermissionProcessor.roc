@@ -55,7 +55,7 @@ var $h = jh0
     jm_StartIntermissionProcessor_process_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartIntermissionProcessor_process_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN81604 = {
+jcN81636 = {
 ja10_0 = {
 ja8_0 = {
 ja7_0 = {
@@ -83,7 +83,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81604) {
+if JR.truth(jcN81636) {
 _ = {
 ja14_0 = {
 (jh11, jv11) = JR.get_field($h, this, "logUtil")

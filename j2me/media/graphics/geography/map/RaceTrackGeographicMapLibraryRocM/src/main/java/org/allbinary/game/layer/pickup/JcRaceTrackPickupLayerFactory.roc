@@ -21,7 +21,7 @@ var $h = jh0
     jm_RaceTrackPickupLayerFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackPickupLayerFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71320 = {
+jrN71350 = {
 (jh1, jv1) = JR.new($h, "RaceTrackPickupLayer", [])
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71320)
+return ($h, jrN71350)
     }
 
     jinit_RaceTrackPickupLayerFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

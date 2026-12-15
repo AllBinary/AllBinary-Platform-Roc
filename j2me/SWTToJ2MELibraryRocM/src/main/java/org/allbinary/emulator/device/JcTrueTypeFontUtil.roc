@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_TrueTypeFontUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TrueTypeFontUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78804 = {
+jrN79505 = {
 (jh7, jv7) = JR.get_static($h, "TrueTypeFontUtil", "instance")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78804)
+return ($h, jrN79505)
     }
 
     jm_TrueTypeFontUtil_getFontBitmapGL_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -80,7 +80,7 @@ var $l_filename = JR.arg(jargs, 1)
 var $l_cellSize = JR.as_i(JR.arg(jargs, 2))
 var $l_basicColor = JR.arg(jargs, 3)
 while Bool.True {
-jcN80073 = JR.eq({
+jcN80774 = JR.eq({
 (jh8, jv8) = JR.get_field($h, this, "fontImage")
 $h = jh8
 jv8
@@ -92,7 +92,7 @@ jv9
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN80073) {
+if JR.truth(jcN80774) {
 var $l_canvasStrings = {
 (jh10, jv10) = JR.call_static($h, "CanvasStrings", "getInstance_0", [])
 $h = jh10
@@ -109,7 +109,7 @@ jv11
 if JR.pend($h) {
 break
 }
-jcN80235 = (if JR.truth({
+jcN80936 = (if JR.truth({
 (jh12, jv12) = JR.call($h, $l_openGLCapabilities, "isTextureSizeValid_1", [JI(1024)])
 $h = jh12
 jv12
@@ -125,7 +125,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN80235) {
+if JR.truth(jcN80936) {
 var $l_FONT_ATLAS_1024 = JR.s("/font_1024.png")
 var $l_image = {
 ja16_2 = [{
@@ -178,7 +178,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN80286 = {
+jcN80987 = {
 (jh22, jv22) = JR.call($h, $l_openGLCapabilities, "isTextureSizeValid_1", [JI(512)])
 $h = jh22
 jv22
@@ -186,7 +186,7 @@ jv22
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN80286) {
+if JR.truth(jcN80987) {
 var $l_FONT_ATLAS_512 = JR.s("/font_512.png")
 var $l_image = {
 ja25_2 = [{
@@ -292,7 +292,7 @@ break
 }
 }
 }
-jrN81016 = {
+jrN81717 = {
 (jh39, jv39) = JR.get_field($h, this, "fontImage")
 $h = jh39
 jv39
@@ -300,9 +300,9 @@ jv39
 if JR.pend($h) {
 break
 }
-return ($h, jrN81016)
+return ($h, jrN81717)
 } else {
-jrN80113 = {
+jrN80814 = {
 (jh40, jv40) = JR.get_field($h, this, "fontImage")
 $h = jh40
 jv40
@@ -310,14 +310,14 @@ jv40
 if JR.pend($h) {
 break
 }
-return ($h, jrN80113)
+return ($h, jrN80814)
 }
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN81038, jxN81038) = JR.take_exc($h)
-$h = jhN81038
-var $l_e = jxN81038
+(jhN81739, jxN81739) = JR.take_exc($h)
+$h = jhN81739
+var $l_e = jxN81739
 var $l_commonStrings = {
 (jh41, jv41) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh41
@@ -343,12 +343,12 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN81162 = {
+jtN81863 = {
 (jh45, jv45) = JR.new($h, "RuntimeException", [])
 $h = jh45
 jv45
 }
-$h = JR.throw($h, jtN81162)
+$h = JR.throw($h, jtN81863)
 return ($h, JNull)
 }
 if JR.pend($h) {
@@ -429,7 +429,7 @@ ja56_1 = [$l_width, $l_height, JI(32), {
 $h = jh55
 jv55
 }]
-(jh56, jv56) = JR.new($h, "ImageData", ja56_1)
+(jh56, jv56) = JR.new($h, "EclipseImageData", ja56_1)
 $h = jh56
 jv56
 }
@@ -439,7 +439,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN81831 = JR.lt($l_index, {
+jcN82532 = JR.lt($l_index, {
 (jh57, jv57) = JR.alen($h, $l_pixels)
 $h = jh57
 jv57
@@ -447,7 +447,7 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN81831) {
+if !JR.truth(jcN82532) {
 break
 }
 _ = {
@@ -471,7 +471,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 6486 {
+if $jj == 6748 {
 $jj = 0
 }
 {}
@@ -492,7 +492,7 @@ return ($h, JNull)
 }
 $l_row = JR.inc($l_row)
 }
-if $jj == 6544 {
+if $jj == 6806 {
 $jj = 0
 }
 {}
@@ -684,7 +684,7 @@ var $l_y = JR.as_i(JI(0))
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN83840 = JR.lt($l_index, {
+jcN84541 = JR.lt($l_index, {
 (jh88, jv88) = JR.get_inherited($h, this, "TrueTypeFontUtil", "size")
 $h = jh88
 jv88
@@ -692,7 +692,7 @@ jv88
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN83840) {
+if !JR.truth(jcN84541) {
 break
 }
 _ = {
@@ -738,7 +738,7 @@ jv95
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83043 = JR.gt(JR.sub({
+jcN83744 = JR.gt(JR.sub({
 (jh96, jv96) = JR.call($h, $l_bounds, "getMaxY_0", [])
 $h = jh96
 jv96
@@ -755,7 +755,7 @@ jv98
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83043) {
+if JR.truth(jcN83744) {
 $l_biggestHeight = JR.as_i(JR.sub({
 (jh99, jv99) = JR.call($h, $l_bounds, "getMaxY_0", [])
 $h = jh99
@@ -803,7 +803,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 $l_y = JR.as_i(JR.neg((JR.shr($l_cellSize, JI(1)))))
-jcN83356 = JR.ge($l_index, {
+jcN84057 = JR.ge($l_index, {
 (jh106, jv106) = JR.get_inherited($h, this, "TrueTypeFontUtil", "CELLS_PER_ROW")
 $h = jh106
 jv106
@@ -811,7 +811,7 @@ jv106
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83356) {
+if JR.truth(jcN84057) {
 $l_y = JR.cast_like($l_y, JR.add($l_y, $l_cellSize))
 }
 if JR.truth(JR.ge($l_index, $l_cellsPerRow2)) {
@@ -855,7 +855,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 7070 {
+if $jj == 7332 {
 $jj = 0
 }
 {}
@@ -880,7 +880,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN85083 = JR.lt($l_index, {
+jcN85784 = JR.lt($l_index, {
 (jh111, jv111) = JR.get_inherited($h, this, "TrueTypeFontUtil", "size")
 $h = jh111
 jv111
@@ -888,7 +888,7 @@ jv111
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN85083) {
+if !JR.truth(jcN85784) {
 break
 }
 _ = {
@@ -915,7 +915,7 @@ jv115
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84134 = JR.eq({
+jcN84835 = JR.eq({
 ja117_0 = {
 (jh116, jv116) = JR.get_inherited($h, this, "TrueTypeFontUtil", "characterArray")
 $h = jh116
@@ -928,7 +928,7 @@ jv117
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84134) {
+if JR.truth(jcN84835) {
 _ = {
 ja120_0 = {
 (jh118, jv118) = JR.get_inherited($h, this, "TrueTypeFontUtil", "_characterWidth")
@@ -1003,7 +1003,7 @@ jv129
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84381 = (if JR.truth(JR.eq({
+jcN85082 = (if JR.truth(JR.eq({
 ja131_0 = {
 (jh130, jv130) = JR.get_inherited($h, this, "TrueTypeFontUtil", "characterArray")
 $h = jh130
@@ -1029,7 +1029,7 @@ jv133
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84381) {
+if JR.truth(jcN85082) {
 _ = {
 ja139_0 = {
 (jh134, jv134) = JR.get_inherited($h, this, "TrueTypeFontUtil", "_characterWidth")
@@ -1064,7 +1064,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN84483 = (if JR.truth(JR.ge({
+jcN85184 = (if JR.truth(JR.ge({
 ja141_0 = {
 (jh140, jv140) = JR.get_inherited($h, this, "TrueTypeFontUtil", "characterArray")
 $h = jh140
@@ -1090,7 +1090,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84483) {
+if JR.truth(jcN85184) {
 _ = {
 ja149_0 = {
 (jh144, jv144) = JR.get_inherited($h, this, "TrueTypeFontUtil", "_characterWidth")
@@ -1125,7 +1125,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN84581 = (if JR.truth(JR.ge({
+jcN85282 = (if JR.truth(JR.ge({
 ja151_0 = {
 (jh150, jv150) = JR.get_inherited($h, this, "TrueTypeFontUtil", "characterArray")
 $h = jh150
@@ -1151,7 +1151,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84581) {
+if JR.truth(jcN85282) {
 _ = {
 ja159_0 = {
 (jh154, jv154) = JR.get_inherited($h, this, "TrueTypeFontUtil", "_characterWidth")
@@ -1186,7 +1186,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN84679 = (if JR.truth(JR.ge({
+jcN85380 = (if JR.truth(JR.ge({
 ja161_0 = {
 (jh160, jv160) = JR.get_inherited($h, this, "TrueTypeFontUtil", "characterArray")
 $h = jh160
@@ -1212,7 +1212,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84679) {
+if JR.truth(jcN85380) {
 _ = {
 ja169_0 = {
 (jh164, jv164) = JR.get_inherited($h, this, "TrueTypeFontUtil", "_characterWidth")
@@ -1247,7 +1247,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN84777 = JR.eq({
+jcN85478 = JR.eq({
 ja171_0 = {
 (jh170, jv170) = JR.get_inherited($h, this, "TrueTypeFontUtil", "characterArray")
 $h = jh170
@@ -1260,7 +1260,7 @@ jv171
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84777) {
+if JR.truth(jcN85478) {
 _ = {
 ja177_0 = {
 (jh172, jv172) = JR.get_inherited($h, this, "TrueTypeFontUtil", "_characterWidth")
@@ -1295,7 +1295,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN84842 = (if JR.truth(JR.ge({
+jcN85543 = (if JR.truth(JR.ge({
 ja179_0 = {
 (jh178, jv178) = JR.get_inherited($h, this, "TrueTypeFontUtil", "characterArray")
 $h = jh178
@@ -1321,7 +1321,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84842) {
+if JR.truth(jcN85543) {
 _ = {
 ja187_0 = {
 (jh182, jv182) = JR.get_inherited($h, this, "TrueTypeFontUtil", "_characterWidth")
@@ -1387,12 +1387,12 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 7634 {
+if $jj == 7896 {
 $jj = 0
 }
 {}
 }
-jrN85151 = {
+jrN85852 = {
 (jh193, jv193) = JR.get_inherited($h, this, "TrueTypeFontUtil", "_characterWidth")
 $h = jh193
 jv193
@@ -1400,7 +1400,7 @@ jv193
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85151)
+return ($h, jrN85852)
     }
 
     jinit_TrueTypeFontUtil_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1422,7 +1422,7 @@ jv195
 if JR.pend($h) {
 return ($h, this)
 }
-jcN79031 = {
+jcN79732 = {
 (jh196, jv196) = JR.call_static($h, "AvianUtil", "isAvian_0", [])
 $h = jh196
 jv196
@@ -1430,7 +1430,7 @@ jv196
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN79031) {
+if JR.truth(jcN79732) {
 _ = {
 ja198_2 = {
 (jh197, jv197) = JR.array_of($h, "F", [JF(1504.0), JF(967.0), JF(527.0), JF(961.0), JF(957.0), JF(1087.0), JF(920.0), JF(954.0), JF(973.0), JF(961.0), JF(955.0), JF(1296.0), JF(1013.0), JF(1106.0), JF(1167.0), JF(815.0), JF(815.0), JF(1216.0), JF(1110.0), JF(170.0), JF(520.0), JF(1056.0), JF(815.0), JF(1448.0), JF(1142.0), JF(1345.0), JF(927.0), JF(1345.0), JF(1030.0), JF(920.0), JF(1096.0), JF(1119.0), JF(1219.0), JF(1841.0), JF(1166.0), JF(1147.0), JF(1005.0), JF(879.0), JF(965.0), JF(792.0), JF(964.0), JF(927.0), JF(753.0), JF(1034.0), JF(916.0), JF(196.0), JF(469.0), JF(877.0), JF(166.0), JF(1563.0), JF(916.0), JF(1007.0), JF(965.0), JF(964.0), JF(631.0), JF(777.0), JF(649.0), JF(917.0), JF(1026.0), JF(1548.0), JF(993.0), JF(1028.0), JF(795.0), JF(241.0), JF(798.0), JF(241.0), JF(905.0), JF(1477.0), JF(393.0), JF(961.0), JF(961.0), JF(961.0), JF(961.0), JF(555.0), JF(1029.0), JF(1010.0), JF(1378.0), JF(952.0), JF(952.0), JF(952.0), JF(952.0), JF(463.0), JF(463.0), JF(926.0), JF(961.0), JF(491.0), JF(930.0), JF(457.0), JF(457.0), JF(644.0), JF(643.0), JF(326.0), JF(186.0), JF(1219.0), JF(241.0), JF(1599.0), JF(961.0), JF(302.0), JF(711.0), JF(961.0), JF(961.0), JF(710.0), JF(141.0), JF(1504.0), JF(1504.0), JF(1504.0), JF(1504.0), JF(1504.0), JF(1504.0), JF(1504.0), JF(1504.0)])

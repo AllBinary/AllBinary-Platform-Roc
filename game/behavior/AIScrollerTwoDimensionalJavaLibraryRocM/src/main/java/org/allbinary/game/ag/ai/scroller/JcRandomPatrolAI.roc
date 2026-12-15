@@ -85,7 +85,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77678 = {
+jcN77700 = {
 (jh10, jv10) = JR.get_field($h, this, "changedDirection")
 $h = jh10
 jv10
@@ -93,7 +93,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77678) {
+if JR.truth(jcN77700) {
 _ = {
 ja12_3 = [{
 (jh11, jv11) = JR.get_static($h, "Canvas", "KEY_NUM1")

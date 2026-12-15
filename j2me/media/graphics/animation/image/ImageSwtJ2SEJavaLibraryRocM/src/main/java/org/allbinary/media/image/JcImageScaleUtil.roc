@@ -107,7 +107,7 @@ return ($h, JNull)
     jm_ImageScaleUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageScaleUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73852 = {
+jrN73967 = {
 (jh14, jv14) = JR.get_static($h, "ImageScaleUtil", "instance")
 $h = jh14
 jv14
@@ -115,7 +115,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73852)
+return ($h, jrN73967)
     }
 
     jm_ImageScaleUtil_createImage2_7 : Heap, JV, List(JV) -> (Heap, JV)
@@ -128,7 +128,7 @@ var $l_scaleDenominatorX = JR.as_f(JR.arg(jargs, 3))
 var $l_scaleNominatorY = JR.as_f(JR.arg(jargs, 4))
 var $l_scaleDenominatorY = JR.as_f(JR.arg(jargs, 5))
 var $l_cached = JR.arg(jargs, 6)
-jrN74166 = {
+jrN74281 = {
 (jh15, jv15) = JR.call($h, this, "createImage3_8", [$l_imageCache, $l_originalImage, $l_scaleNominatorX, $l_scaleDenominatorX, $l_scaleNominatorY, $l_scaleDenominatorY, $l_cached, JZ(Bool.True)])
 $h = jh15
 jv15
@@ -136,7 +136,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74166)
+return ($h, jrN74281)
     }
 
     jm_ImageScaleUtil_createImage3_8 : Heap, JV, List(JV) -> (Heap, JV)
@@ -150,7 +150,7 @@ var $l_scaleNominatorY = JR.as_f(JR.arg(jargs, 4))
 var $l_scaleDenominatorY = JR.as_f(JR.arg(jargs, 5))
 var $l_cached = JR.arg(jargs, 6)
 var $l_mutable = JR.arg(jargs, 7)
-jcN74436 = JR.not({
+jcN74551 = JR.not({
 ja19_0 = {
 (jh16, jv16) = JR.get_field($h, this, "features")
 $h = jh16
@@ -173,7 +173,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74436) {
+if JR.truth(jcN74551) {
 _ = {
 ja24_0 = {
 (jh20, jv20) = JR.get_field($h, this, "logUtil")

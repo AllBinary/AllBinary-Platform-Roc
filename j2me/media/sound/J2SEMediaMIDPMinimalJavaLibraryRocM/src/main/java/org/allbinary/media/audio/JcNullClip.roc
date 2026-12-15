@@ -138,7 +138,7 @@ return ($h, JZ(Bool.False))
     jm_NullClip_getFormat_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullClip_getFormat_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN81026 = {
+jrN81109 = {
 (jh5, jv5) = JR.get_static($h, "NullAudioFormat", "NULL_AUDIO_FORMAT")
 $h = jh5
 jv5
@@ -146,7 +146,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81026)
+return ($h, jrN81109)
     }
 
     jm_NullClip_getBufferSize_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -188,7 +188,7 @@ return ($h, JR.as_f(JF(0.0)))
     jm_NullClip_getLineInfo_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullClip_getLineInfo_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN81357 = {
+jrN81440 = {
 ja8_1 = [{
 (jh6, jv6) = JR.call_inherited($h, this, "NullClip", "getClass_0", [])
 $h = jh6
@@ -205,7 +205,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81357)
+return ($h, jrN81440)
     }
 
     jm_NullClip_open_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -229,7 +229,7 @@ return ($h, JZ(Bool.False))
     jm_NullClip_getControls_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullClip_getControls_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN81564 = {
+jrN81647 = {
 (jh9, jv9) = JR.new_array($h, "L", 1, [JI(0)])
 $h = jh9
 jv9
@@ -237,7 +237,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81564)
+return ($h, jrN81647)
     }
 
     jm_NullClip_isControlSupported_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -251,7 +251,7 @@ return ($h, JZ(Bool.False))
     jm_NullClip_getControl_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_control = JR.arg(jargs, 0)
-jrN81702 = {
+jrN81785 = {
 (jh10, jv10) = JR.get_static($h, "NullClip", "NULL_CONTROL")
 $h = jh10
 jv10
@@ -259,7 +259,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81702)
+return ($h, jrN81785)
     }
 
     jm_NullClip_addLineListener_1 : Heap, JV, List(JV) -> (Heap, JV)

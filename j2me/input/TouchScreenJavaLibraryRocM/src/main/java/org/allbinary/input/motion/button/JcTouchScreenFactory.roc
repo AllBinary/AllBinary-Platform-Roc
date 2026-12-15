@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_TouchScreenFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchScreenFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68000 = {
+jrN68001 = {
 (jh8, jv8) = JR.get_static($h, "TouchScreenFactory", "SINGLETON")
 $h = jh8
 jv8
@@ -73,7 +73,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68000)
+return ($h, jrN68001)
     }
 
     jm_TouchScreenFactory_setMultiTouch_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -94,7 +94,7 @@ return ($h, JNull)
     jm_TouchScreenFactory_isMultiTouch_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchScreenFactory_isMultiTouch_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68127 = {
+jrN68128 = {
 (jh10, jv10) = JR.get_field($h, this, "multiTouch")
 $h = jh10
 jv10
@@ -102,7 +102,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68127)
+return ($h, jrN68128)
     }
 
     jm_TouchScreenFactory_setTouch_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -123,7 +123,7 @@ return ($h, JNull)
     jm_TouchScreenFactory_isTouch_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchScreenFactory_isTouch_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68237 = {
+jrN68238 = {
 (jh12, jv12) = JR.get_field($h, this, "touch")
 $h = jh12
 jv12
@@ -131,7 +131,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68237)
+return ($h, jrN68238)
     }
 
     jm_TouchScreenFactory_setMultiTouchDistinct_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -152,7 +152,7 @@ return ($h, JNull)
     jm_TouchScreenFactory_isMultiTouchDistinct_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchScreenFactory_isMultiTouchDistinct_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68347 = {
+jrN68348 = {
 (jh14, jv14) = JR.get_field($h, this, "multiTouchDistinct")
 $h = jh14
 jv14
@@ -160,7 +160,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68347)
+return ($h, jrN68348)
     }
 
     jm_TouchScreenFactory_setTouchScreenType_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -181,7 +181,7 @@ return ($h, JNull)
     jm_TouchScreenFactory_getTouchScreenType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchScreenFactory_getTouchScreenType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68461 = {
+jrN68462 = {
 (jh16, jv16) = JR.get_field($h, this, "touchScreenType")
 $h = jh16
 jv16
@@ -189,7 +189,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68461)
+return ($h, jrN68462)
     }
 
     jm_TouchScreenFactory_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -301,7 +301,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68820 = {
+jrN68821 = {
 (jh32, jv32) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh32
 jv32
@@ -309,7 +309,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68820)
+return ($h, jrN68821)
     }
 
     jinit_TouchScreenFactory_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -352,9 +352,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN67816, jxN67816) = JR.take_exc($h)
-$h = jhN67816
-var $l_e = jxN67816
+(jhN67817, jxN67817) = JR.take_exc($h)
+$h = jhN67817
+var $l_e = jxN67817
 var $l_commonStrings = {
 (jh37, jv37) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh37

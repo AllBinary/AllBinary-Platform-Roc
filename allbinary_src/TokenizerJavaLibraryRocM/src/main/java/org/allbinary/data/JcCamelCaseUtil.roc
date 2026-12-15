@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_CamelCaseUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CamelCaseUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68834 = {
+jrN68842 = {
 (jh5, jv5) = JR.get_static($h, "CamelCaseUtil", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68834)
+return ($h, jrN68842)
     }
 
     jm_CamelCaseUtil_getAsCamelCase_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -209,7 +209,7 @@ $jj = 0
 }
 {}
 }
-jrN69613 = {
+jrN69621 = {
 (jh26, jv26) = JR.call($h, $l_stringBuilder, "toString_0", [])
 $h = jh26
 jv26
@@ -217,7 +217,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69613)
+return ($h, jrN69621)
     }
 
     jinit_CamelCaseUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

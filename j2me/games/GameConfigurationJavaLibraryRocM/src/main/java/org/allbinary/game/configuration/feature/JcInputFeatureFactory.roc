@@ -99,7 +99,7 @@ return ($h, JNull)
     jm_InputFeatureFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InputFeatureFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67072 = {
+jrN67075 = {
 (jh13, jv13) = JR.get_static($h, "InputFeatureFactory", "instance")
 $h = jh13
 jv13
@@ -107,7 +107,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67072)
+return ($h, jrN67075)
     }
 
     jm_InputFeatureFactory_isSingleKeyProcessing_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -121,7 +121,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67452 = (if JR.truth({
+jcN67455 = (if JR.truth({
 ja16_0 = $l_features
 ja16_2 = [{
 (jh15, jv15) = JR.get_field($h, this, "SINGLE_KEY_REPEAT_PRESS")
@@ -149,7 +149,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67452) {
+if JR.truth(jcN67455) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))

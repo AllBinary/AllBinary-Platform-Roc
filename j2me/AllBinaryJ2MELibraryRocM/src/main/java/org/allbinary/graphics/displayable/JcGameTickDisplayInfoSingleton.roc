@@ -119,7 +119,7 @@ return ($h, JNull)
     jm_GameTickDisplayInfoSingleton_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameTickDisplayInfoSingleton_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67297 = {
+jrN67298 = {
 (jh17, jv17) = JR.get_static($h, "GameTickDisplayInfoSingleton", "instance")
 $h = jh17
 jv17
@@ -127,7 +127,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67297)
+return ($h, jrN67298)
     }
 
     jm_GameTickDisplayInfoSingleton_update_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -211,7 +211,7 @@ return ($h, JNull)
     jm_GameTickDisplayInfoSingleton_getLastWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameTickDisplayInfoSingleton_getLastWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67766 = JR.as_i({
+jrN67767 = JR.as_i({
 (jh30, jv30) = JR.get_field($h, this, "lastWidth")
 $h = jh30
 jv30
@@ -219,13 +219,13 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67766)
+return ($h, jrN67767)
     }
 
     jm_GameTickDisplayInfoSingleton_getLastHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameTickDisplayInfoSingleton_getLastHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67807 = JR.as_i({
+jrN67808 = JR.as_i({
 (jh31, jv31) = JR.get_field($h, this, "lastHeight")
 $h = jh31
 jv31
@@ -233,13 +233,13 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67807)
+return ($h, jrN67808)
     }
 
     jm_GameTickDisplayInfoSingleton_getLastHalfWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameTickDisplayInfoSingleton_getLastHalfWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67848 = JR.as_i({
+jrN67849 = JR.as_i({
 (jh32, jv32) = JR.get_field($h, this, "lastHalfWidth")
 $h = jh32
 jv32
@@ -247,13 +247,13 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67848)
+return ($h, jrN67849)
     }
 
     jm_GameTickDisplayInfoSingleton_getLastHalfHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameTickDisplayInfoSingleton_getLastHalfHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67889 = JR.as_i({
+jrN67890 = JR.as_i({
 (jh33, jv33) = JR.get_field($h, this, "lastHalfHeight")
 $h = jh33
 jv33
@@ -261,7 +261,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67889)
+return ($h, jrN67890)
     }
 
     jinit_GameTickDisplayInfoSingleton_0 : Heap, JV, List(JV) -> (Heap, JV)

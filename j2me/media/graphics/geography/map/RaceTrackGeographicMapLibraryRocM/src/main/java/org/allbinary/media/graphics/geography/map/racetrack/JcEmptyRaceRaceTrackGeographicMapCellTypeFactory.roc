@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_EmptyRaceRaceTrackGeographicMapCellTypeFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_EmptyRaceRaceTrackGeographicMapCellTypeFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66697 = {
+jrN66700 = {
 (jh3, jv3) = JR.get_static($h, "EmptyRaceRaceTrackGeographicMapCellTypeFactory", "instanceC")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66697)
+return ($h, jrN66700)
     }
 
     jinit_EmptyRaceRaceTrackGeographicMapCellTypeFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

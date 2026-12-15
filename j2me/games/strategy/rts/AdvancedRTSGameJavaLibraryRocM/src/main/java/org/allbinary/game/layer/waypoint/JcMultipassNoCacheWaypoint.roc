@@ -66,7 +66,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_endGeographicMapCellPosition, JNull)) {
-jrN80216 = {
+jrN80265 = {
 (jh5, jv5) = JR.get_static($h, "PathFindingInfo", "NULL_PATH_FINDING_INFO")
 $h = jh5
 jv5
@@ -74,10 +74,10 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80216)
+return ($h, jrN80265)
 }
 if JR.truth(JR.eq($l_startGeographicMapCellPosition, $l_endGeographicMapCellPosition)) {
-jcN80272 = {
+jcN80321 = {
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "ownerLayer")
 $h = jh6
@@ -90,8 +90,8 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80272) {
-jrN80346 = {
+if JR.truth(jcN80321) {
+jrN80395 = {
 (jh8, jv8) = JR.get_static($h, "PathFindingInfo", "NULL_PATH_FINDING_INFO")
 $h = jh8
 jv8
@@ -99,9 +99,9 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80346)
+return ($h, jrN80395)
 } else {
-jtN80299 = {
+jtN80348 = {
 ja10_1 = [{
 (jh9, jv9) = JR.concat($h, JR.s("Start should not be End: "), $l_endGeographicMapCellPosition)
 $h = jh9
@@ -111,7 +111,7 @@ jv9
 $h = jh10
 jv10
 }
-$h = JR.throw($h, jtN80299)
+$h = JR.throw($h, jtN80348)
 return ($h, JNull)
 }
 }
@@ -270,7 +270,7 @@ jv32
 if JR.pend($h) {
 break
 }
-jrN81141 = {
+jrN81190 = {
 ja34_0 = {
 (jh33, jv33) = JR.call_static($h, "BasicArrayListUtil", "getInstance_0", [])
 $h = jh33
@@ -283,7 +283,7 @@ jv34
 if JR.pend($h) {
 break
 }
-return ($h, jrN81141)
+return ($h, jrN81190)
 }
 var $l_geographicMapCompositeInterface = {
 (jh35, jv35) = JR.get_inherited($h, this, "MultipassNoCacheWaypoint", "allBinaryGameLayerManagerP")
@@ -319,7 +319,7 @@ jv39
 if JR.pend($h) {
 break
 }
-jcN81384 = (if JR.truth(JR.ne($l_list, JNull)) {
+jcN81433 = (if JR.truth(JR.ne($l_list, JNull)) {
 JR.ne($l_list, {
 ja41_0 = {
 (jh40, jv40) = JR.call_static($h, "BasicArrayListUtil", "getInstance_0", [])
@@ -336,8 +336,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN81384) {
-jcN81450 = JR.lt({
+if JR.truth(jcN81433) {
+jcN81499 = JR.lt({
 (jh42, jv42) = JR.call($h, $l_list, "size_0", [])
 $h = jh42
 jv42
@@ -345,18 +345,18 @@ jv42
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN81450) {
-jtN81483 = {
+if JR.truth(jcN81499) {
+jtN81532 = {
 (jh43, jv43) = JR.new($h, "Exception", [JR.s("Path may have been cleared by clearing caching")])
 $h = jh43
 jv43
 }
-$h = JR.throw($h, jtN81483)
+$h = JR.throw($h, jtN81532)
 break
 }
 return ($h, $l_list)
 }
-jrN81528 = {
+jrN81577 = {
 ja45_0 = {
 (jh44, jv44) = JR.call_static($h, "BasicArrayListUtil", "getInstance_0", [])
 $h = jh44
@@ -369,13 +369,13 @@ jv45
 if JR.pend($h) {
 break
 }
-return ($h, jrN81528)
+return ($h, jrN81577)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN81560, jxN81560) = JR.take_exc($h)
-$h = jhN81560
-var $l_e = jxN81560
+(jhN81609, jxN81609) = JR.take_exc($h)
+$h = jhN81609
+var $l_e = jxN81609
 var $l_commonStrings = {
 (jh46, jv46) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh46
@@ -402,7 +402,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN81675 = {
+jrN81724 = {
 ja51_0 = {
 (jh50, jv50) = JR.call_static($h, "BasicArrayListUtil", "getInstance_0", [])
 $h = jh50
@@ -415,7 +415,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81675)
+return ($h, jrN81724)
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -481,7 +481,7 @@ break
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 6196 {
+if $jj == 6202 {
 $jj = 0
 }
 {}
@@ -546,7 +546,7 @@ return ($h, JNull)
 var $h = jh0
 var $jj = 0
 var $l_unitLayer = JR.arg(jargs, 0)
-jcN82523 = JR.ne({
+jcN82572 = JR.ne({
 ja64_0 = {
 (jh63, jv63) = JR.call($h, $l_unitLayer, "getGroupInterface_0", [])
 $h = jh63
@@ -573,7 +573,7 @@ jv67
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82523) {
+if JR.truth(jcN82572) {
 return ($h, JNull)
 }
 var $l_size = JR.as_i({
@@ -599,7 +599,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN82963 = JR.gt({
+jcN83012 = JR.gt({
 ja72_0 = {
 (jh71, jv71) = JR.call_inherited($h, this, "MultipassNoCacheWaypoint", "getConnectedWaypointList_0", [])
 $h = jh71
@@ -612,7 +612,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN82963) {
+if !JR.truth(jcN83012) {
 break
 }
 var $l_rtsLayer = {
@@ -628,7 +628,7 @@ jv74
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82813 = {
+jcN82862 = {
 (jh75, jv75) = JR.call($h, $l_rtsLayer, "isDestroyed_0", [])
 $h = jh75
 jv75
@@ -636,7 +636,7 @@ jv75
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82813) {
+if JR.truth(jcN82862) {
 _ = {
 ja77_0 = {
 (jh76, jv76) = JR.call_inherited($h, this, "MultipassNoCacheWaypoint", "getConnectedWaypointList_0", [])
@@ -676,7 +676,7 @@ return ($h, JNull)
 break
 }
 }
-if $jj == 6572 {
+if $jj == 6578 {
 $jj = 0
 }
 }

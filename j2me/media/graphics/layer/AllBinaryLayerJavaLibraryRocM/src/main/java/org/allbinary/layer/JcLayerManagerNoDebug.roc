@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_LayerManagerNoDebug_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LayerManagerNoDebug_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65706 = {
+jrN65707 = {
 (jh3, jv3) = JR.get_static($h, "LayerManagerNoDebug", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65706)
+return ($h, jrN65707)
     }
 
     jinit_LayerManagerNoDebug_0 : Heap, JV, List(JV) -> (Heap, JV)

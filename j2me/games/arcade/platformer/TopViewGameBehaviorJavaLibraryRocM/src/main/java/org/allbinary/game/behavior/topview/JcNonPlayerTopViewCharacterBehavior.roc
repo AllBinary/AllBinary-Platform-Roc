@@ -82,7 +82,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71448 = (if JR.truth(JR.gt({
+jcN71480 = (if JR.truth(JR.gt({
 (jh10, jv10) = JR.call($h, $l_geographicMapCellPosition, "getColumn_0", [])
 $h = jh10
 jv10
@@ -98,7 +98,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71448) {
+if JR.truth(jcN71480) {
 var $l_nextTerrainGeographicMapCellPosition = {
 (jh12, jv12) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh12
@@ -120,7 +120,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71616 = JR.eq($l_direction, {
+jcN71648 = JR.eq($l_direction, {
 ja16_0 = {
 (jh15, jv15) = JR.call_static($h, "DirectionFactory", "getInstance_0", [])
 $h = jh15
@@ -133,7 +133,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71616) {
+if JR.truth(jcN71648) {
 $l_nextTerrainGeographicMapCellPosition = {
 ja19_0 = $l_geographicMapCellPositionFactory
 ja19_2 = [JR.sub({
@@ -153,7 +153,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN71656 = JR.eq($l_direction, {
+jcN71688 = JR.eq($l_direction, {
 ja21_0 = {
 (jh20, jv20) = JR.call_static($h, "DirectionFactory", "getInstance_0", [])
 $h = jh20
@@ -166,7 +166,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71656) {
+if JR.truth(jcN71688) {
 $l_nextTerrainGeographicMapCellPosition = {
 ja24_0 = $l_geographicMapCellPositionFactory
 ja24_2 = [JR.add({

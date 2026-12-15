@@ -34,7 +34,7 @@ var $h = jh0
     jm_BaseRaceTrackGeographicMap_getRaceTrackInfo_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseRaceTrackGeographicMap_getRaceTrackInfo_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71588 = {
+jrN71595 = {
 (jh3, jv3) = JR.get_field($h, this, "raceTrackInfo")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71588)
+return ($h, jrN71595)
     }
 
     jm_BaseRaceTrackGeographicMap_setRaceTrackInfo_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -78,7 +78,7 @@ return ($h, JNull)
     jm_BaseRaceTrackGeographicMap_getMiniBasicGeographicMap_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseRaceTrackGeographicMap_getMiniBasicGeographicMap_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71801 = {
+jrN71808 = {
 (jh6, jv6) = JR.get_field($h, this, "miniGeographicMap")
 $h = jh6
 jv6
@@ -86,13 +86,13 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71801)
+return ($h, jrN71808)
     }
 
     jm_BaseRaceTrackGeographicMap_getRaceTrackData_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseRaceTrackGeographicMap_getRaceTrackData_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71846 = {
+jrN71853 = {
 (jh7, jv7) = JR.get_field($h, this, "raceTrackData")
 $h = jh7
 jv7
@@ -100,7 +100,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71846)
+return ($h, jrN71853)
     }
 
     jm_BaseRaceTrackGeographicMap_setRaceTrackData_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -121,7 +121,7 @@ return ($h, JNull)
     jm_BaseRaceTrackGeographicMap_getId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseRaceTrackGeographicMap_getId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71986 = {
+jrN71993 = {
 (jh9, jv9) = JR.call_super($h, "BasicGeographicMap", this, "getId_0", [])
 $h = jh9
 jv9
@@ -129,13 +129,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71986)
+return ($h, jrN71993)
     }
 
     jm_BaseRaceTrackGeographicMap_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseRaceTrackGeographicMap_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72046 = {
+jrN72053 = {
 (jh10, jv10) = JR.call_super($h, "BasicGeographicMap", this, "getName_0", [])
 $h = jh10
 jv10
@@ -143,7 +143,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72046)
+return ($h, jrN72053)
     }
 
     jm_BaseRaceTrackGeographicMap_reset_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -163,7 +163,7 @@ return ($h, JNull)
     jm_BaseRaceTrackGeographicMap_getAllBinaryTiledLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseRaceTrackGeographicMap_getAllBinaryTiledLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72161 = {
+jrN72168 = {
 (jh12, jv12) = JR.call_super($h, "BasicGeographicMap", this, "getAllBinaryTiledLayer_0", [])
 $h = jh12
 jv12
@@ -171,14 +171,14 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72161)
+return ($h, jrN72168)
     }
 
     jm_BaseRaceTrackGeographicMap_getCellTypeFromMapCellTypeInt_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseRaceTrackGeographicMap_getCellTypeFromMapCellTypeInt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellTypeId = JR.as_i(JR.arg(jargs, 0))
-jrN72221 = JR.as_i({
+jrN72228 = JR.as_i({
 (jh13, jv13) = JR.call_super($h, "BasicGeographicMap", this, "getCellTypeFromMapCellTypeInt_1", [$l_cellTypeId])
 $h = jh13
 jv13
@@ -186,14 +186,14 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72221)
+return ($h, jrN72228)
     }
 
     jm_BaseRaceTrackGeographicMap_getCellTypeAt_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseRaceTrackGeographicMap_getCellTypeAt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellPosition = JR.arg(jargs, 0)
-jrN72311 = {
+jrN72318 = {
 (jh14, jv14) = JR.call_super($h, "BasicGeographicMap", this, "getCellTypeAt_1", [$l_cellPosition])
 $h = jh14
 jv14
@@ -201,13 +201,13 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72311)
+return ($h, jrN72318)
     }
 
     jm_BaseRaceTrackGeographicMap_getForegroundBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseRaceTrackGeographicMap_getForegroundBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72420 = {
+jrN72427 = {
 (jh15, jv15) = JR.call_super($h, "BasicGeographicMap", this, "getForegroundBasicColor_0", [])
 $h = jh15
 jv15
@@ -215,13 +215,13 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72420)
+return ($h, jrN72427)
     }
 
     jm_BaseRaceTrackGeographicMap_getBackgroundBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseRaceTrackGeographicMap_getBackgroundBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72480 = {
+jrN72487 = {
 (jh16, jv16) = JR.call_super($h, "BasicGeographicMap", this, "getBackgroundBasicColor_0", [])
 $h = jh16
 jv16
@@ -229,7 +229,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72480)
+return ($h, jrN72487)
     }
 
     jinit_BaseRaceTrackGeographicMap_7 : Heap, JV, List(JV) -> (Heap, JV)
@@ -316,7 +316,7 @@ jv28
 if JR.pend($h) {
 return ($h, this)
 }
-jcN70834 = JR.ne({
+jcN70841 = JR.ne({
 (jh29, jv29) = JR.call($h, $l_miniTiledLayer, "getColumns_0", [])
 $h = jh29
 jv29
@@ -333,7 +333,7 @@ jv31
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN70834) {
+if JR.truth(jcN70841) {
 var $l_error = {
 ja40_0 = {
 ja39_0 = {
@@ -412,15 +412,15 @@ jv45
 if JR.pend($h) {
 return ($h, this)
 }
-jtN71134 = {
+jtN71141 = {
 (jh46, jv46) = JR.new($h, "Exception", [$l_error])
 $h = jh46
 jv46
 }
-$h = JR.throw($h, jtN71134)
+$h = JR.throw($h, jtN71141)
 return ($h, this)
 }
-jcN71164 = JR.ne({
+jcN71171 = JR.ne({
 (jh47, jv47) = JR.call($h, $l_miniTiledLayer, "getRows_0", [])
 $h = jh47
 jv47
@@ -437,7 +437,7 @@ jv49
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN71164) {
+if JR.truth(jcN71171) {
 var $l_error = JR.s("RaceTrackMap has incorrect Mini Map rows")
 var $l_commonStrings = {
 (jh50, jv50) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
@@ -469,12 +469,12 @@ jv54
 if JR.pend($h) {
 return ($h, this)
 }
-jtN71354 = {
+jtN71361 = {
 (jh55, jv55) = JR.new($h, "Exception", [$l_error])
 $h = jh55
 jv55
 }
-$h = JR.throw($h, jtN71354)
+$h = JR.throw($h, jtN71361)
 return ($h, this)
 }
 ($h, this)

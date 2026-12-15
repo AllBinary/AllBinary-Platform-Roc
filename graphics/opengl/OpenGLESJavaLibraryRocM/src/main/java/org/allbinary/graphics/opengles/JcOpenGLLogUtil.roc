@@ -58,7 +58,7 @@ return ($h, JNull)
     jm_OpenGLLogUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLLogUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72238 = {
+jrN72270 = {
 (jh6, jv6) = JR.get_static($h, "OpenGLLogUtil", "instance")
 $h = jh6
 jv6
@@ -66,7 +66,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72238)
+return ($h, jrN72270)
     }
 
     jm_OpenGLLogUtil_logError_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -81,7 +81,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72376 = JR.ne($l_error, {
+jcN72408 = JR.ne($l_error, {
 (jh8, jv8) = JR.get_static($h, "GL10", "GL_NO_ERROR")
 $h = jh8
 jv8
@@ -89,7 +89,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72376) {
+if JR.truth(jcN72408) {
 var $l_stringBuffer = {
 (jh9, jv9) = JR.new($h, "StringMaker", [])
 $h = jh9
@@ -232,7 +232,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73063 = JR.ne($l_error, {
+jcN73095 = JR.ne($l_error, {
 (jh28, jv28) = JR.get_static($h, "GL10", "GL_NO_ERROR")
 $h = jh28
 jv28
@@ -240,7 +240,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73063) {
+if JR.truth(jcN73095) {
 var $l_stringBuffer = {
 (jh29, jv29) = JR.new($h, "StringMaker", [])
 $h = jh29

@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_LayerDistanceUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LayerDistanceUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68268 = {
+jrN68273 = {
 (jh5, jv5) = JR.get_static($h, "LayerDistanceUtil", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68268)
+return ($h, jrN68273)
     }
 
     jm_LayerDistanceUtil_getDistance_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -103,7 +103,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68610 = JR.as_i({
+jrN68615 = JR.as_i({
 ja15_0 = {
 (jh14, jv14) = JR.get_field($h, this, "mathUtil")
 $h = jh14
@@ -116,7 +116,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68610)
+return ($h, jrN68615)
     }
 
     jm_LayerDistanceUtil_getDistance3D_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -184,7 +184,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69127 = JR.as_i({
+jrN69132 = JR.as_i({
 ja29_0 = {
 (jh28, jv28) = JR.get_field($h, this, "mathUtil")
 $h = jh28
@@ -197,7 +197,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69127)
+return ($h, jrN69132)
     }
 
     jm_LayerDistanceUtil_getDistanceAt_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -229,7 +229,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69457 = JR.as_i({
+jrN69462 = JR.as_i({
 ja35_0 = {
 (jh34, jv34) = JR.get_field($h, this, "mathUtil")
 $h = jh34
@@ -242,7 +242,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69457)
+return ($h, jrN69462)
     }
 
     jinit_LayerDistanceUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

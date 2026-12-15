@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_CollidableAlwaysPickupNeverCollideBehaviorFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableAlwaysPickupNeverCollideBehaviorFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66608 = {
+jrN66611 = {
 (jh5, jv5) = JR.get_static($h, "CollidableAlwaysPickupNeverCollideBehaviorFactory", "instanceC")
 $h = jh5
 jv5
@@ -55,13 +55,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66608)
+return ($h, jrN66611)
     }
 
     jm_CollidableAlwaysPickupNeverCollideBehaviorFactory_createBehavior_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableAlwaysPickupNeverCollideBehaviorFactory_createBehavior_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66712 = {
+jrN66715 = {
 (jh6, jv6) = JR.get_field($h, this, "instance")
 $h = jh6
 jv6
@@ -69,7 +69,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66712)
+return ($h, jrN66715)
     }
 
     jinit_CollidableAlwaysPickupNeverCollideBehaviorFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

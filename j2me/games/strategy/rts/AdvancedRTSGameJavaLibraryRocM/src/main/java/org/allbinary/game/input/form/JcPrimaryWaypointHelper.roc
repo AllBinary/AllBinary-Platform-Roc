@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_PrimaryWaypointHelper_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PrimaryWaypointHelper_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN75304 = {
+jrN75348 = {
 (jh5, jv5) = JR.get_static($h, "PrimaryWaypointHelper", "instance")
 $h = jh5
 jv5
@@ -55,13 +55,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75304)
+return ($h, jrN75348)
     }
 
     jm_PrimaryWaypointHelper_getWaypointLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PrimaryWaypointHelper_getWaypointLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN75426 = {
+jrN75470 = {
 (jh6, jv6) = JR.get_field($h, this, "waypointLayer")
 $h = jh6
 jv6
@@ -69,7 +69,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75426)
+return ($h, jrN75470)
     }
 
     jm_PrimaryWaypointHelper_setWaypointLayer_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -47,7 +47,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN70459 = {
+jrN70471 = {
 (jh5, jv5) = JR.new($h, "TerrainPatrolAI", [$l_hashtable, $l_ownerLayerInterface, $l_gameInput])
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70459)
+return ($h, jrN70471)
     }
 
     jinit_TerrainPatrolAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

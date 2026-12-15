@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_NoGameNotificationHudSingleton_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoGameNotificationHudSingleton_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68999 = {
+jrN69003 = {
 (jh7, jv7) = JR.get_static($h, "NoGameNotificationHudSingleton", "instance")
 $h = jh7
 jv7
@@ -68,13 +68,13 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68999)
+return ($h, jrN69003)
     }
 
     jm_NoGameNotificationHudSingleton_getGameNotificationHud_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoGameNotificationHudSingleton_getGameNotificationHud_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69364 = {
+jrN69368 = {
 (jh8, jv8) = JR.get_field($h, this, "gameNotificationHud")
 $h = jh8
 jv8
@@ -82,7 +82,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69364)
+return ($h, jrN69368)
     }
 
     jinit_NoGameNotificationHudSingleton_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -130,9 +130,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69193, jxN69193) = JR.take_exc($h)
-$h = jhN69193
-var $l_e = jxN69193
+(jhN69197, jxN69197) = JR.take_exc($h)
+$h = jhN69197
+var $l_e = jxN69197
 var $l_commonStrings = {
 (jh14, jv14) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh14

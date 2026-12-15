@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_VectorMirrorGenerator_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorMirrorGenerator_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68340 = {
+jrN68342 = {
 (jh7, jv7) = JR.get_static($h, "VectorMirrorGenerator", "instance")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68340)
+return ($h, jrN68342)
     }
 
     jm_VectorMirrorGenerator_getInstance_2_intArrArrArr_int : Heap, JV, List(JV) -> (Heap, JV)
@@ -212,7 +212,7 @@ break
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN69192 = JR.lt($l_index, {
+jcN69194 = JR.lt($l_index, {
 (jh21, jv21) = JR.alen($h, $l_points)
 $h = jh21
 jv21
@@ -220,7 +220,7 @@ jv21
 if JR.pend($h) {
 break
 }
-if !JR.truth(jcN69192) {
+if !JR.truth(jcN69194) {
 break
 }
 _ = {
@@ -277,9 +277,9 @@ return ($h, $l_newPoints)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69352, jxN69352) = JR.take_exc($h)
-$h = jhN69352
-var $l_e = jxN69352
+(jhN69354, jxN69354) = JR.take_exc($h)
+$h = jhN69354
+var $l_e = jxN69354
 var $l_commonStrings = {
 (jh28, jv28) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh28
@@ -310,7 +310,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69479 = {
+jrN69481 = {
 ja34_0 = {
 (jh33, jv33) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh33
@@ -323,7 +323,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69479)
+return ($h, jrN69481)
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -360,7 +360,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69736 = {
+jrN69738 = {
 (jh38, jv38) = JR.call($h, $l_graphicsPipe, "getMatrix_0", [])
 $h = jh38
 jv38
@@ -368,7 +368,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69736)
+return ($h, jrN69738)
     }
 
     jinit_VectorMirrorGenerator_0 : Heap, JV, List(JV) -> (Heap, JV)

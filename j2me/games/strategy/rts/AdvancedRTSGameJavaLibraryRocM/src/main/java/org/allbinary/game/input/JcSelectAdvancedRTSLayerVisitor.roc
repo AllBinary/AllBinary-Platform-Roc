@@ -24,7 +24,7 @@ var $h = jh0
 var $jj = 0
 var $l_anyType = JR.arg(jargs, 0)
 var $l_selectedLayer = $l_anyType
-jcN78632 = (if JR.truth(JR.ne($l_selectedLayer, {
+jcN78687 = (if JR.truth(JR.ne($l_selectedLayer, {
 (jh1, jv1) = JR.call_static($h, "CollidableDestroyableDamageableLayer", "getNullInstance_0", [])
 $h = jh1
 jv1
@@ -44,7 +44,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78632) {
+if JR.truth(jcN78687) {
 var $l_rtsGameLayer = $l_selectedLayer
 var $l_assignWaypointsUtil = {
 (jh4, jv4) = JR.call_static($h, "AssignWaypointsUtil", "getInstance_0", [])
@@ -90,7 +90,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78986 = JR.eq({
+jcN79041 = JR.eq({
 (jh9, jv9) = JR.call($h, $l_currentRTSLayer, "getType_0", [])
 $h = jh9
 jv9
@@ -102,7 +102,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78986) {
+if JR.truth(jcN79041) {
 $l_unitLayer = $l_currentRTSLayer
 _ = {
 (jh11, jv11) = JR.call($h, $l_unitLayer, "setParentLayer_1", [$l_rtsGameLayer])
@@ -123,13 +123,13 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 4784 {
+if $jj == 4790 {
 $jj = 0
 }
 {}
 }
 }
-jrN79227 = {
+jrN79282 = {
 ja14_0 = {
 (jh13, jv13) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh13
@@ -142,7 +142,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79227)
+return ($h, jrN79282)
     }
 
     jinit_SelectAdvancedRTSLayerVisitor_1 : Heap, JV, List(JV) -> (Heap, JV)

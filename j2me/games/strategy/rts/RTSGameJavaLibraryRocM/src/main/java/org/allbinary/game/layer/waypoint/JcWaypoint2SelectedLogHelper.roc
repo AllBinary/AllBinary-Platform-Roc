@@ -150,7 +150,7 @@ return ($h, JNull)
     jm_Waypoint2SelectedLogHelper_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Waypoint2SelectedLogHelper_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73533 = {
+jrN73565 = {
 (jh19, jv19) = JR.get_static($h, "Waypoint2SelectedLogHelper", "instanceC")
 $h = jh19
 jv19
@@ -158,7 +158,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73533)
+return ($h, jrN73565)
     }
 
     jm_Waypoint2SelectedLogHelper_initRange_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -263,7 +263,7 @@ var $l_layerInterface = JR.arg(jargs, 2)
 var $l_anotherTargetDistance = JR.as_i(JR.arg(jargs, 3))
 var $l_isShorterThanCurrentTargetDistance = JR.arg(jargs, 4)
 var $l_isCurrentTargetDestroyed = JR.arg(jargs, 5)
-jcN74416 = (if JR.truth({
+jcN74448 = (if JR.truth({
 (jh32, jv32) = JR.call($h, $l_waypointBehaviorBase, "isWaypointListEmptyOrOnlyTargets_0", [])
 $h = jh32
 jv32
@@ -279,7 +279,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74416) {
+if JR.truth(jcN74448) {
 var $l_stringBuffer = {
 (jh34, jv34) = JR.new($h, "StringMaker", [])
 $h = jh34
@@ -2107,7 +2107,7 @@ jv286
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81212 = JR.ne({
+jcN81244 = JR.ne({
 (jh287, jv287) = JR.call($h, $l_advancedRTSGameLayer, "getParentLayer_0", [])
 $h = jh287
 jv287
@@ -2115,7 +2115,7 @@ jv287
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81212) {
+if JR.truth(jcN81244) {
 _ = {
 (jh288, jv288) = JR.call($h, $l_stringBuffer, "append_1", [JR.s(" With Parent: ")])
 $h = jh288

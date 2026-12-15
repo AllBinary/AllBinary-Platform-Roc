@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_PathFindingNodeCost_getPathFindingNodeCostInfo_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PathFindingNodeCost_getPathFindingNodeCostInfo_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67396 = {
+jrN67400 = {
 (jh5, jv5) = JR.get_field($h, this, "pathFindingNodeCostInfoP")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67396)
+return ($h, jrN67400)
     }
 
     jm_PathFindingNodeCost_setPathFindingNodeCostInfo_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -77,7 +77,7 @@ return ($h, JNull)
     jm_PathFindingNodeCost_compareTo_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_pathFindingNodeCost = JR.arg(jargs, 0)
-jrN67514 = JR.as_i({
+jrN67518 = JR.as_i({
 ja9_0 = {
 (jh7, jv7) = JR.get_field($h, this, "pathFindingNodeCostInfoP")
 $h = jh7
@@ -95,7 +95,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67514)
+return ($h, jrN67518)
     }
 
     jm_PathFindingNodeCost_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -256,7 +256,7 @@ return ($h, JNull)
 if $jj == 1032 {
 $jj = 0
 }
-jrN68070 = {
+jrN68074 = {
 (jh32, jv32) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh32
 jv32
@@ -264,7 +264,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68070)
+return ($h, jrN68074)
     }
 
     jinit_PathFindingNodeCost_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -297,7 +297,7 @@ jv35
 if JR.pend($h) {
 return ($h, this)
 }
-jcN67178 = JR.eq({
+jcN67182 = JR.eq({
 (jh36, jv36) = JR.get_inherited($h, this, "PathFindingNodeCost", "geographicMapCellPosition")
 $h = jh36
 jv36
@@ -305,16 +305,16 @@ jv36
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN67178) {
-jtN67205 = {
+if JR.truth(jcN67182) {
+jtN67209 = {
 (jh37, jv37) = JR.new($h, "Exception", [JR.s("No GeographicMapCellPosition")])
 $h = jh37
 jv37
 }
-$h = JR.throw($h, jtN67205)
+$h = JR.throw($h, jtN67209)
 return ($h, this)
 }
-jcN67235 = JR.eq({
+jcN67239 = JR.eq({
 (jh38, jv38) = JR.call($h, this, "getPathFindingNodeCostInfo_0", [])
 $h = jh38
 jv38
@@ -322,13 +322,13 @@ jv38
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN67235) {
-jtN67262 = {
+if JR.truth(jcN67239) {
+jtN67266 = {
 (jh39, jv39) = JR.new($h, "Exception", [JR.s("No PathFindingNodeCostInfo")])
 $h = jh39
 jv39
 }
-$h = JR.throw($h, jtN67262)
+$h = JR.throw($h, jtN67266)
 return ($h, this)
 }
 ($h, this)

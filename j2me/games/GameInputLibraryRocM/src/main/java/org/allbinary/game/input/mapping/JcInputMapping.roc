@@ -78,7 +78,7 @@ var $h = jh0
     jm_InputMapping_getTotalMapped_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InputMapping_getTotalMapped_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70020 = JR.as_i({
+jrN70031 = JR.as_i({
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "hashtable")
 $h = jh10
@@ -91,7 +91,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70020)
+return ($h, jrN70031)
     }
 
     jm_InputMapping_isDefaultNew_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -103,7 +103,7 @@ return ($h, JZ(Bool.False))
     jm_InputMapping_getDefault_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InputMapping_getDefault_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70103 = {
+jrN70114 = {
 (jh12, jv12) = JR.call_static($h, "InputToGameKeyMapping", "getNullInstance_0", [])
 $h = jh12
 jv12
@@ -111,7 +111,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70103)
+return ($h, jrN70114)
     }
 
     jm_InputMapping_removeAll_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -248,7 +248,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70599 = {
+jcN70610 = {
 (jh31, jv31) = JR.call($h, $l_list, "contains_1", [$l_mappedToInput])
 $h = jh31
 jv31
@@ -256,7 +256,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70599) {
+if JR.truth(jcN70610) {
 _ = {
 (jh32, jv32) = JR.call($h, $l_list, "remove_1", [$l_mappedToInput])
 $h = jh32
@@ -439,7 +439,7 @@ return ($h, JNull)
     jm_InputMapping_addMapping_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_inputToGameKeyMapping = JR.arg(jargs, 0)
-jtN71277 = {
+jtN71288 = {
 ja59_1 = [{
 ja58_0 = {
 (jh57, jv57) = JR.get_field($h, this, "commonStrings")
@@ -454,7 +454,7 @@ jv58
 $h = jh59
 jv59
 }
-$h = JR.throw($h, jtN71277)
+$h = JR.throw($h, jtN71288)
 return ($h, JNull)
     }
 
@@ -471,7 +471,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71431 = JR.not({
+jcN71442 = JR.not({
 (jh61, jv61) = JR.call($h, $l_list, "contains_1", [$l_mappedToInput])
 $h = jh61
 jv61
@@ -479,7 +479,7 @@ jv61
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71431) {
+if JR.truth(jcN71442) {
 _ = {
 (jh62, jv62) = JR.call($h, $l_list, "add_1", [$l_mappedToInput])
 $h = jh62
@@ -509,7 +509,7 @@ return ($h, JNull)
     jm_InputMapping_isMapped_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN71615 = {
+jrN71626 = {
 ja66_0 = {
 (jh65, jv65) = JR.get_field($h, this, "mappedList")
 $h = jh65
@@ -522,7 +522,7 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71615)
+return ($h, jrN71626)
     }
 
     jm_InputMapping_getMappedInput_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -572,7 +572,7 @@ return ($h, $l_mappingInputCanBeNullList)
     jm_InputMapping_getHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InputMapping_getHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71974 = {
+jrN71985 = {
 (jh72, jv72) = JR.get_field($h, this, "hashtable")
 $h = jh72
 jv72
@@ -580,7 +580,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71974)
+return ($h, jrN71985)
     }
 
     jinit_InputMapping_0 : Heap, JV, List(JV) -> (Heap, JV)

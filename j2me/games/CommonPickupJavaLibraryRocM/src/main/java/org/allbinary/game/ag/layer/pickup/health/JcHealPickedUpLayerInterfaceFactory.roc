@@ -77,7 +77,7 @@ return ($h, JR.as_i(JI(1)))
     jm_HealPickedUpLayerInterfaceFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HealPickedUpLayerInterfaceFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70595 = {
+jrN70609 = {
 (jh8, jv8) = JR.get_static($h, "HealPickedUpLayerInterfaceFactory", "pickedUpLayerInterfaceFactoryInterface")
 $h = jh8
 jv8
@@ -85,7 +85,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70595)
+return ($h, jrN70609)
     }
 
     jm_HealPickedUpLayerInterfaceFactory_process_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_GameBeginSound_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameBeginSound_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66301 = {
+jrN66303 = {
 (jh3, jv3) = JR.get_static($h, "GameBeginSound", "soundInterface")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66301)
+return ($h, jrN66303)
     }
 
     jinit_GameBeginSound_0 : Heap, JV, List(JV) -> (Heap, JV)

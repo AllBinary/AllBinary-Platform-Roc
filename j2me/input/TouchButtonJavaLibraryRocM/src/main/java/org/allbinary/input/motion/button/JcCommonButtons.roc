@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_CommonButtons_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CommonButtons_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67718 = {
+jrN67719 = {
 (jh3, jv3) = JR.get_static($h, "CommonButtons", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67718)
+return ($h, jrN67719)
     }
 
     jinit_CommonButtons_0 : Heap, JV, List(JV) -> (Heap, JV)

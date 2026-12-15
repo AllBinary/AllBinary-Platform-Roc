@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_FeaturedAnimationInterfaceFactoryInterfaceFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FeaturedAnimationInterfaceFactoryInterfaceFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68831 = {
+jrN68837 = {
 (jh3, jv3) = JR.get_static($h, "FeaturedAnimationInterfaceFactoryInterfaceFactory", "INSTANCE")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68831)
+return ($h, jrN68837)
     }
 
     jm_FeaturedAnimationInterfaceFactoryInterfaceFactory_getRectangle_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FeaturedAnimationInterfaceFactoryInterfaceFactory_getRectangle_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_resource = JR.arg(jargs, 0)
-jrN68885 = {
+jrN68891 = {
 (jh4, jv4) = JR.call($h, this, "getRectangleXY_3", [$l_resource, JI(0), JI(0)])
 $h = jh4
 jv4
@@ -57,7 +57,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68885)
+return ($h, jrN68891)
     }
 
     jm_FeaturedAnimationInterfaceFactoryInterfaceFactory_getRectangleXY_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -138,7 +138,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69276 = {
+jcN69282 = {
 (jh15, jv15) = JR.call($h, $l_featureInterface, "isFeature_0", [])
 $h = jh15
 jv15
@@ -146,7 +146,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69276) {
+if JR.truth(jcN69282) {
 var $l_rectangle = {
 (jh16, jv16) = JR.call($h, $l_featureInterface, "getRectangle_1", [$l_resource])
 $h = jh16
@@ -155,7 +155,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69361 = JR.ne($l_rectangle, {
+jcN69367 = JR.ne($l_rectangle, {
 (jh17, jv17) = JR.get_static($h, "RectangleFactory", "SINGLETON")
 $h = jh17
 jv17
@@ -163,8 +163,8 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69361) {
-jrN69398 = {
+if JR.truth(jcN69367) {
+jrN69404 = {
 ja21_1 = [{
 (jh18, jv18) = JR.call($h, $l_pointFactory, "createXY_2", [$l_x, $l_y])
 $h = jh18
@@ -185,7 +185,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69398)
+return ($h, jrN69404)
 }
 }
 $l_index = JR.inc($l_index)
@@ -195,7 +195,7 @@ $jj = 0
 }
 {}
 }
-jtN69616 = {
+jtN69622 = {
 ja26_1 = [{
 ja25_0 = {
 ja24_0 = {
@@ -220,7 +220,7 @@ jv25
 $h = jh26
 jv26
 }
-$h = JR.throw($h, jtN69616)
+$h = JR.throw($h, jtN69622)
 return ($h, JNull)
     }
 
@@ -228,7 +228,7 @@ return ($h, JNull)
     jm_FeaturedAnimationInterfaceFactoryInterfaceFactory_getProcedural_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_resource = JR.arg(jargs, 0)
-jrN69801 = {
+jrN69807 = {
 (jh27, jv27) = JR.call($h, this, "getBasicAnimationInterfaceFactoryInstance_1", [$l_resource])
 $h = jh27
 jv27
@@ -236,14 +236,14 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69801)
+return ($h, jrN69807)
     }
 
     jm_FeaturedAnimationInterfaceFactoryInterfaceFactory_get_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FeaturedAnimationInterfaceFactoryInterfaceFactory_get_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_resource = JR.arg(jargs, 0)
-jrN69900 = {
+jrN69906 = {
 (jh28, jv28) = JR.call($h, this, "getBasicAnimationInterfaceFactoryInstance_1", [$l_resource])
 $h = jh28
 jv28
@@ -251,7 +251,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69900)
+return ($h, jrN69906)
     }
 
     jm_FeaturedAnimationInterfaceFactoryInterfaceFactory_getBasicAnimationInterfaceFactoryInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -309,7 +309,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70251 = {
+jcN70257 = {
 (jh35, jv35) = JR.call($h, $l_featureInterface, "isFeature_0", [])
 $h = jh35
 jv35
@@ -317,7 +317,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70251) {
+if JR.truth(jcN70257) {
 _ = {
 (jh36, jv36) = JR.call($h, $l_resourceTypeAvailableList, "add_1", [$l_featureInterface])
 $h = jh36
@@ -334,7 +334,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70350 = JR.ne($l_animationInterfaceFactoryInterface, {
+jcN70356 = JR.ne($l_animationInterfaceFactoryInterface, {
 (jh38, jv38) = JR.get_static($h, "NullAnimationFactory", "NULL_NOT_FOR_USE_ANIMATION_FACTORY")
 $h = jh38
 jv38
@@ -342,7 +342,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70350) {
+if JR.truth(jcN70356) {
 return ($h, $l_animationInterfaceFactoryInterface)
 }
 }
@@ -353,7 +353,7 @@ $jj = 0
 }
 {}
 }
-jcN70471 = JR.gt({
+jcN70477 = JR.gt({
 (jh39, jv39) = JR.call($h, $l_resourceTypeAvailableList, "size_0", [])
 $h = jh39
 jv39
@@ -361,7 +361,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70471) {
+if JR.truth(jcN70477) {
 var $l_NO_ANIMATION_AVAILABLE_FROM = JR.s("No animation available from: ")
 var $l_FOR_FACTORIES = JR.s(" factories: ")
 var $l_FOR_RESOURCE = JR.s(" for Resource: ")
@@ -545,7 +545,7 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71784 = {
+jcN71790 = {
 (jh63, jv63) = JR.call($h, $l_featureInterface, "isFeature_0", [])
 $h = jh63
 jv63
@@ -553,7 +553,7 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71784) {
+if JR.truth(jcN71790) {
 _ = {
 ja66_0 = $l_stringBuffer
 ja66_2 = [{
@@ -616,7 +616,7 @@ $jj = 0
 }
 {}
 }
-jtN72044 = {
+jtN72050 = {
 ja73_1 = [{
 (jh72, jv72) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh72
@@ -626,7 +626,7 @@ jv72
 $h = jh73
 jv73
 }
-$h = JR.throw($h, jtN72044)
+$h = JR.throw($h, jtN72050)
 return ($h, JNull)
 } else {
 var $l_stringBuffer = {
@@ -718,7 +718,7 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN70860 = {
+jtN70866 = {
 ja90_1 = [{
 ja89_0 = {
 ja88_0 = {
@@ -748,7 +748,7 @@ jv89
 $h = jh90
 jv90
 }
-$h = JR.throw($h, jtN70860)
+$h = JR.throw($h, jtN70866)
 return ($h, JNull)
 }
 ($h, JNull)

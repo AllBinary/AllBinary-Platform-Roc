@@ -35,7 +35,7 @@ var $h = jh0
     jm_AdvancedRTSLayerFormFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_rtsLayer = JR.arg(jargs, 0)
-jrN80615 = {
+jrN80700 = {
 (jh3, jv3) = JR.get_field($h, this, "scrollSelectionForm")
 $h = jh3
 jv3
@@ -43,7 +43,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80615)
+return ($h, jrN80700)
     }
 
     jinit_AdvancedRTSLayerFormFactory_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -96,9 +96,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN80365, jxN80365) = JR.take_exc($h)
-$h = jhN80365
-var $l_e = jxN80365
+(jhN80450, jxN80450) = JR.take_exc($h)
+$h = jhN80450
+var $l_e = jxN80450
 var $l_commonStrings = {
 (jh9, jv9) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh9

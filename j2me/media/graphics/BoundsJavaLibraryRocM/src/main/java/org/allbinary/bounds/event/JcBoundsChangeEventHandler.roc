@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_BoundsChangeEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BoundsChangeEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67269 = {
+jrN67273 = {
 (jh3, jv3) = JR.get_static($h, "BoundsChangeEventHandler", "SINGLETON")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67269)
+return ($h, jrN67273)
     }
 
     jm_BoundsChangeEventHandler_process_2 : Heap, JV, List(JV) -> (Heap, JV)

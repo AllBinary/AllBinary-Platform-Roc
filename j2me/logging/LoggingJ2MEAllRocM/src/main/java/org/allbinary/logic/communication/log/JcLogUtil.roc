@@ -55,7 +55,7 @@ return ($h, JNull)
     jm_LogUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LogUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68245 = {
+jrN68247 = {
 (jh6, jv6) = JR.get_static($h, "LogUtil", "instance")
 $h = jh6
 jv6
@@ -63,7 +63,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68245)
+return ($h, jrN68247)
     }
 
     jm_LogUtil_putL_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -132,7 +132,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68725 = JR.ne({
+jcN68727 = JR.ne({
 ja15_0 = {
 (jh14, jv14) = JR.call($h, $l_anyType, "getClass_0", [])
 $h = jh14
@@ -145,7 +145,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68725) {
+if JR.truth(jcN68727) {
 $l_className = {
 ja28_1 = [{
 ja27_0 = {
@@ -335,7 +335,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69574 = JR.ne({
+jcN69576 = JR.ne({
 ja46_0 = {
 (jh45, jv45) = JR.call($h, $l_anyType, "getClass_0", [])
 $h = jh45
@@ -348,7 +348,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69574) {
+if JR.truth(jcN69576) {
 var $l_hashCodeValue = JR.as_i({
 ja48_0 = {
 (jh47, jv47) = JR.call_static($h, "TsUtil", "getInstance_0", [])

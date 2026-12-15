@@ -151,7 +151,7 @@ return ($h, JNull)
     jm_PlayerComposite_getContentType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerComposite_getContentType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80324 = {
+jrN80342 = {
 ja18_0 = {
 (jh17, jv17) = JR.get_field($h, this, "player")
 $h = jh17
@@ -164,13 +164,13 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80324)
+return ($h, jrN80342)
     }
 
     jm_PlayerComposite_getDuration_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerComposite_getDuration_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80377 = JR.as_j({
+jrN80395 = JR.as_j({
 ja20_0 = {
 (jh19, jv19) = JR.get_field($h, this, "player")
 $h = jh19
@@ -183,13 +183,13 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80377)
+return ($h, jrN80395)
     }
 
     jm_PlayerComposite_getMediaTime_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerComposite_getMediaTime_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80426 = JR.as_j({
+jrN80444 = JR.as_j({
 ja22_0 = {
 (jh21, jv21) = JR.get_field($h, this, "player")
 $h = jh21
@@ -202,13 +202,13 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80426)
+return ($h, jrN80444)
     }
 
     jm_PlayerComposite_getTimeBase_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerComposite_getTimeBase_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80475 = {
+jrN80493 = {
 ja24_0 = ({
 (jh23, jv23) = JR.get_field($h, this, "player")
 $h = jh23
@@ -221,7 +221,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80475)
+return ($h, jrN80493)
     }
 
     jm_PlayerComposite_setTimeBase_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -265,9 +265,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN80689, jxN80689) = JR.take_exc($h)
-$h = jhN80689
-var $l_e = jxN80689
+(jhN80707, jxN80707) = JR.take_exc($h)
+$h = jhN80707
+var $l_e = jxN80707
 _ = {
 ja32_0 = {
 (jh29, jv29) = JR.get_field($h, this, "logUtil")
@@ -319,9 +319,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN80839, jxN80839) = JR.take_exc($h)
-$h = jhN80839
-var $l_e = jxN80839
+(jhN80857, jxN80857) = JR.take_exc($h)
+$h = jhN80857
+var $l_e = jxN80857
 _ = {
 ja38_0 = {
 (jh35, jv35) = JR.get_field($h, this, "logUtil")
@@ -355,7 +355,7 @@ return ($h, JNull)
     jm_PlayerComposite_getState_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerComposite_getState_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80954 = JR.as_i({
+jrN80972 = JR.as_i({
 ja40_0 = {
 (jh39, jv39) = JR.get_field($h, this, "player")
 $h = jh39
@@ -368,7 +368,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80954)
+return ($h, jrN80972)
     }
 
     jm_PlayerComposite_setLoopCount_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -397,7 +397,7 @@ var $h = jh0
 var $jj = 0
 var $l_now = JR.as_j(JR.arg(jargs, 0))
 while Bool.True {
-jrN81086 = JR.as_j({
+jrN81104 = JR.as_j({
 ja44_0 = {
 (jh43, jv43) = JR.get_field($h, this, "player")
 $h = jh43
@@ -410,13 +410,13 @@ jv44
 if JR.pend($h) {
 break
 }
-return ($h, jrN81086)
+return ($h, jrN81104)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN81128, jxN81128) = JR.take_exc($h)
-$h = jhN81128
-var $l_e = jxN81128
+(jhN81146, jxN81146) = JR.take_exc($h)
+$h = jhN81146
+var $l_e = jxN81146
 _ = {
 ja48_0 = {
 (jh45, jv45) = JR.get_field($h, this, "logUtil")
@@ -453,7 +453,7 @@ return ($h, JNull)
 var $h = jh0
 var $jj = 0
 while Bool.True {
-jcN81331 = {
+jcN81349 = {
 ja52_0 = {
 (jh49, jv49) = JR.get_field($h, this, "timeElapsedHelper")
 $h = jh49
@@ -476,7 +476,7 @@ jv52
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN81331) {
+if JR.truth(jcN81349) {
 _ = {
 ja54_0 = {
 (jh53, jv53) = JR.get_field($h, this, "player")
@@ -494,9 +494,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN81414, jxN81414) = JR.take_exc($h)
-$h = jhN81414
-var $l_e = jxN81414
+(jhN81432, jxN81432) = JR.take_exc($h)
+$h = jhN81432
+var $l_e = jxN81432
 _ = {
 ja60_0 = {
 (jh55, jv55) = JR.get_field($h, this, "logUtil")
@@ -557,9 +557,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN81579, jxN81579) = JR.take_exc($h)
-$h = jhN81579
-var $l_e = jxN81579
+(jhN81597, jxN81597) = JR.take_exc($h)
+$h = jhN81597
+var $l_e = jxN81597
 _ = {
 ja66_0 = {
 (jh63, jv63) = JR.get_field($h, this, "logUtil")
@@ -594,7 +594,7 @@ return ($h, JNull)
     jm_PlayerComposite_getControl_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_controlType = JR.arg(jargs, 0)
-jrN81694 = {
+jrN81712 = {
 ja68_0 = {
 (jh67, jv67) = JR.get_field($h, this, "player")
 $h = jh67
@@ -607,18 +607,18 @@ jv68
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81694)
+return ($h, jrN81712)
     }
 
     jm_PlayerComposite_getControls_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerComposite_getControls_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN81778 = {
+jtN81796 = {
 (jh69, jv69) = JR.new($h, "RuntimeException", [])
 $h = jh69
 jv69
 }
-$h = JR.throw($h, jtN81778)
+$h = JR.throw($h, jtN81796)
 return ($h, JNull)
     }
 
@@ -649,7 +649,7 @@ return ($h, JNull)
     jm_PlayerComposite_getPlayerP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerComposite_getPlayerP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82001 = {
+jrN82019 = {
 (jh72, jv72) = JR.get_field($h, this, "player")
 $h = jh72
 jv72
@@ -657,7 +657,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82001)
+return ($h, jrN82019)
     }
 
     jinit_PlayerComposite_2 : Heap, JV, List(JV) -> (Heap, JV)

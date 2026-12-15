@@ -50,12 +50,12 @@ var $h = jh0
 var $l_startPathFindingNodeList = JR.arg(jargs, 0)
 var $l_endPathFindingNodeList = JR.arg(jargs, 1)
 var $l_totalPaths = JR.as_i(JR.arg(jargs, 2))
-jtN66774 = {
+jtN66776 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN66774)
+$h = JR.throw($h, jtN66776)
 return ($h, JNull)
     }
 
@@ -66,12 +66,12 @@ var $l_startPathFindingNodeList = JR.arg(jargs, 0)
 var $l_endPathFindingNodeList = JR.arg(jargs, 1)
 var $l_totalPaths = JR.as_i(JR.arg(jargs, 2))
 var $l_multipassState = JR.arg(jargs, 3)
-jtN66902 = {
+jtN66904 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN66902)
+$h = JR.throw($h, jtN66904)
 return ($h, JNull)
     }
 

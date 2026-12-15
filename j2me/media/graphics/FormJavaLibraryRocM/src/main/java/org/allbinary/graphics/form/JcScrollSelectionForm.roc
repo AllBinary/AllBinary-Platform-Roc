@@ -117,7 +117,7 @@ var $l_border = JR.as_i(JR.arg(jargs, 3))
 var $l_backgroundBasicColor = JR.arg(jargs, 4)
 var $l_foregroundBasicColor = JR.arg(jargs, 5)
 while Bool.True {
-jcN80310 = JR.eq($l_formPaintableFactory, {
+jcN80337 = JR.eq($l_formPaintableFactory, {
 (jh15, jv15) = JR.call_static($h, "ItemPaintableFactory", "getInstance_0", [])
 $h = jh15
 jv15
@@ -125,8 +125,8 @@ jv15
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN80310) {
-jrN80545 = {
+if JR.truth(jcN80337) {
+jrN80572 = {
 (jh16, jv16) = JR.new($h, "ScrollSelectionForm", [$l_title, $l_items, $l_formPaintableFactory, $l_border, JI(-3), $l_backgroundBasicColor, $l_foregroundBasicColor])
 $h = jh16
 jv16
@@ -134,7 +134,7 @@ jv16
 if JR.pend($h) {
 break
 }
-return ($h, jrN80545)
+return ($h, jrN80572)
 } else {
 var $l_commonStrings = {
 (jh17, jv17) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
@@ -170,7 +170,7 @@ jv21
 if JR.pend($h) {
 break
 }
-jrN80514 = {
+jrN80541 = {
 (jh22, jv22) = JR.call_static($h, "PaintableForm", "getNullPaintableForm_0", [])
 $h = jh22
 jv22
@@ -178,14 +178,14 @@ jv22
 if JR.pend($h) {
 break
 }
-return ($h, jrN80514)
+return ($h, jrN80541)
 }
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN80628, jxN80628) = JR.take_exc($h)
-$h = jhN80628
-var $l_e = jxN80628
+(jhN80655, jxN80655) = JR.take_exc($h)
+$h = jhN80655
+var $l_e = jxN80655
 var $l_commonStrings = {
 (jh23, jv23) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh23
@@ -220,7 +220,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN80807 = {
+jrN80834 = {
 (jh28, jv28) = JR.call_static($h, "PaintableForm", "getNullPaintableForm_0", [])
 $h = jh28
 jv28
@@ -228,7 +228,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80807)
+return ($h, jrN80834)
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -239,7 +239,7 @@ return ($h, JNull)
     jm_ScrollSelectionForm_getNullScrollSelectionForm_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScrollSelectionForm_getNullScrollSelectionForm_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN81093 = JR.eq({
+jcN81120 = JR.eq({
 (jh29, jv29) = JR.get_static($h, "ScrollSelectionForm", "NULL_SCROLL_SELECTION_FORM")
 $h = jh29
 jv29
@@ -256,7 +256,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81093) {
+if JR.truth(jcN81120) {
 _ = {
 ja41_2 = {
 ja40_2 = [{
@@ -307,7 +307,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN81308 = {
+jrN81335 = {
 (jh42, jv42) = JR.get_static($h, "ScrollSelectionForm", "NULL_SCROLL_SELECTION_FORM")
 $h = jh42
 jv42
@@ -315,13 +315,13 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81308)
+return ($h, jrN81335)
     }
 
     jm_ScrollSelectionForm_getNullScrollSelectionFormHorizontal_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScrollSelectionForm_getNullScrollSelectionFormHorizontal_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN81432 = JR.eq({
+jcN81459 = JR.eq({
 (jh43, jv43) = JR.get_static($h, "ScrollSelectionForm", "NULL_SCROLL_SELECTION_HORIZONTAL_FORM")
 $h = jh43
 jv43
@@ -338,7 +338,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81432) {
+if JR.truth(jcN81459) {
 _ = {
 ja55_2 = {
 ja54_2 = [{
@@ -389,7 +389,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN81647 = {
+jrN81674 = {
 (jh56, jv56) = JR.get_static($h, "ScrollSelectionForm", "NULL_SCROLL_SELECTION_HORIZONTAL_FORM")
 $h = jh56
 jv56
@@ -397,7 +397,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81647)
+return ($h, jrN81674)
     }
 
     jm_ScrollSelectionForm_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -421,7 +421,7 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82605 = JR.eq($l_formType, {
+jcN82632 = JR.eq($l_formType, {
 (jh59, jv59) = JR.get_field($h, $l_formTypeFactory, "HORIZONTAL_FORM")
 $h = jh59
 jv59
@@ -429,7 +429,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82605) {
+if JR.truth(jcN82632) {
 _ = {
 ja61_2 = {
 (jh60, jv60) = JR.new($h, "ScrollSelectionFormHorizontalPaintable", [this])
@@ -457,7 +457,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN82637 = JR.eq($l_formType, {
+jcN82664 = JR.eq($l_formType, {
 (jh64, jv64) = JR.get_field($h, $l_formTypeFactory, "VERTICAL_CENTER_FORM")
 $h = jh64
 jv64
@@ -465,7 +465,7 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82637) {
+if JR.truth(jcN82664) {
 _ = {
 ja66_2 = {
 (jh65, jv65) = JR.new($h, "ScrollSelectionFormVerticalPaintable", [this])
@@ -493,7 +493,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN82669 = JR.eq($l_formType, {
+jcN82696 = JR.eq($l_formType, {
 (jh69, jv69) = JR.get_field($h, $l_formTypeFactory, "TEMP_HORIZONTAL_FORM")
 $h = jh69
 jv69
@@ -501,7 +501,7 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82669) {
+if JR.truth(jcN82696) {
 _ = {
 ja71_2 = {
 (jh70, jv70) = JR.new($h, "ScrollSelectionFormTempHorizontalPaintable", [this])
@@ -529,7 +529,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN82701 = JR.eq($l_formType, {
+jcN82728 = JR.eq($l_formType, {
 (jh74, jv74) = JR.get_field($h, $l_formTypeFactory, "NULL_FORM_TYPE")
 $h = jh74
 jv74
@@ -537,9 +537,9 @@ jv74
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82701) {
+if JR.truth(jcN82728) {
 } else {
-jtN82738 = {
+jtN82765 = {
 ja76_1 = [{
 (jh75, jv75) = JR.get_field($h, $l_formTypeFactory, "UNK")
 $h = jh75
@@ -549,7 +549,7 @@ jv75
 $h = jh76
 jv76
 }
-$h = JR.throw($h, jtN82738)
+$h = JR.throw($h, jtN82765)
 return ($h, JNull)
 }
 }
@@ -574,7 +574,7 @@ jv77
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN83175 = JR.as_i(JR.add(JR.add($l_x, $l_width), {
+jrN83202 = JR.as_i(JR.add(JR.add($l_x, $l_width), {
 (jh78, jv78) = JR.get_field($h, this, "border")
 $h = jh78
 jv78
@@ -582,7 +582,7 @@ jv78
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN83175)
+return ($h, jrN83202)
     }
 
     jm_ScrollSelectionForm_paintItemVertical_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -601,7 +601,7 @@ jv79
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN83399 = JR.as_i(JR.add(JR.add($l_y, $l_height), {
+jrN83426 = JR.as_i(JR.add(JR.add($l_y, $l_height), {
 (jh80, jv80) = JR.get_field($h, this, "border")
 $h = jh80
 jv80
@@ -609,7 +609,7 @@ jv80
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN83399)
+return ($h, jrN83426)
     }
 
     jm_ScrollSelectionForm_paintItemTempHorizontal_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -630,7 +630,7 @@ var $l_index = JR.as_i(JR.arg(jargs, 0))
 var $l_item = JR.arg(jargs, 1)
 var $l_dx = JR.as_i(JR.arg(jargs, 2))
 var $l_dy = JR.as_i(JR.arg(jargs, 3))
-jrN83722 = JR.as_i(JR.sub($l_dx, {
+jrN83749 = JR.as_i(JR.sub($l_dx, {
 (jh81, jv81) = JR.get_field($h, this, "halfBorder")
 $h = jh81
 jv81
@@ -638,7 +638,7 @@ jv81
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN83722)
+return ($h, jrN83749)
     }
 
     jm_ScrollSelectionForm_getSelectedIndexForPointVerticalDx_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -648,7 +648,7 @@ var $l_index = JR.as_i(JR.arg(jargs, 0))
 var $l_item = JR.arg(jargs, 1)
 var $l_dx = JR.as_i(JR.arg(jargs, 2))
 var $l_dy = JR.as_i(JR.arg(jargs, 3))
-jrN83856 = JR.as_i(JR.add($l_dx, {
+jrN83883 = JR.as_i(JR.add($l_dx, {
 (jh82, jv82) = JR.call($h, this, "getDiffX_1", [$l_item])
 $h = jh82
 jv82
@@ -656,7 +656,7 @@ jv82
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN83856)
+return ($h, jrN83883)
     }
 
     jm_ScrollSelectionForm_getSelectedIndexForPointTempHorizontalDx_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -666,7 +666,7 @@ var $l_index = JR.as_i(JR.arg(jargs, 0))
 var $l_item = JR.arg(jargs, 1)
 var $l_dx = JR.as_i(JR.arg(jargs, 2))
 var $l_dy = JR.as_i(JR.arg(jargs, 3))
-jrN84001 = JR.as_i(JR.add($l_dx, {
+jrN84028 = JR.as_i(JR.add($l_dx, {
 (jh83, jv83) = JR.call($h, this, "getDiffX_1", [$l_item])
 $h = jh83
 jv83
@@ -674,14 +674,14 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84001)
+return ($h, jrN84028)
     }
 
     jm_ScrollSelectionForm_append_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScrollSelectionForm_append_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_item = JR.arg(jargs, 0)
-jrN84146 = JR.as_i({
+jrN84173 = JR.as_i({
 (jh84, jv84) = JR.call_super($h, "PaintableForm", this, "append_1", [$l_item])
 $h = jh84
 jv84
@@ -689,7 +689,7 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84146)
+return ($h, jrN84173)
     }
 
     jm_ScrollSelectionForm_getSelectedItem_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -705,7 +705,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.ne($l_index, JI(-1))) {
-jrN84342 = {
+jrN84369 = {
 (jh86, jv86) = JR.call_inherited($h, this, "ScrollSelectionForm", "get_1", [$l_index])
 $h = jh86
 jv86
@@ -713,9 +713,9 @@ jv86
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84342)
+return ($h, jrN84369)
 } else {
-jrN84315 = {
+jrN84342 = {
 (jh87, jv87) = JR.call_static($h, "ABCustomItem", "getNullInstance_0", [])
 $h = jh87
 jv87
@@ -723,7 +723,7 @@ jv87
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84315)
+return ($h, jrN84342)
 }
 ($h, JNull)
     }
@@ -968,7 +968,7 @@ jv114
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN85657 = {
+jcN85684 = {
 ja121_0 = {
 (jh115, jv115) = JR.get_field($h, this, "rectangleCollisionUtil")
 $h = jh115
@@ -1002,7 +1002,7 @@ jv121
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85657) {
+if JR.truth(jcN85684) {
 _ = {
 ja123_0 = $l_stringBuffer
 ja123_2 = [JI(0), {
@@ -1110,7 +1110,7 @@ return ($h, JNull)
 }
 return ($h, JR.as_i($l_index))
 }
-jcN86152 = JR.eq({
+jcN86179 = JR.eq({
 (jh138, jv138) = JR.get_inherited($h, this, "ScrollSelectionForm", "formType")
 $h = jh138
 jv138
@@ -1122,7 +1122,7 @@ jv139
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86152) {
+if JR.truth(jcN86179) {
 $l_dx = JR.as_i(JR.add(JR.add($l_dx, $l_width), {
 (jh140, jv140) = JR.get_field($h, this, "border")
 $h = jh140
@@ -1131,7 +1131,7 @@ jv140
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86470 = JR.gt($l_dx, {
+jcN86497 = JR.gt($l_dx, {
 ja142_0 = {
 (jh141, jv141) = JR.get_inherited($h, this, "ScrollSelectionForm", "rectangle")
 $h = jh141
@@ -1144,11 +1144,11 @@ jv142
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86470) {
+if JR.truth(jcN86497) {
 break
 }
 } else {
-jcN86187 = JR.eq({
+jcN86214 = JR.eq({
 (jh143, jv143) = JR.get_inherited($h, this, "ScrollSelectionForm", "formType")
 $h = jh143
 jv143
@@ -1160,7 +1160,7 @@ jv144
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86187) {
+if JR.truth(jcN86214) {
 $l_dy = JR.as_i(JR.add(JR.add($l_dy, $l_height), {
 (jh145, jv145) = JR.get_field($h, this, "border")
 $h = jh145
@@ -1169,7 +1169,7 @@ jv145
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86362 = JR.gt($l_dy, {
+jcN86389 = JR.gt($l_dy, {
 ja147_0 = {
 (jh146, jv146) = JR.get_inherited($h, this, "ScrollSelectionForm", "rectangle")
 $h = jh146
@@ -1182,11 +1182,11 @@ jv147
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86362) {
+if JR.truth(jcN86389) {
 break
 }
 } else {
-jcN86222 = JR.eq({
+jcN86249 = JR.eq({
 (jh148, jv148) = JR.get_inherited($h, this, "ScrollSelectionForm", "formType")
 $h = jh148
 jv148
@@ -1198,9 +1198,9 @@ jv149
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86222) {
+if JR.truth(jcN86249) {
 } else {
-jtN86262 = {
+jtN86289 = {
 ja151_1 = [{
 (jh150, jv150) = JR.get_field($h, $l_formTypeFactory, "UNK")
 $h = jh150
@@ -1210,7 +1210,7 @@ jv150
 $h = jh151
 jv151
 }
-$h = JR.throw($h, jtN86262)
+$h = JR.throw($h, jtN86289)
 return ($h, JNull)
 }
 }
@@ -1237,7 +1237,7 @@ jv152
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86724 = JR.eq({
+jcN86751 = JR.eq({
 (jh153, jv153) = JR.call_inherited($h, this, "ScrollSelectionForm", "size_0", [])
 $h = jh153
 jv153
@@ -1245,7 +1245,7 @@ jv153
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86724) {
+if JR.truth(jcN86751) {
 return ($h, JR.as_i(JI(-1)))
 }
 var $l_index = JR.as_i({
@@ -1256,7 +1256,7 @@ jv154
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86802 = (if JR.truth(JR.eq({
+jcN86829 = (if JR.truth(JR.eq({
 (jh155, jv155) = JR.get_inherited($h, this, "ScrollSelectionForm", "formType")
 $h = jh155
 jv155
@@ -1280,8 +1280,8 @@ jv158
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86802) {
-jcN87117 = JR.eq($l_gameKeyCode, {
+if JR.truth(jcN86829) {
+jcN87144 = JR.eq($l_gameKeyCode, {
 (jh159, jv159) = JR.get_static($h, "Canvas", "RIGHT")
 $h = jh159
 jv159
@@ -1289,10 +1289,10 @@ jv159
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87117) {
+if JR.truth(jcN87144) {
 $l_index = JR.inc($l_index)
 } else {
-jcN87149 = JR.eq($l_gameKeyCode, {
+jcN87176 = JR.eq($l_gameKeyCode, {
 (jh160, jv160) = JR.get_static($h, "Canvas", "LEFT")
 $h = jh160
 jv160
@@ -1300,12 +1300,12 @@ jv160
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87149) {
+if JR.truth(jcN87176) {
 $l_index = JR.dec($l_index)
 }
 }
 } else {
-jcN86874 = JR.eq({
+jcN86901 = JR.eq({
 (jh161, jv161) = JR.get_inherited($h, this, "ScrollSelectionForm", "formType")
 $h = jh161
 jv161
@@ -1317,8 +1317,8 @@ jv162
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86874) {
-jcN86995 = JR.eq($l_gameKeyCode, {
+if JR.truth(jcN86901) {
+jcN87022 = JR.eq($l_gameKeyCode, {
 (jh163, jv163) = JR.get_static($h, "Canvas", "DOWN")
 $h = jh163
 jv163
@@ -1326,10 +1326,10 @@ jv163
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86995) {
+if JR.truth(jcN87022) {
 $l_index = JR.inc($l_index)
 } else {
-jcN87027 = JR.eq($l_gameKeyCode, {
+jcN87054 = JR.eq($l_gameKeyCode, {
 (jh164, jv164) = JR.get_static($h, "Canvas", "UP")
 $h = jh164
 jv164
@@ -1337,12 +1337,12 @@ jv164
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87027) {
+if JR.truth(jcN87054) {
 $l_index = JR.dec($l_index)
 }
 }
 } else {
-jcN86909 = JR.eq({
+jcN86936 = JR.eq({
 (jh165, jv165) = JR.get_inherited($h, this, "ScrollSelectionForm", "formType")
 $h = jh165
 jv165
@@ -1354,9 +1354,9 @@ jv166
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86909) {
+if JR.truth(jcN86936) {
 } else {
-jtN86949 = {
+jtN86976 = {
 ja168_1 = [{
 (jh167, jv167) = JR.get_field($h, $l_formTypeFactory, "UNK")
 $h = jh167
@@ -1366,7 +1366,7 @@ jv167
 $h = jh168
 jv168
 }
-$h = JR.throw($h, jtN86949)
+$h = JR.throw($h, jtN86976)
 return ($h, JNull)
 }
 }
@@ -1416,7 +1416,7 @@ return ($h, JR.as_i(JI(-1)))
     jm_ScrollSelectionForm_isInForm_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_point = JR.arg(jargs, 0)
-jcN87502 = {
+jcN87529 = {
 ja185_0 = {
 (jh173, jv173) = JR.get_field($h, this, "rectangleCollisionUtil")
 $h = jh173
@@ -1476,7 +1476,7 @@ jv185
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87502) {
+if JR.truth(jcN87529) {
 _ = {
 ja195_0 = {
 (jh186, jv186) = JR.get_inherited($h, this, "ScrollSelectionForm", "logUtil")
@@ -1620,7 +1620,7 @@ jv208
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN88286 = JR.as_i({
+jrN88313 = JR.as_i({
 ja210_0 = {
 (jh209, jv209) = JR.get_field($h, this, "scrollSelectionFormFormTypeItemIndexPaintable")
 $h = jh209
@@ -1633,7 +1633,7 @@ jv210
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88286)
+return ($h, jrN88313)
     }
 
     jm_ScrollSelectionForm_paintUnselectedItem_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1671,7 +1671,7 @@ jv214
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN88593 = JR.as_i({
+jrN88620 = JR.as_i({
 ja216_0 = {
 (jh215, jv215) = JR.get_field($h, this, "scrollSelectionFormFormTypeItemIndexPaintable")
 $h = jh215
@@ -1684,7 +1684,7 @@ jv216
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88593)
+return ($h, jrN88620)
     }
 
     jm_ScrollSelectionForm_getDiffX_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1697,7 +1697,7 @@ return ($h, JR.as_i(JI(0)))
     jm_ScrollSelectionForm_getDx_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScrollSelectionForm_getDx_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88868 = JR.as_i({
+jrN88895 = JR.as_i({
 (jh217, jv217) = JR.get_inherited($h, this, "ScrollSelectionForm", "x")
 $h = jh217
 jv217
@@ -1705,13 +1705,13 @@ jv217
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88868)
+return ($h, jrN88895)
     }
 
     jm_ScrollSelectionForm_getDy_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScrollSelectionForm_getDy_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88913 = JR.as_i({
+jrN88940 = JR.as_i({
 (jh218, jv218) = JR.get_inherited($h, this, "ScrollSelectionForm", "y")
 $h = jh218
 jv218
@@ -1719,7 +1719,7 @@ jv218
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88913)
+return ($h, jrN88940)
     }
 
     jm_ScrollSelectionForm_setButtonBasicColor_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1740,7 +1740,7 @@ return ($h, JNull)
     jm_ScrollSelectionForm_getButtonBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScrollSelectionForm_getButtonBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89038 = {
+jrN89065 = {
 (jh220, jv220) = JR.get_field($h, this, "buttonBasicColor")
 $h = jh220
 jv220
@@ -1748,7 +1748,7 @@ jv220
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89038)
+return ($h, jrN89065)
     }
 
     jinit_ScrollSelectionForm_7 : Heap, JV, List(JV) -> (Heap, JV)

@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_DrawStringUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DrawStringUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68419 = {
+jrN68422 = {
 (jh8, jv8) = JR.get_static($h, "DrawStringUtil", "instance")
 $h = jh8
 jv8
@@ -73,7 +73,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68419)
+return ($h, jrN68422)
     }
 
     jm_DrawStringUtil_drawCenterString_6 : Heap, JV, List(JV) -> (Heap, JV)
@@ -117,9 +117,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68770, jxN68770) = JR.take_exc($h)
-$h = jhN68770
-var $l_e = jxN68770
+(jhN68773, jxN68773) = JR.take_exc($h)
+$h = jhN68773
+var $l_e = jxN68773
 _ = {
 ja22_2 = [{
 ja21_0 = {
@@ -194,7 +194,7 @@ var $l_extraLines = JR.as_i(JI(0))
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN70069 = JR.lt($l_index, {
+jcN70072 = JR.lt($l_index, {
 (jh23, jv23) = JR.alen($h, $l_stringArray)
 $h = jh23
 jv23
@@ -202,7 +202,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN70069) {
+if !JR.truth(jcN70072) {
 break
 }
 var $l_string = {
@@ -213,7 +213,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69177 = JR.ne($l_string, {
+jcN69180 = JR.ne($l_string, {
 (jh25, jv25) = JR.get_field($h, this, "EMPTY_STRING")
 $h = jh25
 jv25
@@ -221,7 +221,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69177) {
+if JR.truth(jcN69180) {
 var $l_width = JR.as_i({
 ja27_0 = {
 (jh26, jv26) = JR.call($h, $l_graphics, "getFont_0", [])
@@ -278,7 +278,7 @@ $l_currentLength = JR.as_i(JR.sub($l_size, $l_offset))
 }
 if JR.truth(JR.ne(JR.add($l_offset, $l_currentLength), $l_size)) {
 while Bool.True {
-jcN69694 = (if JR.truth(JR.gt($l_currentLength, JI(0))) {
+jcN69697 = (if JR.truth(JR.gt($l_currentLength, JI(0))) {
 JR.ne({
 ja33_0 = {
 (jh32, jv32) = JR.aget($h, $l_stringArray, $l_index)
@@ -295,7 +295,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN69694) {
+if !JR.truth(jcN69697) {
 break
 }
 $l_currentLength = JR.dec($l_currentLength)
@@ -312,9 +312,9 @@ $l_currentLength = JR.as_i($l_linePortion)
 }
 _ = {
 ja34_2 = [$l_graphics, $l_string, $l_offset, $l_currentLength, $l_x, JR.add($l_y, (JR.mul((JR.add($l_index, {
-jtN69927 = $l_extraLines
-$l_extraLines = JR.inc(jtN69927)
-jtN69927
+jtN69930 = $l_extraLines
+$l_extraLines = JR.inc(jtN69930)
+jtN69930
 })), $l_charHeight)))]
 (jh34, jv34) = JR.call($h, this, "drawCenterString_6", ja34_2)
 $h = jh34

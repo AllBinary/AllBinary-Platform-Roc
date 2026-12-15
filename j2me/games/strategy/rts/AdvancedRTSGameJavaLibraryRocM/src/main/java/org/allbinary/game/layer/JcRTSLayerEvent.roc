@@ -77,7 +77,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68822 = {
+jrN68845 = {
 (jh9, jv9) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh9
 jv9
@@ -85,13 +85,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68822)
+return ($h, jrN68845)
     }
 
     jm_RTSLayerEvent_getRtsLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayerEvent_getRtsLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68872 = {
+jrN68895 = {
 (jh10, jv10) = JR.get_field($h, this, "rtsLayer")
 $h = jh10
 jv10
@@ -99,7 +99,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68872)
+return ($h, jrN68895)
     }
 
     jm_RTSLayerEvent_setRtsLayer_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_BasicTouchInputFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicTouchInputFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN69242 = JR.eq({
+jcN69250 = JR.eq({
 (jh9, jv9) = JR.get_static($h, "BasicTouchInputFactory", "instance")
 $h = jh9
 jv9
@@ -90,7 +90,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69242) {
+if JR.truth(jcN69250) {
 _ = {
 ja13_2 = {
 (jh12, jv12) = JR.new($h, "BasicTouchInputFactory", [])
@@ -105,7 +105,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN69335 = {
+jrN69343 = {
 (jh14, jv14) = JR.get_static($h, "BasicTouchInputFactory", "instance")
 $h = jh14
 jv14
@@ -113,14 +113,14 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69335)
+return ($h, jrN69343)
     }
 
     jm_BasicTouchInputFactory_init_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicTouchInputFactory_init_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_inputToGameKeyMapping = JR.arg(jargs, 0)
-jcN70766 = JR.not({
+jcN70774 = JR.not({
 (jh15, jv15) = JR.get_field($h, this, "initialized")
 $h = jh15
 jv15
@@ -128,7 +128,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70766) {
+if JR.truth(jcN70774) {
 _ = {
 (jh16, jv16) = JR.set_field($h, this, "initialized", JZ(Bool.True))
 $h = jh16
@@ -510,7 +510,7 @@ $jj = 0
     jm_BasicTouchInputFactory_getList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicTouchInputFactory_getList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71877 = {
+jrN71885 = {
 (jh73, jv73) = JR.get_field($h, this, "list")
 $h = jh73
 jv73
@@ -518,7 +518,7 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71877)
+return ($h, jrN71885)
     }
 
     jinit_BasicTouchInputFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

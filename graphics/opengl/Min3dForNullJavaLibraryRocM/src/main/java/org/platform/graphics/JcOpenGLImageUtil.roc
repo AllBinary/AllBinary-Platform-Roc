@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_OpenGLImageUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLImageUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66051 = {
+jrN66053 = {
 (jh3, jv3) = JR.get_static($h, "OpenGLImageUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66051)
+return ($h, jrN66053)
     }
 
     jinit_OpenGLImageUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

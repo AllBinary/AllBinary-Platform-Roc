@@ -58,7 +58,7 @@ return ($h, JZ(Bool.False))
     jm_AppUrlGlobals_getWebappPath_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AppUrlGlobals_getWebappPath_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66274 = {
+jrN66276 = {
 (jh6, jv6) = JR.get_field($h, this, "path")
 $h = jh6
 jv6
@@ -66,7 +66,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66274)
+return ($h, jrN66276)
     }
 
     jm_AppUrlGlobals_setWebappPath_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -81,7 +81,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN66358 = JR.not(((if JR.truth({
+jcN66360 = JR.not(((if JR.truth({
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "path")
 $h = jh8
@@ -107,7 +107,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66358) {
+if JR.truth(jcN66360) {
 _ = {
 ja14_2 = {
 ja13_0 = {
@@ -133,7 +133,7 @@ return ($h, JNull)
     jm_AppUrlGlobals_getTestHtmlPath_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AppUrlGlobals_getTestHtmlPath_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66524 = {
+jrN66526 = {
 ja16_0 = {
 (jh15, jv15) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh15
@@ -146,13 +146,13 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66524)
+return ($h, jrN66526)
     }
 
     jm_AppUrlGlobals_getMainPath_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AppUrlGlobals_getMainPath_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66593 = {
+jrN66595 = {
 (jh17, jv17) = JR.get_field($h, this, "path")
 $h = jh17
 jv17
@@ -160,7 +160,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66593)
+return ($h, jrN66595)
     }
 
     jinit_AppUrlGlobals_0 : Heap, JV, List(JV) -> (Heap, JV)

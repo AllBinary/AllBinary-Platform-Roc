@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_CollidableWeaponBehavior_getNullInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableWeaponBehavior_getNullInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN69984 = JR.eq({
+jcN69994 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "CollidableWeaponBehavior", "NULL_COLLIDABLE_WEAPON_BEHAVIOR")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69984) {
+if JR.truth(jcN69994) {
 _ = {
 ja8_2 = {
 (jh7, jv7) = JR.new($h, "CollidableWeaponBehavior", [JZ(Bool.False)])
@@ -71,7 +71,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN70084 = {
+jrN70094 = {
 (jh9, jv9) = JR.get_static($h, "CollidableWeaponBehavior", "NULL_COLLIDABLE_WEAPON_BEHAVIOR")
 $h = jh9
 jv9
@@ -79,7 +79,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70084)
+return ($h, jrN70094)
     }
 
     jm_CollidableWeaponBehavior_init_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -115,7 +115,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_ownerLayer = JR.arg(jargs, 0)
 var $l_collisionLayer = JR.arg(jargs, 1)
-jcN70455 = {
+jcN70465 = {
 ja14_0 = {
 (jh13, jv13) = JR.get_field($h, this, "collisionHelper")
 $h = jh13
@@ -128,8 +128,8 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70455) {
-jcN70493 = JR.ne({
+if JR.truth(jcN70465) {
+jcN70503 = JR.ne({
 ja16_0 = {
 (jh15, jv15) = JR.call($h, $l_ownerLayer, "getGroupInterface_0", [])
 $h = jh15
@@ -151,8 +151,8 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70493) {
-jrN70554 = {
+if JR.truth(jcN70503) {
+jrN70564 = {
 (jh19, jv19) = JR.call_super($h, "CollidableDestroyableDamageableBehavior", this, "isCollision_2", [$l_ownerLayer, $l_collisionLayer])
 $h = jh19
 jv19
@@ -160,7 +160,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70554)
+return ($h, jrN70564)
 }
 }
 return ($h, JZ(Bool.False))
@@ -195,7 +195,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_ownerLayer = JR.arg(jargs, 0)
 var $l_collidableInterfaceCompositeInterface = JR.arg(jargs, 1)
-jcN70862 = {
+jcN70872 = {
 ja23_0 = {
 (jh22, jv22) = JR.get_field($h, this, "collisionHelper")
 $h = jh22
@@ -208,9 +208,9 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70862) {
+if JR.truth(jcN70872) {
 var $l_layerInterface = $l_collidableInterfaceCompositeInterface
-jcN70970 = JR.ne({
+jcN70980 = JR.ne({
 ja25_0 = {
 (jh24, jv24) = JR.call($h, $l_ownerLayer, "getGroupInterface_0", [])
 $h = jh24
@@ -232,8 +232,8 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70970) {
-jcN71031 = {
+if JR.truth(jcN70980) {
+jcN71041 = {
 ja29_0 = {
 (jh28, jv28) = JR.get_inherited($h, this, "CollidableWeaponBehavior", "layerCollisionUtil")
 $h = jh28
@@ -246,7 +246,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71031) {
+if JR.truth(jcN71041) {
 return ($h, JZ(Bool.True))
 }
 }
@@ -289,7 +289,7 @@ return ($h, JNull)
     jm_CollidableWeaponBehavior_getCollisionTypeWith_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jrN71478 = {
+jrN71488 = {
 ja34_0 = {
 (jh33, jv33) = JR.call_static($h, "CollisionTypeFactory", "getInstance_0", [])
 $h = jh33
@@ -302,13 +302,13 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71478)
+return ($h, jrN71488)
     }
 
     jm_CollidableWeaponBehavior_isCollided_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableWeaponBehavior_isCollided_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71578 = {
+jrN71588 = {
 (jh35, jv35) = JR.get_field($h, this, "collided")
 $h = jh35
 jv35
@@ -316,7 +316,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71578)
+return ($h, jrN71588)
     }
 
     jm_CollidableWeaponBehavior_setCollided_1 : Heap, JV, List(JV) -> (Heap, JV)

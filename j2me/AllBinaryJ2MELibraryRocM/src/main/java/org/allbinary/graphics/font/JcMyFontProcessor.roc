@@ -35,7 +35,7 @@ return ($h, JNull)
     jm_MyFontProcessor_defaultCharWidth_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_font = JR.arg(jargs, 0)
-jrN67534 = JR.as_i({
+jrN67536 = JR.as_i({
 (jh3, jv3) = JR.call($h, $l_font, "charWidth_1", [JC(67)])
 $h = jh3
 jv3
@@ -43,7 +43,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67534)
+return ($h, jrN67536)
     }
 
     jm_MyFontProcessor_defaultStringWidth_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -51,7 +51,7 @@ return ($h, jrN67534)
 var $h = jh0
 var $l_font = JR.arg(jargs, 0)
 var $l_size = JR.as_i(JR.arg(jargs, 1))
-jrN67618 = JR.as_i(JR.mul({
+jrN67620 = JR.as_i(JR.mul({
 (jh4, jv4) = JR.call_static($h, "MyFontProcessor", "defaultCharWidth_1", [$l_font])
 $h = jh4
 jv4
@@ -59,13 +59,13 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67618)
+return ($h, jrN67620)
     }
 
     jm_MyFontProcessor_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyFontProcessor_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67789 = {
+jrN67791 = {
 (jh5, jv5) = JR.get_static($h, "MyFontProcessor", "instance")
 $h = jh5
 jv5
@@ -73,7 +73,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67789)
+return ($h, jrN67791)
     }
 
     jm_MyFontProcessor_process_1 : Heap, JV, List(JV) -> (Heap, JV)

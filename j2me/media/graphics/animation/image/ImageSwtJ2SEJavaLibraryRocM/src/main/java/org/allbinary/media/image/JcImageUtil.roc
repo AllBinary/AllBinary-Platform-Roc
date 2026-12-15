@@ -89,7 +89,7 @@ return ($h, JNull)
     jm_ImageUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN90314 = {
+jrN92878 = {
 (jh11, jv11) = JR.get_static($h, "ImageUtil", "instance")
 $h = jh11
 jv11
@@ -97,7 +97,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN90314)
+return ($h, jrN92878)
     }
 
     jm_ImageUtil_create_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -118,15 +118,15 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN90812 = {
-(jh14, jv14) = JR.new($h, "Image", [$l_display, $l_width, $l_height])
+jrN93376 = {
+(jh14, jv14) = JR.new($h, "EclipseImage", [$l_display, $l_width, $l_height])
 $h = jh14
 jv14
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN90812)
+return ($h, jrN93376)
     }
 
     jm_ImageUtil_createBufferedImage_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -219,7 +219,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 9372 {
+if $jj == 10268 {
 $jj = 0
 }
 {}
@@ -307,7 +307,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 9714 {
+if $jj == 10610 {
 $jj = 0
 }
 {}
@@ -367,7 +367,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 10020 {
+if $jj == 10916 {
 $jj = 0
 }
 {}
@@ -381,7 +381,7 @@ var $h = jh0
 var $l_bufferedImage = JR.arg(jargs, 0)
 var $l_newWidth = JR.as_i(JR.arg(jargs, 1))
 var $l_newHeight = JR.as_i(JR.arg(jargs, 2))
-jrN92683 = {
+jrN95247 = {
 (jh38, jv38) = JR.call($h, this, "createBufferedImage5_4", [$l_bufferedImage, $l_newWidth, $l_newHeight, JZ(Bool.True)])
 $h = jh38
 jv38
@@ -389,7 +389,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92683)
+return ($h, jrN95247)
     }
 
     jm_ImageUtil_createBufferedImage5_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -399,7 +399,7 @@ var $l_bufferedImage = JR.arg(jargs, 0)
 var $l_newWidth = JR.as_i(JR.arg(jargs, 1))
 var $l_newHeight = JR.as_i(JR.arg(jargs, 2))
 var $l_scale = JR.arg(jargs, 3)
-jrN92830 = {
+jrN95394 = {
 (jh39, jv39) = JR.call($h, this, "createBufferedImage6_5", [$l_bufferedImage, $l_newWidth, $l_newHeight, $l_scale, JZ(Bool.False)])
 $h = jh39
 jv39
@@ -407,7 +407,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92830)
+return ($h, jrN95394)
     }
 
     jm_ImageUtil_createBufferedImage6_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -680,7 +680,7 @@ jv82
 $h = jh83
 jv83
 }, $l_newWidth, $l_newHeight]
-(jh84, jv84) = JR.new($h, "Image", ja84_1)
+(jh84, jv84) = JR.new($h, "EclipseImage", ja84_1)
 $h = jh84
 jv84
 }
@@ -814,7 +814,7 @@ ja102_1 = [$l_parent, {
 $h = jh101
 jv101
 }]
-(jh102, jv102) = JR.new($h, "Canvas", ja102_1)
+(jh102, jv102) = JR.new($h, "EclipseCanvas", ja102_1)
 $h = jh102
 jv102
 }
@@ -952,7 +952,7 @@ jv119
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN95854 = {
+jrN98418 = {
 (jh120, jv120) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh120
 jv120
@@ -960,7 +960,7 @@ jv120
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN95854)
+return ($h, jrN98418)
     }
 
     jinit_ImageUtil_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1019,9 +1019,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN90627, jxN90627) = JR.take_exc($h)
-$h = jhN90627
-var $l_e = jxN90627
+(jhN93191, jxN93191) = JR.take_exc($h)
+$h = jhN93191
+var $l_e = jxN93191
 _ = {
 ja134_0 = {
 (jh129, jv129) = JR.get_field($h, this, "logUtil")
@@ -1231,14 +1231,14 @@ jv156
             methods: [
                 JR.m("getInstance_0", [], Bool.True, jm_ImageUtil_getInstance_0), 
                 JR.m("create_2", ["int", "int"], Bool.False, jm_ImageUtil_create_2), 
-                JR.m("createBufferedImage_3", ["ImageArr", "int", "boolean"], Bool.False, jm_ImageUtil_createBufferedImage_3), 
-                JR.m("createBufferedImage2_3", ["ImageArr", "float", "boolean"], Bool.False, jm_ImageUtil_createBufferedImage2_3), 
-                JR.m("createBufferedImage3_4", ["ImageArr", "int", "int", "boolean"], Bool.False, jm_ImageUtil_createBufferedImage3_4), 
-                JR.m("createBufferedImage4_3", ["Image", "int", "int"], Bool.False, jm_ImageUtil_createBufferedImage4_3), 
-                JR.m("createBufferedImage5_4", ["Image", "int", "int", "boolean"], Bool.False, jm_ImageUtil_createBufferedImage5_4), 
-                JR.m("createBufferedImage6_5", ["Image", "int", "int", "boolean", "boolean"], Bool.False, jm_ImageUtil_createBufferedImage6_5), 
-                JR.m("drawTransformedImage_6", ["Image", "Composite", "int", "int", "int", "int"], Bool.False, jm_ImageUtil_drawTransformedImage_6), 
-                JR.m("toString_1", ["Image"], Bool.False, jm_ImageUtil_toString_1), 
+                JR.m("createBufferedImage_3", ["EclipseImageArr", "int", "boolean"], Bool.False, jm_ImageUtil_createBufferedImage_3), 
+                JR.m("createBufferedImage2_3", ["EclipseImageArr", "float", "boolean"], Bool.False, jm_ImageUtil_createBufferedImage2_3), 
+                JR.m("createBufferedImage3_4", ["EclipseImageArr", "int", "int", "boolean"], Bool.False, jm_ImageUtil_createBufferedImage3_4), 
+                JR.m("createBufferedImage4_3", ["EclipseImage", "int", "int"], Bool.False, jm_ImageUtil_createBufferedImage4_3), 
+                JR.m("createBufferedImage5_4", ["EclipseImage", "int", "int", "boolean"], Bool.False, jm_ImageUtil_createBufferedImage5_4), 
+                JR.m("createBufferedImage6_5", ["EclipseImage", "int", "int", "boolean", "boolean"], Bool.False, jm_ImageUtil_createBufferedImage6_5), 
+                JR.m("drawTransformedImage_6", ["EclipseImage", "Composite", "int", "int", "int", "int"], Bool.False, jm_ImageUtil_drawTransformedImage_6), 
+                JR.m("toString_1", ["EclipseImage"], Bool.False, jm_ImageUtil_toString_1), 
                 JR.m("jinit_0", [], Bool.False, jinit_ImageUtil_0)],
             init: jf_ImageUtil,
             clinit: jc_ImageUtil,

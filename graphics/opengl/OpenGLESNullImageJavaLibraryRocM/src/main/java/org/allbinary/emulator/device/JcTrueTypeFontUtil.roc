@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_TrueTypeFontUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TrueTypeFontUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73667 = {
+jrN73678 = {
 (jh5, jv5) = JR.get_static($h, "TrueTypeFontUtil", "instance")
 $h = jh5
 jv5
@@ -55,19 +55,19 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73667)
+return ($h, jrN73678)
     }
 
     jm_TrueTypeFontUtil_getAsTextureSize_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TrueTypeFontUtil_getAsTextureSize_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_textureSize = JR.as_i(JR.arg(jargs, 0))
-jtN73801 = {
+jtN73812 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN73801)
+$h = JR.throw($h, jtN73812)
 return ($h, JNull)
     }
 
@@ -75,12 +75,12 @@ return ($h, JNull)
     jm_TrueTypeFontUtil_getCellSize_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellSize = JR.as_i(JR.arg(jargs, 0))
-jtN73870 = {
+jtN73881 = {
 (jh7, jv7) = JR.new($h, "RuntimeException", [])
 $h = jh7
 jv7
 }
-$h = JR.throw($h, jtN73870)
+$h = JR.throw($h, jtN73881)
 return ($h, JNull)
     }
 
@@ -91,12 +91,12 @@ var $l_filename = JR.arg(jargs, 0)
 var $l_fontSize = JR.as_i(JR.arg(jargs, 1))
 var $l_cellSize = JR.as_i(JR.arg(jargs, 2))
 var $l_basicColor = JR.arg(jargs, 3)
-jtN73939 = {
+jtN73950 = {
 (jh8, jv8) = JR.new($h, "RuntimeException", [])
 $h = jh8
 jv8
 }
-$h = JR.throw($h, jtN73939)
+$h = JR.throw($h, jtN73950)
 return ($h, JNull)
     }
 
@@ -113,12 +113,12 @@ var $l_gl = JR.arg(jargs, 0)
 var $l_filename = JR.arg(jargs, 1)
 var $l_cellSize = JR.as_i(JR.arg(jargs, 2))
 var $l_basicColor = JR.arg(jargs, 3)
-jtN74101 = {
+jtN74112 = {
 (jh9, jv9) = JR.new($h, "RuntimeException", [])
 $h = jh9
 jv9
 }
-$h = JR.throw($h, jtN74101)
+$h = JR.throw($h, jtN74112)
 return ($h, JNull)
     }
 
@@ -127,12 +127,12 @@ return ($h, JNull)
 var $h = jh0
 var $l_filename = JR.arg(jargs, 0)
 var $l_fontSize = JR.as_i(JR.arg(jargs, 1))
-jtN74242 = {
+jtN74253 = {
 (jh10, jv10) = JR.new($h, "RuntimeException", [])
 $h = jh10
 jv10
 }
-$h = JR.throw($h, jtN74242)
+$h = JR.throw($h, jtN74253)
 return ($h, JNull)
     }
 

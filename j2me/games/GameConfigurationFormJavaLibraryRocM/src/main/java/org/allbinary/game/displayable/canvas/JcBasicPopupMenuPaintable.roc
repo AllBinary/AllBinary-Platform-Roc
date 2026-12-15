@@ -115,7 +115,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 var $l_BORDER = JR.as_i(JI(0))
-jcN78094 = (if JR.truth({
+jcN78106 = (if JR.truth({
 (jh15, jv15) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
 $h = jh15
 jv15
@@ -127,7 +127,7 @@ $l_isOpenGL
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78094) {
+if JR.truth(jcN78106) {
 $l_BORDER = JR.as_i({
 ja17_0 = {
 (jh16, jv16) = JR.call_static($h, "MyFontProcessor", "defaultCharWidth_1", [$l_font])
@@ -142,7 +142,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN78126 = (if JR.truth((if JR.truth({
+jcN78138 = (if JR.truth((if JR.truth({
 (jh18, jv18) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh18
 jv18
@@ -166,7 +166,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78126) {
+if JR.truth(jcN78138) {
 $l_BORDER = JR.as_i({
 (jh21, jv21) = JR.call_static($h, "MyFontProcessor", "defaultCharWidth_1", [$l_font])
 $h = jh21
@@ -225,7 +225,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78485 = {
+jcN78497 = {
 ja31_0 = {
 (jh30, jv30) = JR.call_static($h, "OpenGLFeatureUtil", "getInstance_0", [])
 $h = jh30
@@ -238,7 +238,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78485) {
+if JR.truth(jcN78497) {
 _ = {
 ja35_2 = JR.cast_like({
 (jh32, jv32) = JR.get_field($h, this, "heightOffset")
@@ -260,7 +260,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78562 = {
+jcN78574 = {
 (jh36, jv36) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh36
 jv36
@@ -268,7 +268,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78562) {
+if JR.truth(jcN78574) {
 _ = {
 ja38_2 = JR.as_i({
 (jh37, jv37) = JR.call($h, $l_font, "getHeight_0", [])
@@ -386,7 +386,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78994 = (if JR.truth({
+jcN79006 = (if JR.truth({
 (jh54, jv54) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh54
 jv54
@@ -402,7 +402,7 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78994) {
+if JR.truth(jcN79006) {
 } else {
 var $l_rectangleFilledAnimation = {
 (jh56, jv56) = JR.get_field($h, this, "animationInterface")
@@ -623,7 +623,7 @@ jv85
 if JR.pend($h) {
 return ($h, this)
 }
-jcN77508 = (if JR.truth({
+jcN77520 = (if JR.truth({
 (jh86, jv86) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh86
 jv86
@@ -639,7 +639,7 @@ jv87
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN77508) {
+if JR.truth(jcN77520) {
 _ = {
 ja90_2 = {
 ja89_0 = {

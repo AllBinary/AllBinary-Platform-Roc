@@ -79,7 +79,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72882 = {
+jcN72930 = {
 (jh8, jv8) = JR.call_inherited($h, this, "RaceTrackPickupLayer", "isDestroyed_0", [])
 $h = jh8
 jv8
@@ -87,7 +87,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72882) {
+if JR.truth(jcN72930) {
 _ = {
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "viewPositionEventHandler")

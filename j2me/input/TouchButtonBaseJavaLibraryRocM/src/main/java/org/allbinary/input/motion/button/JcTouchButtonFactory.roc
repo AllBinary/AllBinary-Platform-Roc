@@ -86,7 +86,7 @@ return ($h, JNull)
     jm_TouchButtonFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButtonFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66577 = {
+jrN66578 = {
 (jh11, jv11) = JR.get_static($h, "TouchButtonFactory", "SINGLETON")
 $h = jh11
 jv11
@@ -94,7 +94,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66577)
+return ($h, jrN66578)
     }
 
     jm_TouchButtonFactory_defaultList_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -134,7 +134,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_save = JR.arg(jargs, 0)
 var $l_list = JR.arg(jargs, 1)
-jcN66908 = JR.ne($l_list, {
+jcN66909 = JR.ne($l_list, {
 ja17_0 = {
 (jh16, jv16) = JR.call_static($h, "BasicArrayListUtil", "getInstance_0", [])
 $h = jh16
@@ -147,7 +147,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66908) {
+if JR.truth(jcN66909) {
 _ = {
 (jh18, jv18) = JR.set_field($h, this, "savedList", $l_list)
 $h = jh18
@@ -156,7 +156,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67197 = JR.not({
+jcN67198 = JR.not({
 (jh19, jv19) = JR.get_field($h, this, "saved")
 $h = jh19
 jv19
@@ -164,7 +164,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67197) {
+if JR.truth(jcN67198) {
 _ = {
 ja21_2 = {
 (jh20, jv20) = JR.get_field($h, this, "savedList")
@@ -181,7 +181,7 @@ return ($h, JNull)
 }
 } else {
 if JR.truth($l_save) {
-jcN67035 = JR.not({
+jcN67036 = JR.not({
 (jh22, jv22) = JR.get_field($h, this, "saved")
 $h = jh22
 jv22
@@ -189,7 +189,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67035) {
+if JR.truth(jcN67036) {
 _ = {
 (jh23, jv23) = JR.set_field($h, this, "saved", JZ(Bool.True))
 $h = jh23
@@ -258,12 +258,12 @@ return ($h, JNull)
 var $h = jh0
 var $l_list = JR.arg(jargs, 0)
 if JR.truth(JR.eq($l_list, JNull)) {
-jtN67348 = {
+jtN67349 = {
 (jh31, jv31) = JR.new($h, "Exception", [JR.s("Null List")])
 $h = jh31
 jv31
 }
-$h = JR.throw($h, jtN67348)
+$h = JR.throw($h, jtN67349)
 return ($h, JNull)
 }
 _ = {
@@ -280,7 +280,7 @@ return ($h, JNull)
     jm_TouchButtonFactory_getList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButtonFactory_getList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67462 = {
+jrN67463 = {
 (jh33, jv33) = JR.get_field($h, this, "list")
 $h = jh33
 jv33
@@ -288,7 +288,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67462)
+return ($h, jrN67463)
     }
 
     jinit_TouchButtonFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

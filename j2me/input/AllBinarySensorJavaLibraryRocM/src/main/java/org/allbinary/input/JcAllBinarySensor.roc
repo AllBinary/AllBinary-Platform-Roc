@@ -87,7 +87,7 @@ return ($h, JNull)
     jm_AllBinarySensor_getMax_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinarySensor_getMax_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67686 = JR.as_i({
+jrN67687 = JR.as_i({
 (jh8, jv8) = JR.get_static($h, "AllBinarySensor", "max")
 $h = jh8
 jv8
@@ -95,13 +95,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67686)
+return ($h, jrN67687)
     }
 
     jm_AllBinarySensor_getId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinarySensor_getId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67736 = JR.as_i({
+jrN67737 = JR.as_i({
 (jh9, jv9) = JR.call_static($h, "AllBinarySensor", "getMax_0", [])
 $h = jh9
 jv9
@@ -109,7 +109,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67736)
+return ($h, jrN67737)
     }
 
     jm_AllBinarySensor_shutdown_0 : Heap, JV, List(JV) -> (Heap, JV)

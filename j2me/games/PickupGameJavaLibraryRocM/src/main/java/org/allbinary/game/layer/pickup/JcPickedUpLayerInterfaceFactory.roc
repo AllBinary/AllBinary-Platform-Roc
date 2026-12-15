@@ -21,7 +21,7 @@ var $h = jh0
     jm_PickedUpLayerInterfaceFactory_getIconLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PickedUpLayerInterfaceFactory_getIconLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69034 = {
+jrN69041 = {
 (jh1, jv1) = JR.get_field($h, this, "iconLayer")
 $h = jh1
 jv1
@@ -29,13 +29,13 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69034)
+return ($h, jrN69041)
     }
 
     jm_PickedUpLayerInterfaceFactory_getAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PickedUpLayerInterfaceFactory_getAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69090 = {
+jrN69097 = {
 (jh2, jv2) = JR.get_field($h, this, "animationInterface")
 $h = jh2
 jv2
@@ -43,13 +43,13 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69090)
+return ($h, jrN69097)
     }
 
     jm_PickedUpLayerInterfaceFactory_getPickedUpLayerType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PickedUpLayerInterfaceFactory_getPickedUpLayerType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69146 = {
+jrN69153 = {
 (jh3, jv3) = JR.get_field($h, this, "pickedUpLayerType")
 $h = jh3
 jv3
@@ -57,7 +57,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69146)
+return ($h, jrN69153)
     }
 
     jinit_PickedUpLayerInterfaceFactory_3 : Heap, JV, List(JV) -> (Heap, JV)

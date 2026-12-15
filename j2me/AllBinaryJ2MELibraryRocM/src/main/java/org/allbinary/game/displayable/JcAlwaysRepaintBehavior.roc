@@ -42,7 +42,7 @@ return ($h, JNull)
     jm_AlwaysRepaintBehavior_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AlwaysRepaintBehavior_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76278 = {
+jrN76293 = {
 (jh4, jv4) = JR.get_static($h, "AlwaysRepaintBehavior", "instanceC")
 $h = jh4
 jv4
@@ -50,7 +50,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76278)
+return ($h, jrN76293)
     }
 
     jm_AlwaysRepaintBehavior_repaint_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -73,7 +73,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76474 = {
+jcN76489 = {
 ja8_0 = $l_features
 ja8_2 = [{
 (jh7, jv7) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL")
@@ -87,7 +87,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76474) {
+if JR.truth(jcN76489) {
 _ = {
 ja10_0 = {
 (jh9, jv9) = JR.call_static($h, "DisplayInfoSingleton", "getInstance_0", [])

@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_TrackballMotionGestureFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TrackballMotionGestureFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN66746 = JR.eq({
+jcN66747 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "TrackballMotionGestureFactory", "instance")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66746) {
+if JR.truth(jcN66747) {
 _ = {
 ja8_2 = {
 (jh7, jv7) = JR.new($h, "TrackballMotionGestureFactory", [])
@@ -71,7 +71,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN66839 = {
+jrN66840 = {
 (jh9, jv9) = JR.get_static($h, "TrackballMotionGestureFactory", "instance")
 $h = jh9
 jv9
@@ -79,7 +79,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66839)
+return ($h, jrN66840)
     }
 
     jinit_TrackballMotionGestureFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

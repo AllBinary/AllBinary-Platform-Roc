@@ -73,7 +73,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN73012 = {
+jrN73024 = {
 ja13_1 = [$l_image, {
 (jh9, jv9) = JR.call($h, $l_image, "getWidth_0", [])
 $h = jh9
@@ -98,7 +98,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73012)
+return ($h, jrN73024)
     }
 
     jm_PooledImageArrayRotationAnimationFactory_createDXY_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -140,7 +140,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN73384 = {
+jrN73396 = {
 ja21_1 = [$l_image, {
 (jh19, jv19) = JR.call($h, $l_image, "getWidth_0", [])
 $h = jh19
@@ -157,14 +157,14 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73384)
+return ($h, jrN73396)
     }
 
     jm_PooledImageArrayRotationAnimationFactory_getInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PooledImageArrayRotationAnimationFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_instanceId = JR.as_i(JR.arg(jargs, 0))
-jrN74150 = {
+jrN74162 = {
 ja25_2 = [{
 (jh22, jv22) = JR.get_field($h, this, "allBinaryImageRotationAnimationInfo")
 $h = jh22
@@ -186,7 +186,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74150)
+return ($h, jrN74162)
     }
 
     jm_PooledImageArrayRotationAnimationFactory_setInitialScale_1 : Heap, JV, List(JV) -> (Heap, JV)

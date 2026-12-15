@@ -42,7 +42,7 @@ return ($h, JNull)
     jm_FontDebugBase_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FontDebugBase_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67533 = {
+jrN67535 = {
 (jh4, jv4) = JR.get_static($h, "FontDebugBase", "instanceBase")
 $h = jh4
 jv4
@@ -50,7 +50,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67533)
+return ($h, jrN67535)
     }
 
     jm_FontDebugBase_debugMetrics_4 : Heap, JV, List(JV) -> (Heap, JV)

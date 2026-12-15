@@ -82,7 +82,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68671 = JR.as_i({
+jrN68675 = JR.as_i({
 (jh10, jv10) = JR.call($h, $l_indexedAnimation, "getFrame_0", [])
 $h = jh10
 jv10
@@ -90,7 +90,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68671)
+return ($h, jrN68675)
     }
 
     jm_CompoundIndexedAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -119,7 +119,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68808 = JR.as_i({
+jrN68812 = JR.as_i({
 (jh15, jv15) = JR.call($h, $l_indexedAnimation, "getSize_0", [])
 $h = jh15
 jv15
@@ -127,7 +127,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68808)
+return ($h, jrN68812)
     }
 
     jm_CompoundIndexedAnimation_previousFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -177,7 +177,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_CompoundIndexedAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompoundIndexedAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69054 = {
+jrN69058 = {
 (jh21, jv21) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh21
 jv21
@@ -185,7 +185,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69054)
+return ($h, jrN69058)
     }
 
     jm_CompoundIndexedAnimation_nextFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -300,7 +300,7 @@ return ($h, JNull)
     jm_CompoundIndexedAnimation_getCurrentAnimation_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompoundIndexedAnimation_getCurrentAnimation_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69589 = {
+jrN69593 = {
 ja40_0 = {
 (jh37, jv37) = JR.get_field($h, this, "animationInterfaceArray")
 $h = jh37
@@ -323,7 +323,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69589)
+return ($h, jrN69593)
     }
 
     jm_CompoundIndexedAnimation_nextAnimation_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -435,7 +435,7 @@ return ($h, JNull)
     jm_CompoundIndexedAnimation_getAnimationInterfaceArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompoundIndexedAnimation_getAnimationInterfaceArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70071 = {
+jrN70075 = {
 (jh53, jv53) = JR.get_field($h, this, "animationInterfaceArray")
 $h = jh53
 jv53
@@ -443,7 +443,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70071)
+return ($h, jrN70075)
     }
 
     jm_CompoundIndexedAnimation_setAnimationInterfaceArray_1 : Heap, JV, List(JV) -> (Heap, JV)

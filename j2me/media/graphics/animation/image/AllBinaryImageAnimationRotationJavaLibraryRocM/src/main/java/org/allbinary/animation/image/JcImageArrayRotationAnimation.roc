@@ -24,7 +24,7 @@ var $h = jh0
 var $l_anyType = JR.arg(jargs, 0)
 var $l_animationBehavior = JR.arg(jargs, 1)
 var $l_imageRotationAnimationInfo = $l_anyType
-jrN72147 = {
+jrN72157 = {
 ja4_1 = [{
 (jh1, jv1) = JR.call($h, $l_imageRotationAnimationInfo, "getImageArray_0", [])
 $h = jh1
@@ -45,7 +45,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72147)
+return ($h, jrN72157)
     }
 
     jm_ImageArrayRotationAnimation_initImageArray_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -96,7 +96,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72653 = JR.ne({
+jcN72663 = JR.ne({
 (jh12, jv12) = JR.get_field($h, this, "expectedTotalFrames")
 $h = jh12
 jv12
@@ -108,13 +108,13 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72653) {
-jtN72688 = {
+if JR.truth(jcN72663) {
+jtN72698 = {
 (jh14, jv14) = JR.new($h, "Exception", [JR.s("Wrong Number of Frames")])
 $h = jh14
 jv14
 }
-$h = JR.throw($h, jtN72688)
+$h = JR.throw($h, jtN72698)
 return ($h, JNull)
 }
 ($h, JNull)

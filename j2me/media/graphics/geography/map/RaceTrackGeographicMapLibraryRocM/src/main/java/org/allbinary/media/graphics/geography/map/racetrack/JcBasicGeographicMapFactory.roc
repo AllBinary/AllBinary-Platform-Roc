@@ -26,7 +26,7 @@ var $l_raceTrackData = JR.arg(jargs, 1)
 var $l_tiledLayerFactoryInterface = JR.arg(jargs, 2)
 var $l_geographicMapCellPositionFactoryInterface = JR.arg(jargs, 3)
 var $l_geographicMapCellTypeFactory = JR.arg(jargs, 4)
-jrN69496 = {
+jrN69502 = {
 ja13_1 = [{
 ja4_0 = {
 (jh1, jv1) = JR.call_static($h, "SmallIntegerSingletonFactory", "getInstance_0", [])
@@ -88,7 +88,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69496)
+return ($h, jrN69502)
     }
 
     jinit_BasicGeographicMapFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

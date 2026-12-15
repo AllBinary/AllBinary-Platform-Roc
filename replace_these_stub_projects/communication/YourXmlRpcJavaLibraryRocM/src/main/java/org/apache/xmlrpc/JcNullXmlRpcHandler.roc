@@ -36,7 +36,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_method = JR.arg(jargs, 0)
 var $l_params = JR.arg(jargs, 1)
-jrN66582 = {
+jrN66585 = {
 ja4_0 = {
 (jh3, jv3) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh3
@@ -49,7 +49,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66582)
+return ($h, jrN66585)
     }
 
     jinit_NullXmlRpcHandler_0 : Heap, JV, List(JV) -> (Heap, JV)

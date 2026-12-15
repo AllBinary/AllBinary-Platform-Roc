@@ -220,7 +220,7 @@ var $l_graphics = JR.arg(jargs, 0)
     jm_LivesHudWidget_getLifeInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LivesHudWidget_getLifeInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70533 = {
+jrN70537 = {
 (jh22, jv22) = JR.get_field($h, this, "lifeInterface")
 $h = jh22
 jv22
@@ -228,7 +228,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70533)
+return ($h, jrN70537)
     }
 
     jinit_LivesHudWidget_4 : Heap, JV, List(JV) -> (Heap, JV)

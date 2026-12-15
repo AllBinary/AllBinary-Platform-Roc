@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_OpenGLGLUUtils_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLGLUUtils_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73825 = {
+jrN73865 = {
 (jh3, jv3) = JR.get_static($h, "OpenGLGLUUtils", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73825)
+return ($h, jrN73865)
     }
 
     jm_OpenGLGLUUtils_makeByteBuffer_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -50,12 +50,12 @@ return ($h, jrN73825)
 var $h = jh0
 var $l_bmp = JR.arg(jargs, 0)
 var $l_flip = JR.arg(jargs, 1)
-jtN73883 = {
+jtN73923 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN73883)
+$h = JR.throw($h, jtN73923)
 return ($h, JNull)
     }
 
@@ -70,12 +70,12 @@ var $l_generateMipMap = JR.arg(jargs, 4)
 var $l_openGLESImage = JR.arg(jargs, 5)
 var $l_border = JR.as_i(JR.arg(jargs, 6))
 var $l_flip = JR.arg(jargs, 7)
-jtN73976 = {
+jtN74016 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN73976)
+$h = JR.throw($h, jtN74016)
 return ($h, JNull)
     }
 
@@ -90,12 +90,12 @@ var $l_generateMipMap = JR.arg(jargs, 4)
 var $l_bitmap = JR.arg(jargs, 5)
 var $l_border = JR.as_i(JR.arg(jargs, 6))
 var $l_flip = JR.arg(jargs, 7)
-jtN74192 = {
+jtN74232 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN74192)
+$h = JR.throw($h, jtN74232)
 return ($h, JNull)
     }
 

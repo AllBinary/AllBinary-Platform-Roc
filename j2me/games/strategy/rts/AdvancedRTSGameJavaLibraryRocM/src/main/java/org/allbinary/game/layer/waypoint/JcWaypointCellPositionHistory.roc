@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_WaypointCellPositionHistory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointCellPositionHistory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68693 = {
+jrN68716 = {
 (jh7, jv7) = JR.get_static($h, "WaypointCellPositionHistory", "SINGLETON")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68693)
+return ($h, jrN68716)
     }
 
     jm_WaypointCellPositionHistory_add_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -139,7 +139,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 1284 {
+if $jj == 1290 {
 $jj = 0
 }
 {}
@@ -247,7 +247,7 @@ return ($h, JNull)
 }
 }
 }
-if $jj == 1512 {
+if $jj == 1518 {
 $jj = 0
 }
 ($h, JNull)
@@ -289,7 +289,7 @@ return ($h, JNull)
     jm_WaypointCellPositionHistory_isCellPositionWithDrop_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellPosition = JR.arg(jargs, 0)
-jrN69692 = {
+jrN69715 = {
 ja32_0 = {
 (jh31, jv31) = JR.get_field($h, this, "positionList")
 $h = jh31
@@ -302,7 +302,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69692)
+return ($h, jrN69715)
     }
 
     jm_WaypointCellPositionHistory_anyCellPositionWithDrop_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -323,7 +323,7 @@ while Bool.True {
 if !JR.truth(JR.ge($l_index, JI(0))) {
 break
 }
-jcN69780 = {
+jcN69803 = {
 ja35_2 = [{
 (jh34, jv34) = JR.call($h, $l_list, "get_1", [$l_index])
 $h = jh34
@@ -336,12 +336,12 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69780) {
+if JR.truth(jcN69803) {
 return ($h, JZ(Bool.True))
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 1706 {
+if $jj == 1712 {
 $jj = 0
 }
 {}
@@ -367,7 +367,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.ge($l_index, JI(0))) {
-jrN70094 = {
+jrN70117 = {
 ja39_0 = {
 (jh38, jv38) = JR.get_field($h, this, "layerList")
 $h = jh38
@@ -380,9 +380,9 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70094)
+return ($h, jrN70117)
 } else {
-jrN70067 = {
+jrN70090 = {
 (jh40, jv40) = JR.get_static($h, "AllBinaryLayer", "NULL_ALLBINARY_LAYER")
 $h = jh40
 jv40
@@ -390,7 +390,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70067)
+return ($h, jrN70090)
 }
 ($h, JNull)
     }

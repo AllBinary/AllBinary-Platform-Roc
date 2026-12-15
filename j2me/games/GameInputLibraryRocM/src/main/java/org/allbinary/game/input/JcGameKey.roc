@@ -44,7 +44,7 @@ return ($h, JNull)
     jm_GameKey_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKey_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66374 = {
+jrN66375 = {
 ja9_0 = {
 ja8_0 = {
 ja6_0 = {
@@ -72,7 +72,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66374)
+return ($h, jrN66375)
     }
 
     jinit_GameKey_2 : Heap, JV, List(JV) -> (Heap, JV)

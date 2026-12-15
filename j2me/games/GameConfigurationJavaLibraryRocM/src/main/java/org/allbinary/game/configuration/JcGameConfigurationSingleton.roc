@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_GameConfigurationSingleton_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfigurationSingleton_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68142 = {
+jrN68150 = {
 (jh3, jv3) = JR.get_static($h, "GameConfigurationSingleton", "SINGLETON")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68142)
+return ($h, jrN68150)
     }
 
     jm_GameConfigurationSingleton_getInstanceByName_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfigurationSingleton_getInstanceByName_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_name = JR.arg(jargs, 0)
-jrN68294 = {
+jrN68302 = {
 ja5_0 = {
 (jh4, jv4) = JR.get_field($h, this, "hashtable")
 $h = jh4
@@ -62,13 +62,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68294)
+return ($h, jrN68302)
     }
 
     jm_GameConfigurationSingleton_getOptionsBasicArrayList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfigurationSingleton_getOptionsBasicArrayList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68390 = {
+jrN68398 = {
 (jh6, jv6) = JR.get_field($h, this, "list")
 $h = jh6
 jv6
@@ -76,7 +76,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68390)
+return ($h, jrN68398)
     }
 
     jm_GameConfigurationSingleton_add_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -102,7 +102,7 @@ return ($h, JNull)
     jm_GameConfigurationSingleton_getHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfigurationSingleton_getHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68514 = {
+jrN68522 = {
 (jh9, jv9) = JR.get_field($h, this, "hashtable")
 $h = jh9
 jv9
@@ -110,7 +110,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68514)
+return ($h, jrN68522)
     }
 
     jinit_GameConfigurationSingleton_0 : Heap, JV, List(JV) -> (Heap, JV)

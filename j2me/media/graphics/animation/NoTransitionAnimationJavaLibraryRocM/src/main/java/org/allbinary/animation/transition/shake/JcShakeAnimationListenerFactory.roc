@@ -21,7 +21,7 @@ var $h = jh0
     jm_ShakeAnimationListenerFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ShakeAnimationListenerFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65659 = {
+jrN65660 = {
 (jh1, jv1) = JR.new($h, "NoShakeAnimationListener", [])
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65659)
+return ($h, jrN65660)
     }
 
     jinit_ShakeAnimationListenerFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

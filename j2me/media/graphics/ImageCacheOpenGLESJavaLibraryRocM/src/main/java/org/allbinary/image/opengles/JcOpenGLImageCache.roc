@@ -169,7 +169,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77553 = JR.ne($l_openGLESImage, {
+jcN77674 = JR.ne($l_openGLESImage, {
 (jh21, jv21) = JR.get_static($h, "OpenGLESImage", "NULL_OPENGL_IMAGE")
 $h = jh21
 jv21
@@ -177,7 +177,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77553) {
+if JR.truth(jcN77674) {
 _ = {
 (jh22, jv22) = JR.call($h, $l_openGLESImage, "set_1", [$l_gl])
 $h = jh22
@@ -189,7 +189,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 4356 {
+if $jj == 4396 {
 $jj = 0
 }
 {}
@@ -211,7 +211,7 @@ if JR.truth(JR.gt($l_height, $l_width)) {
 $l_textureSize = JR.as_i($l_height)
 }
 while Bool.True {
-jcN77902 = JR.ne(({
+jcN78023 = JR.ne(({
 (jh23, jv23) = JR.rem($h, $l_textureSize, JI(4))
 $h = jh23
 jv23
@@ -219,12 +219,12 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN77902) {
+if !JR.truth(jcN78023) {
 break
 }
 $l_textureSize = JR.inc($l_textureSize)
 }
-if $jj == 4562 {
+if $jj == 4602 {
 $jj = 0
 }
 $l_width = JR.as_i($l_textureSize)
@@ -264,7 +264,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-jcN78135 = JR.ne($l_image, {
+jcN78256 = JR.ne($l_image, {
 (jh29, jv29) = JR.get_static($h, "NullImage", "NULL_IMAGE")
 $h = jh29
 jv29
@@ -272,7 +272,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78135) {
+if JR.truth(jcN78256) {
 _ = {
 ja31_0 = {
 (jh30, jv30) = JR.get_field($h, this, "list")
@@ -332,7 +332,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-jcN78484 = JR.ne($l_image, {
+jcN78605 = JR.ne($l_image, {
 (jh37, jv37) = JR.get_static($h, "NullImage", "NULL_IMAGE")
 $h = jh37
 jv37
@@ -340,7 +340,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78484) {
+if JR.truth(jcN78605) {
 _ = {
 ja39_0 = {
 (jh38, jv38) = JR.get_field($h, this, "list")
@@ -363,7 +363,7 @@ return ($h, $l_image)
     jm_OpenGLImageCache_getGlP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLImageCache_getGlP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78695 = {
+jrN78816 = {
 (jh40, jv40) = JR.get_field($h, this, "gl")
 $h = jh40
 jv40
@@ -371,7 +371,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78695)
+return ($h, jrN78816)
     }
 
     jm_OpenGLImageCache_init_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -389,7 +389,7 @@ if JR.pend($h) {
 break
 }
 _ = {
-jcN78756 = {
+jcN78877 = {
 ja43_0 = {
 (jh42, jv42) = JR.get_field($h, this, "list")
 $h = jh42
@@ -402,13 +402,13 @@ jv43
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN78756) {
-jtN78794 = {
+if JR.truth(jcN78877) {
+jtN78915 = {
 (jh44, jv44) = JR.new($h, "RuntimeException", [])
 $h = jh44
 jv44
 }
-$h = JR.throw($h, jtN78794)
+$h = JR.throw($h, jtN78915)
 break
 }
 _ = {
@@ -442,9 +442,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN78903, jxN78903) = JR.take_exc($h)
-$h = jhN78903
-var $l_e = jxN78903
+(jhN79024, jxN79024) = JR.take_exc($h)
+$h = jhN79024
+var $l_e = jxN79024
 _ = {
 ja54_0 = {
 (jh49, jv49) = JR.get_inherited($h, this, "OpenGLImageCache", "logUtil")

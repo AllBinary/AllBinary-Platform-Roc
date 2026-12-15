@@ -329,7 +329,7 @@ var $h = jh0
     jm_GameMidlet_setDemo_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameMidlet_setDemo_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN102382 = {
+jtN102479 = {
 ja49_1 = [{
 ja48_0 = {
 (jh47, jv47) = JR.get_inherited($h, this, "GameMidlet", "commonStrings")
@@ -344,14 +344,14 @@ jv48
 $h = jh49
 jv49
 }
-$h = JR.throw($h, jtN102382)
+$h = JR.throw($h, jtN102479)
 return ($h, JNull)
     }
 
     jm_GameMidlet_createGame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameMidlet_createGame_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN102456 = {
+jtN102553 = {
 ja52_1 = [{
 ja51_0 = {
 (jh50, jv50) = JR.get_inherited($h, this, "GameMidlet", "commonStrings")
@@ -366,14 +366,14 @@ jv51
 $h = jh52
 jv52
 }
-$h = JR.throw($h, jtN102456)
+$h = JR.throw($h, jtN102553)
 return ($h, JNull)
     }
 
     jm_GameMidlet_mediaShutdown_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameMidlet_mediaShutdown_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN102530 = {
+jtN102627 = {
 ja55_1 = [{
 ja54_0 = {
 (jh53, jv53) = JR.get_inherited($h, this, "GameMidlet", "commonStrings")
@@ -388,7 +388,7 @@ jv54
 $h = jh55
 jv55
 }
-$h = JR.throw($h, jtN102530)
+$h = JR.throw($h, jtN102627)
 return ($h, JNull)
     }
 
@@ -469,7 +469,7 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN102823 = JR.ne({
+jcN102920 = JR.ne({
 (jh66, jv66) = JR.get_field($h, this, "allbinaryGameCanvasRunnableInterface")
 $h = jh66
 jv66
@@ -481,7 +481,7 @@ jv67
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN102823) {
+if JR.truth(jcN102920) {
 _ = {
 ja69_0 = {
 (jh68, jv68) = JR.get_field($h, this, "allbinaryGameCanvasRunnableInterface")
@@ -623,7 +623,7 @@ jv87
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN103284 = JR.ne($l_gameCanvasRunnableInterface, {
+jcN103381 = JR.ne($l_gameCanvasRunnableInterface, {
 (jh88, jv88) = JR.get_static($h, "NullGameCanvasRunnable", "NULL_GAME_CANVAS_RUNNABLE")
 $h = jh88
 jv88
@@ -631,7 +631,7 @@ jv88
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN103284) {
+if JR.truth(jcN103381) {
 _ = {
 (jh89, jv89) = JR.call($h, $l_gameCanvasRunnableInterface, "unPause_0", [])
 $h = jh89
@@ -776,7 +776,7 @@ jv106
 if JR.pend($h) {
 break
 }
-jcN103889 = JR.not({
+jcN103986 = JR.not({
 (jh107, jv107) = JR.call_inherited($h, this, "GameMidlet", "isDestroyed_0", [])
 $h = jh107
 jv107
@@ -784,7 +784,7 @@ jv107
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN103889) {
+if JR.truth(jcN103986) {
 _ = {
 (jh108, jv108) = JR.call($h, this, "stopGameCanvasRunnableInterface_0", [])
 $h = jh108
@@ -858,9 +858,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN104115, jxN104115) = JR.take_exc($h)
-$h = jhN104115
-var $l_e = jxN104115
+(jhN104212, jxN104212) = JR.take_exc($h)
+$h = jhN104212
+var $l_e = jxN104212
 _ = {
 ja121_0 = {
 (jh118, jv118) = JR.get_inherited($h, this, "GameMidlet", "logUtil")
@@ -977,7 +977,7 @@ jv134
 if JR.pend($h) {
 break
 }
-jcN104549 = JR.eq($l_gameCanvasRunnableInterface, {
+jcN104646 = JR.eq($l_gameCanvasRunnableInterface, {
 (jh135, jv135) = JR.get_static($h, "NullGameCanvasRunnable", "NULL_GAME_CANVAS_RUNNABLE")
 $h = jh135
 jv135
@@ -985,7 +985,7 @@ jv135
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN104549) {
+if JR.truth(jcN104646) {
 _ = {
 ja139_0 = {
 (jh136, jv136) = JR.get_field($h, this, "gameMidletStateFactory")
@@ -1031,7 +1031,7 @@ jv142
 if JR.pend($h) {
 break
 }
-jcN104627 = JR.eq($l_gameCanvasRunnableInterface, {
+jcN104724 = JR.eq($l_gameCanvasRunnableInterface, {
 (jh143, jv143) = JR.call_inherited($h, this, "GameMidlet", "getCurrentDisplayable_0", [])
 $h = jh143
 jv143
@@ -1039,7 +1039,7 @@ jv143
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN104627) {
+if JR.truth(jcN104724) {
 _ = {
 (jh144, jv144) = JR.call($h, this, "unPauseAppBackground_1", [JZ(Bool.False)])
 $h = jh144
@@ -1067,9 +1067,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN104814, jxN104814) = JR.take_exc($h)
-$h = jhN104814
-var $l_e = jxN104814
+(jhN104911, jxN104911) = JR.take_exc($h)
+$h = jhN104911
+var $l_e = jxN104911
 _ = {
 ja150_0 = {
 (jh147, jv147) = JR.get_inherited($h, this, "GameMidlet", "logUtil")
@@ -1228,7 +1228,7 @@ if JR.pend($h) {
 break
 }
 var $l_gameCanvasRunnableInterface = $l_allbinaryGameCanvasRunnableInterface
-jcN105472 = JR.eq($l_command, {
+jcN105569 = JR.eq($l_command, {
 (jh169, jv169) = JR.get_field($h, $l_gameCommandsFactory, "SHOW_GAME_CANVAS")
 $h = jh169
 jv169
@@ -1236,8 +1236,8 @@ jv169
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105472) {
-jcN112849 = (if JR.truth(JR.ne({
+if JR.truth(jcN105569) {
+jcN112946 = (if JR.truth(JR.ne({
 ja171_0 = {
 (jh170, jv170) = JR.call_inherited($h, this, "GameMidlet", "getDisplay_0", [])
 $h = jh170
@@ -1267,7 +1267,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN112849) {
+if JR.truth(jcN112946) {
 _ = {
 (jh175, jv175) = JR.call_inherited($h, this, "GameMidlet", "setDisplay_1", [$l_gameCanvasRunnableInterface])
 $h = jh175
@@ -1286,7 +1286,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN105504 = JR.eq($l_command, {
+jcN105601 = JR.eq($l_command, {
 (jh177, jv177) = JR.get_field($h, $l_gameCommandsFactory, "CLOSE_AND_SHOW_GAME_CANVAS")
 $h = jh177
 jv177
@@ -1294,7 +1294,7 @@ jv177
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105504) {
+if JR.truth(jcN105601) {
 var $l_menuListener = $l_displayable
 _ = {
 (jh178, jv178) = JR.call($h, $l_menuListener, "close_0", [])
@@ -1321,7 +1321,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN105536 = JR.eq($l_command, {
+jcN105633 = JR.eq($l_command, {
 (jh181, jv181) = JR.get_field($h, $l_gameCommandsFactory, "EXIT_COMMAND")
 $h = jh181
 jv181
@@ -1329,8 +1329,8 @@ jv181
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105536) {
-jcN112540 = JR.eq({
+if JR.truth(jcN105633) {
+jcN112637 = JR.eq({
 ja184_0 = {
 ja183_0 = {
 (jh182, jv182) = JR.call_static($h, "GameMidletEventHandler", "getInstance_0", [])
@@ -1348,7 +1348,7 @@ jv184
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN112540) {
+if JR.truth(jcN112637) {
 _ = {
 (jh185, jv185) = JR.call_inherited($h, this, "GameMidlet", "exitProgress_1", [JZ(Bool.True)])
 $h = jh185
@@ -1387,7 +1387,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN105568 = JR.eq($l_command, {
+jcN105665 = JR.eq($l_command, {
 (jh191, jv191) = JR.get_field($h, $l_gameCommandsFactory, "EXIT_WITHOUT_PROGRESS_COMMAND")
 $h = jh191
 jv191
@@ -1395,7 +1395,7 @@ jv191
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105568) {
+if JR.truth(jcN105665) {
 _ = {
 (jh192, jv192) = JR.call_inherited($h, this, "GameMidlet", "exitProgress_1", [JZ(Bool.False)])
 $h = jh192
@@ -1405,7 +1405,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN105600 = (if JR.truth((if JR.truth(JR.eq($l_command, {
+jcN105697 = (if JR.truth((if JR.truth(JR.eq($l_command, {
 (jh193, jv193) = JR.get_field($h, $l_gameCommandsFactory, "START_COMMAND")
 $h = jh193
 jv193
@@ -1429,8 +1429,8 @@ jv195
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105600) {
-jcN112071 = (if JR.truth(JR.ne({
+if JR.truth(jcN105697) {
+jcN112168 = (if JR.truth(JR.ne({
 ja197_0 = {
 (jh196, jv196) = JR.get_field($h, this, "gameMidletStateFactory")
 $h = jh196
@@ -1460,8 +1460,8 @@ jv200
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN112071) {
-jcN112207 = {
+if JR.truth(jcN112168) {
+jcN112304 = {
 ja202_0 = {
 (jh201, jv201) = JR.get_field($h, this, "gameStartTimeHelper")
 $h = jh201
@@ -1474,8 +1474,8 @@ jv202
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN112207) {
-jcN112293 = (if JR.truth(JR.eq($l_command, {
+if JR.truth(jcN112304) {
+jcN112390 = (if JR.truth(JR.eq($l_command, {
 (jh203, jv203) = JR.get_field($h, $l_gameCommandsFactory, "START_COMMAND")
 $h = jh203
 jv203
@@ -1491,7 +1491,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN112293) {
+if JR.truth(jcN112390) {
 _ = {
 ja208_0 = {
 (jh205, jv205) = JR.get_inherited($h, this, "GameMidlet", "logUtil")
@@ -1602,7 +1602,7 @@ break
 }
 }
 } else {
-jcN105700 = JR.eq($l_command, {
+jcN105797 = JR.eq($l_command, {
 (jh222, jv222) = JR.get_field($h, $l_gameCommandsFactory, "BUY_COMMAND")
 $h = jh222
 jv222
@@ -1610,7 +1610,7 @@ jv222
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105700) {
+if JR.truth(jcN105797) {
 var $l_inApplicationPurchaseFactory = {
 (jh223, jv223) = JR.call_static($h, "InApplicationPurchaseFactory", "getInstance_0", [])
 $h = jh223
@@ -1640,7 +1640,7 @@ jv226
 if JR.pend($h) {
 break
 }
-jcN111917 = (if JR.truth(JR.gt({
+jcN112014 = (if JR.truth(JR.gt({
 (jh227, jv227) = JR.call($h, $l_list, "size_0", [])
 $h = jh227
 jv227
@@ -1656,7 +1656,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN111917) {
+if JR.truth(jcN112014) {
 _ = {
 (jh229, jv229) = JR.call($h, $l_inApplicationPurchaseFactory, "purchase_1", [$l_lockableFeature])
 $h = jh229
@@ -1681,7 +1681,7 @@ break
 }
 }
 } else {
-jcN105732 = JR.eq($l_command, {
+jcN105829 = JR.eq($l_command, {
 (jh232, jv232) = JR.get_field($h, $l_gameCommandsFactory, "QUIT_COMMAND")
 $h = jh232
 jv232
@@ -1689,8 +1689,8 @@ jv232
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105732) {
-jcN111521 = {
+if JR.truth(jcN105829) {
+jcN111618 = {
 ja234_0 = {
 (jh233, jv233) = JR.get_field($h, this, "gameStartTimeHelper")
 $h = jh233
@@ -1703,8 +1703,8 @@ jv234
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN111521) {
-jcN111548 = {
+if JR.truth(jcN111618) {
+jcN111645 = {
 (jh235, jv235) = JR.instance_of($h, $l_displayable, "HighScoreTextBox")
 $h = jh235
 jv235
@@ -1712,7 +1712,7 @@ jv235
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN111548) {
+if JR.truth(jcN111645) {
 var $l_menuListener = $l_displayable
 _ = {
 (jh236, jv236) = JR.call($h, $l_menuListener, "close_0", [])
@@ -1764,7 +1764,7 @@ break
 }
 }
 } else {
-jcN105764 = JR.eq($l_command, {
+jcN105861 = JR.eq($l_command, {
 ja244_0 = {
 (jh243, jv243) = JR.get_field($h, this, "myCommandsFactory")
 $h = jh243
@@ -1777,7 +1777,7 @@ jv244
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105764) {
+if JR.truth(jcN105861) {
 _ = {
 (jh245, jv245) = JR.call($h, this, "unPauseAppBackground_1", [JZ(Bool.False)])
 $h = jh245
@@ -1787,7 +1787,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN105799 = JR.eq($l_command, {
+jcN105896 = JR.eq($l_command, {
 ja247_0 = {
 (jh246, jv246) = JR.get_field($h, this, "myCommandsFactory")
 $h = jh246
@@ -1800,7 +1800,7 @@ jv247
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105799) {
+if JR.truth(jcN105896) {
 _ = {
 (jh248, jv248) = JR.call($h, this, "pauseAppBackground_1", [JZ(Bool.False)])
 $h = jh248
@@ -1810,7 +1810,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN105834 = JR.eq($l_command, {
+jcN105931 = JR.eq($l_command, {
 ja250_0 = {
 (jh249, jv249) = JR.get_field($h, this, "myCommandsFactory")
 $h = jh249
@@ -1823,7 +1823,7 @@ jv250
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105834) {
+if JR.truth(jcN105931) {
 _ = {
 (jh251, jv251) = JR.call($h, this, "pauseAppBackground_1", [JZ(Bool.False)])
 $h = jh251
@@ -1841,7 +1841,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN105869 = JR.eq($l_command, {
+jcN105966 = JR.eq($l_command, {
 (jh253, jv253) = JR.get_field($h, $l_gameCommandsFactory, "SET_MENU_DISPLAYABLE")
 $h = jh253
 jv253
@@ -1849,7 +1849,7 @@ jv253
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105869) {
+if JR.truth(jcN105966) {
 _ = {
 (jh254, jv254) = JR.call($h, this, "pauseAppBackground_1", [JZ(Bool.False)])
 $h = jh254
@@ -1876,7 +1876,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN105901 = JR.eq($l_command, {
+jcN105998 = JR.eq($l_command, {
 (jh257, jv257) = JR.get_field($h, $l_gameCommandsFactory, "START_TRACE")
 $h = jh257
 jv257
@@ -1884,7 +1884,7 @@ jv257
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105901) {
+if JR.truth(jcN105998) {
 _ = {
 ja259_0 = {
 (jh258, jv258) = JR.get_field($h, this, "debugInterface")
@@ -1928,7 +1928,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN105933 = JR.eq($l_command, {
+jcN106030 = JR.eq($l_command, {
 (jh264, jv264) = JR.get_field($h, $l_gameCommandsFactory, "STOP_TRACE")
 $h = jh264
 jv264
@@ -1936,7 +1936,7 @@ jv264
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105933) {
+if JR.truth(jcN106030) {
 _ = {
 (jh265, jv265) = JR.call($h, this, "pauseAppBackground_1", [JZ(Bool.False)])
 $h = jh265
@@ -1996,7 +1996,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN105965 = JR.eq($l_command, {
+jcN106062 = JR.eq($l_command, {
 (jh273, jv273) = JR.get_field($h, $l_gameCommandsFactory, "DEFAULT_OPTIONS")
 $h = jh273
 jv273
@@ -2004,9 +2004,9 @@ jv273
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105965) {
+if JR.truth(jcN106062) {
 var $l_tempDisplayable = $l_displayable
-jcN110811 = {
+jcN110908 = {
 (jh274, jv274) = JR.instance_of($h, $l_tempDisplayable, "GameOptionsForm")
 $h = jh274
 jv274
@@ -2014,7 +2014,7 @@ jv274
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN110811) {
+if JR.truth(jcN110908) {
 _ = {
 ja276_0 = {
 (jh275, jv275) = JR.call_static($h, "GameFeatureFormUtil", "getInstance_0", [])
@@ -2030,7 +2030,7 @@ break
 }
 }
 } else {
-jcN105997 = JR.eq($l_command, {
+jcN106094 = JR.eq($l_command, {
 (jh277, jv277) = JR.get_static($h, "GameInputMappingInstructionsCanvas", "DISPLAY")
 $h = jh277
 jv277
@@ -2038,9 +2038,9 @@ jv277
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN105997) {
+if JR.truth(jcN106094) {
 var $l_tempDisplayable = $l_displayable
-jcN110618 = {
+jcN110715 = {
 (jh278, jv278) = JR.instance_of($h, $l_tempDisplayable, "GameInputMappingCanvas")
 $h = jh278
 jv278
@@ -2048,7 +2048,7 @@ jv278
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN110618) {
+if JR.truth(jcN110715) {
 var $l_gameInputMappingCanvas = $l_tempDisplayable
 _ = {
 (jh279, jv279) = JR.call($h, $l_gameInputMappingCanvas, "update_0", [])
@@ -2077,7 +2077,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106029 = {
+jcN106126 = {
 ja284_0 = {
 (jh283, jv283) = JR.call_static($h, "HighScoreCommandsFactory", "getInstance_0", [])
 $h = jh283
@@ -2090,9 +2090,9 @@ jv284
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106029) {
+if JR.truth(jcN106126) {
 var $l_tempDisplayable = $l_displayable
-jcN110452 = {
+jcN110549 = {
 (jh285, jv285) = JR.instance_of($h, $l_tempDisplayable, "HighScoresCanvas")
 $h = jh285
 jv285
@@ -2100,7 +2100,7 @@ jv285
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN110452) {
+if JR.truth(jcN110549) {
 var $l_highScoresCanvas = $l_tempDisplayable
 _ = {
 (jh286, jv286) = JR.call($h, $l_highScoresCanvas, "updateCommand_1", [$l_command])
@@ -2112,7 +2112,7 @@ break
 }
 }
 } else {
-jcN106067 = JR.eq($l_command, {
+jcN106164 = JR.eq($l_command, {
 ja288_0 = {
 (jh287, jv287) = JR.call_static($h, "HighScoreCommands", "getInstance_0", [])
 $h = jh287
@@ -2125,7 +2125,7 @@ jv288
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106067) {
+if JR.truth(jcN106164) {
 _ = {
 ja291_2 = [{
 (jh289, jv289) = JR.get_field($h, $l_gameCommandsFactory, "SET_MENU_DISPLAYABLE")
@@ -2144,7 +2144,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106107 = JR.eq($l_command, {
+jcN106204 = JR.eq($l_command, {
 (jh292, jv292) = JR.get_static($h, "GameInputMappingInstructionsCanvas", "CLOSE")
 $h = jh292
 jv292
@@ -2152,7 +2152,7 @@ jv292
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106107) {
+if JR.truth(jcN106204) {
 var $l_menuListener = $l_displayable
 _ = {
 (jh293, jv293) = JR.call($h, $l_menuListener, "close_0", [])
@@ -2180,7 +2180,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106139 = JR.eq($l_command, {
+jcN106236 = JR.eq($l_command, {
 (jh297, jv297) = JR.get_static($h, "GameInputMappingCanvas", "DISPLAY")
 $h = jh297
 jv297
@@ -2188,8 +2188,8 @@ jv297
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106139) {
-jcN110115 = {
+if JR.truth(jcN106236) {
+jcN110212 = {
 (jh298, jv298) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
 $h = jh298
 jv298
@@ -2197,7 +2197,7 @@ jv298
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN110115) {
+if JR.truth(jcN110212) {
 _ = {
 (jh299, jv299) = JR.call($h, this, "pauseAppBackground_1", [JZ(Bool.False)])
 $h = jh299
@@ -2225,7 +2225,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106171 = JR.eq($l_command, {
+jcN106268 = JR.eq($l_command, {
 (jh303, jv303) = JR.get_static($h, "GameInputMappingCanvas", "DEFAULT")
 $h = jh303
 jv303
@@ -2233,9 +2233,9 @@ jv303
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106171) {
+if JR.truth(jcN106268) {
 var $l_tempDisplayable = $l_displayable
-jcN110009 = {
+jcN110106 = {
 (jh304, jv304) = JR.instance_of($h, $l_tempDisplayable, "GameInputMappingCanvas")
 $h = jh304
 jv304
@@ -2243,7 +2243,7 @@ jv304
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN110009) {
+if JR.truth(jcN110106) {
 var $l_gameInputMappingCanvas = $l_tempDisplayable
 _ = {
 (jh305, jv305) = JR.call($h, $l_gameInputMappingCanvas, "setDefault_0", [])
@@ -2255,7 +2255,7 @@ break
 }
 }
 } else {
-jcN106203 = JR.eq($l_command, {
+jcN106300 = JR.eq($l_command, {
 (jh306, jv306) = JR.get_static($h, "InGameOptionsForm", "DISPLAY")
 $h = jh306
 jv306
@@ -2263,7 +2263,7 @@ jv306
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106203) {
+if JR.truth(jcN106300) {
 _ = {
 (jh307, jv307) = JR.call($h, this, "pauseAppBackground_1", [JZ(Bool.False)])
 $h = jh307
@@ -2356,7 +2356,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106235 = JR.eq($l_command, {
+jcN106332 = JR.eq($l_command, {
 (jh320, jv320) = JR.get_static($h, "InGameOptionsForm", "DEFAULT")
 $h = jh320
 jv320
@@ -2364,7 +2364,7 @@ jv320
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106235) {
+if JR.truth(jcN106332) {
 var $l_inGameOptionsForm = {
 ja322_0 = {
 (jh321, jv321) = JR.call_static($h, "InGameOptionsFormFactory", "getInstance_0", [])
@@ -2392,7 +2392,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106267 = JR.eq($l_command, {
+jcN106364 = JR.eq($l_command, {
 (jh325, jv325) = JR.get_field($h, $l_gameCommandsFactory, "DISPLAY_OPTIONS")
 $h = jh325
 jv325
@@ -2400,7 +2400,7 @@ jv325
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106267) {
+if JR.truth(jcN106364) {
 _ = {
 (jh326, jv326) = JR.call_static($h, "AllBinaryMediaManager", "setMuted_1", [JZ(Bool.True)])
 $h = jh326
@@ -2487,7 +2487,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106299 = JR.eq($l_command, {
+jcN106396 = JR.eq($l_command, {
 (jh339, jv339) = JR.get_field($h, $l_gameCommandsFactory, "CLOSE_OPTIONS")
 $h = jh339
 jv339
@@ -2495,7 +2495,7 @@ jv339
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106299) {
+if JR.truth(jcN106396) {
 _ = {
 ja341_0 = {
 (jh340, jv340) = JR.call_static($h, "ResizableListenerHandler", "getInstance_0", [])
@@ -2615,7 +2615,7 @@ jv357
 if JR.pend($h) {
 break
 }
-jcN109065 = (if JR.truth({
+jcN109162 = (if JR.truth({
 (jh358, jv358) = JR.call($h, this, "isResized_0", [])
 $h = jh358
 jv358
@@ -2641,7 +2641,7 @@ jv361
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN109065) {
+if JR.truth(jcN109162) {
 _ = {
 (jh362, jv362) = JR.call($h, this, "updateFullScreen_0", [])
 $h = jh362
@@ -2660,7 +2660,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106331 = JR.eq($l_command, {
+jcN106428 = JR.eq($l_command, {
 (jh364, jv364) = JR.get_field($h, $l_gameCommandsFactory, "DISPLAY_LOAD_FORM")
 $h = jh364
 jv364
@@ -2668,7 +2668,7 @@ jv364
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106331) {
+if JR.truth(jcN106428) {
 _ = {
 (jh365, jv365) = JR.call($h, this, "pauseAppBackground_1", [JZ(Bool.False)])
 $h = jh365
@@ -2707,7 +2707,7 @@ jv369
 if JR.pend($h) {
 break
 }
-jcN108464 = JR.eq({
+jcN108561 = JR.eq({
 (jh370, jv370) = JR.call($h, this, "getLoadGameForm_0", [])
 $h = jh370
 jv370
@@ -2719,7 +2719,7 @@ jv371
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN108464) {
+if JR.truth(jcN108561) {
 var $l_layerManager = {
 (jh372, jv372) = JR.call($h, this, "createGameLayerManager_0", [])
 $h = jh372
@@ -2783,7 +2783,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106363 = JR.eq($l_command, {
+jcN106460 = JR.eq($l_command, {
 (jh382, jv382) = JR.get_field($h, $l_gameCommandsFactory, "LOAD_FILE")
 $h = jh382
 jv382
@@ -2791,7 +2791,7 @@ jv382
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106363) {
+if JR.truth(jcN106460) {
 var $l_loadGameForm = {
 (jh383, jv383) = JR.call($h, this, "getLoadGameForm_0", [])
 $h = jh383
@@ -2909,7 +2909,7 @@ break
 }
 }
 } else {
-jcN106395 = JR.eq($l_command, {
+jcN106492 = JR.eq($l_command, {
 (jh401, jv401) = JR.get_field($h, $l_gameCommandsFactory, "DELETE_FILE")
 $h = jh401
 jv401
@@ -2917,7 +2917,7 @@ jv401
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106395) {
+if JR.truth(jcN106492) {
 var $l_loadGameForm = {
 (jh402, jv402) = JR.call($h, this, "getLoadGameForm_0", [])
 $h = jh402
@@ -2994,7 +2994,7 @@ break
 }
 }
 } else {
-jcN106427 = JR.eq($l_command, {
+jcN106524 = JR.eq($l_command, {
 (jh412, jv412) = JR.get_field($h, $l_gameCommandsFactory, "SAVE")
 $h = jh412
 jv412
@@ -3002,7 +3002,7 @@ jv412
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106427) {
+if JR.truth(jcN106524) {
 var $l_keyValuePersistance = {
 (jh413, jv413) = JR.call_static($h, "GamePersistanceSingleton", "getInstance_0", [])
 $h = jh413
@@ -3046,7 +3046,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106459 = JR.eq($l_command, {
+jcN106556 = JR.eq($l_command, {
 (jh419, jv419) = JR.get_static($h, "HighScoreUtil", "SUBMIT_TEXTBOX_COMMAND")
 $h = jh419
 jv419
@@ -3054,7 +3054,7 @@ jv419
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106459) {
+if JR.truth(jcN106556) {
 _ = {
 ja422_0 = {
 (jh420, jv420) = JR.get_inherited($h, this, "GameMidlet", "logUtil")
@@ -3073,7 +3073,7 @@ jv422
 if JR.pend($h) {
 break
 }
-jcN107191 = {
+jcN107288 = {
 (jh423, jv423) = JR.instance_of($h, $l_displayable, "HighScoreTextBox")
 $h = jh423
 jv423
@@ -3081,7 +3081,7 @@ jv423
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN107191) {
+if JR.truth(jcN107288) {
 var $l_highScoreTextBox = $l_displayable
 _ = {
 (jh424, jv424) = JR.set_field($h, $l_highScoreTextBox, "submitted", JZ(Bool.True))
@@ -3114,7 +3114,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106491 = JR.eq($l_command, {
+jcN106588 = JR.eq($l_command, {
 (jh428, jv428) = JR.get_field($h, $l_gameCommandsFactory, "DISPLAY_ABOUT")
 $h = jh428
 jv428
@@ -3122,7 +3122,7 @@ jv428
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106491) {
+if JR.truth(jcN106588) {
 _ = {
 ja432_0 = {
 (jh429, jv429) = JR.get_field($h, this, "aboutCommandProcessor")
@@ -3146,7 +3146,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106523 = JR.eq($l_command, {
+jcN106620 = JR.eq($l_command, {
 (jh433, jv433) = JR.get_field($h, $l_gameCommandsFactory, "OPEN_WEB_URL")
 $h = jh433
 jv433
@@ -3154,7 +3154,7 @@ jv433
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106523) {
+if JR.truth(jcN106620) {
 _ = {
 ja437_0 = {
 (jh434, jv434) = JR.get_field($h, this, "webCommandProcessor")
@@ -3178,7 +3178,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106555 = JR.eq($l_command, {
+jcN106652 = JR.eq($l_command, {
 (jh438, jv438) = JR.get_field($h, $l_gameCommandsFactory, "TOGGLE_KEYBOARD")
 $h = jh438
 jv438
@@ -3186,7 +3186,7 @@ jv438
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106555) {
+if JR.truth(jcN106652) {
 var $l_virtualKeyboardEventHandler = {
 (jh439, jv439) = JR.call_static($h, "VirtualKeyboardEventHandler", "getInstance_0", [])
 $h = jh439
@@ -3210,7 +3210,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN106587 = JR.eq({
+jcN106684 = JR.eq({
 ja446_0 = {
 (jh442, jv442) = JR.get_field($h, this, "tsUtil")
 $h = jh442
@@ -3237,7 +3237,7 @@ jv446
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106587) {
+if JR.truth(jcN106684) {
 var $l_mainFeatureFactory = {
 (jh447, jv447) = JR.call_static($h, "MainFeatureFactory", "getInstance_0", [])
 $h = jh447
@@ -3347,9 +3347,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN113013, jxN113013) = JR.take_exc($h)
-$h = jhN113013
-var $l_e = jxN113013
+(jhN113110, jxN113110) = JR.take_exc($h)
+$h = jhN113110
+var $l_e = jxN113110
 _ = {
 ja468_0 = {
 (jh458, jv458) = JR.get_inherited($h, this, "GameMidlet", "logUtil")
@@ -3407,7 +3407,7 @@ jv468
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN113154 = JR.ne($l_command, {
+jcN113251 = JR.ne($l_command, {
 ja470_0 = {
 (jh469, jv469) = JR.call_static($h, "GameCommandsFactory", "getInstance_0", [])
 $h = jh469
@@ -3420,7 +3420,7 @@ jv470
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN113154) {
+if JR.truth(jcN113251) {
 _ = {
 (jh471, jv471) = JR.call_inherited($h, this, "GameMidlet", "exitProgress_1", [JZ(Bool.False)])
 $h = jh471
@@ -3479,7 +3479,7 @@ jv477
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN113512 = {
+jcN113609 = {
 (jh478, jv478) = JR.instance_of($h, $l_displayable, "Canvas")
 $h = jh478
 jv478
@@ -3487,7 +3487,7 @@ jv478
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN113512) {
+if JR.truth(jcN113609) {
 var $l_canvas = $l_displayable
 _ = {
 (jh479, jv479) = JR.call($h, $l_canvas, "setFullScreenMode_1", [$l_isFullScreen])
@@ -3529,7 +3529,7 @@ return ($h, JNull)
     jm_GameMidlet_getInputMappingInstructionsCanvas_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameMidlet_getInputMappingInstructionsCanvas_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN113763 = {
+jrN113860 = {
 ja484_1 = [this, {
 (jh483, jv483) = JR.call($h, this, "createGameLayerManager_0", [])
 $h = jh483
@@ -3542,13 +3542,13 @@ jv484
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN113763)
+return ($h, jrN113860)
     }
 
     jm_GameMidlet_getInputMappingCanvas_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameMidlet_getInputMappingCanvas_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN113837 = {
+jrN113934 = {
 ja488_1 = [{
 (jh485, jv485) = JR.get_inherited($h, this, "GameMidlet", "abeClientInformation")
 $h = jh485
@@ -3569,13 +3569,13 @@ jv488
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN113837)
+return ($h, jrN113934)
     }
 
     jm_GameMidlet_getAboutCanvas_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameMidlet_getAboutCanvas_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN113937 = {
+jrN114034 = {
 ja494_1 = [this, {
 ja490_0 = {
 (jh489, jv489) = JR.call_static($h, "CanvasStrings", "getInstance_0", [])
@@ -3606,13 +3606,13 @@ jv494
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN113937)
+return ($h, jrN114034)
     }
 
     jm_GameMidlet_getHelpPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameMidlet_getHelpPaintable_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN114063 = {
+jtN114160 = {
 ja497_1 = [{
 ja496_0 = {
 (jh495, jv495) = JR.get_inherited($h, this, "GameMidlet", "commonStrings")
@@ -3627,14 +3627,14 @@ jv496
 $h = jh497
 jv497
 }
-$h = JR.throw($h, jtN114063)
+$h = JR.throw($h, jtN114160)
 return ($h, JNull)
     }
 
     jm_GameMidlet_createHighScoresCanvas_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameMidlet_createHighScoresCanvas_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN114142 = {
+jtN114239 = {
 ja500_1 = [{
 ja499_0 = {
 (jh498, jv498) = JR.get_inherited($h, this, "GameMidlet", "commonStrings")
@@ -3649,7 +3649,7 @@ jv499
 $h = jh500
 jv500
 }
-$h = JR.throw($h, jtN114142)
+$h = JR.throw($h, jtN114239)
 return ($h, JNull)
     }
 
@@ -3838,7 +3838,7 @@ jv529
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN114730 = JR.ne($l_gameCanvasRunnableInterface, {
+jcN114827 = JR.ne($l_gameCanvasRunnableInterface, {
 (jh530, jv530) = JR.get_static($h, "NullGameCanvasRunnable", "NULL_GAME_CANVAS_RUNNABLE")
 $h = jh530
 jv530
@@ -3846,7 +3846,7 @@ jv530
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN114730) {
+if JR.truth(jcN114827) {
 _ = {
 ja539_0 = {
 (jh531, jv531) = JR.get_inherited($h, this, "GameMidlet", "logUtil")
@@ -3953,7 +3953,7 @@ jv548
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN115062 = {
+jcN115159 = {
 ja552_0 = {
 (jh549, jv549) = JR.get_field($h, this, "features")
 $h = jh549
@@ -3976,7 +3976,7 @@ jv552
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN115062) {
+if JR.truth(jcN115159) {
 _ = {
 (jh553, jv553) = JR.call($h, $l_progressCanvas, "addNormalPortion_2", [JI(50), JR.s("Stopped Game Runnable")])
 $h = jh553
@@ -4033,7 +4033,7 @@ return ($h, JNull)
     jm_GameMidlet_getGameCanvasRunnableInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameMidlet_getGameCanvasRunnableInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN115291 = {
+jrN115388 = {
 (jh561, jv561) = JR.get_field($h, this, "allbinaryGameCanvasRunnableInterface")
 $h = jh561
 jv561
@@ -4041,7 +4041,7 @@ jv561
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN115291)
+return ($h, jrN115388)
     }
 
     jm_GameMidlet_setGameCanvasRunnableInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -4093,7 +4093,7 @@ jv568
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN115541 = {
+jrN115638 = {
 ja573_1 = [{
 ja570_0 = {
 (jh569, jv569) = JR.get_field($h, this, "basicColorFactory")
@@ -4120,7 +4120,7 @@ jv573
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN115541)
+return ($h, jrN115638)
     }
 
     jm_GameMidlet_getGameOptionsForm_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -4134,7 +4134,7 @@ jv574
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN115681 = {
+jrN115778 = {
 ja578_0 = {
 (jh575, jv575) = JR.call_static($h, "GameOptionsFormFactory", "getInstance_0", [])
 $h = jh575
@@ -4156,7 +4156,7 @@ jv578
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN115681)
+return ($h, jrN115778)
     }
 
     jm_GameMidlet_save_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -4263,7 +4263,7 @@ jv594
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN116131 = JR.ne({
+jcN116228 = JR.ne({
 (jh595, jv595) = JR.get_field($h, this, "allbinaryGameCanvasRunnableInterface")
 $h = jh595
 jv595
@@ -4275,7 +4275,7 @@ jv596
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN116131) {
+if JR.truth(jcN116228) {
 var $l_currentHashtable = {
 ja598_0 = {
 (jh597, jv597) = JR.get_field($h, this, "allbinaryGameCanvasRunnableInterface")
@@ -4299,7 +4299,7 @@ return ($h, JNull)
 }
 var $l_key = JNull
 while Bool.True {
-jcN116435 = {
+jcN116532 = {
 ja601_0 = {
 (jh600, jv600) = JR.get_field($h, this, "enumerationUtil")
 $h = jh600
@@ -4312,7 +4312,7 @@ jv601
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN116435) {
+if !JR.truth(jcN116532) {
 break
 }
 $l_key = {
@@ -4368,7 +4368,7 @@ return ($h, JNull)
     jm_GameMidlet_getLoadGameForm_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameMidlet_getLoadGameForm_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN116632 = {
+jrN116729 = {
 (jh607, jv607) = JR.get_field($h, this, "loadGameForm")
 $h = jh607
 jv607
@@ -4376,7 +4376,7 @@ jv607
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN116632)
+return ($h, jrN116729)
     }
 
     jm_GameMidlet_setResized_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -4397,7 +4397,7 @@ return ($h, JNull)
     jm_GameMidlet_isResized_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameMidlet_isResized_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN116753 = {
+jrN116850 = {
 (jh609, jv609) = JR.get_field($h, this, "resized_GameMidlet")
 $h = jh609
 jv609
@@ -4405,13 +4405,13 @@ jv609
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN116753)
+return ($h, jrN116850)
     }
 
     jm_GameMidlet_isDemoLoading_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameMidlet_isDemoLoading_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN116824 = {
+jcN116921 = {
 (jh610, jv610) = JR.get_field($h, this, "startedBefore")
 $h = jh610
 jv610
@@ -4419,7 +4419,7 @@ jv610
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN116824) {
+if JR.truth(jcN116921) {
 return ($h, JZ(Bool.False))
 }
 var $l_displayable = {
@@ -4435,7 +4435,7 @@ jv612
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN116907 = {
+jcN117004 = {
 (jh613, jv613) = JR.instance_of($h, $l_displayable, "DemoCanvas")
 $h = jh613
 jv613
@@ -4443,9 +4443,9 @@ jv613
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN116907) {
+if JR.truth(jcN117004) {
 var $l_demoCanvas = $l_displayable
-jcN116993 = {
+jcN117090 = {
 (jh614, jv614) = JR.call($h, $l_demoCanvas, "isDemoLoading_0", [])
 $h = jh614
 jv614
@@ -4453,7 +4453,7 @@ jv614
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN116993) {
+if JR.truth(jcN117090) {
 return ($h, JZ(Bool.True))
 }
 }

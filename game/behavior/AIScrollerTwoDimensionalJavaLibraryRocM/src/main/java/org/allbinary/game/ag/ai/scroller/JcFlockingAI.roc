@@ -83,7 +83,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80971 = JR.ne({
+jcN81003 = JR.ne({
 (jh8, jv8) = JR.call($h, $l_allBinaryLayer, "getType_0", [])
 $h = jh8
 jv8
@@ -95,7 +95,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80971) {
+if JR.truth(jcN81003) {
 var $l_distance = JR.as_i({
 (jh10, jv10) = JR.call($h, this, "getXYDistance_1", [$l_allBinaryLayer])
 $h = jh10
@@ -107,7 +107,7 @@ return ($h, JNull)
 if JR.truth(JR.gt($l_distance, $l_maxDistance)) {
 $l_maxDistance = JR.as_i($l_distance)
 $l_farAllbinaryLayer = $l_allBinaryLayer
-jcN81140 = JR.gt($l_distance, {
+jcN81172 = JR.gt($l_distance, {
 (jh11, jv11) = JR.get_field($h, this, "allowedDistance")
 $h = jh11
 jv11
@@ -115,7 +115,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81140) {
+if JR.truth(jcN81172) {
 break
 }
 }
@@ -127,7 +127,7 @@ $jj = 0
 }
 {}
 }
-jcN81250 = JR.gt($l_maxDistance, {
+jcN81282 = JR.gt($l_maxDistance, {
 (jh12, jv12) = JR.get_field($h, this, "allowedDistance")
 $h = jh12
 jv12
@@ -135,8 +135,8 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81250) {
-jcN81282 = JR.ne($l_farAllbinaryLayer, {
+if JR.truth(jcN81282) {
+jcN81314 = JR.ne($l_farAllbinaryLayer, {
 (jh13, jv13) = JR.get_static($h, "AllBinaryLayer", "NULL_ALLBINARY_LAYER")
 $h = jh13
 jv13
@@ -144,7 +144,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81282) {
+if JR.truth(jcN81314) {
 $l_ownerLayerInterface = {
 (jh14, jv14) = JR.call_inherited($h, this, "FlockingAI", "getOwnerLayerInterface_0", [])
 $h = jh14
@@ -153,7 +153,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81347 = JR.lt({
+jcN81379 = JR.lt({
 (jh15, jv15) = JR.call($h, $l_farAllbinaryLayer, "getXP_0", [])
 $h = jh15
 jv15
@@ -165,7 +165,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81347) {
+if JR.truth(jcN81379) {
 _ = {
 ja18_3 = [{
 (jh17, jv17) = JR.get_static($h, "Canvas", "LEFT")
@@ -180,7 +180,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN81387 = JR.gt({
+jcN81419 = JR.gt({
 (jh19, jv19) = JR.call($h, $l_farAllbinaryLayer, "getXP_0", [])
 $h = jh19
 jv19
@@ -192,7 +192,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81387) {
+if JR.truth(jcN81419) {
 _ = {
 ja22_3 = [{
 (jh21, jv21) = JR.get_static($h, "Canvas", "RIGHT")
@@ -207,7 +207,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN81427 = JR.gt({
+jcN81459 = JR.gt({
 (jh23, jv23) = JR.call($h, $l_farAllbinaryLayer, "getYP_0", [])
 $h = jh23
 jv23
@@ -219,7 +219,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81427) {
+if JR.truth(jcN81459) {
 _ = {
 ja26_3 = [{
 (jh25, jv25) = JR.get_static($h, "Canvas", "UP")
@@ -234,7 +234,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN81467 = JR.lt({
+jcN81499 = JR.lt({
 (jh27, jv27) = JR.call($h, $l_farAllbinaryLayer, "getYP_0", [])
 $h = jh27
 jv27
@@ -246,7 +246,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81467) {
+if JR.truth(jcN81499) {
 _ = {
 ja30_3 = [{
 (jh29, jv29) = JR.get_static($h, "Canvas", "DOWN")

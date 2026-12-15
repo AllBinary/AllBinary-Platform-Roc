@@ -439,7 +439,7 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69939 = {
+jcN69943 = {
 ja65_0 = $l_features
 ja65_2 = [{
 (jh64, jv64) = JR.get_field($h, $l_graphicsFeatureFactory, "IMAGE_GRAPHICS")
@@ -453,7 +453,7 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69939) {
+if JR.truth(jcN69943) {
 _ = {
 ja67_0 = $l_stringBuffer
 ja67_2 = [JI(0), {
@@ -739,7 +739,7 @@ return ($h, JNull)
     jm_FeaturedResourceFactory_getList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FeaturedResourceFactory_getList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70788 = {
+jrN70792 = {
 (jh109, jv109) = JR.get_field($h, this, "list")
 $h = jh109
 jv109
@@ -747,7 +747,7 @@ jv109
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70788)
+return ($h, jrN70792)
     }
 
     jinit_FeaturedResourceFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

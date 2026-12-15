@@ -21,7 +21,7 @@ var $h = jh0
     jm_InitGameProcessor_process_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InitGameProcessor_process_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN81848 = {
+jcN81881 = {
 ja2_0 = {
 (jh1, jv1) = JR.call_static($h, "ProgressCanvasFactory", "getInstance_0", [])
 $h = jh1
@@ -34,7 +34,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81848) {
+if JR.truth(jcN81881) {
 _ = {
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "gameCanvas")

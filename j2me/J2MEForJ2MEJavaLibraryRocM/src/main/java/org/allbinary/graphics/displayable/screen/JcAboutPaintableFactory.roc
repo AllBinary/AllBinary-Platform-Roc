@@ -52,7 +52,7 @@ return ($h, JNull)
     jm_AboutPaintableFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AboutPaintableFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66799 = {
+jrN66801 = {
 (jh6, jv6) = JR.get_static($h, "AboutPaintableFactory", "instance")
 $h = jh6
 jv6
@@ -60,7 +60,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66799)
+return ($h, jrN66801)
     }
 
     jinit_AboutPaintableFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

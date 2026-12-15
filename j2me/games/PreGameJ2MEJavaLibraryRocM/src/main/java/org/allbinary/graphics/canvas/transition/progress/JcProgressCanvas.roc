@@ -287,7 +287,7 @@ var $l_cmdListener = JR.arg(jargs, 0)
     jm_ProgressCanvas_getMaxValue_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ProgressCanvas_getMaxValue_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84192 = JR.as_f({
+jrN84223 = JR.as_f({
 (jh36, jv36) = JR.get_field($h, this, "maxValue")
 $h = jh36
 jv36
@@ -295,7 +295,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84192)
+return ($h, jrN84223)
     }
 
     jm_ProgressCanvas_start_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -766,7 +766,7 @@ return ($h, JNull)
     jm_ProgressCanvas_isInGame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ProgressCanvas_isInGame_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN85477 = JR.eq({
+jcN85508 = JR.eq({
 (jh106, jv106) = JR.get_field($h, this, "inGameProcessor")
 $h = jh106
 jv106
@@ -778,7 +778,7 @@ jv107
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85477) {
+if JR.truth(jcN85508) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -980,7 +980,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_value = JR.as_i(JR.arg(jargs, 0))
 var $l_text = JR.arg(jargs, 1)
-jcN86222 = JR.ne({
+jcN86253 = JR.ne({
 (jh139, jv139) = JR.get_field($h, this, "text")
 $h = jh139
 jv139
@@ -988,7 +988,7 @@ jv139
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86222) {
+if JR.truth(jcN86253) {
 _ = {
 ja141_2 = [$l_text, this, {
 (jh140, jv140) = JR.get_field($h, this, "ADD_PORTION")
@@ -1192,7 +1192,7 @@ var $l_graphics = JR.arg(jargs, 0)
     jm_ProgressCanvas_getValue_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ProgressCanvas_getValue_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN86981 = JR.as_f({
+jrN87012 = JR.as_f({
 (jh167, jv167) = JR.get_field($h, this, "value")
 $h = jh167
 jv167
@@ -1200,7 +1200,7 @@ jv167
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN86981)
+return ($h, jrN87012)
     }
 
     jm_ProgressCanvas_setText_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1221,7 +1221,7 @@ return ($h, JNull)
     jm_ProgressCanvas_getText_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ProgressCanvas_getText_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN87099 = {
+jrN87130 = {
 (jh169, jv169) = JR.get_field($h, this, "text")
 $h = jh169
 jv169
@@ -1229,7 +1229,7 @@ jv169
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN87099)
+return ($h, jrN87130)
     }
 
     jm_ProgressCanvas_setBackground_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1250,7 +1250,7 @@ return ($h, JNull)
     jm_ProgressCanvas_isBackground_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ProgressCanvas_isBackground_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN87213 = {
+jrN87244 = {
 (jh171, jv171) = JR.get_field($h, this, "background")
 $h = jh171
 jv171
@@ -1258,7 +1258,7 @@ jv171
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN87213)
+return ($h, jrN87244)
     }
 
     jinit_ProgressCanvas_3 : Heap, JV, List(JV) -> (Heap, JV)

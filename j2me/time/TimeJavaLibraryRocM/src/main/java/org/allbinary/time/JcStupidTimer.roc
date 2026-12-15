@@ -161,7 +161,7 @@ return ($h, JNull)
 }
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN68820 = {
+jcN68821 = {
 (jh22, jv22) = JR.call($h, this, "visitBool_1", [$l_visitorInterface])
 $h = jh22
 jv22
@@ -169,10 +169,10 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN68820) {
+if !JR.truth(jcN68821) {
 break
 }
-jcN68563 = JR.eq({
+jcN68564 = JR.eq({
 (jh23, jv23) = JR.rem($h, $l_index, JI(10))
 $h = jh23
 jv23
@@ -180,7 +180,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68563) {
+if JR.truth(jcN68564) {
 _ = {
 ja30_2 = [{
 ja27_0 = {
@@ -237,7 +237,7 @@ return ($h, JNull)
 }
 {}
 }
-jcN68767 = {
+jcN68768 = {
 (jh33, jv33) = JR.call($h, $l_timeDelayHelper, "isTimeTNT_0", [])
 $h = jh33
 jv33
@@ -245,7 +245,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68767) {
+if JR.truth(jcN68768) {
 $l_tookTooLong = JZ(Bool.True)
 break
 }

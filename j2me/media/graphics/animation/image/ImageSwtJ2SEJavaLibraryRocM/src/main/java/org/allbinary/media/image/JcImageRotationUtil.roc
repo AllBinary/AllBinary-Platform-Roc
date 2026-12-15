@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_ImageRotationUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageRotationUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73243 = {
+jrN73510 = {
 (jh7, jv7) = JR.get_static($h, "ImageRotationUtil", "instance")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73243)
+return ($h, jrN73510)
     }
 
     jm_ImageRotationUtil_rotateImage_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -78,7 +78,7 @@ var $l_originalImage = JR.arg(jargs, 0)
 var $l_image = JR.arg(jargs, 1)
 var $l_totalAngle = JR.as_i(JR.arg(jargs, 2))
 var $l_originalImage2 = $l_originalImage
-jcN73450 = {
+jcN73717 = {
 ja11_0 = {
 (jh8, jv8) = JR.get_field($h, this, "features")
 $h = jh8
@@ -101,8 +101,8 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73450) {
-jcN73504 = JR.ge({
+if JR.truth(jcN73717) {
+jcN73771 = JR.ge({
 (jh12, jv12) = JR.call($h, $l_image, "getType_0", [])
 $h = jh12
 jv12
@@ -114,7 +114,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73504) {
+if JR.truth(jcN73771) {
 var $l_openGLESImage = {
 (jh14, jv14) = JR.call_static($h, "SwtOpenGLESImageBridge", "getOpenGLESImage_1", [$l_image])
 $h = jh14
@@ -178,7 +178,7 @@ return ($h, JNull)
 }
 var $l_gc = JNull
 var $l_copySwtImage = JNull
-jcN73975 = {
+jcN74242 = {
 (jh23, jv23) = JR.call($h, $l_image, "isMutable_0", [])
 $h = jh23
 jv23
@@ -186,7 +186,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73975) {
+if JR.truth(jcN74242) {
 var $l_swtImage = $l_image
 $l_copySwtImage = {
 (jh24, jv24) = JR.call($h, $l_swtImage, "getImage_0", [])

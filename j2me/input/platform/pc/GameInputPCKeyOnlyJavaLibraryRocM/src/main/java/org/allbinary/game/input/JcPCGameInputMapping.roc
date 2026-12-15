@@ -70,7 +70,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69625 = (if JR.truth(JR.eq({
+jcN69633 = (if JR.truth(JR.eq({
 (jh9, jv9) = JR.call_inherited($h, this, "PCGameInputMapping", "getTotalMapped_0", [])
 $h = jh9
 jv9
@@ -86,7 +86,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69625) {
+if JR.truth(jcN69633) {
 _ = {
 ja13_0 = {
 (jh11, jv11) = JR.call_inherited($h, this, "PCGameInputMapping", "getInputMapping_0", [])
@@ -121,7 +121,7 @@ return ($h, JNull)
     jm_PCGameInputMapping_isDelete_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN69809 = JR.eq($l_input, {
+jcN69817 = JR.eq($l_input, {
 ja16_0 = {
 (jh15, jv15) = JR.call_static($h, "PCKeyFactory", "getInstance_0", [])
 $h = jh15
@@ -134,7 +134,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69809) {
+if JR.truth(jcN69817) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))

@@ -34,12 +34,12 @@ return ($h, JNull)
     jm_NullAllBinaryGameCanvas_getLayerManager_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullAllBinaryGameCanvas_getLayerManager_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN70557 = {
+jtN70564 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN70557)
+$h = JR.throw($h, jtN70564)
 return ($h, JNull)
     }
 
@@ -47,36 +47,36 @@ return ($h, JNull)
     jm_NullAllBinaryGameCanvas_addCommand_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cmd = JR.arg(jargs, 0)
-jtN70614 = {
+jtN70621 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN70614)
+$h = JR.throw($h, jtN70621)
 return ($h, JNull)
     }
 
     jm_NullAllBinaryGameCanvas_getHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullAllBinaryGameCanvas_getHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN70686 = {
+jtN70693 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN70686)
+$h = JR.throw($h, jtN70693)
 return ($h, JNull)
     }
 
     jm_NullAllBinaryGameCanvas_getWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullAllBinaryGameCanvas_getWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN70739 = {
+jtN70746 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN70739)
+$h = JR.throw($h, jtN70746)
 return ($h, JNull)
     }
 
@@ -84,12 +84,12 @@ return ($h, JNull)
     jm_NullAllBinaryGameCanvas_removeCommand_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cmd = JR.arg(jargs, 0)
-jtN70792 = {
+jtN70799 = {
 (jh7, jv7) = JR.new($h, "RuntimeException", [])
 $h = jh7
 jv7
 }
-$h = JR.throw($h, jtN70792)
+$h = JR.throw($h, jtN70799)
 return ($h, JNull)
     }
 
@@ -97,12 +97,12 @@ return ($h, JNull)
     jm_NullAllBinaryGameCanvas_setCommandListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_l = JR.arg(jargs, 0)
-jtN70864 = {
+jtN70871 = {
 (jh8, jv8) = JR.new($h, "RuntimeException", [])
 $h = jh8
 jv8
 }
-$h = JR.throw($h, jtN70864)
+$h = JR.throw($h, jtN70871)
 return ($h, JNull)
     }
 

@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_LeftTrackballInputToGameKeyEventAction_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LeftTrackballInputToGameKeyEventAction_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67282 = JR.eq({
+jcN67289 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "LeftTrackballInputToGameKeyEventAction", "instance")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67282) {
+if JR.truth(jcN67289) {
 _ = {
 ja8_2 = {
 (jh7, jv7) = JR.new($h, "LeftTrackballInputToGameKeyEventAction", [])
@@ -71,7 +71,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN67375 = {
+jrN67382 = {
 (jh9, jv9) = JR.get_static($h, "LeftTrackballInputToGameKeyEventAction", "instance")
 $h = jh9
 jv9
@@ -79,7 +79,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67375)
+return ($h, jrN67382)
     }
 
     jinit_LeftTrackballInputToGameKeyEventAction_0 : Heap, JV, List(JV) -> (Heap, JV)

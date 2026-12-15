@@ -51,21 +51,21 @@ var $jj = 0
 var $l_direction = JR.as_i(JR.arg(jargs, 0))
 var $l_oldGeographicMapCellPosition = JR.arg(jargs, 1)
 _ = {
-jsN69613 = $l_direction
-jxN69613 = if JR.case_eq(jsN69613, JI(0)) {
+jsN69619 = $l_direction
+jxN69619 = if JR.case_eq(jsN69619, JI(0)) {
 1
-} else if JR.case_eq(jsN69613, JI(1)) {
+} else if JR.case_eq(jsN69619, JI(1)) {
 2
-} else if JR.case_eq(jsN69613, JI(2)) {
+} else if JR.case_eq(jsN69619, JI(2)) {
 3
-} else if JR.case_eq(jsN69613, JI(3)) {
+} else if JR.case_eq(jsN69619, JI(3)) {
 4
 } else {
 5
 }
 while Bool.True {
-if jxN69613 > 0 and jxN69613 <= 1 {
-jrN69640 = {
+if jxN69619 > 0 and jxN69619 <= 1 {
+jrN69646 = {
 ja8_0 = {
 (jh5, jv5) = JR.get_field($h, this, "geographicMapCellPositionFactory")
 $h = jh5
@@ -87,10 +87,10 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69640)
+return ($h, jrN69646)
 }
-if jxN69613 > 0 and jxN69613 <= 2 {
-jrN69723 = {
+if jxN69619 > 0 and jxN69619 <= 2 {
+jrN69729 = {
 ja12_0 = {
 (jh9, jv9) = JR.get_field($h, this, "geographicMapCellPositionFactory")
 $h = jh9
@@ -112,10 +112,10 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69723)
+return ($h, jrN69729)
 }
-if jxN69613 > 0 and jxN69613 <= 3 {
-jrN69806 = {
+if jxN69619 > 0 and jxN69619 <= 3 {
+jrN69812 = {
 ja16_0 = {
 (jh13, jv13) = JR.get_field($h, this, "geographicMapCellPositionFactory")
 $h = jh13
@@ -137,10 +137,10 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69806)
+return ($h, jrN69812)
 }
-if jxN69613 > 0 and jxN69613 <= 4 {
-jrN69889 = {
+if jxN69619 > 0 and jxN69619 <= 4 {
+jrN69895 = {
 ja20_0 = {
 (jh17, jv17) = JR.get_field($h, this, "geographicMapCellPositionFactory")
 $h = jh17
@@ -162,15 +162,15 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69889)
+return ($h, jrN69895)
 }
-if jxN69613 > 0 and jxN69613 <= 5 {
-jtN69965 = {
+if jxN69619 > 0 and jxN69619 <= 5 {
+jtN69971 = {
 (jh21, jv21) = JR.new($h, "Exception", [JR.s("Only Four Directions")])
 $h = jh21
 jv21
 }
-$h = JR.throw($h, jtN69965)
+$h = JR.throw($h, jtN69971)
 return ($h, JNull)
 }
 break
@@ -190,21 +190,21 @@ var $jj = 0
 var $l_direction = JR.as_i(JR.arg(jargs, 0))
 var $l_oldGeographicMapCellPosition = JR.arg(jargs, 1)
 _ = {
-jsN70084 = $l_direction
-jxN70084 = if JR.case_eq(jsN70084, JI(0)) {
+jsN70090 = $l_direction
+jxN70090 = if JR.case_eq(jsN70090, JI(0)) {
 1
-} else if JR.case_eq(jsN70084, JI(1)) {
+} else if JR.case_eq(jsN70090, JI(1)) {
 2
-} else if JR.case_eq(jsN70084, JI(2)) {
+} else if JR.case_eq(jsN70090, JI(2)) {
 3
-} else if JR.case_eq(jsN70084, JI(3)) {
+} else if JR.case_eq(jsN70090, JI(3)) {
 4
 } else {
 5
 }
 while Bool.True {
-if jxN70084 > 0 and jxN70084 <= 1 {
-jcN70111 = JR.ge(JR.sub({
+if jxN70090 > 0 and jxN70090 <= 1 {
+jcN70117 = JR.ge(JR.sub({
 (jh22, jv22) = JR.call($h, $l_oldGeographicMapCellPosition, "getColumn_0", [])
 $h = jh22
 jv22
@@ -212,8 +212,8 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70111) {
-jrN70180 = {
+if JR.truth(jcN70117) {
+jrN70186 = {
 ja26_0 = {
 (jh23, jv23) = JR.get_field($h, this, "geographicMapCellPositionFactory")
 $h = jh23
@@ -235,9 +235,9 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70180)
+return ($h, jrN70186)
 } else {
-jrN70153 = {
+jrN70159 = {
 (jh27, jv27) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh27
 jv27
@@ -245,11 +245,11 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70153)
+return ($h, jrN70159)
 }
 }
-if jxN70084 > 0 and jxN70084 <= 2 {
-jcN70266 = JR.lt(JR.add({
+if jxN70090 > 0 and jxN70090 <= 2 {
+jcN70272 = JR.lt(JR.add({
 (jh28, jv28) = JR.call($h, $l_oldGeographicMapCellPosition, "getColumn_0", [])
 $h = jh28
 jv28
@@ -266,8 +266,8 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70266) {
-jrN70350 = {
+if JR.truth(jcN70272) {
+jrN70356 = {
 ja34_0 = {
 (jh31, jv31) = JR.get_field($h, this, "geographicMapCellPositionFactory")
 $h = jh31
@@ -289,9 +289,9 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70350)
+return ($h, jrN70356)
 } else {
-jrN70323 = {
+jrN70329 = {
 (jh35, jv35) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh35
 jv35
@@ -299,11 +299,11 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70323)
+return ($h, jrN70329)
 }
 }
-if jxN70084 > 0 and jxN70084 <= 3 {
-jcN70436 = JR.ge(JR.sub({
+if jxN70090 > 0 and jxN70090 <= 3 {
+jcN70442 = JR.ge(JR.sub({
 (jh36, jv36) = JR.call($h, $l_oldGeographicMapCellPosition, "getRow_0", [])
 $h = jh36
 jv36
@@ -311,8 +311,8 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70436) {
-jrN70505 = {
+if JR.truth(jcN70442) {
+jrN70511 = {
 ja40_0 = {
 (jh37, jv37) = JR.get_field($h, this, "geographicMapCellPositionFactory")
 $h = jh37
@@ -334,9 +334,9 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70505)
+return ($h, jrN70511)
 } else {
-jrN70478 = {
+jrN70484 = {
 (jh41, jv41) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh41
 jv41
@@ -344,11 +344,11 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70478)
+return ($h, jrN70484)
 }
 }
-if jxN70084 > 0 and jxN70084 <= 4 {
-jcN70591 = JR.lt(JR.add({
+if jxN70090 > 0 and jxN70090 <= 4 {
+jcN70597 = JR.lt(JR.add({
 (jh42, jv42) = JR.call($h, $l_oldGeographicMapCellPosition, "getRow_0", [])
 $h = jh42
 jv42
@@ -365,8 +365,8 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70591) {
-jrN70675 = {
+if JR.truth(jcN70597) {
+jrN70681 = {
 ja48_0 = {
 (jh45, jv45) = JR.get_field($h, this, "geographicMapCellPositionFactory")
 $h = jh45
@@ -388,9 +388,9 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70675)
+return ($h, jrN70681)
 } else {
-jrN70648 = {
+jrN70654 = {
 (jh49, jv49) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh49
 jv49
@@ -398,11 +398,11 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70648)
+return ($h, jrN70654)
 }
 }
-if jxN70084 > 0 and jxN70084 <= 5 {
-jrN70754 = {
+if jxN70090 > 0 and jxN70090 <= 5 {
+jrN70760 = {
 (jh50, jv50) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh50
 jv50
@@ -410,7 +410,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70754)
+return ($h, jrN70760)
 }
 break
 }
@@ -434,7 +434,7 @@ while Bool.True {
 if !JR.truth(JR.lt($l_index, JI(4))) {
 break
 }
-jcN70874 = JR.eq($l_newGeographicMapCellPosition, {
+jcN70880 = JR.eq($l_newGeographicMapCellPosition, {
 (jh51, jv51) = JR.call($h, this, "getCellPositionNoThrow_2", [$l_index, $l_oldGeographicMapCellPosition])
 $h = jh51
 jv51
@@ -442,7 +442,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70874) {
+if JR.truth(jcN70880) {
 return ($h, JZ(Bool.True))
 }
 $l_index = JR.inc($l_index)
@@ -516,7 +516,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN71301 = {
+jrN71307 = {
 ja62_0 = {
 (jh61, jv61) = JR.get_field($h, this, "geographicMapCellPositionFactory")
 $h = jh61
@@ -529,7 +529,7 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71301)
+return ($h, jrN71307)
     }
 
     jm_BasicGeographicMap_getCellPositionAtXYNoThrow_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -594,7 +594,7 @@ jv71
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71645 = (if JR.truth(JR.gt({
+jcN71651 = (if JR.truth(JR.gt({
 (jh72, jv72) = JR.call($h, $l_allBinaryTiledLayer, "getColumns_0", [])
 $h = jh72
 jv72
@@ -610,9 +610,9 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71645) {
+if JR.truth(jcN71651) {
 while Bool.True {
-jrN71751 = {
+jrN71757 = {
 ja75_0 = {
 (jh74, jv74) = JR.get_field($h, this, "geographicMapCellPositionFactory")
 $h = jh74
@@ -625,14 +625,14 @@ jv75
 if JR.pend($h) {
 break
 }
-return ($h, jrN71751)
+return ($h, jrN71757)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71797, jxN71797) = JR.take_exc($h)
-$h = jhN71797
-var $l_e = jxN71797
-jrN71805 = {
+(jhN71803, jxN71803) = JR.take_exc($h)
+$h = jhN71803
+var $l_e = jxN71803
+jrN71811 = {
 (jh76, jv76) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh76
 jv76
@@ -640,13 +640,13 @@ jv76
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71805)
+return ($h, jrN71811)
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jrN71716 = {
+jrN71722 = {
 (jh77, jv77) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh77
 jv77
@@ -654,7 +654,7 @@ jv77
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71716)
+return ($h, jrN71722)
 }
 ($h, JNull)
     }
@@ -687,7 +687,7 @@ jv80
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72071 = (if JR.truth(JR.gt({
+jcN72077 = (if JR.truth(JR.gt({
 (jh81, jv81) = JR.call($h, $l_allBinaryTiledLayer, "getColumns_0", [])
 $h = jh81
 jv81
@@ -703,7 +703,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72071) {
+if JR.truth(jcN72077) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -844,7 +844,7 @@ while Bool.True {
 if !JR.truth(JR.lt($l_rowIndex, $l_i_rowMax)) {
 break
 }
-jcN72655 = (if JR.truth(JR.gt({
+jcN72661 = (if JR.truth(JR.gt({
 (jh101, jv101) = JR.call($h, $l_allBinaryTiledLayer, "getColumns_0", [])
 $h = jh101
 jv101
@@ -860,7 +860,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72655) {
+if JR.truth(jcN72661) {
 _ = {
 ja105_0 = $l_geographicMapCellPositionList
 ja105_2 = [{
@@ -989,7 +989,7 @@ jv115
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73550 = JR.ne({
+jcN73556 = JR.ne({
 ja117_0 = {
 (jh116, jv116) = JR.aget($h, $l_currentCellPositionArray, $l_index)
 $h = jh116
@@ -1011,7 +1011,7 @@ jv119
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73550) {
+if JR.truth(jcN73556) {
 $l_hasChanged = JZ(Bool.True)
 }
 $l_index2 = JR.inc($l_index2)
@@ -1047,7 +1047,7 @@ jv120
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN73999 = {
+jrN74005 = {
 (jh121, jv121) = JR.call($h, this, "getCellTypeAt_1", [$l_cellPosition])
 $h = jh121
 jv121
@@ -1055,13 +1055,13 @@ jv121
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73999)
+return ($h, jrN74005)
     }
 
     jm_BasicGeographicMap_getGeographicMapCellPositionFactory_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGeographicMap_getGeographicMapCellPositionFactory_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74106 = {
+jrN74112 = {
 (jh122, jv122) = JR.get_field($h, this, "geographicMapCellPositionFactory")
 $h = jh122
 jv122
@@ -1069,13 +1069,13 @@ jv122
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74106)
+return ($h, jrN74112)
     }
 
     jm_BasicGeographicMap_getGeographicMapCellPositionFactoryInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGeographicMap_getGeographicMapCellPositionFactoryInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74162 = {
+jrN74168 = {
 (jh123, jv123) = JR.get_field($h, this, "geographicMapCellPositionFactoryInterface")
 $h = jh123
 jv123
@@ -1083,13 +1083,13 @@ jv123
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74162)
+return ($h, jrN74168)
     }
 
     jm_BasicGeographicMap_getGeographicMapCellTypeFactory_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGeographicMap_getGeographicMapCellTypeFactory_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74222 = {
+jrN74228 = {
 (jh124, jv124) = JR.get_field($h, this, "geographicMapCellTypeFactory_BasicGeographicMap")
 $h = jh124
 jv124
@@ -1097,13 +1097,13 @@ jv124
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74222)
+return ($h, jrN74228)
     }
 
     jm_BasicGeographicMap_getId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGeographicMap_getId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74267 = {
+jrN74273 = {
 (jh125, jv125) = JR.call_super($h, "SimpleGeographicMap", this, "getId_0", [])
 $h = jh125
 jv125
@@ -1111,13 +1111,13 @@ jv125
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74267)
+return ($h, jrN74273)
     }
 
     jm_BasicGeographicMap_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGeographicMap_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74327 = {
+jrN74333 = {
 (jh126, jv126) = JR.call_super($h, "SimpleGeographicMap", this, "getName_0", [])
 $h = jh126
 jv126
@@ -1125,7 +1125,7 @@ jv126
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74327)
+return ($h, jrN74333)
     }
 
     jm_BasicGeographicMap_reset_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1145,7 +1145,7 @@ return ($h, JNull)
     jm_BasicGeographicMap_getAllBinaryTiledLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGeographicMap_getAllBinaryTiledLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74442 = {
+jrN74448 = {
 (jh128, jv128) = JR.call_super($h, "SimpleGeographicMap", this, "getAllBinaryTiledLayer_0", [])
 $h = jh128
 jv128
@@ -1153,14 +1153,14 @@ jv128
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74442)
+return ($h, jrN74448)
     }
 
     jm_BasicGeographicMap_getCellTypeFromMapCellTypeInt_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGeographicMap_getCellTypeFromMapCellTypeInt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellTypeId = JR.as_i(JR.arg(jargs, 0))
-jrN74502 = JR.as_i({
+jrN74508 = JR.as_i({
 (jh129, jv129) = JR.call_super($h, "SimpleGeographicMap", this, "getCellTypeFromMapCellTypeInt_1", [$l_cellTypeId])
 $h = jh129
 jv129
@@ -1168,14 +1168,14 @@ jv129
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74502)
+return ($h, jrN74508)
     }
 
     jm_BasicGeographicMap_getCellTypeAt_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGeographicMap_getCellTypeAt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellPosition = JR.arg(jargs, 0)
-jrN74592 = {
+jrN74598 = {
 (jh130, jv130) = JR.call_super($h, "SimpleGeographicMap", this, "getCellTypeAt_1", [$l_cellPosition])
 $h = jh130
 jv130
@@ -1183,13 +1183,13 @@ jv130
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74592)
+return ($h, jrN74598)
     }
 
     jm_BasicGeographicMap_getForegroundBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGeographicMap_getForegroundBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74701 = {
+jrN74707 = {
 (jh131, jv131) = JR.call_super($h, "SimpleGeographicMap", this, "getForegroundBasicColor_0", [])
 $h = jh131
 jv131
@@ -1197,13 +1197,13 @@ jv131
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74701)
+return ($h, jrN74707)
     }
 
     jm_BasicGeographicMap_getBackgroundBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGeographicMap_getBackgroundBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74761 = {
+jrN74767 = {
 (jh132, jv132) = JR.call_super($h, "SimpleGeographicMap", this, "getBackgroundBasicColor_0", [])
 $h = jh132
 jv132
@@ -1211,7 +1211,7 @@ jv132
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74761)
+return ($h, jrN74767)
     }
 
     jinit_BasicGeographicMap_9 : Heap, JV, List(JV) -> (Heap, JV)

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ImageCacheFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageCacheFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68579 = {
+jrN68583 = {
 (jh3, jv3) = JR.get_static($h, "ImageCacheFactory", "IMAGE_CACHE")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68579)
+return ($h, jrN68583)
     }
 
     jm_ImageCacheFactory_init_0 : Heap, JV, List(JV) -> (Heap, JV)

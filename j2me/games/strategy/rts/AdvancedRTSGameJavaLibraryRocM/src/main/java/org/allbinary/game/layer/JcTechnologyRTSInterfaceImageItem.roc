@@ -133,7 +133,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76633 = JR.ne($l_image, {
+jcN76683 = JR.ne($l_image, {
 (jh17, jv17) = JR.get_static($h, "NullImage", "NULL_IMAGE")
 $h = jh17
 jv17
@@ -141,7 +141,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76633) {
+if JR.truth(jcN76683) {
 $l_imageHeight = JR.as_i({
 (jh18, jv18) = JR.call($h, $l_image, "getHeight_0", [])
 $h = jh18
@@ -245,7 +245,7 @@ return ($h, JNull)
     jm_TechnologyRTSInterfaceImageItem_getRtsInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TechnologyRTSInterfaceImageItem_getRtsInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77173 = {
+jrN77223 = {
 (jh33, jv33) = JR.get_field($h, this, "rtsInterface")
 $h = jh33
 jv33
@@ -253,7 +253,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77173)
+return ($h, jrN77223)
     }
 
     jm_TechnologyRTSInterfaceImageItem_update_0 : Heap, JV, List(JV) -> (Heap, JV)

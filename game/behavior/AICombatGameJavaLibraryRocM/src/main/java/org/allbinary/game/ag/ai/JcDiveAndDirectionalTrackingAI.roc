@@ -169,7 +169,7 @@ var $h = jh0
     jm_DiveAndDirectionalTrackingAI_processAI_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jcN83389 = {
+jcN83421 = {
 (jh25, jv25) = JR.call($h, this, "isBeyondTarget_0", [])
 $h = jh25
 jv25
@@ -177,7 +177,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83389) {
+if JR.truth(jcN83421) {
 _ = {
 (jh26, jv26) = JR.call($h, this, "init_0", [])
 $h = jh26
@@ -200,7 +200,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN83453 = JR.not({
+jcN83485 = JR.not({
 (jh29, jv29) = JR.get_field($h, this, "diveP")
 $h = jh29
 jv29
@@ -208,7 +208,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83453) {
+if JR.truth(jcN83485) {
 _ = {
 (jh30, jv30) = JR.call($h, this, "target_1", [$l_allBinaryLayerManager])
 $h = jh30
@@ -300,7 +300,7 @@ return ($h, JNull)
     jm_DiveAndDirectionalTrackingAI_target_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jcN83764 = JR.eq({
+jcN83796 = JR.eq({
 ja42_0 = {
 (jh41, jv41) = JR.get_field($h, this, "list")
 $h = jh41
@@ -313,7 +313,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83764) {
+if JR.truth(jcN83796) {
 return ($h, JNull)
 }
 var $l_lastTrackingEvent = {
@@ -435,7 +435,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84420 = JR.gt({
+jcN84452 = JR.gt({
 ja61_0 = {
 (jh60, jv60) = JR.get_field($h, this, "mathUtil")
 $h = jh60
@@ -457,8 +457,8 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84420) {
-jcN84647 = JR.gt($l_yDistance, {
+if JR.truth(jcN84452) {
+jcN84679 = JR.gt($l_yDistance, {
 (jh64, jv64) = JR.get_field($h, this, "MIN_DISTANCE")
 $h = jh64
 jv64
@@ -466,7 +466,7 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84647) {
+if JR.truth(jcN84679) {
 _ = {
 ja66_2 = {
 (jh65, jv65) = JR.get_field($h, $l_directionFactory, "UP")
@@ -481,7 +481,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN84674 = JR.lt($l_yDistance, JR.neg({
+jcN84706 = JR.lt($l_yDistance, JR.neg({
 (jh67, jv67) = JR.get_field($h, this, "MIN_DISTANCE")
 $h = jh67
 jv67
@@ -489,7 +489,7 @@ jv67
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84674) {
+if JR.truth(jcN84706) {
 _ = {
 ja69_2 = {
 (jh68, jv68) = JR.get_field($h, $l_directionFactory, "DOWN")
@@ -506,7 +506,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN84493 = JR.gt($l_xDistance, {
+jcN84525 = JR.gt($l_xDistance, {
 (jh70, jv70) = JR.get_field($h, this, "MIN_DISTANCE")
 $h = jh70
 jv70
@@ -514,7 +514,7 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84493) {
+if JR.truth(jcN84525) {
 _ = {
 ja72_2 = {
 (jh71, jv71) = JR.get_field($h, $l_directionFactory, "LEFT")
@@ -529,7 +529,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN84520 = JR.lt($l_xDistance, JR.neg({
+jcN84552 = JR.lt($l_xDistance, JR.neg({
 (jh73, jv73) = JR.get_field($h, this, "MIN_DISTANCE")
 $h = jh73
 jv73
@@ -537,7 +537,7 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84520) {
+if JR.truth(jcN84552) {
 _ = {
 ja75_2 = {
 (jh74, jv74) = JR.get_field($h, $l_directionFactory, "RIGHT")
@@ -554,7 +554,7 @@ return ($h, JNull)
 }
 }
 }
-jcN84797 = (if JR.truth(JR.not({
+jcN84829 = (if JR.truth(JR.not({
 (jh76, jv76) = JR.get_field($h, this, "initialDropped")
 $h = jh76
 jv76
@@ -574,7 +574,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84797) {
+if JR.truth(jcN84829) {
 _ = {
 (jh79, jv79) = JR.call($h, this, "drop_0", [])
 $h = jh79
@@ -584,7 +584,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN84876 = {
+jcN84908 = {
 (jh80, jv80) = JR.get_field($h, this, "initialDropped")
 $h = jh80
 jv80
@@ -592,8 +592,8 @@ jv80
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84876) {
-jcN84895 = (if JR.truth(JR.eq({
+if JR.truth(jcN84908) {
+jcN84927 = (if JR.truth(JR.eq({
 (jh81, jv81) = JR.get_field($h, this, "directionOfTarget")
 $h = jh81
 jv81
@@ -617,7 +617,7 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84895) {
+if JR.truth(jcN84927) {
 _ = {
 (jh85, jv85) = JR.call($h, this, "verticalTargeting_1", [$l_x])
 $h = jh85
@@ -627,7 +627,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN84967 = (if JR.truth(JR.eq({
+jcN84999 = (if JR.truth(JR.eq({
 (jh86, jv86) = JR.get_field($h, this, "directionOfTarget")
 $h = jh86
 jv86
@@ -651,7 +651,7 @@ jv89
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84967) {
+if JR.truth(jcN84999) {
 _ = {
 (jh90, jv90) = JR.call($h, this, "horizontalTargeting_1", [$l_y])
 $h = jh90
@@ -692,7 +692,7 @@ jv93
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN85249 = JR.lt({
+jcN85281 = JR.lt({
 (jh94, jv94) = JR.call($h, $l_ownerLayerInterface, "getXP_0", [])
 $h = jh94
 jv94
@@ -700,7 +700,7 @@ jv94
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85249) {
+if JR.truth(jcN85281) {
 _ = {
 (jh95, jv95) = JR.call($h, this, "moveRight_0", [])
 $h = jh95
@@ -710,7 +710,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN85304 = JR.gt({
+jcN85336 = JR.gt({
 (jh96, jv96) = JR.call($h, $l_ownerLayerInterface, "getXP_0", [])
 $h = jh96
 jv96
@@ -718,7 +718,7 @@ jv96
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85304) {
+if JR.truth(jcN85336) {
 _ = {
 (jh97, jv97) = JR.call($h, this, "moveLeft_0", [])
 $h = jh97
@@ -728,7 +728,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN85359 = (if JR.truth(JR.gt({
+jcN85391 = (if JR.truth(JR.gt({
 (jh98, jv98) = JR.call($h, $l_ownerLayerInterface, "getXP_0", [])
 $h = jh98
 jv98
@@ -744,7 +744,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85359) {
+if JR.truth(jcN85391) {
 _ = {
 (jh100, jv100) = JR.call($h, this, "setDive_0", [])
 $h = jh100
@@ -769,7 +769,7 @@ jv101
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN85556 = JR.lt({
+jcN85588 = JR.lt({
 (jh102, jv102) = JR.call($h, $l_ownerLayerInterface, "getYP_0", [])
 $h = jh102
 jv102
@@ -777,7 +777,7 @@ jv102
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85556) {
+if JR.truth(jcN85588) {
 _ = {
 (jh103, jv103) = JR.call($h, this, "moveDown_0", [])
 $h = jh103
@@ -787,7 +787,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN85611 = JR.gt({
+jcN85643 = JR.gt({
 (jh104, jv104) = JR.call($h, $l_ownerLayerInterface, "getYP_0", [])
 $h = jh104
 jv104
@@ -795,7 +795,7 @@ jv104
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85611) {
+if JR.truth(jcN85643) {
 _ = {
 (jh105, jv105) = JR.call($h, this, "moveUp_0", [])
 $h = jh105
@@ -805,7 +805,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN85666 = (if JR.truth(JR.gt({
+jcN85698 = (if JR.truth(JR.gt({
 (jh106, jv106) = JR.call($h, $l_ownerLayerInterface, "getYP_0", [])
 $h = jh106
 jv106
@@ -821,7 +821,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85666) {
+if JR.truth(jcN85698) {
 _ = {
 (jh108, jv108) = JR.call($h, this, "setDive_0", [])
 $h = jh108
@@ -1153,7 +1153,7 @@ return ($h, JNull)
     jm_DiveAndDirectionalTrackingAI_drop_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DiveAndDirectionalTrackingAI_drop_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN86663 = {
+jcN86695 = {
 ja156_0 = {
 (jh153, jv153) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh153
@@ -1176,7 +1176,7 @@ jv156
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86663) {
+if JR.truth(jcN86695) {
 _ = {
 (jh157, jv157) = JR.set_field($h, this, "initialDropped", JZ(Bool.True))
 $h = jh157
@@ -1205,7 +1205,7 @@ return ($h, JNull)
     jm_DiveAndDirectionalTrackingAI_isBeyondTarget_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DiveAndDirectionalTrackingAI_isBeyondTarget_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN86808 = JR.eq({
+jcN86840 = JR.eq({
 (jh160, jv160) = JR.get_field($h, this, "directionOfTarget")
 $h = jh160
 jv160
@@ -1222,8 +1222,8 @@ jv162
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86808) {
-jcN87283 = JR.gt({
+if JR.truth(jcN86840) {
+jcN87315 = JR.gt({
 ja164_0 = {
 (jh163, jv163) = JR.call_inherited($h, this, "DiveAndDirectionalTrackingAI", "getOwnerLayerInterface_0", [])
 $h = jh163
@@ -1249,13 +1249,13 @@ jv167
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87283) {
+if JR.truth(jcN87315) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
 }
 } else {
-jcN86846 = JR.eq({
+jcN86878 = JR.eq({
 (jh168, jv168) = JR.get_field($h, this, "directionOfTarget")
 $h = jh168
 jv168
@@ -1272,8 +1272,8 @@ jv170
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86846) {
-jcN87182 = JR.lt({
+if JR.truth(jcN86878) {
+jcN87214 = JR.lt({
 ja172_0 = {
 (jh171, jv171) = JR.call_inherited($h, this, "DiveAndDirectionalTrackingAI", "getOwnerLayerInterface_0", [])
 $h = jh171
@@ -1299,13 +1299,13 @@ jv175
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87182) {
+if JR.truth(jcN87214) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
 }
 } else {
-jcN86884 = JR.eq({
+jcN86916 = JR.eq({
 (jh176, jv176) = JR.get_field($h, this, "directionOfTarget")
 $h = jh176
 jv176
@@ -1322,8 +1322,8 @@ jv178
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86884) {
-jcN87081 = JR.gt({
+if JR.truth(jcN86916) {
+jcN87113 = JR.gt({
 ja180_0 = {
 (jh179, jv179) = JR.call_inherited($h, this, "DiveAndDirectionalTrackingAI", "getOwnerLayerInterface_0", [])
 $h = jh179
@@ -1349,13 +1349,13 @@ jv183
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87081) {
+if JR.truth(jcN87113) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
 }
 } else {
-jcN86922 = JR.eq({
+jcN86954 = JR.eq({
 (jh184, jv184) = JR.get_field($h, this, "directionOfTarget")
 $h = jh184
 jv184
@@ -1372,8 +1372,8 @@ jv186
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86922) {
-jcN86980 = JR.lt({
+if JR.truth(jcN86954) {
+jcN87012 = JR.lt({
 ja188_0 = {
 (jh187, jv187) = JR.call_inherited($h, this, "DiveAndDirectionalTrackingAI", "getOwnerLayerInterface_0", [])
 $h = jh187
@@ -1399,7 +1399,7 @@ jv191
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86980) {
+if JR.truth(jcN87012) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -1462,7 +1462,7 @@ return ($h, JNull)
     jm_DiveAndDirectionalTrackingAI_onDestroyed_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_destroyedEvent = JR.arg(jargs, 0)
-jcN87601 = JR.eq({
+jcN87633 = JR.eq({
 (jh197, jv197) = JR.call_inherited($h, this, "DiveAndDirectionalTrackingAI", "getOwnerLayerInterface_0", [])
 $h = jh197
 jv197
@@ -1474,7 +1474,7 @@ jv198
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87601) {
+if JR.truth(jcN87633) {
 _ = {
 ja200_0 = {
 (jh199, jv199) = JR.call_static($h, "TrackingEventHandler", "getInstance_0", [])
@@ -1565,7 +1565,7 @@ jv209
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN87982 = JR.eq({
+jcN88014 = JR.eq({
 (jh210, jv210) = JR.call_inherited($h, this, "DiveAndDirectionalTrackingAI", "getLastKey_0", [])
 $h = jh210
 jv210
@@ -1577,7 +1577,7 @@ jv211
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87982) {
+if JR.truth(jcN88014) {
 _ = {
 ja214_2 = {
 ja213_0 = {
@@ -1597,7 +1597,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN88017 = JR.eq({
+jcN88049 = JR.eq({
 (jh215, jv215) = JR.call_inherited($h, this, "DiveAndDirectionalTrackingAI", "getLastKey_0", [])
 $h = jh215
 jv215
@@ -1609,7 +1609,7 @@ jv216
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88017) {
+if JR.truth(jcN88049) {
 _ = {
 ja219_2 = {
 ja218_0 = {
@@ -1629,7 +1629,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN88052 = JR.eq({
+jcN88084 = JR.eq({
 (jh220, jv220) = JR.call_inherited($h, this, "DiveAndDirectionalTrackingAI", "getLastKey_0", [])
 $h = jh220
 jv220
@@ -1641,7 +1641,7 @@ jv221
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88052) {
+if JR.truth(jcN88084) {
 _ = {
 ja224_2 = {
 ja223_0 = {
@@ -1661,7 +1661,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN88087 = JR.eq({
+jcN88119 = JR.eq({
 (jh225, jv225) = JR.call_inherited($h, this, "DiveAndDirectionalTrackingAI", "getLastKey_0", [])
 $h = jh225
 jv225
@@ -1673,7 +1673,7 @@ jv226
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88087) {
+if JR.truth(jcN88119) {
 _ = {
 ja229_2 = {
 ja228_0 = {
@@ -1702,7 +1702,7 @@ return ($h, JNull)
     jm_DiveAndDirectionalTrackingAI_getLastDirection_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DiveAndDirectionalTrackingAI_getLastDirection_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88382 = {
+jrN88414 = {
 (jh230, jv230) = JR.get_field($h, this, "lastDirection")
 $h = jh230
 jv230
@@ -1710,7 +1710,7 @@ jv230
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88382)
+return ($h, jrN88414)
     }
 
     jm_DiveAndDirectionalTrackingAI_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1770,7 +1770,7 @@ jv238
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN88588 = {
+jrN88620 = {
 (jh239, jv239) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh239
 jv239
@@ -1778,7 +1778,7 @@ jv239
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88588)
+return ($h, jrN88620)
     }
 
     jinit_DiveAndDirectionalTrackingAI_4 : Heap, JV, List(JV) -> (Heap, JV)

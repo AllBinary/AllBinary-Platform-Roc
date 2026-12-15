@@ -21,7 +21,7 @@ var $h = jh0
     jm_LayerInterfaceFactoryImageItem_getLayerInterfaceFactoryInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LayerInterfaceFactoryImageItem_getLayerInterfaceFactoryInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN75904 = {
+jrN75954 = {
 (jh1, jv1) = JR.get_field($h, this, "layerInterfaceFactoryInterface")
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75904)
+return ($h, jrN75954)
     }
 
     jm_LayerInterfaceFactoryImageItem_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -87,7 +87,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-if $jj == 3822 {
+if $jj == 3836 {
 $jj = 0
 }
 {}

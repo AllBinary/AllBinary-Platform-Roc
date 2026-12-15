@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67462 = {
+jcN67467 = {
 ja4_0 = {
 (jh2, jv2) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh2
@@ -47,7 +47,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67462) {
+if JR.truth(jcN67467) {
 var $l_openGLMultipleList = {
 (jh5, jv5) = JR.new($h, "BasicArrayListD", [])
 $h = jh5

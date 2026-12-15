@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_MidletExitProcessorFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MidletExitProcessorFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66526 = {
+jrN66528 = {
 (jh3, jv3) = JR.get_static($h, "MidletExitProcessorFactory", "instance")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66526)
+return ($h, jrN66528)
     }
 
     jm_MidletExitProcessorFactory_getExitInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MidletExitProcessorFactory_getExitInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_midlet = JR.arg(jargs, 0)
-jcN66584 = (if JR.truth({
+jcN66586 = (if JR.truth({
 (jh4, jv4) = JR.call_static($h, "AppletUtil", "isAppletLoader_1", [$l_midlet])
 $h = jh4
 jv4
@@ -65,8 +65,8 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66584) {
-jrN66674 = {
+if JR.truth(jcN66586) {
+jrN66676 = {
 (jh6, jv6) = JR.call_static($h, "Processor", "getInstance_0", [])
 $h = jh6
 jv6
@@ -74,9 +74,9 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66674)
+return ($h, jrN66676)
 } else {
-jrN66640 = {
+jrN66642 = {
 (jh7, jv7) = JR.new($h, "MidletExitProcessor", [$l_midlet])
 $h = jh7
 jv7
@@ -84,7 +84,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66640)
+return ($h, jrN66642)
 }
 ($h, JNull)
     }

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ModifierOpenGLESImageProcessor_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ModifierOpenGLESImageProcessor_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65727 = {
+jrN65728 = {
 (jh3, jv3) = JR.get_static($h, "ModifierOpenGLESImageProcessor", "instanceC")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65727)
+return ($h, jrN65728)
     }
 
     jinit_ModifierOpenGLESImageProcessor_0 : Heap, JV, List(JV) -> (Heap, JV)

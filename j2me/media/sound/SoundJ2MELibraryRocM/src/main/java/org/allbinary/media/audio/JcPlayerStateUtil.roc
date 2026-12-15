@@ -87,7 +87,7 @@ return ($h, JNull)
     jm_PlayerStateUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerStateUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69481 = {
+jrN69482 = {
 (jh10, jv10) = JR.get_static($h, "PlayerStateUtil", "instance")
 $h = jh10
 jv10
@@ -95,14 +95,14 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69481)
+return ($h, jrN69482)
     }
 
     jm_PlayerStateUtil_convert_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerStateUtil_convert_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_state = JR.as_i(JR.arg(jargs, 0))
-jcN69779 = JR.eq($l_state, {
+jcN69780 = JR.eq($l_state, {
 (jh11, jv11) = JR.get_static($h, "Player", "UNREALIZED")
 $h = jh11
 jv11
@@ -110,8 +110,8 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69779) {
-jrN70036 = {
+if JR.truth(jcN69780) {
+jrN70037 = {
 (jh12, jv12) = JR.get_field($h, this, "UNREALIZED")
 $h = jh12
 jv12
@@ -119,9 +119,9 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70036)
+return ($h, jrN70037)
 } else {
-jcN69811 = JR.eq($l_state, {
+jcN69812 = JR.eq($l_state, {
 (jh13, jv13) = JR.get_static($h, "Player", "REALIZED")
 $h = jh13
 jv13
@@ -129,8 +129,8 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69811) {
-jrN70013 = {
+if JR.truth(jcN69812) {
+jrN70014 = {
 (jh14, jv14) = JR.get_field($h, this, "REALIZED")
 $h = jh14
 jv14
@@ -138,9 +138,9 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70013)
+return ($h, jrN70014)
 } else {
-jcN69843 = JR.eq($l_state, {
+jcN69844 = JR.eq($l_state, {
 (jh15, jv15) = JR.get_static($h, "Player", "PREFETCHED")
 $h = jh15
 jv15
@@ -148,8 +148,8 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69843) {
-jrN69990 = {
+if JR.truth(jcN69844) {
+jrN69991 = {
 (jh16, jv16) = JR.get_field($h, this, "PREFETCHED")
 $h = jh16
 jv16
@@ -157,9 +157,9 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69990)
+return ($h, jrN69991)
 } else {
-jcN69875 = JR.eq($l_state, {
+jcN69876 = JR.eq($l_state, {
 (jh17, jv17) = JR.get_static($h, "Player", "STARTED")
 $h = jh17
 jv17
@@ -167,8 +167,8 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69875) {
-jrN69967 = {
+if JR.truth(jcN69876) {
+jrN69968 = {
 (jh18, jv18) = JR.get_field($h, this, "STARTED")
 $h = jh18
 jv18
@@ -176,9 +176,9 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69967)
+return ($h, jrN69968)
 } else {
-jcN69907 = JR.eq($l_state, {
+jcN69908 = JR.eq($l_state, {
 (jh19, jv19) = JR.get_static($h, "Player", "CLOSED")
 $h = jh19
 jv19
@@ -186,8 +186,8 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69907) {
-jrN69944 = {
+if JR.truth(jcN69908) {
+jrN69945 = {
 (jh20, jv20) = JR.get_field($h, this, "CLOSED")
 $h = jh20
 jv20
@@ -195,13 +195,13 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69944)
+return ($h, jrN69945)
 }
 }
 }
 }
 }
-jrN70054 = {
+jrN70055 = {
 ja22_0 = {
 (jh21, jv21) = JR.get_field($h, this, "commonStrings")
 $h = jh21
@@ -214,7 +214,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70054)
+return ($h, jrN70055)
     }
 
     jinit_PlayerStateUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

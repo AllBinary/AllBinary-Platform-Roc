@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_MultiPlayerGameFeatureFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MultiPlayerGameFeatureFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73076 = {
+jrN73085 = {
 (jh3, jv3) = JR.get_static($h, "MultiPlayerGameFeatureFactory", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73076)
+return ($h, jrN73085)
     }
 
     jm_MultiPlayerGameFeatureFactory_addCommands_1 : Heap, JV, List(JV) -> (Heap, JV)

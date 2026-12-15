@@ -39,12 +39,12 @@ var $l_comingFromGeographicMapCellPosition = JR.arg(jargs, 1)
 var $l_geographicMapCellPosition = JR.arg(jargs, 2)
 var $l_costFromStart = JR.as_j(JR.arg(jargs, 3))
 var $l_costToEnd = JR.as_j(JR.arg(jargs, 4))
-jtN68054 = {
+jtN68060 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN68054)
+$h = JR.throw($h, jtN68060)
 return ($h, JNull)
     }
 
@@ -54,12 +54,12 @@ var $h = jh0
 var $l_geographicMapInterface = JR.arg(jargs, 0)
 var $l_comingFromGeographicMapCellPosition = JR.arg(jargs, 1)
 var $l_geographicMapCellPosition = JR.arg(jargs, 2)
-jtN68236 = {
+jtN68242 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN68236)
+$h = JR.throw($h, jtN68242)
 return ($h, JNull)
     }
 

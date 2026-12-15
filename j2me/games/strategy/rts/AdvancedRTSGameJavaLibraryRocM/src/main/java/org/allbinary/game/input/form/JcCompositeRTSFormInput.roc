@@ -84,7 +84,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 5554 {
+if $jj == 5818 {
 $jj = 0
 }
 {}
@@ -115,7 +115,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81199 = (if JR.truth({
+jcN82006 = (if JR.truth({
 (jh11, jv11) = JR.call($h, this, "isStickyItemSelected_0", [])
 $h = jh11
 jv11
@@ -131,8 +131,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81199) {
-jcN81361 = JR.le({
+if JR.truth(jcN82006) {
+jcN82168 = JR.le({
 (jh13, jv13) = JR.call($h, this, "getSelectedStickyItemIndex_0", [])
 $h = jh13
 jv13
@@ -149,7 +149,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81361) {
+if JR.truth(jcN82168) {
 _ = {
 ja18_0 = {
 ja17_0 = {
@@ -170,7 +170,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN81247 = JR.gt($l_index, {
+jcN82054 = JR.gt($l_index, {
 ja20_0 = {
 (jh19, jv19) = JR.get_field($h, this, "itemIndex")
 $h = jh19
@@ -183,7 +183,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81247) {
+if JR.truth(jcN82054) {
 _ = {
 ja23_0 = {
 ja22_0 = {
@@ -275,7 +275,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81774 = (if JR.truth({
+jcN82581 = (if JR.truth({
 (jh35, jv35) = JR.call($h, this, "isStickyItemSelected_0", [])
 $h = jh35
 jv35
@@ -291,8 +291,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81774) {
-jcN81944 = JR.le({
+if JR.truth(jcN82581) {
+jcN82751 = JR.le({
 (jh37, jv37) = JR.call($h, this, "getSelectedStickyItemIndex_0", [])
 $h = jh37
 jv37
@@ -309,7 +309,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81944) {
+if JR.truth(jcN82751) {
 _ = {
 ja42_0 = {
 ja41_0 = {
@@ -330,7 +330,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN81822 = JR.gt($l_index, {
+jcN82629 = JR.gt($l_index, {
 ja44_0 = {
 (jh43, jv43) = JR.get_field($h, this, "itemIndex")
 $h = jh43
@@ -343,7 +343,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81822) {
+if JR.truth(jcN82629) {
 _ = {
 ja47_0 = {
 ja46_0 = {
@@ -374,7 +374,7 @@ var $l_associatedRtsLayer = JR.arg(jargs, 0)
 var $l_rtsPlayerLayerInterface = JR.arg(jargs, 1)
 var $l_layerManager = JR.arg(jargs, 2)
 var $l_point = JR.arg(jargs, 3)
-jrN82209 = {
+jrN83016 = {
 ja50_0 = {
 ja49_0 = {
 (jh48, jv48) = JR.get_field($h, this, "rtsFormInputArray")
@@ -392,7 +392,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82209)
+return ($h, jrN83016)
     }
 
     jm_CompositeRTSFormInput_processStickyGameSpecific_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -427,7 +427,7 @@ return ($h, JNull)
     jm_CompositeRTSFormInput_getSelectedStickyItemIndex_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompositeRTSFormInput_getSelectedStickyItemIndex_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82613 = JR.as_i({
+jrN83420 = JR.as_i({
 ja56_0 = {
 ja55_0 = {
 (jh54, jv54) = JR.get_field($h, this, "rtsFormInputArray")
@@ -445,13 +445,13 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82613)
+return ($h, jrN83420)
     }
 
     jm_CompositeRTSFormInput_isStickyItemSelected_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompositeRTSFormInput_isStickyItemSelected_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82681 = {
+jrN83488 = {
 ja59_0 = {
 ja58_0 = {
 (jh57, jv57) = JR.get_field($h, this, "rtsFormInputArray")
@@ -469,7 +469,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82681)
+return ($h, jrN83488)
     }
 
     jm_CompositeRTSFormInput_setStickyItemSelected_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -500,7 +500,7 @@ return ($h, JNull)
     jm_CompositeRTSFormInput_getSelectedStickyItem_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompositeRTSFormInput_getSelectedStickyItem_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82851 = {
+jrN83658 = {
 ja65_0 = {
 ja64_0 = {
 (jh63, jv63) = JR.get_field($h, this, "rtsFormInputArray")
@@ -518,7 +518,7 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82851)
+return ($h, jrN83658)
     }
 
     jm_CompositeRTSFormInput_setSelectedStickyItem_1 : Heap, JV, List(JV) -> (Heap, JV)

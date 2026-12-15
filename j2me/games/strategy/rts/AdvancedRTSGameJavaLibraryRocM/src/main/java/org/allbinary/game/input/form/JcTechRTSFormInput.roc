@@ -156,7 +156,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82454 = {
+jcN83265 = {
 (jh20, jv20) = JR.call($h, $l_rtsInterface, "isUpgradeable_0", [])
 $h = jh20
 jv20
@@ -164,7 +164,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82454) {
+if JR.truth(jcN83265) {
 var $l_cost = JR.as_i({
 (jh21, jv21) = JR.call($h, $l_rtsInterface, "getUpgradeCost_0", [])
 $h = jh21
@@ -237,7 +237,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82739 = JR.le($l_cost, {
+jcN83550 = JR.le($l_cost, {
 (jh33, jv33) = JR.call($h, $l_capital, "getTotalMoney_0", [])
 $h = jh33
 jv33
@@ -245,7 +245,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82739) {
+if JR.truth(jcN83550) {
 _ = {
 ja35_0 = $l_rtsPlayerLayerInterface
 ja35_2 = [{
@@ -317,7 +317,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82815 = JR.not({
+jcN83626 = JR.not({
 (jh44, jv44) = JR.call($h, $l_rtsPlayerLayerInterface, "implmentsArtificialIntelligenceCompositeInterface_0", [])
 $h = jh44
 jv44
@@ -325,7 +325,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82815) {
+if JR.truth(jcN83626) {
 _ = {
 ja47_0 = {
 (jh45, jv45) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_MIDPUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MIDPUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80909 = {
+jrN81297 = {
 (jh3, jv3) = JR.get_static($h, "MIDPUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80909)
+return ($h, jrN81297)
     }
 
     jm_MIDPUtil_createImageWH_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -50,7 +50,7 @@ return ($h, jrN80909)
 var $h = jh0
 var $l_width = JR.as_i(JR.arg(jargs, 0))
 var $l_height = JR.as_i(JR.arg(jargs, 1))
-jrN80967 = {
+jrN81355 = {
 (jh4, jv4) = JR.call_static($h, "Image", "createImageWH_2", [$l_width, $l_height])
 $h = jh4
 jv4
@@ -58,7 +58,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80967)
+return ($h, jrN81355)
     }
 
     jm_MIDPUtil_createImageFromByteArray_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -67,7 +67,7 @@ var $h = jh0
 var $l_imageData = JR.arg(jargs, 0)
 var $l_imageOffset = JR.as_i(JR.arg(jargs, 1))
 var $l_imageLength = JR.as_i(JR.arg(jargs, 2))
-jrN81079 = {
+jrN81467 = {
 (jh5, jv5) = JR.call_static($h, "Image", "createImageFromByteArray_3", [$l_imageData, $l_imageOffset, $l_imageLength])
 $h = jh5
 jv5
@@ -75,14 +75,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81079)
+return ($h, jrN81467)
     }
 
     jm_MIDPUtil_createImageFromInputStream_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MIDPUtil_createImageFromInputStream_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_inputStream = JR.arg(jargs, 0)
-jrN81224 = {
+jrN81612 = {
 (jh6, jv6) = JR.call_static($h, "Image", "createImageFromInputStream_1", [$l_inputStream])
 $h = jh6
 jv6
@@ -90,7 +90,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81224)
+return ($h, jrN81612)
     }
 
     jm_MIDPUtil_createPlayerFromInputStream_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -98,7 +98,7 @@ return ($h, jrN81224)
 var $h = jh0
 var $l_inputStream = JR.arg(jargs, 0)
 var $l_type = JR.arg(jargs, 1)
-jrN81323 = {
+jrN81711 = {
 (jh7, jv7) = JR.call_static($h, "Manager", "createPlayerFromInputStream_2", [$l_inputStream, $l_type])
 $h = jh7
 jv7
@@ -106,7 +106,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81323)
+return ($h, jrN81711)
     }
 
     jm_MIDPUtil_appendItem_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -114,7 +114,7 @@ return ($h, jrN81323)
 var $h = jh0
 var $l_form = JR.arg(jargs, 0)
 var $l_item = JR.arg(jargs, 1)
-jrN81462 = JR.as_i({
+jrN81850 = JR.as_i({
 (jh8, jv8) = JR.call($h, $l_form, "append_1", [$l_item])
 $h = jh8
 jv8
@@ -122,7 +122,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81462)
+return ($h, jrN81850)
     }
 
     jinit_MIDPUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -50,7 +50,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN66981 = JR.gt(JR.sub($l_currentTime, {
+jcN66983 = JR.gt(JR.sub($l_currentTime, {
 (jh5, jv5) = JR.get_field($h, this, "startTime")
 $h = jh5
 jv5
@@ -62,7 +62,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66981) {
+if JR.truth(jcN66983) {
 _ = {
 (jh7, jv7) = JR.set_field($h, this, "startTime", JR.as_j($l_currentTime))
 $h = jh7
@@ -88,7 +88,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67141 = JR.gt(JR.sub($l_currentTime, {
+jcN67143 = JR.gt(JR.sub($l_currentTime, {
 (jh9, jv9) = JR.get_field($h, this, "startTime")
 $h = jh9
 jv9
@@ -96,7 +96,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67141) {
+if JR.truth(jcN67143) {
 _ = {
 (jh10, jv10) = JR.set_field($h, this, "startTime", JR.as_j($l_currentTime))
 $h = jh10
@@ -114,7 +114,7 @@ return ($h, JZ(Bool.False))
     jm_TimeDelayHelper_isTime_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_currentTime = JR.as_j(JR.arg(jargs, 0))
-jcN67275 = JR.gt(JR.sub($l_currentTime, {
+jcN67277 = JR.gt(JR.sub($l_currentTime, {
 (jh11, jv11) = JR.get_field($h, this, "startTime")
 $h = jh11
 jv11
@@ -126,7 +126,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67275) {
+if JR.truth(jcN67277) {
 _ = {
 (jh13, jv13) = JR.set_field($h, this, "startTime", JR.as_j($l_currentTime))
 $h = jh13
@@ -144,7 +144,7 @@ return ($h, JZ(Bool.False))
     jm_TimeDelayHelper_isTimeWithoutReset_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_currentTime = JR.as_j(JR.arg(jargs, 0))
-jcN67412 = JR.gt(JR.sub($l_currentTime, {
+jcN67414 = JR.gt(JR.sub($l_currentTime, {
 (jh14, jv14) = JR.get_field($h, this, "startTime")
 $h = jh14
 jv14
@@ -156,7 +156,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67412) {
+if JR.truth(jcN67414) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -167,7 +167,7 @@ return ($h, JZ(Bool.False))
 var $h = jh0
 var $l_delay = JR.as_i(JR.arg(jargs, 0))
 var $l_currentTime = JR.as_j(JR.arg(jargs, 1))
-jcN67521 = JR.gt(JR.sub($l_currentTime, {
+jcN67523 = JR.gt(JR.sub($l_currentTime, {
 (jh16, jv16) = JR.get_field($h, this, "startTime")
 $h = jh16
 jv16
@@ -179,7 +179,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67521) {
+if JR.truth(jcN67523) {
 _ = {
 (jh18, jv18) = JR.set_field($h, this, "startTime", JR.as_j($l_currentTime))
 $h = jh18
@@ -196,7 +196,7 @@ return ($h, JZ(Bool.False))
     jm_TimeDelayHelper_getElapsedTNT_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TimeDelayHelper_getElapsedTNT_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67671 = JR.as_j(JR.sub({
+jrN67673 = JR.as_j(JR.sub({
 (jh19, jv19) = JR.call_static($h, "System", "currentTimeMillis_0", [])
 $h = jh19
 jv19
@@ -208,14 +208,14 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67671)
+return ($h, jrN67673)
     }
 
     jm_TimeDelayHelper_getElapsed_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TimeDelayHelper_getElapsed_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_currentTime = JR.as_j(JR.arg(jargs, 0))
-jrN67733 = JR.as_j(JR.sub($l_currentTime, {
+jrN67735 = JR.as_j(JR.sub($l_currentTime, {
 (jh21, jv21) = JR.get_field($h, this, "startTime")
 $h = jh21
 jv21
@@ -223,7 +223,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67733)
+return ($h, jrN67735)
     }
 
     jm_TimeDelayHelper_isElapsed_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -231,7 +231,7 @@ return ($h, jrN67733)
 var $h = jh0
 var $l_currentTime = JR.as_j(JR.arg(jargs, 0))
 var $l_time = JR.as_j(JR.arg(jargs, 1))
-jcN67803 = JR.gt({
+jcN67805 = JR.gt({
 (jh22, jv22) = JR.call($h, this, "getElapsed_1", [$l_currentTime])
 $h = jh22
 jv22
@@ -239,7 +239,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67803) {
+if JR.truth(jcN67805) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -251,7 +251,7 @@ return ($h, JZ(Bool.False))
     jm_TimeDelayHelper_isElapsedTNT_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_time = JR.as_j(JR.arg(jargs, 0))
-jcN67927 = JR.gt({
+jcN67929 = JR.gt({
 (jh23, jv23) = JR.call($h, this, "getElapsedTNT_0", [])
 $h = jh23
 jv23
@@ -259,7 +259,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67927) {
+if JR.truth(jcN67929) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -285,7 +285,7 @@ return ($h, JNull)
     jm_TimeDelayHelper_getStartTime_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TimeDelayHelper_getStartTime_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68096 = JR.as_j({
+jrN68098 = JR.as_j({
 (jh25, jv25) = JR.get_field($h, this, "startTime")
 $h = jh25
 jv25
@@ -293,7 +293,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68096)
+return ($h, jrN68098)
     }
 
     jm_TimeDelayHelper_setStartTimeTNT_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -350,7 +350,7 @@ return ($h, JNull)
     jm_TimeDelayHelper_resume_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TimeDelayHelper_resume_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68290 = JR.ne({
+jcN68292 = JR.ne({
 (jh32, jv32) = JR.get_field($h, this, "elapsedTimeAtPause")
 $h = jh32
 jv32
@@ -362,7 +362,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68290) {
+if JR.truth(jcN68292) {
 _ = {
 ja36_2 = JR.as_j(JR.add({
 (jh34, jv34) = JR.call_static($h, "System", "currentTimeMillis_0", [])
@@ -435,7 +435,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68694 = {
+jrN68696 = {
 ja54_0 = {
 ja53_0 = {
 ja52_0 = {
@@ -498,9 +498,9 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68694)
+return ($h, jrN68696)
 } else {
-jrN68548 = {
+jrN68550 = {
 ja56_0 = {
 (jh55, jv55) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh55
@@ -513,7 +513,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68548)
+return ($h, jrN68550)
 }
 ($h, JNull)
     }
@@ -554,7 +554,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69163 = {
+jrN69165 = {
 ja72_0 = {
 ja71_0 = {
 ja70_0 = {
@@ -617,9 +617,9 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69163)
+return ($h, jrN69165)
 } else {
-jrN69017 = {
+jrN69019 = {
 ja74_0 = {
 (jh73, jv73) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh73
@@ -632,7 +632,7 @@ jv74
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69017)
+return ($h, jrN69019)
 }
 ($h, JNull)
     }

@@ -155,7 +155,7 @@ return ($h, JNull)
     jm_MotionGestureConfiguration_getAssociateCommandActionsList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureConfiguration_getAssociateCommandActionsList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67805 = {
+jrN67809 = {
 (jh19, jv19) = JR.get_field($h, this, "activeCommands")
 $h = jh19
 jv19
@@ -163,13 +163,13 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67805)
+return ($h, jrN67809)
     }
 
     jm_MotionGestureConfiguration_isDiagonalMotionGestureAllowed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureConfiguration_isDiagonalMotionGestureAllowed_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67854 = {
+jrN67858 = {
 (jh20, jv20) = JR.get_field($h, this, "diagonalMotionGestureAllowed")
 $h = jh20
 jv20
@@ -177,13 +177,13 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67854)
+return ($h, jrN67858)
     }
 
     jm_MotionGestureConfiguration_isExecutingActionsAllowed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureConfiguration_isExecutingActionsAllowed_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67895 = {
+jrN67899 = {
 (jh21, jv21) = JR.get_field($h, this, "executingActions")
 $h = jh21
 jv21
@@ -191,7 +191,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67895)
+return ($h, jrN67899)
     }
 
     jm_MotionGestureConfiguration_setExecutingActionsAllowed_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -227,7 +227,7 @@ return ($h, JNull)
     jm_MotionGestureConfiguration_getDiagonalTolerance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureConfiguration_getDiagonalTolerance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68074 = JR.as_i({
+jrN68078 = JR.as_i({
 (jh24, jv24) = JR.get_field($h, this, "diagonalTolerance")
 $h = jh24
 jv24
@@ -235,7 +235,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68074)
+return ($h, jrN68078)
     }
 
     jm_MotionGestureConfiguration_setDiagonalTolerance_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -256,7 +256,7 @@ return ($h, JNull)
     jm_MotionGestureConfiguration_getMinimumMotionGesture_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureConfiguration_getMinimumMotionGesture_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68184 = JR.as_i({
+jrN68188 = JR.as_i({
 (jh26, jv26) = JR.get_field($h, this, "minimumMotionGesture")
 $h = jh26
 jv26
@@ -264,7 +264,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68184)
+return ($h, jrN68188)
     }
 
     jm_MotionGestureConfiguration_setMinimumMotionGesture_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -285,7 +285,7 @@ return ($h, JNull)
     jm_MotionGestureConfiguration_getButton_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureConfiguration_getButton_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68294 = {
+jrN68298 = {
 (jh28, jv28) = JR.get_field($h, this, "button")
 $h = jh28
 jv28
@@ -293,7 +293,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68294)
+return ($h, jrN68298)
     }
 
     jm_MotionGestureConfiguration_setButton_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -314,7 +314,7 @@ return ($h, JNull)
     jm_MotionGestureConfiguration_getColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureConfiguration_getColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68412 = {
+jrN68416 = {
 (jh30, jv30) = JR.get_field($h, this, "color")
 $h = jh30
 jv30
@@ -322,7 +322,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68412)
+return ($h, jrN68416)
     }
 
     jm_MotionGestureConfiguration_setColor_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -343,7 +343,7 @@ return ($h, JNull)
     jm_MotionGestureConfiguration_getMouseButtonMask_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureConfiguration_getMouseButtonMask_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68530 = JR.as_i({
+jrN68534 = JR.as_i({
 (jh32, jv32) = JR.get_field($h, this, "mouseButtonMask")
 $h = jh32
 jv32
@@ -351,7 +351,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68530)
+return ($h, jrN68534)
     }
 
     jm_MotionGestureConfiguration_setMouseButtonMask_1 : Heap, JV, List(JV) -> (Heap, JV)

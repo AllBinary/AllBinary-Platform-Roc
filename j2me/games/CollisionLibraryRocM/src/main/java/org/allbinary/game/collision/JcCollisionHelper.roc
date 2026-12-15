@@ -28,7 +28,7 @@ return ($h, JZ(Bool.True))
     jm_CollisionHelper_getOwnerLayerInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollisionHelper_getOwnerLayerInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69339 = {
+jrN69346 = {
 (jh1, jv1) = JR.get_field($h, this, "sourceLayerInterface")
 $h = jh1
 jv1
@@ -36,7 +36,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69339)
+return ($h, jrN69346)
     }
 
     jm_CollisionHelper_setOwnerLayerInterface_1 : Heap, JV, List(JV) -> (Heap, JV)

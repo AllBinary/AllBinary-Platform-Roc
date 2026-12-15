@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NullDropCellPositionGenerator_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullDropCellPositionGenerator_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66011 = {
+jrN66012 = {
 (jh3, jv3) = JR.get_static($h, "NullDropCellPositionGenerator", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66011)
+return ($h, jrN66012)
     }
 
     jinit_NullDropCellPositionGenerator_0 : Heap, JV, List(JV) -> (Heap, JV)

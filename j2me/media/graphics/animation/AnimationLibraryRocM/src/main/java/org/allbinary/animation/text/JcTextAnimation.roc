@@ -363,7 +363,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77810 = JR.gt({
+jcN77823 = JR.gt({
 (jh45, jv45) = JR.call($h, $l_text, "length_0", [])
 $h = jh45
 jv45
@@ -371,7 +371,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77810) {
+if JR.truth(jcN77823) {
 var $l_index = JR.as_i(JI(0))
 var $l_startIndex = JR.as_i(JI(0))
 var $l_endIndex = JR.as_i(JI(0))
@@ -422,7 +422,7 @@ if $jj == 4680 {
 $jj = 0
 }
 }
-jcN78232 = JR.gt({
+jcN78245 = JR.gt({
 (jh50, jv50) = JR.call($h, $l_list, "size_0", [])
 $h = jh50
 jv50
@@ -430,7 +430,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78232) {
+if JR.truth(jcN78245) {
 var $l_textArray = {
 ja52_2 = [{
 (jh51, jv51) = JR.call($h, $l_list, "size_0", [])
@@ -527,7 +527,7 @@ return ($h, JNull)
     jm_TextAnimation_getTextArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TextAnimation_getTextArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78692 = {
+jrN78705 = {
 (jh62, jv62) = JR.get_field($h, this, "textArrayP")
 $h = jh62
 jv62
@@ -535,13 +535,13 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78692)
+return ($h, jrN78705)
     }
 
     jm_TextAnimation_getFontHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TextAnimation_getFontHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78742 = JR.as_i({
+jrN78755 = JR.as_i({
 (jh63, jv63) = JR.get_field($h, this, "fontHeight")
 $h = jh63
 jv63
@@ -549,7 +549,7 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78742)
+return ($h, jrN78755)
     }
 
     jinit_TextAnimation_2 : Heap, JV, List(JV) -> (Heap, JV)

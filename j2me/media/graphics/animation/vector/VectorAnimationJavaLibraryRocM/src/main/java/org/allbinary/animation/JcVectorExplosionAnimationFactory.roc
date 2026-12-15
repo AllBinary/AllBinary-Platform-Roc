@@ -93,7 +93,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68636 = {
+jrN68641 = {
 ja15_1 = [$l_points, {
 (jh12, jv12) = JR.call($h, this, "getBasicColorP_0", [])
 $h = jh12
@@ -115,7 +115,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68636)
+return ($h, jrN68641)
     }
 
     jm_VectorExplosionAnimationFactory_setBasicColorP_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -136,7 +136,7 @@ return ($h, JNull)
     jm_VectorExplosionAnimationFactory_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorExplosionAnimationFactory_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68845 = {
+jrN68850 = {
 (jh17, jv17) = JR.get_field($h, this, "basicColor")
 $h = jh17
 jv17
@@ -144,7 +144,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68845)
+return ($h, jrN68850)
     }
 
     jinit_VectorExplosionAnimationFactory_2 : Heap, JV, List(JV) -> (Heap, JV)

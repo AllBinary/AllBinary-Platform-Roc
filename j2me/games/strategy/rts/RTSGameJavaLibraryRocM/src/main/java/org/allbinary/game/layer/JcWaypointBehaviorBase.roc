@@ -55,7 +55,7 @@ var $h = jh0
     jm_WaypointBehaviorBase_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73572 = {
+jrN73609 = {
 ja7_0 = {
 (jh6, jv6) = JR.call_inherited($h, this, "WaypointBehaviorBase", "getClass_0", [])
 $h = jh6
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73572)
+return ($h, jrN73609)
     }
 
     jm_WaypointBehaviorBase_isRunning_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -87,7 +87,7 @@ var $l_allBinaryLayerManager = JR.arg(jargs, 0)
     jm_WaypointBehaviorBase_getOwnedWaypointList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_getOwnedWaypointList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73740 = {
+jrN73777 = {
 (jh8, jv8) = JR.get_field($h, this, "ownedWaypointList")
 $h = jh8
 jv8
@@ -95,13 +95,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73740)
+return ($h, jrN73777)
     }
 
     jm_WaypointBehaviorBase_getWaypoint_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_getWaypoint_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73789 = {
+jrN73826 = {
 (jh9, jv9) = JR.get_field($h, this, "waypoint")
 $h = jh9
 jv9
@@ -109,7 +109,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73789)
+return ($h, jrN73826)
     }
 
     jm_WaypointBehaviorBase_setWaypoint_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -130,7 +130,7 @@ return ($h, JNull)
     jm_WaypointBehaviorBase_getSteeringVisitorList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_getSteeringVisitorList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73922 = {
+jrN73959 = {
 (jh11, jv11) = JR.get_field($h, this, "steeringVisitorList")
 $h = jh11
 jv11
@@ -138,30 +138,30 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73922)
+return ($h, jrN73959)
     }
 
     jm_WaypointBehaviorBase_getMovementLogicAsString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_getMovementLogicAsString_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN73967 = {
+jtN74004 = {
 (jh12, jv12) = JR.new($h, "RuntimeException", [])
 $h = jh12
 jv12
 }
-$h = JR.throw($h, jtN73967)
+$h = JR.throw($h, jtN74004)
 return ($h, JNull)
     }
 
     jm_WaypointBehaviorBase_isWaypointListEmptyOrOnlyTargets_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_isWaypointListEmptyOrOnlyTargets_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN74013 = {
+jtN74050 = {
 (jh13, jv13) = JR.new($h, "RuntimeException", [])
 $h = jh13
 jv13
 }
-$h = JR.throw($h, jtN74013)
+$h = JR.throw($h, jtN74050)
 return ($h, JNull)
     }
 
@@ -170,79 +170,79 @@ return ($h, JNull)
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
 var $l_targetDistance = JR.as_i(JR.arg(jargs, 1))
-jtN74055 = {
+jtN74092 = {
 (jh14, jv14) = JR.new($h, "RuntimeException", [])
 $h = jh14
 jv14
 }
-$h = JR.throw($h, jtN74055)
+$h = JR.throw($h, jtN74092)
 return ($h, JNull)
     }
 
     jm_WaypointBehaviorBase_getCurrentTargetLayerInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_getCurrentTargetLayerInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN74144 = {
+jtN74181 = {
 (jh15, jv15) = JR.new($h, "RuntimeException", [])
 $h = jh15
 jv15
 }
-$h = JR.throw($h, jtN74144)
+$h = JR.throw($h, jtN74181)
 return ($h, JNull)
     }
 
     jm_WaypointBehaviorBase_getCurrentTargetingStateString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_getCurrentTargetingStateString_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN74190 = {
+jtN74227 = {
 (jh16, jv16) = JR.new($h, "RuntimeException", [])
 $h = jh16
 jv16
 }
-$h = JR.throw($h, jtN74190)
+$h = JR.throw($h, jtN74227)
 return ($h, JNull)
     }
 
     jm_WaypointBehaviorBase_isTrackingWaypoint_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_isTrackingWaypoint_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN74236 = {
+jtN74273 = {
 (jh17, jv17) = JR.new($h, "RuntimeException", [])
 $h = jh17
 jv17
 }
-$h = JR.throw($h, jtN74236)
+$h = JR.throw($h, jtN74273)
 return ($h, JNull)
     }
 
     jm_WaypointBehaviorBase_getCurrentPathGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_getCurrentPathGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN74278 = {
+jtN74315 = {
 (jh18, jv18) = JR.new($h, "RuntimeException", [])
 $h = jh18
 jv18
 }
-$h = JR.throw($h, jtN74278)
+$h = JR.throw($h, jtN74315)
 return ($h, JNull)
     }
 
     jm_WaypointBehaviorBase_getCurrentGeographicMapCellHistory_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_getCurrentGeographicMapCellHistory_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN74324 = {
+jtN74361 = {
 (jh19, jv19) = JR.new($h, "RuntimeException", [])
 $h = jh19
 jv19
 }
-$h = JR.throw($h, jtN74324)
+$h = JR.throw($h, jtN74361)
 return ($h, JNull)
     }
 
     jm_WaypointBehaviorBase_isWaypointOverridesAttacking_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_isWaypointOverridesAttacking_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74370 = {
+jrN74407 = {
 (jh20, jv20) = JR.get_field($h, this, "waypointOverridesAttacking")
 $h = jh20
 jv20
@@ -250,30 +250,30 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74370)
+return ($h, jrN74407)
     }
 
     jm_WaypointBehaviorBase_getNextUnvisitedPathGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_getNextUnvisitedPathGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN74411 = {
+jtN74448 = {
 (jh21, jv21) = JR.new($h, "RuntimeException", [])
 $h = jh21
 jv21
 }
-$h = JR.throw($h, jtN74411)
+$h = JR.throw($h, jtN74448)
 return ($h, JNull)
     }
 
     jm_WaypointBehaviorBase_needToMove_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_needToMove_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN74457 = {
+jtN74494 = {
 (jh22, jv22) = JR.new($h, "RuntimeException", [])
 $h = jh22
 jv22
 }
-$h = JR.throw($h, jtN74457)
+$h = JR.throw($h, jtN74494)
 return ($h, JNull)
     }
 
@@ -281,24 +281,24 @@ return ($h, JNull)
     jm_WaypointBehaviorBase_setWaypointPathsList_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_waypointPathsList = JR.arg(jargs, 0)
-jtN74499 = {
+jtN74536 = {
 (jh23, jv23) = JR.new($h, "RuntimeException", [])
 $h = jh23
 jv23
 }
-$h = JR.throw($h, jtN74499)
+$h = JR.throw($h, jtN74536)
 return ($h, JNull)
     }
 
     jm_WaypointBehaviorBase_getWaypointPathsList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_getWaypointPathsList_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN74567 = {
+jtN74604 = {
 (jh24, jv24) = JR.new($h, "RuntimeException", [])
 $h = jh24
 jv24
 }
-$h = JR.throw($h, jtN74567)
+$h = JR.throw($h, jtN74604)
 return ($h, JNull)
     }
 
@@ -306,12 +306,12 @@ return ($h, JNull)
     jm_WaypointBehaviorBase_setTarget_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jtN74613 = {
+jtN74650 = {
 (jh25, jv25) = JR.new($h, "RuntimeException", [])
 $h = jh25
 jv25
 }
-$h = JR.throw($h, jtN74613)
+$h = JR.throw($h, jtN74650)
 return ($h, JNull)
     }
 
@@ -320,24 +320,24 @@ return ($h, JNull)
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
 var $l_anotherTargetDistance = JR.as_i(JR.arg(jargs, 1))
-jtN74692 = {
+jtN74729 = {
 (jh26, jv26) = JR.new($h, "RuntimeException", [])
 $h = jh26
 jv26
 }
-$h = JR.throw($h, jtN74692)
+$h = JR.throw($h, jtN74729)
 return ($h, JNull)
     }
 
     jm_WaypointBehaviorBase_clearTarget_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBehaviorBase_clearTarget_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN74791 = {
+jtN74828 = {
 (jh27, jv27) = JR.new($h, "RuntimeException", [])
 $h = jh27
 jv27
 }
-$h = JR.throw($h, jtN74791)
+$h = JR.throw($h, jtN74828)
 return ($h, JNull)
     }
 

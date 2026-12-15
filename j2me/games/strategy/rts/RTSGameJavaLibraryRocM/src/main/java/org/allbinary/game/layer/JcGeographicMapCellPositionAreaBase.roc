@@ -34,36 +34,36 @@ return ($h, JNull)
     jm_GeographicMapCellPositionAreaBase_getNextSurroundingGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPositionAreaBase_getNextSurroundingGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN68269 = {
+jtN68275 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN68269)
+$h = JR.throw($h, jtN68275)
 return ($h, JNull)
     }
 
     jm_GeographicMapCellPositionAreaBase_getOccupyingGeographicMapCellPositionList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPositionAreaBase_getOccupyingGeographicMapCellPositionList_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN68326 = {
+jtN68332 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN68326)
+$h = JR.throw($h, jtN68332)
 return ($h, JNull)
     }
 
     jm_GeographicMapCellPositionAreaBase_getSurroundingGeographicMapCellPositionList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPositionAreaBase_getSurroundingGeographicMapCellPositionList_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN68383 = {
+jtN68389 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN68383)
+$h = JR.throw($h, jtN68389)
 return ($h, JNull)
     }
 
@@ -71,12 +71,12 @@ return ($h, JNull)
     jm_GeographicMapCellPositionAreaBase_update_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_geographicMapInterface = JR.arg(jargs, 0)
-jtN68440 = {
+jtN68446 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN68440)
+$h = JR.throw($h, jtN68446)
 return ($h, JNull)
     }
 

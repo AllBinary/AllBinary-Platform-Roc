@@ -278,7 +278,7 @@ return ($h, JNull)
     jm_RotationAnimation_getFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RotationAnimation_getFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69111 = JR.as_i({
+jrN69113 = JR.as_i({
 ja32_0 = {
 (jh31, jv31) = JR.get_field($h, this, "circularIndexUtil")
 $h = jh31
@@ -291,13 +291,13 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69111)
+return ($h, jrN69113)
     }
 
     jm_RotationAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RotationAnimation_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69171 = JR.as_i({
+jrN69173 = JR.as_i({
 ja34_0 = {
 (jh33, jv33) = JR.get_field($h, this, "circularIndexUtil")
 $h = jh33
@@ -310,13 +310,13 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69171)
+return ($h, jrN69173)
     }
 
     jm_RotationAnimation_getAngleInfoP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RotationAnimation_getAngleInfoP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69231 = {
+jrN69233 = {
 (jh35, jv35) = JR.get_field($h, this, "angleInfo")
 $h = jh35
 jv35
@@ -324,13 +324,13 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69231)
+return ($h, jrN69233)
     }
 
     jm_RotationAnimation_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RotationAnimation_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69287 = {
+jrN69289 = {
 ja47_0 = {
 ja46_0 = {
 ja43_0 = {
@@ -393,7 +393,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69287)
+return ($h, jrN69289)
     }
 
     jinit_RotationAnimation_3 : Heap, JV, List(JV) -> (Heap, JV)

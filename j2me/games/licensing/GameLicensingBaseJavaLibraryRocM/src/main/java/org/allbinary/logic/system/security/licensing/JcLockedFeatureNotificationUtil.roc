@@ -84,7 +84,7 @@ return ($h, JNull)
     jm_LockedFeatureNotificationUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LockedFeatureNotificationUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68401 = {
+jrN68406 = {
 (jh13, jv13) = JR.get_static($h, "LockedFeatureNotificationUtil", "instance")
 $h = jh13
 jv13
@@ -92,7 +92,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68401)
+return ($h, jrN68406)
     }
 
     jm_LockedFeatureNotificationUtil_fire_0 : Heap, JV, List(JV) -> (Heap, JV)

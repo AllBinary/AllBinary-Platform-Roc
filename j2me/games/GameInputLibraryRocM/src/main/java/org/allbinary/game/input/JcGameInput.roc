@@ -48,7 +48,7 @@ var $h = jh0
     jm_GameInput_add_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameKeyEvent = JR.arg(jargs, 0)
-jcN68520 = (if JR.truth({
+jcN68522 = (if JR.truth({
 (jh5, jv5) = JR.get_field($h, this, "isRemoveDuplicateKeyPresses")
 $h = jh5
 jv5
@@ -69,7 +69,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68520) {
+if JR.truth(jcN68522) {
 return ($h, JNull)
 }
 if JR.truth(JR.ne($l_gameKeyEvent, JNull)) {
@@ -138,7 +138,7 @@ return ($h, JNull)
     jm_GameInput_isForRemoval_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameKeyEvent = JR.arg(jargs, 0)
-jrN68841 = {
+jrN68843 = {
 ja17_0 = {
 (jh16, jv16) = JR.get_field($h, this, "removalGameKeyEventList")
 $h = jh16
@@ -151,7 +151,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68841)
+return ($h, jrN68843)
     }
 
     jm_GameInput_clear_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -215,7 +215,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69111 = JR.ne({
+jcN69113 = JR.ne({
 (jh24, jv24) = JR.call($h, $l_gameKeyEvent, "getSourceId_0", [])
 $h = jh24
 jv24
@@ -223,7 +223,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69111) {
+if JR.truth(jcN69113) {
 _ = {
 (jh25, jv25) = JR.call($h, $l_list, "removeAt_1", [$l_index])
 $h = jh25
@@ -305,7 +305,7 @@ $l_index2
 }, JI(0))) {
 break
 }
-jcN69460 = JR.eq({
+jcN69462 = JR.eq({
 ja33_0 = {
 (jh32, jv32) = JR.get_field($h, $l_list, "objectArray")
 $h = jh32
@@ -318,7 +318,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69460) {
+if JR.truth(jcN69462) {
 _ = {
 (jh34, jv34) = JR.call($h, $l_list, "removeAt_1", [$l_index2])
 $h = jh34
@@ -358,7 +358,7 @@ return ($h, JNull)
     jm_GameInput_getRemovalGameKeyEventList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInput_getRemovalGameKeyEventList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69729 = {
+jrN69731 = {
 (jh36, jv36) = JR.get_field($h, this, "removalGameKeyEventList")
 $h = jh36
 jv36
@@ -366,13 +366,13 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69729)
+return ($h, jrN69731)
     }
 
     jm_GameInput_getGameKeyEventList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInput_getGameKeyEventList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69778 = {
+jrN69780 = {
 (jh37, jv37) = JR.get_field($h, this, "gameKeyEventList")
 $h = jh37
 jv37
@@ -380,7 +380,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69778)
+return ($h, jrN69780)
     }
 
     jinit_GameInput_2 : Heap, JV, List(JV) -> (Heap, JV)

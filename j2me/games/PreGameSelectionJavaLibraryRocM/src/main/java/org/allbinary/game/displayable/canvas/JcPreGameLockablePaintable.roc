@@ -25,7 +25,7 @@ var $l_graphics = JR.arg(jargs, 0)
 var $l_currentIndex = JR.as_i(JR.arg(jargs, 1))
 var $l_x = JR.as_i(JR.arg(jargs, 2))
 var $l_y = JR.as_i(JR.arg(jargs, 3))
-jcN72544 = (if JR.truth({
+jcN72672 = (if JR.truth({
 ja2_0 = {
 (jh1, jv1) = JR.call_static($h, "LockedUtil", "getInstance_0", [])
 $h = jh1
@@ -55,7 +55,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72544) {
+if JR.truth(jcN72672) {
 _ = {
 ja12_0 = {
 (jh6, jv6) = JR.call_inherited($h, this, "PreGameLockablePaintable", "getAnimation_0", [])
@@ -99,7 +99,7 @@ return ($h, JNull)
     jm_PreGameLockablePaintable_getPaintableForm_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PreGameLockablePaintable_getPaintableForm_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72819 = {
+jrN72947 = {
 (jh13, jv13) = JR.get_field($h, this, "paintableForm")
 $h = jh13
 jv13
@@ -107,7 +107,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72819)
+return ($h, jrN72947)
     }
 
     jinit_PreGameLockablePaintable_2 : Heap, JV, List(JV) -> (Heap, JV)

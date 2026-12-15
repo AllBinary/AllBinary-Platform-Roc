@@ -158,7 +158,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN96236 = JR.ne({
+jcN96414 = JR.ne({
 (jh24, jv24) = JR.get_field($h, this, "selectedRtsFormInput")
 $h = jh24
 jv24
@@ -170,7 +170,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN96236) {
+if JR.truth(jcN96414) {
 _ = {
 ja27_0 = {
 (jh26, jv26) = JR.get_field($h, this, "selectedRtsFormInput")
@@ -233,9 +233,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN96463, jxN96463) = JR.take_exc($h)
-$h = jhN96463
-var $l_e = jxN96463
+(jhN96641, jxN96641) = JR.take_exc($h)
+$h = jhN96641
+var $l_e = jxN96641
 _ = {
 ja37_0 = {
 (jh34, jv34) = JR.get_inherited($h, this, "RTSPlayerGameInput", "logUtil")
@@ -808,7 +808,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 11888 {
+if $jj == 11928 {
 $jj = 0
 }
 if $jj != 0 {
@@ -819,7 +819,7 @@ break
 }
 {}
 }
-jcN98064 = {
+jcN98242 = {
 (jh126, jv126) = JR.call($h, this, "isIsSingleKeyProcessing_0", [])
 $h = jh126
 jv126
@@ -827,7 +827,7 @@ jv126
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN98064) {
+if JR.truth(jcN98242) {
 _ = {
 (jh127, jv127) = JR.call_inherited($h, this, "RTSPlayerGameInput", "clear_0", [])
 $h = jh127
@@ -849,9 +849,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN98127, jxN98127) = JR.take_exc($h)
-$h = jhN98127
-var $l_e = jxN98127
+(jhN98305, jxN98305) = JR.take_exc($h)
+$h = jhN98305
+var $l_e = jxN98305
 _ = {
 ja134_0 = {
 (jh129, jv129) = JR.get_inherited($h, this, "RTSPlayerGameInput", "logUtil")
@@ -976,7 +976,7 @@ jv145
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN98770 = JR.ne($l_geographicMapCellPosition, {
+jcN98948 = JR.ne($l_geographicMapCellPosition, {
 (jh146, jv146) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh146
 jv146
@@ -984,7 +984,7 @@ jv146
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN98770) {
+if JR.truth(jcN98948) {
 _ = {
 ja149_0 = {
 (jh147, jv147) = JR.call_static($h, "SecondaryPlayerQueueFactory", "getInstance_0", [])
@@ -1016,7 +1016,7 @@ jv151
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN99144 = JR.eq($l_layer, {
+jcN99322 = JR.eq($l_layer, {
 (jh152, jv152) = JR.get_static($h, "AllBinaryLayer", "NULL_ALLBINARY_LAYER")
 $h = jh152
 jv152
@@ -1024,7 +1024,7 @@ jv152
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN99144) {
+if JR.truth(jcN99322) {
 $l_layer = {
 (jh153, jv153) = JR.call_static($h, "CollidableDestroyableDamageableLayer", "getNullInstance_0", [])
 $h = jh153
@@ -1255,7 +1255,7 @@ return ($h, JNull)
 }
 var $l_width = JR.as_i(JI(0))
 var $l_height = JR.as_i(JI(0))
-jcN99942 = JR.gt({
+jcN100120 = JR.gt({
 (jh187, jv187) = JR.call($h, $l_list, "size_0", [])
 $h = jh187
 jv187
@@ -1263,7 +1263,7 @@ jv187
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN99942) {
+if JR.truth(jcN100120) {
 _ = {
 var $l_index = JR.as_i(JR.sub({
 (jh188, jv188) = JR.call($h, $l_list, "size_0", [])
@@ -1329,13 +1329,13 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 13196 {
+if $jj == 13236 {
 $jj = 0
 }
 {}
 }
 } else {
-jcN99970 = JR.ne($l_geographicMapCellPosition, {
+jcN100148 = JR.ne($l_geographicMapCellPosition, {
 (jh197, jv197) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh197
 jv197
@@ -1343,7 +1343,7 @@ jv197
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN99970) {
+if JR.truth(jcN100148) {
 var $l_point = {
 (jh198, jv198) = JR.call($h, $l_geographicMapCellPosition, "getPoint_0", [])
 $h = jh198
@@ -1408,7 +1408,7 @@ var $h = jh0
     jm_RTSPlayerGameInput_getSelectedBuildingPlayerGameInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSPlayerGameInput_getSelectedBuildingPlayerGameInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN100642 = {
+jrN100820 = {
 (jh206, jv206) = JR.get_field($h, this, "selectedRTSLayerPlayerGameInput")
 $h = jh206
 jv206
@@ -1416,13 +1416,13 @@ jv206
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN100642)
+return ($h, jrN100820)
     }
 
     jm_RTSPlayerGameInput_getSelectedRtsFormInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSPlayerGameInput_getSelectedRtsFormInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN100687 = {
+jrN100865 = {
 (jh207, jv207) = JR.get_field($h, this, "selectedRtsFormInput")
 $h = jh207
 jv207
@@ -1430,7 +1430,7 @@ jv207
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN100687)
+return ($h, jrN100865)
     }
 
     jm_RTSPlayerGameInput_setSelectedRtsFormInput_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1494,7 +1494,7 @@ return ($h, JNull)
     jm_RTSPlayerGameInput_getRtsPlayerLayerInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSPlayerGameInput_getRtsPlayerLayerInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN100927 = {
+jrN101105 = {
 (jh217, jv217) = JR.get_field($h, this, "rtsPlayerLayerInterface")
 $h = jh217
 jv217
@@ -1502,13 +1502,13 @@ jv217
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN100927)
+return ($h, jrN101105)
     }
 
     jm_RTSPlayerGameInput_getRTSLayerInfoPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSPlayerGameInput_getRTSLayerInfoPaintable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN100976 = {
+jrN101154 = {
 (jh218, jv218) = JR.get_field($h, this, "towerInfoPaintable")
 $h = jh218
 jv218
@@ -1516,13 +1516,13 @@ jv218
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN100976)
+return ($h, jrN101154)
     }
 
     jm_RTSPlayerGameInput_getMotionGestureInputList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSPlayerGameInput_getMotionGestureInputList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN101025 = {
+jrN101203 = {
 (jh219, jv219) = JR.get_field($h, this, "motionGestureInputList")
 $h = jh219
 jv219
@@ -1530,13 +1530,13 @@ jv219
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN101025)
+return ($h, jrN101203)
     }
 
     jm_RTSPlayerGameInput_getGameCanvas_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSPlayerGameInput_getGameCanvas_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN101074 = {
+jrN101252 = {
 (jh220, jv220) = JR.get_field($h, this, "gameCanvas")
 $h = jh220
 jv220
@@ -1544,13 +1544,13 @@ jv220
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN101074)
+return ($h, jrN101252)
     }
 
     jm_RTSPlayerGameInput_isIsSingleKeyProcessing_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSPlayerGameInput_isIsSingleKeyProcessing_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN101123 = {
+jrN101301 = {
 (jh221, jv221) = JR.get_field($h, this, "isSingleKeyProcessing")
 $h = jh221
 jv221
@@ -1558,13 +1558,13 @@ jv221
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN101123)
+return ($h, jrN101301)
     }
 
     jm_RTSPlayerGameInput_getScrollPlayerGameInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSPlayerGameInput_getScrollPlayerGameInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN101168 = {
+jrN101346 = {
 (jh222, jv222) = JR.get_field($h, this, "scrollPlayerGameInput")
 $h = jh222
 jv222
@@ -1572,7 +1572,7 @@ jv222
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN101168)
+return ($h, jrN101346)
     }
 
     jinit_RTSPlayerGameInput_7 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1672,7 +1672,7 @@ jv235
 if JR.pend($h) {
 return ($h, this)
 }
-jcN95712 = JR.ne({
+jcN95890 = JR.ne({
 (jh236, jv236) = JR.get_field($h, this, "rtsPlayerLayerInterface")
 $h = jh236
 jv236
@@ -1684,7 +1684,7 @@ jv237
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN95712) {
+if JR.truth(jcN95890) {
 _ = {
 ja240_2 = [{
 ja239_0 = {

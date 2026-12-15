@@ -72,7 +72,7 @@ return ($h, JNull)
     jm_GameInitializedEvent_getLevel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInitializedEvent_getLevel_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66521 = JR.as_i({
+jrN66522 = JR.as_i({
 (jh8, jv8) = JR.get_field($h, this, "level")
 $h = jh8
 jv8
@@ -80,7 +80,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66521)
+return ($h, jrN66522)
     }
 
     jm_GameInitializedEvent_setResourceLoadingLevel_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -119,7 +119,7 @@ return ($h, JNull)
     jm_GameInitializedEvent_getResourceLoadingLevel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInitializedEvent_getResourceLoadingLevel_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66674 = {
+jrN66675 = {
 (jh13, jv13) = JR.get_field($h, this, "resourceLoadingLevel")
 $h = jh13
 jv13
@@ -127,7 +127,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66674)
+return ($h, jrN66675)
     }
 
     jinit_GameInitializedEvent_1 : Heap, JV, List(JV) -> (Heap, JV)

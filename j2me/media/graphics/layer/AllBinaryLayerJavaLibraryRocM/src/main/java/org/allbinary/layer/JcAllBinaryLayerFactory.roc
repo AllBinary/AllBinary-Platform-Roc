@@ -21,7 +21,7 @@ var $h = jh0
     jm_AllBinaryLayerFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryLayerFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68536 = {
+jrN68542 = {
 ja5_1 = [{
 ja2_0 = {
 (jh1, jv1) = JR.call_static($h, "StringUtil", "getInstance_0", [])
@@ -47,7 +47,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68536)
+return ($h, jrN68542)
     }
 
     jinit_AllBinaryLayerFactory_1 : Heap, JV, List(JV) -> (Heap, JV)

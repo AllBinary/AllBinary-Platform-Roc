@@ -24,7 +24,7 @@ var $h = jh0
 var $l_hashtable = JR.arg(jargs, 0)
 var $l_ownerLayerInterface = JR.arg(jargs, 1)
 var $l_gameInput = JR.arg(jargs, 2)
-jrN70095 = {
+jrN70105 = {
 (jh1, jv1) = JR.new($h, "UpDownVectorAI", [$l_ownerLayerInterface, $l_gameInput])
 $h = jh1
 jv1
@@ -32,7 +32,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70095)
+return ($h, jrN70105)
     }
 
     jinit_UpDownVectorAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

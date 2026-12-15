@@ -22,7 +22,7 @@ var $h = jh0
     jm_AnimationInterfaceFactoryInterfaceComposite_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_instanceId = JR.as_i(JR.arg(jargs, 0))
-jrN66743 = {
+jrN66744 = {
 ja2_0 = {
 (jh1, jv1) = JR.call_static($h, "NullAnimationFactory", "getFactoryInstance_0", [])
 $h = jh1
@@ -35,13 +35,13 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66743)
+return ($h, jrN66744)
     }
 
     jm_AnimationInterfaceFactoryInterfaceComposite_getAnimationInterfaceFactoryInterfaceArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnimationInterfaceFactoryInterfaceComposite_getAnimationInterfaceFactoryInterfaceArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66853 = {
+jrN66854 = {
 (jh3, jv3) = JR.get_field($h, this, "animationInterfaceFactoryInterfaceArray")
 $h = jh3
 jv3
@@ -49,7 +49,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66853)
+return ($h, jrN66854)
     }
 
     jm_AnimationInterfaceFactoryInterfaceComposite_setInitialScale_1 : Heap, JV, List(JV) -> (Heap, JV)

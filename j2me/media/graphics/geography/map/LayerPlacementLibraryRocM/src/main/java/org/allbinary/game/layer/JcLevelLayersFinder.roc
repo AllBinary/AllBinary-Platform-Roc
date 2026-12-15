@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_LevelLayersFinder_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LevelLayersFinder_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68434 = {
+jrN68439 = {
 (jh5, jv5) = JR.get_static($h, "LevelLayersFinder", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68434)
+return ($h, jrN68439)
     }
 
     jm_LevelLayersFinder_get_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -91,7 +91,7 @@ var $l_layerHashtableCanBeNull = JNull
 var $l_integerCanBeNull = JNull
 var $l_cachedIntegerCanBeNull = JNull
 while Bool.True {
-jcN69105 = {
+jcN69110 = {
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "enumerationUtil")
 $h = jh9
@@ -104,7 +104,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN69105) {
+if !JR.truth(jcN69110) {
 break
 }
 $l_layerHashtableCanBeNull = {
@@ -154,7 +154,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69029 = JR.not({
+jcN69034 = JR.not({
 (jh18, jv18) = JR.call($h, $l_list, "contains_1", [$l_cachedIntegerCanBeNull])
 $h = jh18
 jv18
@@ -162,7 +162,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69029) {
+if JR.truth(jcN69034) {
 _ = {
 (jh19, jv19) = JR.call($h, $l_list, "add_1", [$l_cachedIntegerCanBeNull])
 $h = jh19

@@ -103,7 +103,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71289 = JR.not({
+jcN71292 = JR.not({
 (jh14, jv14) = JR.call($h, $l_initEmulatorFactory, "isInitEmulator_0", [])
 $h = jh14
 jv14
@@ -111,11 +111,11 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71289) {
+if JR.truth(jcN71292) {
 while Bool.True {
 var $l_WAIT_FOR_EMULATOR = JR.s("Waiting on Emulator Initialization")
 while Bool.True {
-jcN71458 = JR.not({
+jcN71461 = JR.not({
 (jh15, jv15) = JR.call($h, $l_initEmulatorFactory, "isInitEmulator_0", [])
 $h = jh15
 jv15
@@ -123,7 +123,7 @@ jv15
 if JR.pend($h) {
 break
 }
-if !JR.truth(jcN71458) {
+if !JR.truth(jcN71461) {
 break
 }
 _ = {
@@ -165,9 +165,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71484, jxN71484) = JR.take_exc($h)
-$h = jhN71484
-var $l_e = jxN71484
+(jhN71487, jxN71487) = JR.take_exc($h)
+$h = jhN71487
+var $l_e = jxN71487
 _ = {
 ja25_0 = {
 (jh20, jv20) = JR.get_field($h, this, "logUtil")

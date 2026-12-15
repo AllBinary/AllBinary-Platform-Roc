@@ -28,7 +28,7 @@ var $l_readAheadIndex = JR.as_j(JR.arg(jargs, 0))
     jm_BufferedLineReader_readLine_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BufferedLineReader_readLine_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67419 = {
+jrN67421 = {
 ja2_0 = {
 (jh1, jv1) = JR.get_field($h, this, "tmpIn")
 $h = jh1
@@ -41,13 +41,13 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67419)
+return ($h, jrN67421)
     }
 
     jm_BufferedLineReader_ready_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BufferedLineReader_ready_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67483 = {
+jrN67485 = {
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "tmpIn")
 $h = jh3
@@ -60,7 +60,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67483)
+return ($h, jrN67485)
     }
 
     jm_BufferedLineReader_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)

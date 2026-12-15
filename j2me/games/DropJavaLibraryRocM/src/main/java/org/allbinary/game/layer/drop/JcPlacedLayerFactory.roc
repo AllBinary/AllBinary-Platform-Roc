@@ -79,7 +79,7 @@ return ($h, JNull)
     jm_PlacedLayerFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlacedLayerFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67339 = {
+jrN67342 = {
 (jh9, jv9) = JR.get_static($h, "PlacedLayerFactory", "instance")
 $h = jh9
 jv9
@@ -87,13 +87,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67339)
+return ($h, jrN67342)
     }
 
     jm_PlacedLayerFactory_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlacedLayerFactory_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67393 = JR.as_i({
+jrN67396 = JR.as_i({
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "list")
 $h = jh10
@@ -106,13 +106,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67393)
+return ($h, jrN67396)
     }
 
     jm_PlacedLayerFactory_getRandomInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlacedLayerFactory_getRandomInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67492 = {
+jrN67495 = {
 ja14_0 = {
 (jh12, jv12) = JR.get_field($h, this, "basicArrayListUtil")
 $h = jh12
@@ -130,7 +130,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67492)
+return ($h, jrN67495)
     }
 
     jm_PlacedLayerFactory_add_1 : Heap, JV, List(JV) -> (Heap, JV)

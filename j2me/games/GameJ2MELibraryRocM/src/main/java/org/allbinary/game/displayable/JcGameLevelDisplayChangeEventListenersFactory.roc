@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_GameLevelDisplayChangeEventListenersFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameLevelDisplayChangeEventListenersFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67094 = {
+jrN67097 = {
 (jh5, jv5) = JR.get_static($h, "GameLevelDisplayChangeEventListenersFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67094)
+return ($h, jrN67097)
     }
 
     jm_GameLevelDisplayChangeEventListenersFactory_add_1 : Heap, JV, List(JV) -> (Heap, JV)

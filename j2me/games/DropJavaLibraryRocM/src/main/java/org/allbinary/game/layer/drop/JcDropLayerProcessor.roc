@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_DropLayerProcessor_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DropLayerProcessor_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69947 = {
+jrN69957 = {
 (jh3, jv3) = JR.get_static($h, "DropLayerProcessor", "LAYER_PROCESSOR")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69947)
+return ($h, jrN69957)
     }
 
     jm_DropLayerProcessor_process_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_BasicMotionGesturesHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicMotionGesturesHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67320 = {
+jrN67324 = {
 (jh3, jv3) = JR.get_static($h, "BasicMotionGesturesHandler", "SINGLETON")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67320)
+return ($h, jrN67324)
     }
 
     jm_BasicMotionGesturesHandler_process_2 : Heap, JV, List(JV) -> (Heap, JV)

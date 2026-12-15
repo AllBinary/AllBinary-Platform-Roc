@@ -44,7 +44,7 @@ return ($h, JNull)
     jm_BasicTerrainInfo_getAngle_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicTerrainInfo_getAngle_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66145 = {
+jrN66146 = {
 (jh5, jv5) = JR.get_field($h, this, "angle")
 $h = jh5
 jv5
@@ -52,7 +52,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66145)
+return ($h, jrN66146)
     }
 
     jm_BasicTerrainInfo_setAngle_1 : Heap, JV, List(JV) -> (Heap, JV)

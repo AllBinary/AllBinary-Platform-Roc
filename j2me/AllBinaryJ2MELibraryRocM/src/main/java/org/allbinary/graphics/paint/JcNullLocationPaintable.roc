@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NullLocationPaintable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullLocationPaintable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65708 = {
+jrN65709 = {
 (jh3, jv3) = JR.get_static($h, "NullLocationPaintable", "instanceC")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65708)
+return ($h, jrN65709)
     }
 
     jinit_NullLocationPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)

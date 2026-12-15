@@ -53,7 +53,7 @@ var $h = jh0
     jm_TopViewGameLayerBehavior_gravity_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TopViewGameLayerBehavior_gravity_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67131 = JR.eq({
+jcN67133 = JR.eq({
 (jh5, jv5) = JR.get_field($h, this, "gravityActionIndex")
 $h = jh5
 jv5
@@ -61,7 +61,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67131) {
+if JR.truth(jcN67133) {
 _ = {
 ja7_2 = JR.inc({
 (jh6, jv6) = JR.get_field($h, this, "gravityActionIndex")
@@ -160,7 +160,7 @@ var $l_velocityProperties = JR.arg(jargs, 0)
 var $l_acceleration = JR.arg(jargs, 1)
 var $l_jumpBehavior = JR.arg(jargs, 2)
 var $l_accelerationMultiplier = JR.as_i(JR.arg(jargs, 3))
-jcN67458 = JR.not({
+jcN67460 = JR.not({
 (jh16, jv16) = JR.get_field($h, this, "isJumpOver")
 $h = jh16
 jv16
@@ -168,8 +168,8 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67458) {
-jcN67485 = JR.lt({
+if JR.truth(jcN67460) {
+jcN67487 = JR.lt({
 (jh17, jv17) = JR.get_field($h, this, "gravityActionIndex")
 $h = jh17
 jv17
@@ -181,7 +181,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67485) {
+if JR.truth(jcN67487) {
 var $l_acceleration2 = JR.as_i(JR.mul(JR.neg({
 (jh19, jv19) = JR.call($h, $l_acceleration, "getForward_0", [])
 $h = jh19
@@ -228,7 +228,7 @@ return ($h, JNull)
 }
 } else {
 }
-jcN67684 = {
+jcN67686 = {
 (jh25, jv25) = JR.get_field($h, this, "isJumpAction")
 $h = jh25
 jv25
@@ -236,7 +236,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67684) {
+if JR.truth(jcN67686) {
 _ = {
 (jh26, jv26) = JR.call($h, $l_jumpBehavior, "process_0", [])
 $h = jh26
@@ -261,7 +261,7 @@ return ($h, JNull)
     jm_TopViewGameLayerBehavior_inputFrames_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_velocityProperties = JR.arg(jargs, 0)
-jcN67874 = (if JR.truth(JR.gt({
+jcN67876 = (if JR.truth(JR.gt({
 (jh28, jv28) = JR.get_field($h, this, "gravityActionIndex")
 $h = jh28
 jv28
@@ -282,7 +282,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67874) {
+if JR.truth(jcN67876) {
 _ = {
 (jh31, jv31) = JR.set_field($h, this, "isJumpOver", JZ(Bool.True))
 $h = jh31

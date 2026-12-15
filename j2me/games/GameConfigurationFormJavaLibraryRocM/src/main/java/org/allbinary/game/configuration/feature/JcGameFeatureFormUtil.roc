@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_GameFeatureFormUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameFeatureFormUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80266 = {
+jrN80658 = {
 (jh7, jv7) = JR.get_static($h, "GameFeatureFormUtil", "instance")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80266)
+return ($h, jrN80658)
     }
 
     jm_GameFeatureFormUtil_getChoiceGroup_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -223,7 +223,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81126 = {
+jcN81518 = {
 (jh30, jv30) = JR.call($h, $l_features, "isFeature_1", [$l_gameFeature])
 $h = jh30
 jv30
@@ -231,7 +231,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81126) {
+if JR.truth(jcN81518) {
 _ = {
 (jh31, jv31) = JR.call($h, $l_choiceGroup, "setSelectedIndex_2", [$l_index, JZ(Bool.True)])
 $h = jh31
@@ -243,7 +243,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 5598 {
+if $jj == 5732 {
 $jj = 0
 }
 {}
@@ -366,7 +366,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 6020 {
+if $jj == 6154 {
 $jj = 0
 }
 {}
@@ -401,7 +401,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82197 = {
+jcN82589 = {
 (jh49, jv49) = JR.instance_of($h, $l_item, "GameConfigurationGauge")
 $h = jh49
 jv49
@@ -409,7 +409,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82197) {
+if JR.truth(jcN82589) {
 _ = {
 ja51_0 = {
 (jh50, jv50) = JR.call_static($h, "GameConfigurationUtil", "getInstance_0", [])
@@ -424,7 +424,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN82220 = {
+jcN82612 = {
 (jh52, jv52) = JR.instance_of($h, $l_item, "ChoiceGroup")
 $h = jh52
 jv52
@@ -432,7 +432,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82220) {
+if JR.truth(jcN82612) {
 _ = {
 ja54_0 = {
 (jh53, jv53) = JR.call_static($h, "GameFeatureUtil", "getInstance_0", [])
@@ -450,7 +450,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 6274 {
+if $jj == 6408 {
 $jj = 0
 }
 {}

@@ -44,7 +44,7 @@ return ($h, JNull)
     jm_NullRTSFormInputFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRTSFormInputFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70985 = {
+jrN71020 = {
 (jh5, jv5) = JR.get_static($h, "NullRTSFormInputFactory", "SINGLETON")
 $h = jh5
 jv5
@@ -52,7 +52,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70985)
+return ($h, jrN71020)
     }
 
     jinit_NullRTSFormInputFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

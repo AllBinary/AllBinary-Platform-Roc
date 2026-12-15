@@ -61,7 +61,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76924 = (if JR.truth({
+jcN76943 = (if JR.truth({
 ja10_0 = {
 (jh7, jv7) = JR.get_field($h, this, "maxFireDelayTimeHelper")
 $h = jh7
@@ -110,7 +110,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76924) {
+if JR.truth(jcN76943) {
 _ = {
 ja17_3 = [{
 (jh16, jv16) = JR.get_static($h, "Canvas", "KEY_NUM1")

@@ -24,7 +24,7 @@ var $h = jh0
 var $l_hashtable = JR.arg(jargs, 0)
 var $l_ownerLayerInterface = JR.arg(jargs, 1)
 var $l_gameInput = JR.arg(jargs, 2)
-jrN70632 = {
+jrN70642 = {
 (jh1, jv1) = JR.new($h, "HorizontaRotationManeuverAI", [$l_ownerLayerInterface, $l_gameInput])
 $h = jh1
 jv1
@@ -32,7 +32,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70632)
+return ($h, jrN70642)
     }
 
     jinit_HorizontalRotationManeuverAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

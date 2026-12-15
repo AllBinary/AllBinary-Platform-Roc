@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_PrimaryThreadPool_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PrimaryThreadPool_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67455 = {
+jrN67459 = {
 (jh4, jv4) = JR.get_static($h, "PrimaryThreadPool", "THREAD_POOL")
 $h = jh4
 jv4
@@ -47,7 +47,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67455)
+return ($h, jrN67459)
     }
 
     jm_PrimaryThreadPool_runTask_1 : Heap, JV, List(JV) -> (Heap, JV)

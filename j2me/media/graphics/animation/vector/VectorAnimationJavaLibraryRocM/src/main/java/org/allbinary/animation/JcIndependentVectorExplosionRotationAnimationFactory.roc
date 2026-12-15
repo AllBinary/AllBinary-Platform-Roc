@@ -126,7 +126,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68680 = {
+jrN68683 = {
 ja19_0 = {
 (jh17, jv17) = JR.get_field($h, this, "vectorAnimationFactoryInterface")
 $h = jh17
@@ -144,7 +144,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68680)
+return ($h, jrN68683)
     }
 
     jinit_IndependentVectorExplosionRotationAnimationFactory_3 : Heap, JV, List(JV) -> (Heap, JV)

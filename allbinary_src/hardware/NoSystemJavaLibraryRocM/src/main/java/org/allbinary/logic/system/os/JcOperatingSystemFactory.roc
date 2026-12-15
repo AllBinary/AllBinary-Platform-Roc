@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_OperatingSystemFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OperatingSystemFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67911 = {
+jrN67915 = {
 (jh7, jv7) = JR.get_static($h, "OperatingSystemFactory", "instance")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67911)
+return ($h, jrN67915)
     }
 
     jm_OperatingSystemFactory_getOperatingSystemInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -151,9 +151,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68290, jxN68290) = JR.take_exc($h)
-$h = jhN68290
-var $l_e = jxN68290
+(jhN68294, jxN68294) = JR.take_exc($h)
+$h = jhN68294
+var $l_e = jxN68294
 _ = {
 ja23_0 = {
 (jh20, jv20) = JR.get_field($h, this, "logUtil")
@@ -180,7 +180,7 @@ return ($h, JNull)
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68393 = {
+jrN68397 = {
 (jh24, jv24) = JR.get_field($h, this, "genericOperatingSystem")
 $h = jh24
 jv24
@@ -188,7 +188,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68393)
+return ($h, jrN68397)
     }
 
     jinit_OperatingSystemFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_NoHighScoresFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoHighScoresFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68412 = {
+jrN68415 = {
 (jh7, jv7) = JR.get_static($h, "NoHighScoresFactory", "instance")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68412)
+return ($h, jrN68415)
     }
 
     jm_NoHighScoresFactory_fetchHighScores_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -109,7 +109,7 @@ return ($h, JNull)
     jm_NoHighScoresFactory_createHighScoresHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoHighScoresFactory_createHighScoresHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68704 = {
+jrN68707 = {
 (jh12, jv12) = JR.new($h, "HighScoresHelperBase", [])
 $h = jh12
 jv12
@@ -117,7 +117,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68704)
+return ($h, jrN68707)
     }
 
     jinit_NoHighScoresFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

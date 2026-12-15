@@ -62,7 +62,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN70385 = {
+jrN70398 = {
 (jh6, jv6) = JR.new($h, "ArrayAI", [$l_artificialIntelligenceInterface, $l_ownerLayerInterface, $l_gameInput])
 $h = jh6
 jv6
@@ -70,7 +70,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70385)
+return ($h, jrN70398)
     }
 
     jinit_RandomPatrolFlockingFiringAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

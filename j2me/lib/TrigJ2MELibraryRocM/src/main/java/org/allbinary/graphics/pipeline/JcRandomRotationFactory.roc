@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_RandomRotationFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RandomRotationFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67058 = {
+jrN67060 = {
 (jh7, jv7) = JR.get_static($h, "RandomRotationFactory", "instance")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67058)
+return ($h, jrN67060)
     }
 
     jm_RandomRotationFactory_getInstanceList_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -116,7 +116,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67356 = {
+jrN67358 = {
 (jh14, jv14) = JR.call($h, $l_graphicsPipe, "getMatrix_0", [])
 $h = jh14
 jv14
@@ -124,14 +124,14 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67356)
+return ($h, jrN67358)
     }
 
     jm_RandomRotationFactory_getNextRandomAngle_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RandomRotationFactory_getNextRandomAngle_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_howMuch = JR.as_i(JR.arg(jargs, 0))
-jrN67450 = JR.as_i({
+jrN67452 = JR.as_i({
 ja16_0 = {
 (jh15, jv15) = JR.get_field($h, this, "myRandomFactory")
 $h = jh15
@@ -144,7 +144,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67450)
+return ($h, jrN67452)
     }
 
     jinit_RandomRotationFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

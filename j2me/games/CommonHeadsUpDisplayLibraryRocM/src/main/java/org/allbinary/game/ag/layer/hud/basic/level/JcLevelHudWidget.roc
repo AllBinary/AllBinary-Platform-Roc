@@ -42,7 +42,7 @@ var $h = jh0
 var $l_maxlevel = JR.as_i(JR.arg(jargs, 0))
 var $l_location = JR.as_i(JR.arg(jargs, 1))
 var $l_direction = JR.as_i(JR.arg(jargs, 2))
-jrN69870 = {
+jrN69874 = {
 (jh4, jv4) = JR.new($h, "LevelHudWidget", [$l_maxlevel, $l_location, $l_direction])
 $h = jh4
 jv4
@@ -50,7 +50,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69870)
+return ($h, jrN69874)
     }
 
     jm_LevelHudWidget_updateMeasurement_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -234,7 +234,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71134 = JR.lt({
+jcN71138 = JR.lt({
 (jh29, jv29) = JR.get_field($h, this, "level")
 $h = jh29
 jv29
@@ -242,7 +242,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71134) {
+if JR.truth(jcN71138) {
 _ = {
 (jh30, jv30) = JR.set_field($h, this, "level", JR.as_i(JI(0)))
 $h = jh30
@@ -266,7 +266,7 @@ return ($h, JNull)
     jm_LevelHudWidget_isComplete_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LevelHudWidget_isComplete_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN71229 = JR.le({
+jcN71233 = JR.le({
 (jh32, jv32) = JR.get_field($h, this, "level")
 $h = jh32
 jv32
@@ -278,7 +278,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71229) {
+if JR.truth(jcN71233) {
 return ($h, JZ(Bool.False))
 } else {
 return ($h, JZ(Bool.True))

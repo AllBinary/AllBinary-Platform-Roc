@@ -21,7 +21,7 @@ var $h = jh0
     jm_AdjustCustomTextAnimation_getDx_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdjustCustomTextAnimation_getDx_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68407 = JR.as_i({
+jrN68413 = JR.as_i({
 (jh1, jv1) = JR.get_field($h, this, "dx")
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68407)
+return ($h, jrN68413)
     }
 
     jm_AdjustCustomTextAnimation_setDx_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -50,7 +50,7 @@ return ($h, JNull)
     jm_AdjustCustomTextAnimation_getDy_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdjustCustomTextAnimation_getDy_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68539 = JR.as_i({
+jrN68545 = JR.as_i({
 (jh3, jv3) = JR.get_field($h, this, "dy")
 $h = jh3
 jv3
@@ -58,7 +58,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68539)
+return ($h, jrN68545)
     }
 
     jm_AdjustCustomTextAnimation_setDy_1 : Heap, JV, List(JV) -> (Heap, JV)

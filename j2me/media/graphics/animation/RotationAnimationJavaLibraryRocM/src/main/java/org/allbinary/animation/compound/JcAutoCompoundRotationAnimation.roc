@@ -56,7 +56,7 @@ return ($h, JNull)
     jm_AutoCompoundRotationAnimation_getFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AutoCompoundRotationAnimation_getFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69343 = JR.as_i({
+jrN69349 = JR.as_i({
 ja10_0 = {
 ja9_0 = {
 (jh6, jv6) = JR.get_field($h, this, "animationInterfaceArray")
@@ -84,13 +84,13 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69343)
+return ($h, jrN69349)
     }
 
     jm_AutoCompoundRotationAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AutoCompoundRotationAnimation_getAnimationSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69426 = JR.as_i({
+jrN69432 = JR.as_i({
 ja15_0 = {
 ja14_0 = {
 (jh11, jv11) = JR.get_field($h, this, "animationInterfaceArray")
@@ -118,13 +118,13 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69426)
+return ($h, jrN69432)
     }
 
     jm_AutoCompoundRotationAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AutoCompoundRotationAnimation_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69520 = JR.as_i({
+jrN69526 = JR.as_i({
 ja20_0 = {
 ja19_0 = {
 (jh16, jv16) = JR.get_field($h, this, "animationInterfaceArray")
@@ -152,7 +152,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69520)
+return ($h, jrN69526)
     }
 
     jm_AutoCompoundRotationAnimation_previousFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -327,7 +327,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_AutoCompoundRotationAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AutoCompoundRotationAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70041 = {
+jrN70047 = {
 (jh45, jv45) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh45
 jv45
@@ -335,7 +335,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70041)
+return ($h, jrN70047)
     }
 
     jm_AutoCompoundRotationAnimation_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -416,7 +416,7 @@ return ($h, JNull)
     jm_AutoCompoundRotationAnimation_getCurrentAnimation_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AutoCompoundRotationAnimation_getCurrentAnimation_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70483 = {
+jrN70489 = {
 ja59_0 = {
 (jh56, jv56) = JR.get_field($h, this, "animationInterfaceArray")
 $h = jh56
@@ -439,7 +439,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70483)
+return ($h, jrN70489)
     }
 
     jm_AutoCompoundRotationAnimation_nextAnimation_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -676,7 +676,7 @@ return ($h, JNull)
     jm_AutoCompoundRotationAnimation_getAngleInfoP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AutoCompoundRotationAnimation_getAngleInfoP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71413 = {
+jrN71419 = {
 ja93_0 = {
 ja92_0 = {
 (jh89, jv89) = JR.get_field($h, this, "animationInterfaceArray")
@@ -704,13 +704,13 @@ jv93
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71413)
+return ($h, jrN71419)
     }
 
     jm_AutoCompoundRotationAnimation_getAnimationInterfaceArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AutoCompoundRotationAnimation_getAnimationInterfaceArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71500 = {
+jrN71506 = {
 (jh94, jv94) = JR.get_field($h, this, "animationInterfaceArray")
 $h = jh94
 jv94
@@ -718,7 +718,7 @@ jv94
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71500)
+return ($h, jrN71506)
     }
 
     jm_AutoCompoundRotationAnimation_setAnimationInterfaceArray_1 : Heap, JV, List(JV) -> (Heap, JV)

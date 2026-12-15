@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_RaceTrackGeographicMapCellTypeFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackGeographicMapCellTypeFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66423 = {
+jrN66425 = {
 (jh9, jv9) = JR.get_static($h, "RaceTrackGeographicMapCellTypeFactory", "instanceC")
 $h = jh9
 jv9
@@ -81,13 +81,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66423)
+return ($h, jrN66425)
     }
 
     jm_RaceTrackGeographicMapCellTypeFactory_getStartType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackGeographicMapCellTypeFactory_getStartType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67254 = JR.as_i({
+jrN67256 = JR.as_i({
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "START_LINE_ROAD_CELL_TYPE")
 $h = jh10
@@ -100,13 +100,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67254)
+return ($h, jrN67256)
     }
 
     jm_RaceTrackGeographicMapCellTypeFactory_getEndType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackGeographicMapCellTypeFactory_getEndType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67314 = JR.as_i({
+jrN67316 = JR.as_i({
 ja13_0 = {
 (jh12, jv12) = JR.get_field($h, this, "FINISH_LINE_ROAD_CELL_TYPE")
 $h = jh12
@@ -119,13 +119,13 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67314)
+return ($h, jrN67316)
     }
 
     jm_RaceTrackGeographicMapCellTypeFactory_getEmptyType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackGeographicMapCellTypeFactory_getEmptyType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67374 = JR.as_i({
+jrN67376 = JR.as_i({
 ja15_0 = {
 (jh14, jv14) = JR.get_field($h, this, "EMPTY_CELL_TYPE")
 $h = jh14
@@ -138,14 +138,14 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67374)
+return ($h, jrN67376)
     }
 
     jm_RaceTrackGeographicMapCellTypeFactory_isPath_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackGeographicMapCellTypeFactory_isPath_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellType = JR.arg(jargs, 0)
-jcN67434 = (if JR.truth(JR.ne($l_cellType, {
+jcN67436 = (if JR.truth(JR.ne($l_cellType, {
 (jh16, jv16) = JR.get_field($h, this, "EMPTY_CELL_TYPE")
 $h = jh16
 jv16
@@ -161,7 +161,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67434) {
+if JR.truth(jcN67436) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))

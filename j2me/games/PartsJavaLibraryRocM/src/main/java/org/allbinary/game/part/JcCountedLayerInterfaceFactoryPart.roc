@@ -202,7 +202,7 @@ var $l_hashtable = JR.arg(jargs, 0)
 var $l_x = JR.as_i(JR.arg(jargs, 1))
 var $l_y = JR.as_i(JR.arg(jargs, 2))
 var $l_z = JR.as_i(JR.arg(jargs, 3))
-jcN72722 = JR.gt({
+jcN72735 = JR.gt({
 (jh27, jv27) = JR.get_field($h, this, "total")
 $h = jh27
 jv27
@@ -210,7 +210,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72722) {
+if JR.truth(jcN72735) {
 _ = {
 ja29_2 = [JR.sub({
 (jh28, jv28) = JR.get_field($h, this, "total")
@@ -224,7 +224,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN72818 = {
+jrN72831 = {
 ja31_0 = {
 (jh30, jv30) = JR.call($h, this, "getCountedPickedUpLayerInterfaceFactory_0", [])
 $h = jh30
@@ -237,14 +237,14 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72818)
+return ($h, jrN72831)
 } else {
-jtN72750 = {
+jtN72763 = {
 (jh32, jv32) = JR.new($h, "Exception", [JR.s("No more left. Could use a listener to automatically remove")])
 $h = jh32
 jv32
 }
-$h = JR.throw($h, jtN72750)
+$h = JR.throw($h, jtN72763)
 return ($h, JNull)
 }
 ($h, JNull)
@@ -253,7 +253,7 @@ return ($h, JNull)
     jm_CountedLayerInterfaceFactoryPart_getTotal_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CountedLayerInterfaceFactoryPart_getTotal_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73026 = JR.as_i({
+jrN73039 = JR.as_i({
 (jh33, jv33) = JR.get_field($h, this, "total")
 $h = jh33
 jv33
@@ -261,7 +261,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73026)
+return ($h, jrN73039)
     }
 
     jm_CountedLayerInterfaceFactoryPart_setTotal_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -340,7 +340,7 @@ var $l_graphics = JR.arg(jargs, 0)
     jm_CountedLayerInterfaceFactoryPart_getAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CountedLayerInterfaceFactoryPart_getAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73388 = {
+jrN73401 = {
 (jh42, jv42) = JR.get_field($h, this, "animationInterface")
 $h = jh42
 jv42
@@ -348,7 +348,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73388)
+return ($h, jrN73401)
     }
 
     jm_CountedLayerInterfaceFactoryPart_setAnimationInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -369,7 +369,7 @@ return ($h, JNull)
     jm_CountedLayerInterfaceFactoryPart_getXOffset_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CountedLayerInterfaceFactoryPart_getXOffset_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73524 = JR.as_i({
+jrN73537 = JR.as_i({
 (jh44, jv44) = JR.get_field($h, this, "xOffset")
 $h = jh44
 jv44
@@ -377,7 +377,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73524)
+return ($h, jrN73537)
     }
 
     jm_CountedLayerInterfaceFactoryPart_setXOffset_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -398,7 +398,7 @@ return ($h, JNull)
     jm_CountedLayerInterfaceFactoryPart_getTotalString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CountedLayerInterfaceFactoryPart_getTotalString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73649 = {
+jrN73662 = {
 (jh46, jv46) = JR.get_field($h, this, "totalString")
 $h = jh46
 jv46
@@ -406,13 +406,13 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73649)
+return ($h, jrN73662)
     }
 
     jm_CountedLayerInterfaceFactoryPart_getCountedPickedUpLayerInterfaceFactory_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CountedLayerInterfaceFactoryPart_getCountedPickedUpLayerInterfaceFactory_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73699 = {
+jrN73712 = {
 (jh47, jv47) = JR.get_field($h, this, "countedPickedUpLayerInterfaceFactory")
 $h = jh47
 jv47
@@ -420,7 +420,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73699)
+return ($h, jrN73712)
     }
 
     jm_CountedLayerInterfaceFactoryPart_setCountedPickedUpLayerInterfaceFactory_1 : Heap, JV, List(JV) -> (Heap, JV)

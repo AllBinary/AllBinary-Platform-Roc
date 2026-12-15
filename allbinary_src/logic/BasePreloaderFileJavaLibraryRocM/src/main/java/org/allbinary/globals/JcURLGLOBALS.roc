@@ -49,7 +49,7 @@ return ($h, JNull)
     jm_URLGLOBALS_isTestingMode_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_URLGLOBALS_isTestingMode_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66154 = {
+jrN66156 = {
 ja5_0 = {
 (jh4, jv4) = JR.get_static($h, "URLGLOBALS", "urlGlobalsInterface")
 $h = jh4
@@ -62,13 +62,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66154)
+return ($h, jrN66156)
     }
 
     jm_URLGLOBALS_getWebappPath_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_URLGLOBALS_getWebappPath_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66212 = {
+jrN66214 = {
 ja7_0 = {
 (jh6, jv6) = JR.get_static($h, "URLGLOBALS", "urlGlobalsInterface")
 $h = jh6
@@ -81,13 +81,13 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66212)
+return ($h, jrN66214)
     }
 
     jm_URLGLOBALS_getTestHtmlPath_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_URLGLOBALS_getTestHtmlPath_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66274 = {
+jrN66276 = {
 ja9_0 = {
 (jh8, jv8) = JR.get_static($h, "URLGLOBALS", "urlGlobalsInterface")
 $h = jh8
@@ -100,13 +100,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66274)
+return ($h, jrN66276)
     }
 
     jm_URLGLOBALS_getMainPath_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_URLGLOBALS_getMainPath_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66336 = {
+jrN66338 = {
 ja11_0 = {
 (jh10, jv10) = JR.get_static($h, "URLGLOBALS", "urlGlobalsInterface")
 $h = jh10
@@ -119,7 +119,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66336)
+return ($h, jrN66338)
     }
 
     jinit_URLGLOBALS_0 : Heap, JV, List(JV) -> (Heap, JV)

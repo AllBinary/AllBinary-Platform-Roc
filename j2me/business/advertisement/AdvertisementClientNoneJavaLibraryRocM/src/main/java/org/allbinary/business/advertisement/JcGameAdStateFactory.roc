@@ -75,7 +75,7 @@ return ($h, JNull)
     jm_GameAdStateFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameAdStateFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67200 = {
+jrN67204 = {
 (jh10, jv10) = JR.get_static($h, "GameAdStateFactory", "instance")
 $h = jh10
 jv10
@@ -83,13 +83,13 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67200)
+return ($h, jrN67204)
     }
 
     jm_GameAdStateFactory_getCurrentInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameAdStateFactory_getCurrentInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67376 = {
+jrN67380 = {
 (jh11, jv11) = JR.get_field($h, this, "gameAdState")
 $h = jh11
 jv11
@@ -97,7 +97,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67376)
+return ($h, jrN67380)
     }
 
     jm_GameAdStateFactory_getInstanceForApp_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -122,7 +122,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67464 = {
+jrN67468 = {
 ja16_0 = {
 (jh15, jv15) = JR.get_field($h, this, "gameAdStateArray")
 $h = jh15
@@ -135,7 +135,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67464)
+return ($h, jrN67468)
     }
 
     jm_GameAdStateFactory_isEnabled_0 : Heap, JV, List(JV) -> (Heap, JV)

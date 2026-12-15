@@ -53,7 +53,7 @@ return ($h, JNull)
 }
 var $l_raceTrackGeographicMapCellType = $l_geographicMapCellType
 var $l_raceTrackGeographicMapCellType2 = $l_geographicMapCellType2
-jrN68751 = JR.as_j(JR.add(JR.to_j({
+jrN68758 = JR.as_j(JR.add(JR.to_j({
 (jh3, jv3) = JR.call($h, $l_raceTrackGeographicMapCellType, "getTravelCost_0", [])
 $h = jh3
 jv3
@@ -65,7 +65,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68751)
+return ($h, jrN68758)
     }
 
     jinit_PathFindingNodeCostInfoFactory_1 : Heap, JV, List(JV) -> (Heap, JV)

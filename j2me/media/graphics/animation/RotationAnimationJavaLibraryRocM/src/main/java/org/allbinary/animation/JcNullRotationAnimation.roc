@@ -24,7 +24,7 @@ var $h = jh0
 var $l_angleInfo = JR.arg(jargs, 0)
 var $l_totalAngle = JR.as_s(JR.arg(jargs, 1))
 var $l_animationBehavior = JR.arg(jargs, 2)
-jrN67734 = {
+jrN67739 = {
 ja5_1 = [$l_angleInfo, {
 ja4_2 = [{
 ja3_0 = $l_totalAngle
@@ -53,14 +53,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67734)
+return ($h, jrN67739)
     }
 
     jm_NullRotationAnimation_createQuarter_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRotationAnimation_createQuarter_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_animationBehavior = JR.arg(jargs, 0)
-jrN67930 = {
+jrN67935 = {
 ja10_1 = [{
 ja8_2 = [{
 ja7_0 = {
@@ -87,7 +87,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67930)
+return ($h, jrN67935)
     }
 
     jm_NullRotationAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)

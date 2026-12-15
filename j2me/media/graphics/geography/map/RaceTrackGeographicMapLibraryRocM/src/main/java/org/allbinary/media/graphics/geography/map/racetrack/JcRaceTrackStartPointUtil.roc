@@ -56,7 +56,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68826 = {
+jrN68831 = {
 ja10_0 = {
 (jh5, jv5) = JR.call_static($h, "PointFactory", "getInstance_0", [])
 $h = jh5
@@ -87,7 +87,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68826)
+return ($h, jrN68831)
     }
 
     jinit_RaceTrackStartPointUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

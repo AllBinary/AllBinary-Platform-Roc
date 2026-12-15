@@ -34,7 +34,7 @@ var $h = jh0
     jm_ScoreComparator_getBestScore_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScoreComparator_getBestScore_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69375 = JR.as_j((if JR.truth({
+jrN69382 = JR.as_j((if JR.truth({
 (jh3, jv3) = JR.get_field($h, this, "isHighestBest")
 $h = jh3
 jv3
@@ -50,7 +50,7 @@ JI(0)
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69375)
+return ($h, jrN69382)
     }
 
     jm_ScoreComparator_compare_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -129,9 +129,9 @@ break
 break
 }
 if JR.catches($h, ["EOFException"]) {
-(jhN69840, jxN69840) = JR.take_exc($h)
-$h = jhN69840
-var $l_e = jxN69840
+(jhN69847, jxN69847) = JR.take_exc($h)
+$h = jhN69847
+var $l_e = jxN69847
 var $l_commonStrings = {
 (jh13, jv13) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh13
@@ -159,9 +159,9 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else if JR.catches($h, ["IOException"]) {
-(jhN69975, jxN69975) = JR.take_exc($h)
-$h = jhN69975
-var $l_e = jxN69975
+(jhN69982, jxN69982) = JR.take_exc($h)
+$h = jhN69982
+var $l_e = jxN69982
 var $l_commonStrings = {
 (jh17, jv17) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh17
@@ -189,9 +189,9 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else if JR.catches($h, ["Exception"]) {
-(jhN70110, jxN70110) = JR.take_exc($h)
-$h = jhN70110
-var $l_e = jxN70110
+(jhN70117, jxN70117) = JR.take_exc($h)
+$h = jhN70117
+var $l_e = jxN70117
 var $l_commonStrings = {
 (jh21, jv21) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh21
@@ -222,7 +222,7 @@ return ($h, JNull)
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70247 = {
+jcN70254 = {
 (jh25, jv25) = JR.get_field($h, this, "isHighestBest")
 $h = jh25
 jv25
@@ -230,8 +230,8 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70247) {
-jrN70307 = JR.as_i({
+if JR.truth(jcN70254) {
+jrN70314 = JR.as_i({
 (jh26, jv26) = JR.call($h, this, "getHighTooLow_2", [$l_scoreOne, $l_scoreTwo])
 $h = jh26
 jv26
@@ -239,9 +239,9 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70307)
+return ($h, jrN70314)
 } else {
-jrN70266 = JR.as_i({
+jrN70273 = JR.as_i({
 (jh27, jv27) = JR.call($h, this, "getLowTooHigh_2", [$l_scoreOne, $l_scoreTwo])
 $h = jh27
 jv27
@@ -249,7 +249,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70266)
+return ($h, jrN70273)
 }
 ($h, JNull)
     }
@@ -260,7 +260,7 @@ var $h = jh0
 var $l_scoreOne = JR.as_j(JR.arg(jargs, 0))
 var $l_scoreTwo = JR.as_j(JR.arg(jargs, 1))
 if JR.truth(JR.gt($l_scoreOne, $l_scoreTwo)) {
-jrN70554 = JR.as_i({
+jrN70561 = JR.as_i({
 (jh28, jv28) = JR.get_static($h, "RecordComparator", "PRECEDES")
 $h = jh28
 jv28
@@ -268,10 +268,10 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70554)
+return ($h, jrN70561)
 } else {
 if JR.truth(JR.lt($l_scoreOne, $l_scoreTwo)) {
-jrN70522 = JR.as_i({
+jrN70529 = JR.as_i({
 (jh29, jv29) = JR.get_static($h, "RecordComparator", "FOLLOWS")
 $h = jh29
 jv29
@@ -279,9 +279,9 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70522)
+return ($h, jrN70529)
 } else {
-jrN70491 = JR.as_i({
+jrN70498 = JR.as_i({
 (jh30, jv30) = JR.get_static($h, "RecordComparator", "EQUIVALENT")
 $h = jh30
 jv30
@@ -289,7 +289,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70491)
+return ($h, jrN70498)
 }
 }
 ($h, JNull)
@@ -301,7 +301,7 @@ var $h = jh0
 var $l_scoreOne = JR.as_j(JR.arg(jargs, 0))
 var $l_scoreTwo = JR.as_j(JR.arg(jargs, 1))
 if JR.truth(JR.lt($l_scoreOne, $l_scoreTwo)) {
-jrN70770 = JR.as_i({
+jrN70777 = JR.as_i({
 (jh31, jv31) = JR.get_static($h, "RecordComparator", "PRECEDES")
 $h = jh31
 jv31
@@ -309,10 +309,10 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70770)
+return ($h, jrN70777)
 } else {
 if JR.truth(JR.gt($l_scoreOne, $l_scoreTwo)) {
-jrN70738 = JR.as_i({
+jrN70745 = JR.as_i({
 (jh32, jv32) = JR.get_static($h, "RecordComparator", "FOLLOWS")
 $h = jh32
 jv32
@@ -320,9 +320,9 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70738)
+return ($h, jrN70745)
 } else {
-jrN70707 = JR.as_i({
+jrN70714 = JR.as_i({
 (jh33, jv33) = JR.get_static($h, "RecordComparator", "EQUIVALENT")
 $h = jh33
 jv33
@@ -330,7 +330,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70707)
+return ($h, jrN70714)
 }
 }
 ($h, JNull)

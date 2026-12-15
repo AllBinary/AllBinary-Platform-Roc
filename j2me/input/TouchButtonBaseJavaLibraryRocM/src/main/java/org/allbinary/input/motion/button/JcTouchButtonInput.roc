@@ -116,9 +116,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69328, jxN69328) = JR.take_exc($h)
-$h = jhN69328
-var $l_e = jxN69328
+(jhN69335, jxN69335) = JR.take_exc($h)
+$h = jhN69335
+var $l_e = jxN69335
 var $l_commonStrings = {
 (jh15, jv15) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh15
@@ -159,7 +159,7 @@ return ($h, JNull)
     jm_TouchButtonInput_getSourceId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButtonInput_getSourceId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69522 = JR.as_i({
+jrN69529 = JR.as_i({
 (jh20, jv20) = JR.get_field($h, this, "TOUCH_BUTTON_SOURCE_ID")
 $h = jh20
 jv20
@@ -167,13 +167,13 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69522)
+return ($h, jrN69529)
     }
 
     jm_TouchButtonInput_getGameKeyEvent_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButtonInput_getGameKeyEvent_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69574 = {
+jrN69581 = {
 (jh21, jv21) = JR.get_field($h, this, "gameKeyEvent")
 $h = jh21
 jv21
@@ -181,7 +181,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69574)
+return ($h, jrN69581)
     }
 
     jinit_TouchButtonInput_2 : Heap, JV, List(JV) -> (Heap, JV)

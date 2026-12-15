@@ -245,7 +245,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN85863 = JR.ne({
+jcN85908 = JR.ne({
 (jh33, jv33) = JR.get_field($h, this, "waitPaintable")
 $h = jh33
 jv33
@@ -257,7 +257,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85863) {
+if JR.truth(jcN85908) {
 _ = {
 ja36_0 = {
 (jh35, jv35) = JR.get_field($h, this, "highScoresCanvasInputProcessor")
@@ -317,9 +317,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN86093, jxN86093) = JR.take_exc($h)
-$h = jhN86093
-var $l_e = jxN86093
+(jhN86138, jxN86138) = JR.take_exc($h)
+$h = jhN86138
+var $l_e = jxN86138
 _ = {
 ja47_0 = {
 (jh42, jv42) = JR.get_inherited($h, this, "HighScoresCanvas", "logUtil")
@@ -362,7 +362,7 @@ return ($h, JNull)
     jm_HighScoresCanvas_getHighScoresPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScoresCanvas_getHighScoresPaintable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN86223 = {
+jrN86268 = {
 (jh48, jv48) = JR.get_field($h, this, "highScoresPaintable")
 $h = jh48
 jv48
@@ -370,7 +370,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN86223)
+return ($h, jrN86268)
     }
 
     jm_HighScoresCanvas_setHighScoresArray_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -495,9 +495,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN86568, jxN86568) = JR.take_exc($h)
-$h = jhN86568
-var $l_e = jxN86568
+(jhN86613, jxN86613) = JR.take_exc($h)
+$h = jhN86613
+var $l_e = jxN86613
 _ = {
 ja73_0 = {
 (jh68, jv68) = JR.get_inherited($h, this, "HighScoresCanvas", "logUtil")
@@ -611,7 +611,7 @@ jv86
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86930 = {
+jcN86975 = {
 ja88_0 = {
 (jh87, jv87) = JR.get_field($h, this, "highScoreCommandsFactory")
 $h = jh87
@@ -624,7 +624,7 @@ jv88
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86930) {
+if JR.truth(jcN86975) {
 var $l_index = JR.as_i({
 ja90_0 = {
 (jh89, jv89) = JR.get_field($h, this, "highScoreCommandsFactory")
@@ -652,7 +652,7 @@ jv92
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN87130 = JR.ge($l_nextIndex, {
+jcN87175 = JR.ge($l_nextIndex, {
 (jh93, jv93) = JR.alen($h, $l_highScoresArray)
 $h = jh93
 jv93
@@ -660,10 +660,10 @@ jv93
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87130) {
+if JR.truth(jcN87175) {
 $l_nextIndex = JR.as_i(JI(0))
 }
-jcN87191 = JR.gt({
+jcN87236 = JR.gt({
 (jh94, jv94) = JR.alen($h, $l_highScoresArray)
 $h = jh94
 jv94
@@ -671,7 +671,7 @@ jv94
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87191) {
+if JR.truth(jcN87236) {
 _ = {
 ja97_0 = {
 (jh95, jv95) = JR.call($h, this, "getHighScoresPaintable_0", [])
@@ -808,7 +808,7 @@ return ($h, JNull)
     jm_HighScoresCanvas_getGameInfo_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScoresCanvas_getGameInfo_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN87620 = {
+jrN87665 = {
 (jh114, jv114) = JR.get_field($h, this, "gameInfo")
 $h = jh114
 jv114
@@ -816,7 +816,7 @@ jv114
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN87620)
+return ($h, jrN87665)
     }
 
     jm_HighScoresCanvas_setPaintable_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1013,7 +1013,7 @@ jv143
 if JR.pend($h) {
 return ($h, this)
 }
-jcN85039 = JR.eq({
+jcN85084 = JR.eq({
 ja146_0 = {
 ja145_0 = {
 (jh144, jv144) = JR.get_field($h, this, "highScoresHelper")
@@ -1045,7 +1045,7 @@ jv149
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN85039) {
+if JR.truth(jcN85084) {
 _ = {
 ja151_2 = [{
 (jh150, jv150) = JR.get_field($h, this, "waitPaintable")

@@ -93,7 +93,7 @@ var $h = jh0
 var $h = jh0
 var $l_info = JR.arg(jargs, 0)
 var $l_developers = JR.arg(jargs, 1)
-jrN69397 = {
+jrN69402 = {
 (jh12, jv12) = JR.new($h, "AboutPaintable", [$l_info, $l_developers])
 $h = jh12
 jv12
@@ -101,7 +101,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69397)
+return ($h, jrN69402)
     }
 
     jm_AboutPaintable_updateMeasurement_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -280,7 +280,7 @@ return ($h, JNull)
     jm_AboutPaintable_getPaintableArrayInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AboutPaintable_getPaintableArrayInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70853 = {
+jrN70858 = {
 (jh35, jv35) = JR.get_field($h, this, "paintableArray")
 $h = jh35
 jv35
@@ -288,7 +288,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70853)
+return ($h, jrN70858)
     }
 
     jm_AboutPaintable_paint_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -166,7 +166,7 @@ return ($h, JNull)
     jm_OpenGLConfiguration_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLConfiguration_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN72312 = JR.eq({
+jcN72445 = JR.eq({
 (jh24, jv24) = JR.get_static($h, "OpenGLConfiguration", "instance")
 $h = jh24
 jv24
@@ -183,7 +183,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72312) {
+if JR.truth(jcN72445) {
 _ = {
 ja28_2 = {
 (jh27, jv27) = JR.new($h, "OpenGLConfiguration", [])
@@ -198,7 +198,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN72405 = {
+jrN72538 = {
 (jh29, jv29) = JR.get_static($h, "OpenGLConfiguration", "instance")
 $h = jh29
 jv29
@@ -206,7 +206,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72405)
+return ($h, jrN72538)
     }
 
     jm_OpenGLConfiguration_read_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -287,12 +287,12 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN73424 = {
+jtN73557 = {
 (jh40, jv40) = JR.new($h, "Exception", [JR.s("Invalid OpenGL Setting")])
 $h = jh40
 jv40
 }
-$h = JR.throw($h, jtN73424)
+$h = JR.throw($h, jtN73557)
 return ($h, JNull)
 }
 }
@@ -304,7 +304,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73559 = JR.eq({
+jcN73692 = JR.eq({
 ja45_0 = {
 (jh42, jv42) = JR.get_field($h, this, "tsUtil")
 $h = jh42
@@ -327,7 +327,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73559) {
+if JR.truth(jcN73692) {
 _ = {
 ja47_2 = [{
 (jh46, jv46) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_AUTO_SELECT")
@@ -342,7 +342,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN73625 = JR.eq({
+jcN73758 = JR.eq({
 ja51_0 = {
 (jh48, jv48) = JR.get_field($h, this, "tsUtil")
 $h = jh48
@@ -365,7 +365,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73625) {
+if JR.truth(jcN73758) {
 _ = {
 ja53_2 = [{
 (jh52, jv52) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_MINIMUM")
@@ -380,7 +380,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN73696 = {
+jtN73829 = {
 ja55_1 = [{
 (jh54, jv54) = JR.concat($h, JR.s("OpenGLConfiguration: Error reading version selector: "), $l_version)
 $h = jh54
@@ -390,7 +390,7 @@ jv54
 $h = jh55
 jv55
 }
-$h = JR.throw($h, jtN73696)
+$h = JR.throw($h, jtN73829)
 return ($h, JNull)
 }
 }
@@ -402,7 +402,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73868 = JR.eq({
+jcN74001 = JR.eq({
 ja60_0 = {
 (jh57, jv57) = JR.get_field($h, this, "tsUtil")
 $h = jh57
@@ -425,7 +425,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73868) {
+if JR.truth(jcN74001) {
 _ = {
 ja62_2 = [{
 (jh61, jv61) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_AS_GAME_THREAD")
@@ -440,7 +440,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN73934 = JR.eq({
+jcN74067 = JR.eq({
 ja66_0 = {
 (jh63, jv63) = JR.get_field($h, this, "tsUtil")
 $h = jh63
@@ -463,7 +463,7 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73934) {
+if JR.truth(jcN74067) {
 _ = {
 ja68_2 = [{
 (jh67, jv67) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS")
@@ -478,12 +478,12 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN74005 = {
+jtN74138 = {
 (jh69, jv69) = JR.new($h, "Exception", [JR.s("OpenGLConfiguration: Error reading image color")])
 $h = jh69
 jv69
 }
-$h = JR.throw($h, jtN74005)
+$h = JR.throw($h, jtN74138)
 return ($h, JNull)
 }
 }
@@ -495,7 +495,7 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN74164 = JR.eq({
+jcN74297 = JR.eq({
 ja74_0 = {
 (jh71, jv71) = JR.get_field($h, this, "tsUtil")
 $h = jh71
@@ -518,7 +518,7 @@ jv74
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74164) {
+if JR.truth(jcN74297) {
 _ = {
 ja76_2 = [{
 (jh75, jv75) = JR.get_field($h, $l_openGLFeatureFactory, "IMAGE_COLOR_DEPTH_4444")
@@ -533,7 +533,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN74230 = JR.eq({
+jcN74363 = JR.eq({
 ja80_0 = {
 (jh77, jv77) = JR.get_field($h, this, "tsUtil")
 $h = jh77
@@ -556,7 +556,7 @@ jv80
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74230) {
+if JR.truth(jcN74363) {
 _ = {
 ja82_2 = [{
 (jh81, jv81) = JR.get_field($h, $l_openGLFeatureFactory, "IMAGE_COLOR_DEPTH_4444")
@@ -571,7 +571,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN74296 = JR.eq({
+jcN74429 = JR.eq({
 ja86_0 = {
 (jh83, jv83) = JR.get_field($h, this, "tsUtil")
 $h = jh83
@@ -594,7 +594,7 @@ jv86
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74296) {
+if JR.truth(jcN74429) {
 _ = {
 ja88_2 = [{
 (jh87, jv87) = JR.get_field($h, $l_openGLFeatureFactory, "IMAGE_COLOR_DEPTH_4444")
@@ -609,7 +609,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN74367 = {
+jtN74500 = {
 ja90_1 = [{
 (jh89, jv89) = JR.concat($h, JR.s("OpenGLConfiguration: Error reading image color: "), $l_imageColor)
 $h = jh89
@@ -619,7 +619,7 @@ jv89
 $h = jh90
 jv90
 }
-$h = JR.throw($h, jtN74367)
+$h = JR.throw($h, jtN74500)
 return ($h, JNull)
 }
 }
@@ -632,7 +632,7 @@ jv91
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN74581 = JR.eq({
+jcN74714 = JR.eq({
 ja95_0 = {
 (jh92, jv92) = JR.get_field($h, this, "tsUtil")
 $h = jh92
@@ -655,7 +655,7 @@ jv95
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74581) {
+if JR.truth(jcN74714) {
 _ = {
 ja97_2 = [{
 (jh96, jv96) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_COLOR_DEPTH_4444")
@@ -670,7 +670,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN74647 = JR.eq({
+jcN74780 = JR.eq({
 ja101_0 = {
 (jh98, jv98) = JR.get_field($h, this, "tsUtil")
 $h = jh98
@@ -693,7 +693,7 @@ jv101
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74647) {
+if JR.truth(jcN74780) {
 _ = {
 ja103_2 = [{
 (jh102, jv102) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_COLOR_DEPTH_565")
@@ -708,7 +708,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN74713 = JR.eq({
+jcN74846 = JR.eq({
 ja107_0 = {
 (jh104, jv104) = JR.get_field($h, this, "tsUtil")
 $h = jh104
@@ -731,7 +731,7 @@ jv107
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74713) {
+if JR.truth(jcN74846) {
 _ = {
 ja109_2 = [{
 (jh108, jv108) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_COLOR_DEPTH_8888")
@@ -746,7 +746,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN74784 = {
+jtN74917 = {
 ja111_1 = [{
 (jh110, jv110) = JR.concat($h, JR.s("OpenGLConfiguration: Error reading color: "), $l_color)
 $h = jh110
@@ -756,7 +756,7 @@ jv110
 $h = jh111
 jv111
 }
-$h = JR.throw($h, jtN74784)
+$h = JR.throw($h, jtN74917)
 return ($h, JNull)
 }
 }
@@ -855,7 +855,7 @@ if JR.pend($h) {
 break
 }
 $l_closeable = $l_dataOutputStream
-jcN75405 = {
+jcN75538 = {
 (jh125, jv125) = JR.call($h, this, "isOpenGL_0", [])
 $h = jh125
 jv125
@@ -863,7 +863,7 @@ jv125
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN75405) {
+if JR.truth(jcN75538) {
 _ = {
 (jh126, jv126) = JR.call($h, $l_dataOutputStream, "writeInt_1", [JI(1)])
 $h = jh126
@@ -969,15 +969,15 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN75680, jxN75680) = JR.take_exc($h)
-$h = jhN75680
-var $l_e = jxN75680
-jtN75688 = $l_e
-$h = JR.throw($h, jtN75688)
+(jhN75813, jxN75813) = JR.take_exc($h)
+$h = jhN75813
+var $l_e = jxN75813
+jtN75821 = $l_e
+$h = JR.throw($h, jtN75821)
 return ($h, JNull)
 }
-(jhN75077, jvN75077) = JR.take_exc($h)
-$h = jhN75077
+(jhN75210, jvN75210) = JR.take_exc($h)
+$h = jhN75210
 _ = {
 _ = {
 ja142_0 = {
@@ -994,7 +994,7 @@ return ($h, JNull)
 }
 {}
 }
-$h = JR.restore_exc($h, jvN75077)
+$h = JR.restore_exc($h, jvN75210)
 if JR.pend($h) {
 return ($h, JNull)
 }
@@ -1012,7 +1012,7 @@ jv143
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75808 = {
+jcN75941 = {
 ja147_0 = {
 (jh144, jv144) = JR.call_static($h, "ChangedGameFeatureListener", "getInstance_0", [])
 $h = jh144
@@ -1035,7 +1035,7 @@ jv147
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75808) {
+if JR.truth(jcN75941) {
 var $l_openGLFeatureFactory = {
 (jh148, jv148) = JR.call_static($h, "OpenGLFeatureFactory", "getInstance_0", [])
 $h = jh148
@@ -1044,7 +1044,7 @@ jv148
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76048 = {
+jcN76181 = {
 (jh149, jv149) = JR.call($h, this, "isOpenGL_0", [])
 $h = jh149
 jv149
@@ -1052,8 +1052,8 @@ jv149
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76048) {
-jcN76126 = (if JR.truth((if JR.truth({
+if JR.truth(jcN76181) {
+jcN76259 = (if JR.truth((if JR.truth({
 ja151_0 = $l_features
 ja151_2 = [{
 (jh150, jv150) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_2D")
@@ -1095,8 +1095,8 @@ jv155
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76126) {
-jcN76308 = JR.not({
+if JR.truth(jcN76259) {
+jcN76441 = JR.not({
 ja158_0 = $l_features
 ja158_2 = [{
 ja157_0 = {
@@ -1115,7 +1115,7 @@ jv158
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76308) {
+if JR.truth(jcN76441) {
 _ = {
 ja162_0 = {
 (jh159, jv159) = JR.get_field($h, this, "logUtil")
@@ -1398,7 +1398,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN75867 = (if JR.truth({
+jcN76000 = (if JR.truth({
 (jh206, jv206) = JR.call($h, this, "isOpenGL_0", [])
 $h = jh206
 jv206
@@ -1425,7 +1425,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75867) {
+if JR.truth(jcN76000) {
 _ = {
 ja212_2 = [JR.s("OpenGL is set but not Enabled since statics where not cleared (Reboot or Complete exit is Required)"), this, {
 ja211_0 = {
@@ -1493,7 +1493,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 var $l_modified = JZ(Bool.False)
-jcN77106 = JR.eq($l_gameFeature, {
+jcN77239 = JR.eq($l_gameFeature, {
 (jh219, jv219) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL")
 $h = jh219
 jv219
@@ -1501,8 +1501,8 @@ jv219
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77106) {
-jcN77143 = {
+if JR.truth(jcN77239) {
+jcN77276 = {
 (jh220, jv220) = JR.call($h, $l_features, "isFeature_1", [$l_gameFeature])
 $h = jh220
 jv220
@@ -1510,8 +1510,8 @@ jv220
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77143) {
-jcN77250 = JR.not({
+if JR.truth(jcN77276) {
+jcN77383 = JR.not({
 (jh221, jv221) = JR.call($h, this, "isOpenGL_0", [])
 $h = jh221
 jv221
@@ -1519,7 +1519,7 @@ jv221
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77250) {
+if JR.truth(jcN77383) {
 _ = {
 (jh222, jv222) = JR.call($h, this, "setOpenGL_1", [JZ(Bool.True)])
 $h = jh222
@@ -1531,7 +1531,7 @@ return ($h, JNull)
 $l_modified = JZ(Bool.True)
 }
 } else {
-jcN77178 = {
+jcN77311 = {
 (jh223, jv223) = JR.call($h, this, "isOpenGL_0", [])
 $h = jh223
 jv223
@@ -1539,7 +1539,7 @@ jv223
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77178) {
+if JR.truth(jcN77311) {
 _ = {
 (jh224, jv224) = JR.call($h, this, "setOpenGL_1", [JZ(Bool.False)])
 $h = jh224
@@ -1552,7 +1552,7 @@ $l_modified = JZ(Bool.True)
 }
 }
 }
-jcN77326 = (if JR.truth(JR.eq($l_gameFeature, {
+jcN77459 = (if JR.truth(JR.eq($l_gameFeature, {
 (jh225, jv225) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS")
 $h = jh225
 jv225
@@ -1568,8 +1568,8 @@ jv226
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77326) {
-jcN77397 = {
+if JR.truth(jcN77459) {
+jcN77530 = {
 (jh227, jv227) = JR.call($h, $l_features, "isFeature_1", [$l_gameFeature])
 $h = jh227
 jv227
@@ -1577,8 +1577,8 @@ jv227
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77397) {
-jcN77432 = JR.ne($l_gameFeature, {
+if JR.truth(jcN77530) {
+jcN77565 = JR.ne($l_gameFeature, {
 (jh228, jv228) = JR.call($h, this, "getType_0", [])
 $h = jh228
 jv228
@@ -1586,7 +1586,7 @@ jv228
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77432) {
+if JR.truth(jcN77565) {
 _ = {
 (jh229, jv229) = JR.call($h, this, "setType_1", [$l_gameFeature])
 $h = jh229
@@ -1599,7 +1599,7 @@ $l_modified = JZ(Bool.True)
 }
 }
 }
-jcN77532 = (if JR.truth((if JR.truth(JR.eq($l_gameFeature, {
+jcN77665 = (if JR.truth((if JR.truth(JR.eq($l_gameFeature, {
 (jh230, jv230) = JR.get_field($h, $l_openGLFeatureFactory, "IMAGE_COLOR_DEPTH_4444")
 $h = jh230
 jv230
@@ -1623,8 +1623,8 @@ jv232
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77532) {
-jcN77637 = {
+if JR.truth(jcN77665) {
+jcN77770 = {
 (jh233, jv233) = JR.call($h, $l_features, "isFeature_1", [$l_gameFeature])
 $h = jh233
 jv233
@@ -1632,8 +1632,8 @@ jv233
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77637) {
-jcN77672 = JR.ne({
+if JR.truth(jcN77770) {
+jcN77805 = JR.ne({
 (jh234, jv234) = JR.call($h, this, "getImageColor_0", [])
 $h = jh234
 jv234
@@ -1641,7 +1641,7 @@ jv234
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77672) {
+if JR.truth(jcN77805) {
 _ = {
 (jh235, jv235) = JR.call($h, this, "setImageColor_1", [$l_gameFeature])
 $h = jh235
@@ -1651,7 +1651,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth($l_colorLocked) {
-jcN77758 = JR.eq($l_gameFeature, {
+jcN77891 = JR.eq($l_gameFeature, {
 (jh236, jv236) = JR.get_field($h, $l_openGLFeatureFactory, "IMAGE_COLOR_DEPTH_4444")
 $h = jh236
 jv236
@@ -1659,7 +1659,7 @@ jv236
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77758) {
+if JR.truth(jcN77891) {
 _ = {
 ja238_2 = [{
 (jh237, jv237) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_COLOR_DEPTH_4444")
@@ -1674,7 +1674,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN77790 = JR.eq($l_gameFeature, {
+jcN77923 = JR.eq($l_gameFeature, {
 (jh239, jv239) = JR.get_field($h, $l_openGLFeatureFactory, "IMAGE_COLOR_DEPTH_565")
 $h = jh239
 jv239
@@ -1682,7 +1682,7 @@ jv239
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77790) {
+if JR.truth(jcN77923) {
 _ = {
 ja241_2 = [{
 (jh240, jv240) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_COLOR_DEPTH_565")
@@ -1697,7 +1697,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN77822 = JR.eq($l_gameFeature, {
+jcN77955 = JR.eq($l_gameFeature, {
 (jh242, jv242) = JR.get_field($h, $l_openGLFeatureFactory, "IMAGE_COLOR_DEPTH_8888")
 $h = jh242
 jv242
@@ -1705,7 +1705,7 @@ jv242
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77822) {
+if JR.truth(jcN77955) {
 _ = {
 ja244_2 = [{
 (jh243, jv243) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_COLOR_DEPTH_8888")
@@ -1727,7 +1727,7 @@ $l_modified = JZ(Bool.True)
 }
 }
 }
-jcN78013 = (if JR.truth((if JR.truth(JR.eq($l_gameFeature, {
+jcN78146 = (if JR.truth((if JR.truth(JR.eq($l_gameFeature, {
 (jh245, jv245) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_COLOR_DEPTH_4444")
 $h = jh245
 jv245
@@ -1751,8 +1751,8 @@ jv247
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78013) {
-jcN78118 = {
+if JR.truth(jcN78146) {
+jcN78251 = {
 (jh248, jv248) = JR.call($h, $l_features, "isFeature_1", [$l_gameFeature])
 $h = jh248
 jv248
@@ -1760,8 +1760,8 @@ jv248
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78118) {
-jcN78153 = JR.ne({
+if JR.truth(jcN78251) {
+jcN78286 = JR.ne({
 (jh249, jv249) = JR.call($h, this, "getColor_0", [])
 $h = jh249
 jv249
@@ -1769,7 +1769,7 @@ jv249
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78153) {
+if JR.truth(jcN78286) {
 _ = {
 (jh250, jv250) = JR.call($h, this, "setColor_1", [$l_gameFeature])
 $h = jh250
@@ -1782,7 +1782,7 @@ $l_modified = JZ(Bool.True)
 }
 }
 }
-jcN78253 = (if JR.truth(JR.eq($l_gameFeature, {
+jcN78386 = (if JR.truth(JR.eq($l_gameFeature, {
 (jh251, jv251) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_AUTO_SELECT")
 $h = jh251
 jv251
@@ -1798,8 +1798,8 @@ jv252
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78253) {
-jcN78324 = {
+if JR.truth(jcN78386) {
+jcN78457 = {
 (jh253, jv253) = JR.call($h, $l_features, "isFeature_1", [$l_gameFeature])
 $h = jh253
 jv253
@@ -1807,7 +1807,7 @@ jv253
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78324) {
+if JR.truth(jcN78457) {
 _ = {
 (jh254, jv254) = JR.call($h, this, "setVersionSelector_1", [$l_gameFeature])
 $h = jh254
@@ -1850,7 +1850,7 @@ return ($h, JNull)
     jm_OpenGLConfiguration_isOpenGL_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLConfiguration_isOpenGL_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78617 = {
+jrN78750 = {
 (jh257, jv257) = JR.get_field($h, this, "opengl")
 $h = jh257
 jv257
@@ -1858,7 +1858,7 @@ jv257
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78617)
+return ($h, jrN78750)
     }
 
     jm_OpenGLConfiguration_setImageColor_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1879,7 +1879,7 @@ return ($h, JNull)
     jm_OpenGLConfiguration_getImageColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLConfiguration_getImageColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78742 = {
+jrN78875 = {
 (jh259, jv259) = JR.get_field($h, this, "imageColor")
 $h = jh259
 jv259
@@ -1887,7 +1887,7 @@ jv259
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78742)
+return ($h, jrN78875)
     }
 
     jm_OpenGLConfiguration_setColor_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1908,7 +1908,7 @@ return ($h, JNull)
     jm_OpenGLConfiguration_getColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLConfiguration_getColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78871 = {
+jrN79004 = {
 (jh261, jv261) = JR.get_field($h, this, "color")
 $h = jh261
 jv261
@@ -1916,7 +1916,7 @@ jv261
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78871)
+return ($h, jrN79004)
     }
 
     jm_OpenGLConfiguration_setVersionSelector_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1937,7 +1937,7 @@ return ($h, JNull)
     jm_OpenGLConfiguration_getVersionSelector_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLConfiguration_getVersionSelector_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78996 = {
+jrN79129 = {
 (jh263, jv263) = JR.get_field($h, this, "versionSelector")
 $h = jh263
 jv263
@@ -1945,7 +1945,7 @@ jv263
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78996)
+return ($h, jrN79129)
     }
 
     jm_OpenGLConfiguration_setType_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1966,7 +1966,7 @@ return ($h, JNull)
     jm_OpenGLConfiguration_getType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLConfiguration_getType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79121 = {
+jrN79254 = {
 (jh265, jv265) = JR.get_field($h, this, "type")
 $h = jh265
 jv265
@@ -1974,7 +1974,7 @@ jv265
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79121)
+return ($h, jrN79254)
     }
 
     jm_OpenGLConfiguration_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -2130,7 +2130,7 @@ jv286
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN79643 = {
+jrN79776 = {
 (jh287, jv287) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh287
 jv287
@@ -2138,7 +2138,7 @@ jv287
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79643)
+return ($h, jrN79776)
     }
 
     jinit_OpenGLConfiguration_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -2162,7 +2162,7 @@ if JR.pend($h) {
 return ($h, this)
 }
 while Bool.True {
-jcN72867 = {
+jcN73000 = {
 ja292_0 = {
 (jh290, jv290) = JR.call_static($h, "FileFactory", "getInstance_0", [])
 $h = jh290
@@ -2180,7 +2180,7 @@ jv292
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN72867) {
+if JR.truth(jcN73000) {
 _ = {
 (jh293, jv293) = JR.call($h, this, "read_0", [])
 $h = jh293
@@ -2202,9 +2202,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN72961, jxN72961) = JR.take_exc($h)
-$h = jhN72961
-var $l_e = jxN72961
+(jhN73094, jxN73094) = JR.take_exc($h)
+$h = jhN73094
+var $l_e = jxN73094
 _ = {
 ja300_0 = {
 (jh295, jv295) = JR.get_field($h, this, "logUtil")

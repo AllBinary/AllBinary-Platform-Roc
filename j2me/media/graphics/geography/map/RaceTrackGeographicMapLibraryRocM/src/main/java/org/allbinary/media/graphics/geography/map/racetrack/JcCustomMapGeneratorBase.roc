@@ -27,7 +27,7 @@ var $h = jh0
     jm_CustomMapGeneratorBase_getCustomMapArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomMapGeneratorBase_getCustomMapArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66211 = {
+jrN66212 = {
 ja2_0 = {
 (jh1, jv1) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh1
@@ -40,7 +40,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66211)
+return ($h, jrN66212)
     }
 
     jm_CustomMapGeneratorBase_getCustomType_3 : Heap, JV, List(JV) -> (Heap, JV)

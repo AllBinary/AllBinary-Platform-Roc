@@ -74,7 +74,7 @@ return ($h, JNull)
     jm_GameKeyCompleteMotionGestureInputEvent_getGameKeyEvent_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyCompleteMotionGestureInputEvent_getGameKeyEvent_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68187 = {
+jrN68195 = {
 (jh6, jv6) = JR.get_field($h, this, "gameKeyEvent")
 $h = jh6
 jv6
@@ -82,7 +82,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68187)
+return ($h, jrN68195)
     }
 
     jm_GameKeyCompleteMotionGestureInputEvent_setGameKey_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -103,7 +103,7 @@ return ($h, JNull)
     jm_GameKeyCompleteMotionGestureInputEvent_getGameKey_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyCompleteMotionGestureInputEvent_getGameKey_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68305 = {
+jrN68313 = {
 (jh8, jv8) = JR.get_field($h, this, "gameKey")
 $h = jh8
 jv8
@@ -111,7 +111,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68305)
+return ($h, jrN68313)
     }
 
     jinit_GameKeyCompleteMotionGestureInputEvent_3 : Heap, JV, List(JV) -> (Heap, JV)

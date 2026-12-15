@@ -202,7 +202,7 @@ return ($h, JR.as_i($l_cellSize))
     jm_TrueTypeFontUtilBase_getYOffset_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TrueTypeFontUtilBase_getYOffset_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71999 = JR.as_i((JR.mul((JR.sub({
+jrN72001 = JR.as_i((JR.mul((JR.sub({
 (jh22, jv22) = JR.get_field($h, this, "scale")
 $h = jh22
 jv22
@@ -214,7 +214,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71999)
+return ($h, jrN72001)
     }
 
     jinit_TrueTypeFontUtilBase_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -250,7 +250,7 @@ jv27
 if JR.pend($h) {
 return ($h, this)
 }
-jcN69801 = {
+jcN69803 = {
 (jh28, jv28) = JR.call_static($h, "AvianUtil", "isAvian_0", [])
 $h = jh28
 jv28
@@ -258,7 +258,7 @@ jv28
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN69801) {
+if JR.truth(jcN69803) {
 var $l_shortPatterAsByteArray = {
 (jh29, jv29) = JR.array_of($h, "B", [JI(32), JI(48), JI(49), JI(50), JI(51), JI(52), JI(53), JI(54), JI(55), JI(56), JI(57), JI(65), JI(66), JI(67), JI(68), JI(69), JI(70), JI(71), JI(72), JI(73), JI(74), JI(75), JI(76), JI(77), JI(78), JI(79), JI(80), JI(81), JI(82), JI(83), JI(84), JI(85), JI(86), JI(87), JI(88), JI(89), JI(90), JI(97), JI(98), JI(99), JI(100), JI(101), JI(102), JI(103), JI(104), JI(105), JI(106), JI(107), JI(108), JI(109), JI(110), JI(111), JI(112), JI(113), JI(114), JI(115), JI(116), JI(117), JI(118), JI(119), JI(120), JI(121), JI(122), JI(46), JI(63), JI(33), JI(36), JI(37), JI(96), JR.to_b(JI(-62)), JR.to_b(JI(-84)), JR.to_b(JI(-62)), JR.to_b(JI(-84)), JI(34), JR.to_b(JI(-62)), JR.to_b(JI(-93)), JR.to_b(JI(-62)), JR.to_b(JI(-93)), JI(94), JI(38), JI(42), JI(40), JI(41), JI(95), JI(43), JI(45), JI(61), JI(91), JI(93), JI(123), JI(125), JI(59), JI(39), JI(35), JI(58), JI(64), JI(126), JI(44), JI(47), JI(60), JI(62), JI(92), JI(124), JR.to_b(JI(-62)), JR.to_b(JI(-82)), JR.to_b(JI(-62)), JR.to_b(JI(-82)), JR.to_b(JI(-62)), JR.to_b(JI(-87)), JR.to_b(JI(-62)), JR.to_b(JI(-87))])
 $h = jh29

@@ -21,7 +21,7 @@ var $h = jh0
     jm_HackRotationSpriteIndexedAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HackRotationSpriteIndexedAnimation_getAnimationSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73376 = JR.as_i({
+jrN73389 = JR.as_i({
 (jh1, jv1) = JR.call($h, this, "getSize_0", [])
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73376)
+return ($h, jrN73389)
     }
 
     jm_HackRotationSpriteIndexedAnimation_paintFrame_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -149,7 +149,7 @@ return ($h, JNull)
     jm_HackRotationSpriteIndexedAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HackRotationSpriteIndexedAnimation_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73998 = JR.as_i({
+jrN74011 = JR.as_i({
 ja14_0 = {
 (jh13, jv13) = JR.get_field($h, this, "sprite")
 $h = jh13
@@ -162,7 +162,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73998)
+return ($h, jrN74011)
     }
 
     jm_HackRotationSpriteIndexedAnimation_setFrame_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -188,7 +188,7 @@ return ($h, JNull)
     jm_HackRotationSpriteIndexedAnimation_getFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HackRotationSpriteIndexedAnimation_getFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74155 = JR.as_i({
+jrN74168 = JR.as_i({
 ja18_0 = {
 (jh17, jv17) = JR.get_field($h, this, "sprite")
 $h = jh17
@@ -201,7 +201,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74155)
+return ($h, jrN74168)
     }
 
     jm_HackRotationSpriteIndexedAnimation_setSequence_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -214,7 +214,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_HackRotationSpriteIndexedAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HackRotationSpriteIndexedAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74275 = {
+jrN74288 = {
 (jh19, jv19) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh19
 jv19
@@ -222,7 +222,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74275)
+return ($h, jrN74288)
     }
 
     jinit_HackRotationSpriteIndexedAnimation_4 : Heap, JV, List(JV) -> (Heap, JV)

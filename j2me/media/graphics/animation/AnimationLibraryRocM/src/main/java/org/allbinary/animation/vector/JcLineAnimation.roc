@@ -427,7 +427,7 @@ var $h = jh0
     jm_LineAnimation_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LineAnimation_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68862 = {
+jrN68864 = {
 (jh64, jv64) = JR.call_super($h, "Animation", this, "getBasicColorP_0", [])
 $h = jh64
 jv64
@@ -435,7 +435,7 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68862)
+return ($h, jrN68864)
     }
 
     jm_LineAnimation_setBasicColorP_1 : Heap, JV, List(JV) -> (Heap, JV)

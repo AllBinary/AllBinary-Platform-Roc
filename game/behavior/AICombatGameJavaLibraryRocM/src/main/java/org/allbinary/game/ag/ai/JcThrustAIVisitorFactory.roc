@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ThrustAIVisitorFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThrustAIVisitorFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66024 = {
+jrN66025 = {
 (jh3, jv3) = JR.get_static($h, "ThrustAIVisitorFactory", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66024)
+return ($h, jrN66025)
     }
 
     jinit_ThrustAIVisitorFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

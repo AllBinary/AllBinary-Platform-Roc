@@ -103,7 +103,7 @@ return ($h, JNull)
     jm_GameKeyEventFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyEventFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67887 = JR.eq({
+jcN67889 = JR.eq({
 (jh14, jv14) = JR.get_static($h, "GameKeyEventFactory", "instance")
 $h = jh14
 jv14
@@ -120,7 +120,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67887) {
+if JR.truth(jcN67889) {
 _ = {
 ja18_2 = {
 (jh17, jv17) = JR.new($h, "GameKeyEventFactory", [])
@@ -135,7 +135,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN67980 = {
+jrN67982 = {
 (jh19, jv19) = JR.get_static($h, "GameKeyEventFactory", "instance")
 $h = jh19
 jv19
@@ -143,7 +143,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67980)
+return ($h, jrN67982)
     }
 
     jm_GameKeyEventFactory_init_0 : Heap, JV, List(JV) -> (Heap, JV)

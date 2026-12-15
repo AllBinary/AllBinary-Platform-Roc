@@ -89,7 +89,7 @@ return ($h, JNull)
     jm_CollidableDestroyableDamageableLayer_getNullInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableDestroyableDamageableLayer_getNullInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN77900 = JR.eq({
+jcN77926 = JR.eq({
 (jh11, jv11) = JR.get_static($h, "CollidableDestroyableDamageableLayer", "NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER")
 $h = jh11
 jv11
@@ -106,7 +106,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77900) {
+if JR.truth(jcN77926) {
 _ = {
 ja21_2 = {
 ja20_1 = [{
@@ -148,7 +148,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN78076 = {
+jrN78102 = {
 (jh22, jv22) = JR.get_static($h, "CollidableDestroyableDamageableLayer", "NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER")
 $h = jh22
 jv22
@@ -156,7 +156,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78076)
+return ($h, jrN78102)
     }
 
     jm_CollidableDestroyableDamageableLayer_initPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -239,7 +239,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_damage = JR.as_i(JR.arg(jargs, 0))
 var $l_damageType = JR.as_i(JR.arg(jargs, 1))
-jtN79231 = {
+jtN79257 = {
 ja33_1 = [{
 ja32_0 = {
 (jh31, jv31) = JR.get_inherited($h, this, "CollidableDestroyableDamageableLayer", "commonStrings")
@@ -254,7 +254,7 @@ jv32
 $h = jh33
 jv33
 }
-$h = JR.throw($h, jtN79231)
+$h = JR.throw($h, jtN79257)
 return ($h, JNull)
     }
 
@@ -262,7 +262,7 @@ return ($h, JNull)
     jm_CollidableDestroyableDamageableLayer_getDamage_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_damageType = JR.as_i(JR.arg(jargs, 0))
-jtN79359 = {
+jtN79385 = {
 ja36_1 = [{
 ja35_0 = {
 (jh34, jv34) = JR.get_inherited($h, this, "CollidableDestroyableDamageableLayer", "commonStrings")
@@ -277,14 +277,14 @@ jv35
 $h = jh36
 jv36
 }
-$h = JR.throw($h, jtN79359)
+$h = JR.throw($h, jtN79385)
 return ($h, JNull)
     }
 
     jm_CollidableDestroyableDamageableLayer_isDestroyed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableDestroyableDamageableLayer_isDestroyed_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN79468 = {
+jtN79494 = {
 ja39_1 = [{
 ja38_0 = {
 (jh37, jv37) = JR.get_inherited($h, this, "CollidableDestroyableDamageableLayer", "commonStrings")
@@ -299,14 +299,14 @@ jv38
 $h = jh39
 jv39
 }
-$h = JR.throw($h, jtN79468)
+$h = JR.throw($h, jtN79494)
 return ($h, JNull)
     }
 
     jm_CollidableDestroyableDamageableLayer_getGroupInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableDestroyableDamageableLayer_getGroupInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79554 = {
+jrN79580 = {
 (jh40, jv40) = JR.get_field($h, this, "groupInterface")
 $h = jh40
 jv40
@@ -314,7 +314,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79554)
+return ($h, jrN79580)
     }
 
     jm_CollidableDestroyableDamageableLayer_setGroupInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -344,7 +344,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN79732 = JR.eq({
+jcN79758 = JR.eq({
 (jh43, jv43) = JR.get_field($h, this, "allBinaryGameLayerManagerP")
 $h = jh43
 jv43
@@ -352,13 +352,13 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79732) {
-jtN79759 = {
+if JR.truth(jcN79758) {
+jtN79785 = {
 (jh44, jv44) = JR.new($h, "RuntimeException", [])
 $h = jh44
 jv44
 }
-$h = JR.throw($h, jtN79759)
+$h = JR.throw($h, jtN79785)
 return ($h, JNull)
 }
 ($h, JNull)
@@ -367,7 +367,7 @@ return ($h, JNull)
     jm_CollidableDestroyableDamageableLayer_isReadyForExplosion_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableDestroyableDamageableLayer_isReadyForExplosion_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79845 = {
+jrN79871 = {
 (jh45, jv45) = JR.get_field($h, this, "readyForExplosion")
 $h = jh45
 jv45
@@ -375,7 +375,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79845)
+return ($h, jrN79871)
     }
 
     jm_CollidableDestroyableDamageableLayer_setReadyForExplosion_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -396,7 +396,7 @@ return ($h, JNull)
     jm_CollidableDestroyableDamageableLayer_getInitWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableDestroyableDamageableLayer_getInitWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79970 = JR.as_i({
+jrN79996 = JR.as_i({
 (jh47, jv47) = JR.get_field($h, this, "initWidth")
 $h = jh47
 jv47
@@ -404,13 +404,13 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79970)
+return ($h, jrN79996)
     }
 
     jm_CollidableDestroyableDamageableLayer_getInitHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableDestroyableDamageableLayer_getInitHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80011 = JR.as_i({
+jrN80037 = JR.as_i({
 (jh48, jv48) = JR.get_field($h, this, "initHeight")
 $h = jh48
 jv48
@@ -418,13 +418,13 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80011)
+return ($h, jrN80037)
     }
 
     jm_CollidableDestroyableDamageableLayer_getInitX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableDestroyableDamageableLayer_getInitX_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80052 = JR.as_i({
+jrN80078 = JR.as_i({
 (jh49, jv49) = JR.get_field($h, this, "initX")
 $h = jh49
 jv49
@@ -432,13 +432,13 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80052)
+return ($h, jrN80078)
     }
 
     jm_CollidableDestroyableDamageableLayer_getInitY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableDestroyableDamageableLayer_getInitY_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80093 = JR.as_i({
+jrN80119 = JR.as_i({
 (jh50, jv50) = JR.get_field($h, this, "initY")
 $h = jh50
 jv50
@@ -446,7 +446,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80093)
+return ($h, jrN80119)
     }
 
     jm_CollidableDestroyableDamageableLayer_up_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -589,7 +589,7 @@ var $l_destroyedEvent = JR.arg(jargs, 0)
     jm_CollidableDestroyableDamageableLayer_getPickupBehavior_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableDestroyableDamageableLayer_getPickupBehavior_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN81434 = {
+jrN81460 = {
 (jh51, jv51) = JR.get_field($h, this, "pickupBehavior")
 $h = jh51
 jv51
@@ -597,7 +597,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81434)
+return ($h, jrN81460)
     }
 
     jm_CollidableDestroyableDamageableLayer_setPickupBehavior_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -640,7 +640,7 @@ return ($h, JNull)
     jm_CollidableDestroyableDamageableLayer_getPartInterfaceArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableDestroyableDamageableLayer_getPartInterfaceArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN81725 = {
+jrN81751 = {
 (jh54, jv54) = JR.get_field($h, this, "partInterfaceArrayP")
 $h = jh54
 jv54
@@ -648,7 +648,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81725)
+return ($h, jrN81751)
     }
 
     jm_CollidableDestroyableDamageableLayer_toStringAppend_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -989,7 +989,7 @@ jv98
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN82986 = {
+jrN83012 = {
 (jh99, jv99) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh99
 jv99
@@ -997,7 +997,7 @@ jv99
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82986)
+return ($h, jrN83012)
     }
 
     jinit_CollidableDestroyableDamageableLayer_4 : Heap, JV, List(JV) -> (Heap, JV)

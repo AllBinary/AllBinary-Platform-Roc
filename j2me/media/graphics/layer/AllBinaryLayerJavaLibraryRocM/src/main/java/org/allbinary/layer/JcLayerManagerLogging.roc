@@ -124,7 +124,7 @@ return ($h, JNull)
     jm_LayerManagerLogging_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LayerManagerLogging_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70221 = {
+jrN70228 = {
 (jh15, jv15) = JR.get_static($h, "LayerManagerLogging", "instance")
 $h = jh15
 jv15
@@ -132,7 +132,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70221)
+return ($h, jrN70228)
     }
 
     jm_LayerManagerLogging_append_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -619,7 +619,7 @@ return ($h, JNull)
 }
 } else {
 if JR.truth($l_result) {
-jcN72046 = {
+jcN72053 = {
 (jh101, jv101) = JR.get_static($h, "LayerManagerLogging", "removeFailed")
 $h = jh101
 jv101
@@ -627,7 +627,7 @@ jv101
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72046) {
+if JR.truth(jcN72053) {
 _ = {
 ja105_0 = {
 (jh102, jv102) = JR.get_field($h, this, "stringBuilder")

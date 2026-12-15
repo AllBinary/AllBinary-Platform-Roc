@@ -63,7 +63,7 @@ return ($h, JNull)
     jm_LayerManagerEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LayerManagerEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67931 = {
+jrN67937 = {
 (jh7, jv7) = JR.get_static($h, "LayerManagerEventHandler", "instance")
 $h = jh7
 jv7
@@ -71,14 +71,14 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67931)
+return ($h, jrN67937)
     }
 
     jm_LayerManagerEventHandler_addListener_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LayerManagerEventHandler_addListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerManagerEventListener = JR.arg(jargs, 0)
-jcN68049 = JR.not({
+jcN68055 = JR.not({
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "list")
 $h = jh8
@@ -91,7 +91,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68049) {
+if JR.truth(jcN68055) {
 _ = {
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "list")
@@ -220,9 +220,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68518, jxN68518) = JR.take_exc($h)
-$h = jhN68518
-var $l_e = jxN68518
+(jhN68524, jxN68524) = JR.take_exc($h)
+$h = jhN68524
+var $l_e = jxN68524
 _ = {
 ja29_0 = {
 (jh24, jv24) = JR.get_inherited($h, this, "LayerManagerEventHandler", "logUtil")
@@ -335,9 +335,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69010, jxN69010) = JR.take_exc($h)
-$h = jhN69010
-var $l_e = jxN69010
+(jhN69016, jxN69016) = JR.take_exc($h)
+$h = jhN69016
+var $l_e = jxN69016
 _ = {
 ja42_0 = {
 (jh37, jv37) = JR.get_inherited($h, this, "LayerManagerEventHandler", "logUtil")
@@ -395,7 +395,7 @@ var $l_eventListenerInterface = JNull
 var $l_layerManagerEventListenerInterface = JNull
 var $l_listenerIndex = JR.as_i(JI(0))
 while Bool.True {
-jcN69602 = JR.lt($l_listenerIndex, {
+jcN69608 = JR.lt($l_listenerIndex, {
 (jh44, jv44) = JR.call($h, $l_eventListenerInterfaceList, "size_0", [])
 $h = jh44
 jv44
@@ -403,7 +403,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN69602) {
+if !JR.truth(jcN69608) {
 break
 }
 while Bool.True {
@@ -432,9 +432,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69473, jxN69473) = JR.take_exc($h)
-$h = jhN69473
-var $l_e = jxN69473
+(jhN69479, jxN69479) = JR.take_exc($h)
+$h = jhN69479
+var $l_e = jxN69479
 _ = {
 ja53_0 = {
 (jh48, jv48) = JR.get_inherited($h, this, "LayerManagerEventHandler", "logUtil")

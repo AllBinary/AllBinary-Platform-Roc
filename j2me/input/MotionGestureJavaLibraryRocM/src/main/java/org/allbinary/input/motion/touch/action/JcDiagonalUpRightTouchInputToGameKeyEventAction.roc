@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_DiagonalUpRightTouchInputToGameKeyEventAction_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DiagonalUpRightTouchInputToGameKeyEventAction_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67332 = JR.eq({
+jcN67339 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "DiagonalUpRightTouchInputToGameKeyEventAction", "instance")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67332) {
+if JR.truth(jcN67339) {
 _ = {
 ja8_2 = {
 (jh7, jv7) = JR.new($h, "DiagonalUpRightTouchInputToGameKeyEventAction", [])
@@ -71,7 +71,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN67425 = {
+jrN67432 = {
 (jh9, jv9) = JR.get_static($h, "DiagonalUpRightTouchInputToGameKeyEventAction", "instance")
 $h = jh9
 jv9
@@ -79,7 +79,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67425)
+return ($h, jrN67432)
     }
 
     jinit_DiagonalUpRightTouchInputToGameKeyEventAction_0 : Heap, JV, List(JV) -> (Heap, JV)

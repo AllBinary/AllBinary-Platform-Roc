@@ -193,7 +193,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN75293 = {
+jrN75301 = {
 (jh22, jv22) = JR.get_static($h, "NoPlayer", "NO_PLAYER")
 $h = jh22
 jv22
@@ -201,7 +201,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75293)
+return ($h, jrN75301)
     }
 
     jm_AllBinaryMediaManager_createPlayer_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -242,7 +242,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN75555 = {
+jrN75563 = {
 (jh28, jv28) = JR.get_static($h, "NoPlayer", "NO_PLAYER")
 $h = jh28
 jv28
@@ -250,7 +250,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75555)
+return ($h, jrN75563)
     }
 
     jm_AllBinaryMediaManager_playTone_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -266,7 +266,7 @@ var $l_volume = JR.as_i(JR.arg(jargs, 2))
     jm_AllBinaryMediaManager_getSupportedContentTypes_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_protocol = JR.arg(jargs, 0)
-jrN75712 = {
+jrN75720 = {
 ja30_0 = {
 (jh29, jv29) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh29
@@ -279,14 +279,14 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75712)
+return ($h, jrN75720)
     }
 
     jm_AllBinaryMediaManager_getSupportedProtocols_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryMediaManager_getSupportedProtocols_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_content_type = JR.arg(jargs, 0)
-jrN75799 = {
+jrN75807 = {
 ja32_0 = {
 (jh31, jv31) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh31
@@ -299,7 +299,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75799)
+return ($h, jrN75807)
     }
 
     jinit_AllBinaryMediaManager_0 : Heap, JV, List(JV) -> (Heap, JV)

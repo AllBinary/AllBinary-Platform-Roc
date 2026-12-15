@@ -159,7 +159,7 @@ return ($h, JZ(Bool.False))
     jm_GameAdStateBase_getAdvertisements_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameAdStateBase_getAdvertisements_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67849 = {
+jrN67850 = {
 (jh7, jv7) = JR.get_field($h, this, "advertisementsP")
 $h = jh7
 jv7
@@ -167,13 +167,13 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67849)
+return ($h, jrN67850)
     }
 
     jm_GameAdStateBase_getAdConfiguration_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameAdStateBase_getAdConfiguration_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67894 = {
+jrN67895 = {
 (jh8, jv8) = JR.get_field($h, this, "adConfigurationP")
 $h = jh8
 jv8
@@ -181,7 +181,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67894)
+return ($h, jrN67895)
     }
 
     jm_GameAdStateBase_isOkayToShowPageAd_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -208,7 +208,7 @@ return ($h, JNull)
     jm_GameAdStateBase_isOkayToShowAds_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameAdStateBase_isOkayToShowAds_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68049 = {
+jrN68050 = {
 (jh10, jv10) = JR.get_field($h, this, "okayToShowAdsP")
 $h = jh10
 jv10
@@ -216,7 +216,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68049)
+return ($h, jrN68050)
     }
 
     jm_GameAdStateBase_isEnabled_0 : Heap, JV, List(JV) -> (Heap, JV)

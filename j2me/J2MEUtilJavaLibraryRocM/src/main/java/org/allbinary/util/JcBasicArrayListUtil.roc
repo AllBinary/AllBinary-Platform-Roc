@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_BasicArrayListUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicArrayListUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67459 = {
+jrN67464 = {
 (jh9, jv9) = JR.get_static($h, "BasicArrayListUtil", "instance")
 $h = jh9
 jv9
@@ -81,7 +81,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67459)
+return ($h, jrN67464)
     }
 
     jm_BasicArrayListUtil_getRandom_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -96,7 +96,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67770 = {
+jrN67775 = {
 ja12_0 = {
 (jh11, jv11) = JR.get_field($h, $l_list, "objectArray")
 $h = jh11
@@ -109,14 +109,14 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67770)
+return ($h, jrN67775)
     }
 
     jm_BasicArrayListUtil_getRandomIndex_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicArrayListUtil_getRandomIndex_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_list = JR.arg(jargs, 0)
-jrN67863 = JR.as_i({
+jrN67868 = JR.as_i({
 ja15_0 = {
 (jh13, jv13) = JR.get_field($h, this, "myRandomFactory")
 $h = jh13
@@ -134,7 +134,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67863)
+return ($h, jrN67868)
     }
 
     jm_BasicArrayListUtil_reverse_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -304,7 +304,7 @@ $jj = 0
 }
 {}
 }
-jrN68860 = {
+jrN68865 = {
 (jh33, jv33) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh33
 jv33
@@ -312,13 +312,13 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68860)
+return ($h, jrN68865)
     }
 
     jm_BasicArrayListUtil_getImmutableInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicArrayListUtil_getImmutableInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68948 = {
+jrN68953 = {
 (jh34, jv34) = JR.get_field($h, this, "immutableInstance")
 $h = jh34
 jv34
@@ -326,7 +326,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68948)
+return ($h, jrN68953)
     }
 
     jm_BasicArrayListUtil_main_1 : Heap, JV, List(JV) -> (Heap, JV)

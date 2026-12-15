@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_TouchMotionGestureFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchMotionGestureFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN66796 = JR.eq({
+jcN66797 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "TouchMotionGestureFactory", "instance")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66796) {
+if JR.truth(jcN66797) {
 _ = {
 ja8_2 = {
 (jh7, jv7) = JR.new($h, "TouchMotionGestureFactory", [])
@@ -71,7 +71,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN66889 = {
+jrN66890 = {
 (jh9, jv9) = JR.get_static($h, "TouchMotionGestureFactory", "instance")
 $h = jh9
 jv9
@@ -79,7 +79,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66889)
+return ($h, jrN66890)
     }
 
     jinit_TouchMotionGestureFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

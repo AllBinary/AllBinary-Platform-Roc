@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_DropCellPositionHistory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DropCellPositionHistory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68816 = {
+jrN68839 = {
 (jh9, jv9) = JR.get_static($h, "DropCellPositionHistory", "SINGLETON")
 $h = jh9
 jv9
@@ -81,7 +81,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68816)
+return ($h, jrN68839)
     }
 
     jm_DropCellPositionHistory_add_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -152,7 +152,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 1364 {
+if $jj == 1370 {
 $jj = 0
 }
 {}
@@ -260,7 +260,7 @@ return ($h, JNull)
 }
 }
 }
-if $jj == 1604 {
+if $jj == 1610 {
 $jj = 0
 }
 ($h, JNull)
@@ -302,7 +302,7 @@ return ($h, JNull)
     jm_DropCellPositionHistory_isCellPositionWithDrop_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellPosition = JR.arg(jargs, 0)
-jrN69907 = {
+jrN69930 = {
 ja34_0 = {
 (jh33, jv33) = JR.get_field($h, this, "positionList")
 $h = jh33
@@ -315,7 +315,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69907)
+return ($h, jrN69930)
     }
 
     jm_DropCellPositionHistory_anyCellPositionWithDrop_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -336,7 +336,7 @@ while Bool.True {
 if !JR.truth(JR.ge($l_index, JI(0))) {
 break
 }
-jcN70002 = {
+jcN70025 = {
 ja37_2 = [{
 (jh36, jv36) = JR.call($h, $l_list, "get_1", [$l_index])
 $h = jh36
@@ -349,12 +349,12 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70002) {
+if JR.truth(jcN70025) {
 return ($h, JZ(Bool.True))
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 1806 {
+if $jj == 1812 {
 $jj = 0
 }
 {}
@@ -389,7 +389,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70309 = {
+jcN70332 = {
 (jh40, jv40) = JR.call($h, this, "isCellPositionWithDrop_1", [$l_cellPosition])
 $h = jh40
 jv40
@@ -397,17 +397,17 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70309) {
+if JR.truth(jcN70332) {
 return ($h, $l_cellPosition)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 1936 {
+if $jj == 1942 {
 $jj = 0
 }
 {}
 }
-jrN70437 = {
+jrN70460 = {
 ja42_0 = {
 (jh41, jv41) = JR.get_field($h, this, "cellPositionFactory")
 $h = jh41
@@ -420,7 +420,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70437)
+return ($h, jrN70460)
     }
 
     jm_DropCellPositionHistory_getLayerInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -441,7 +441,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.ge($l_index, JI(0))) {
-jrN70622 = {
+jrN70645 = {
 ja46_0 = {
 (jh45, jv45) = JR.get_field($h, this, "layerList")
 $h = jh45
@@ -454,9 +454,9 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70622)
+return ($h, jrN70645)
 } else {
-jrN70595 = {
+jrN70618 = {
 (jh47, jv47) = JR.get_static($h, "AllBinaryLayer", "NULL_ALLBINARY_LAYER")
 $h = jh47
 jv47
@@ -464,7 +464,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70595)
+return ($h, jrN70618)
 }
 ($h, JNull)
     }

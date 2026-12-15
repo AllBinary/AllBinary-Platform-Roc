@@ -97,7 +97,7 @@ return ($h, JNull)
     jm_CompositeShaderUpdater_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompositeShaderUpdater_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69050 = {
+jrN69051 = {
 (jh15, jv15) = JR.get_static($h, "CompositeShaderUpdater", "instanceC")
 $h = jh15
 jv15
@@ -105,7 +105,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69050)
+return ($h, jrN69051)
     }
 
     jm_CompositeShaderUpdater_onSurfaceCreated_3 : Heap, JV, List(JV) -> (Heap, JV)

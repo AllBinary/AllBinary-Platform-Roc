@@ -23,7 +23,7 @@ var $h = jh0
 var $h = jh0
 var $l_inputMappingInterface = JR.arg(jargs, 0)
 var $l_basicColor = JR.arg(jargs, 1)
-jrN66152 = {
+jrN66153 = {
 (jh1, jv1) = JR.new($h, "ProcessPaintable", [])
 $h = jh1
 jv1
@@ -31,7 +31,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66152)
+return ($h, jrN66153)
     }
 
     jinit_TouchButtonsPaintableCompositeFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

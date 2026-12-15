@@ -49,7 +49,7 @@ return ($h, JNull)
     jm_HudCapital_getTotalMoney_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HudCapital_getTotalMoney_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67888 = JR.as_i({
+jrN67890 = JR.as_i({
 ja5_0 = {
 (jh4, jv4) = JR.get_field($h, this, "capitalGraphic")
 $h = jh4
@@ -62,7 +62,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67888)
+return ($h, jrN67890)
     }
 
     jm_HudCapital_addMoney_1 : Heap, JV, List(JV) -> (Heap, JV)

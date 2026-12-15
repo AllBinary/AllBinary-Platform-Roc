@@ -37,7 +37,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67255 = {
+jcN67259 = {
 ja4_0 = $l_features
 ja4_2 = [{
 (jh3, jv3) = JR.get_field($h, $l_sensorFeatureFactory, "ORIENTATION_SENSORS")
@@ -51,16 +51,16 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67255) {
-jtN67480 = {
+if JR.truth(jcN67259) {
+jtN67484 = {
 (jh5, jv5) = JR.new($h, "Exception", [JR.s("No Orientation Sensors")])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN67480)
+$h = JR.throw($h, jtN67484)
 return ($h, JNull)
 } else {
-jcN67293 = {
+jcN67297 = {
 ja7_0 = $l_features
 ja7_2 = [{
 (jh6, jv6) = JR.get_field($h, $l_sensorFeatureFactory, "SIMULATED_ORIENTATION_SENSORS")
@@ -74,16 +74,16 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67293) {
-jtN67449 = {
+if JR.truth(jcN67297) {
+jtN67453 = {
 (jh8, jv8) = JR.new($h, "Exception", [JR.s("No Simulation Sensors")])
 $h = jh8
 jv8
 }
-$h = JR.throw($h, jtN67449)
+$h = JR.throw($h, jtN67453)
 return ($h, JNull)
 } else {
-jcN67331 = {
+jcN67335 = {
 ja10_0 = $l_features
 ja10_2 = [{
 (jh9, jv9) = JR.get_field($h, $l_sensorFeatureFactory, "NO_ORIENTATION")
@@ -97,7 +97,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67331) {
+if JR.truth(jcN67335) {
 _ = {
 ja12_2 = {
 (jh11, jv11) = JR.new($h, "NoAccelerometerSensor", [])
@@ -112,12 +112,12 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN67374 = {
+jtN67378 = {
 (jh13, jv13) = JR.new($h, "Exception", [JR.s("Not Such SensorFeature")])
 $h = jh13
 jv13
 }
-$h = JR.throw($h, jtN67374)
+$h = JR.throw($h, jtN67378)
 return ($h, JNull)
 }
 }
@@ -128,7 +128,7 @@ return ($h, JNull)
     jm_AccelerometerSensorFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AccelerometerSensorFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67546 = {
+jrN67550 = {
 (jh14, jv14) = JR.get_static($h, "AccelerometerSensorFactory", "allBinaryAccelerometerSensor")
 $h = jh14
 jv14
@@ -136,7 +136,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67546)
+return ($h, jrN67550)
     }
 
     jinit_AccelerometerSensorFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

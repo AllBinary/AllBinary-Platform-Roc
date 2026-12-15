@@ -50,7 +50,7 @@ return ($h, JNull)
     jm_OrderedIntArrayPermutationUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OrderedIntArrayPermutationUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66694 = {
+jrN66697 = {
 (jh5, jv5) = JR.get_static($h, "OrderedIntArrayPermutationUtil", "instance")
 $h = jh5
 jv5
@@ -58,7 +58,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66694)
+return ($h, jrN66697)
     }
 
     jm_OrderedIntArrayPermutationUtil_getNext_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -76,7 +76,7 @@ return ($h, JNull)
 }
 var $l_i = JR.as_i(JR.sub($l_length, JI(1)))
 while Bool.True {
-jcN66969 = JR.ge({
+jcN66972 = JR.ge({
 (jh7, jv7) = JR.aget($h, $l_data, JR.sub($l_i, JI(1)))
 $h = jh7
 jv7
@@ -88,7 +88,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN66969) {
+if !JR.truth(jcN66972) {
 break
 }
 $l_i = JR.as_i(JR.sub($l_i, JI(1)))
@@ -98,7 +98,7 @@ $jj = 0
 }
 var $l_j = JR.as_i($l_length)
 while Bool.True {
-jcN67099 = JR.le({
+jcN67102 = JR.le({
 (jh9, jv9) = JR.aget($h, $l_data, JR.sub($l_j, JI(1)))
 $h = jh9
 jv9
@@ -110,7 +110,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN67099) {
+if !JR.truth(jcN67102) {
 break
 }
 $l_j = JR.as_i(JR.sub($l_j, JI(1)))

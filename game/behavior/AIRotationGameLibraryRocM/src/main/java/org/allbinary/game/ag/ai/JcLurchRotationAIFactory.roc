@@ -24,7 +24,7 @@ var $h = jh0
 var $l_hashtable = JR.arg(jargs, 0)
 var $l_ownerLayerInterface = JR.arg(jargs, 1)
 var $l_gameInput = JR.arg(jargs, 2)
-jrN70267 = {
+jrN70278 = {
 (jh1, jv1) = JR.new($h, "LurchRotationAI", [$l_ownerLayerInterface, $l_gameInput])
 $h = jh1
 jv1
@@ -32,7 +32,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70267)
+return ($h, jrN70278)
     }
 
     jinit_LurchRotationAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -206,7 +206,7 @@ return ($h, JNull)
     jm_NoZBasicConstantVelocityMovement_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoZBasicConstantVelocityMovement_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70938 = {
+jrN70947 = {
 ja28_0 = {
 (jh27, jv27) = JR.get_field($h, this, "velocityProperties")
 $h = jh27
@@ -219,7 +219,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70938)
+return ($h, jrN70947)
     }
 
     jm_NoZBasicConstantVelocityMovement_stop_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -244,7 +244,7 @@ return ($h, JNull)
     jm_NoZBasicConstantVelocityMovement_getVelocityProperties_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoZBasicConstantVelocityMovement_getVelocityProperties_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71050 = {
+jrN71059 = {
 (jh31, jv31) = JR.get_field($h, this, "velocityProperties")
 $h = jh31
 jv31
@@ -252,7 +252,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71050)
+return ($h, jrN71059)
     }
 
     jm_NoZBasicConstantVelocityMovement_setVelocityProperties_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -288,7 +288,7 @@ return ($h, JNull)
     jm_NoZBasicConstantVelocityMovement_getSpeedBasicDecimal_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoZBasicConstantVelocityMovement_getSpeedBasicDecimal_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71252 = {
+jrN71261 = {
 (jh34, jv34) = JR.get_field($h, this, "speedBasicDecimal")
 $h = jh34
 jv34
@@ -296,7 +296,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71252)
+return ($h, jrN71261)
     }
 
     jinit_NoZBasicConstantVelocityMovement_2 : Heap, JV, List(JV) -> (Heap, JV)

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_PathFindingInfoFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PathFindingInfoFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70600 = {
+jrN70614 = {
 (jh3, jv3) = JR.get_static($h, "PathFindingInfoFactory", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70600)
+return ($h, jrN70614)
     }
 
     jm_PathFindingInfoFactory_initMax_1 : Heap, JV, List(JV) -> (Heap, JV)

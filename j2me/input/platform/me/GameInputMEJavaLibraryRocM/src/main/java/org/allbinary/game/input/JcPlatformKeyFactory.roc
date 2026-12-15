@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_PlatformKeyFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67183 = JR.eq({
+jcN67185 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "PlatformKeyFactory", "instance")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67183) {
+if JR.truth(jcN67185) {
 _ = {
 ja8_2 = {
 (jh7, jv7) = JR.new($h, "PlatformKeyFactory", [])
@@ -71,7 +71,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN67276 = {
+jrN67278 = {
 (jh9, jv9) = JR.get_static($h, "PlatformKeyFactory", "instance")
 $h = jh9
 jv9
@@ -79,14 +79,14 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67276)
+return ($h, jrN67278)
     }
 
     jm_PlatformKeyFactory_getString_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_getString_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_keyCode = JR.as_i(JR.arg(jargs, 0))
-jrN67342 = {
+jrN67344 = {
 (jh10, jv10) = JR.call_static($h, "J2MEGameKey", "getString_1", [$l_keyCode])
 $h = jh10
 jv10
@@ -94,14 +94,14 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67342)
+return ($h, jrN67344)
     }
 
     jm_PlatformKeyFactory_isSubmission_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isSubmission_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN67419 = {
+jrN67421 = {
 ja12_0 = {
 (jh11, jv11) = JR.call_static($h, "J2MEKeyFactory", "getInstance_0", [])
 $h = jh11
@@ -114,14 +114,14 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67419)
+return ($h, jrN67421)
     }
 
     jm_PlatformKeyFactory_isDelete_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isDelete_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN67504 = {
+jrN67506 = {
 ja14_0 = {
 (jh13, jv13) = JR.call_static($h, "J2MEKeyFactory", "getInstance_0", [])
 $h = jh13
@@ -134,14 +134,14 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67504)
+return ($h, jrN67506)
     }
 
     jm_PlatformKeyFactory_isBackSpace_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isBackSpace_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN67589 = {
+jrN67591 = {
 ja16_0 = {
 (jh15, jv15) = JR.call_static($h, "J2MEKeyFactory", "getInstance_0", [])
 $h = jh15
@@ -154,14 +154,14 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67589)
+return ($h, jrN67591)
     }
 
     jm_PlatformKeyFactory_isLeft_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isLeft_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN67674 = {
+jrN67676 = {
 ja18_0 = {
 (jh17, jv17) = JR.call_static($h, "J2MEKeyFactory", "getInstance_0", [])
 $h = jh17
@@ -174,14 +174,14 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67674)
+return ($h, jrN67676)
     }
 
     jm_PlatformKeyFactory_isRight_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isRight_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN67759 = {
+jrN67761 = {
 ja20_0 = {
 (jh19, jv19) = JR.call_static($h, "J2MEKeyFactory", "getInstance_0", [])
 $h = jh19
@@ -194,14 +194,14 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67759)
+return ($h, jrN67761)
     }
 
     jm_PlatformKeyFactory_isUp_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isUp_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN67844 = {
+jrN67846 = {
 ja22_0 = {
 (jh21, jv21) = JR.call_static($h, "J2MEKeyFactory", "getInstance_0", [])
 $h = jh21
@@ -214,14 +214,14 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67844)
+return ($h, jrN67846)
     }
 
     jm_PlatformKeyFactory_isDown_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isDown_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN67929 = {
+jrN67931 = {
 ja24_0 = {
 (jh23, jv23) = JR.call_static($h, "J2MEKeyFactory", "getInstance_0", [])
 $h = jh23
@@ -234,14 +234,14 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67929)
+return ($h, jrN67931)
     }
 
     jm_PlatformKeyFactory_isEnter_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isEnter_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN68014 = {
+jrN68016 = {
 ja26_0 = {
 (jh25, jv25) = JR.call_static($h, "J2MEKeyFactory", "getInstance_0", [])
 $h = jh25
@@ -254,7 +254,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68014)
+return ($h, jrN68016)
     }
 
     jinit_PlatformKeyFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

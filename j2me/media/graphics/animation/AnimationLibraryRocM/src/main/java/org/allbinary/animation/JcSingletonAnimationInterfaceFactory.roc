@@ -22,7 +22,7 @@ var $h = jh0
     jm_SingletonAnimationInterfaceFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_instanceId = JR.as_i(JR.arg(jargs, 0))
-jrN66686 = {
+jrN66687 = {
 (jh1, jv1) = JR.get_field($h, this, "animationInterface")
 $h = jh1
 jv1
@@ -30,14 +30,14 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66686)
+return ($h, jrN66687)
     }
 
     jm_SingletonAnimationInterfaceFactory_getInstanceAnimation_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SingletonAnimationInterfaceFactory_getInstanceAnimation_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_animationInterface = JR.arg(jargs, 0)
-jrN66776 = {
+jrN66777 = {
 (jh2, jv2) = JR.get_field($h, this, "animationInterface")
 $h = jh2
 jv2
@@ -45,7 +45,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66776)
+return ($h, jrN66777)
     }
 
     jm_SingletonAnimationInterfaceFactory_setInitialScale_1 : Heap, JV, List(JV) -> (Heap, JV)

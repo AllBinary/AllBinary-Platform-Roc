@@ -76,7 +76,7 @@ return ($h, JNull)
     jm_BuildingInfoHudPaintable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingInfoHudPaintable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79289 = {
+jrN79339 = {
 (jh9, jv9) = JR.get_static($h, "BuildingInfoHudPaintable", "instance")
 $h = jh9
 jv9
@@ -84,7 +84,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79289)
+return ($h, jrN79339)
     }
 
     jm_BuildingInfoHudPaintable_updateMeasurement_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -644,9 +644,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN80375, jxN80375) = JR.take_exc($h)
-$h = jhN80375
-var $l_e = jxN80375
+(jhN80425, jxN80425) = JR.take_exc($h)
+$h = jhN80425
+var $l_e = jxN80425
 var $l_commonStrings = {
 (jh89, jv89) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh89
@@ -734,7 +734,7 @@ var $h = jh0
     jm_BuildingInfoHudPaintable_BuildingNumberHud_updateMeasurement_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_graphics = JR.arg(jargs, 0)
-jcN81247 = JR.not({
+jcN81297 = JR.not({
 (jh98, jv98) = JR.get_field($h, this, "positionBeforeMeasurement")
 $h = jh98
 jv98
@@ -742,7 +742,7 @@ jv98
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81247) {
+if JR.truth(jcN81297) {
 _ = {
 (jh99, jv99) = JR.call_super($h, "NumberStringHud", this, "updateMeasurement_1", [$l_graphics])
 $h = jh99
@@ -802,7 +802,7 @@ jv108
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81486 = {
+jcN81536 = {
 (jh109, jv109) = JR.get_field($h, this, "positionBeforeMeasurement")
 $h = jh109
 jv109
@@ -810,7 +810,7 @@ jv109
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81486) {
+if JR.truth(jcN81536) {
 _ = {
 (jh110, jv110) = JR.call_super($h, "NumberStringHud", this, "updateMeasurement_1", [$l_graphics])
 $h = jh110

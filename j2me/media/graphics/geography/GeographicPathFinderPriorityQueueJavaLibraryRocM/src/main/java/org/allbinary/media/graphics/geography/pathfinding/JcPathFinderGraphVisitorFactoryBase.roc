@@ -22,12 +22,12 @@ var $h = jh0
     jm_PathFinderGraphVisitorFactoryBase_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_geographicMapInterface = JR.arg(jargs, 0)
-jtN67887 = {
+jtN67893 = {
 (jh1, jv1) = JR.new($h, "RuntimeException", [])
 $h = jh1
 jv1
 }
-$h = JR.throw($h, jtN67887)
+$h = JR.throw($h, jtN67893)
 return ($h, JNull)
     }
 

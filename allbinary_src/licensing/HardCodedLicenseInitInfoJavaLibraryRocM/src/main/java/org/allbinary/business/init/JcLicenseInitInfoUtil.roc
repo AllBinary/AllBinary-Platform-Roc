@@ -66,7 +66,7 @@ return ($h, JNull)
     jm_LicenseInitInfoUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LicenseInitInfoUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66474 = {
+jrN66475 = {
 (jh7, jv7) = JR.get_static($h, "LicenseInitInfoUtil", "instance")
 $h = jh7
 jv7
@@ -74,7 +74,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66474)
+return ($h, jrN66475)
     }
 
     jm_LicenseInitInfoUtil_setFilePath_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -94,7 +94,7 @@ var $l_initData = JR.arg(jargs, 0)
     jm_LicenseInitInfoUtil_read_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LicenseInitInfoUtil_read_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66799 = {
+jrN66800 = {
 (jh8, jv8) = JR.call($h, this, "readAgain_1", [JI(0)])
 $h = jh8
 jv8
@@ -102,7 +102,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66799)
+return ($h, jrN66800)
     }
 
     jm_LicenseInitInfoUtil_readAgain_1 : Heap, JV, List(JV) -> (Heap, JV)

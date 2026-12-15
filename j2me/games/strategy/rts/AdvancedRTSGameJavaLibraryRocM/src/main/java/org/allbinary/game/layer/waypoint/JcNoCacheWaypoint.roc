@@ -43,7 +43,7 @@ var $h = jh0
     jm_NoCacheWaypoint_getPathsListFromCacheOnly_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_geographicMapCellPosition = JR.arg(jargs, 0)
-jrN79346 = {
+jrN79395 = {
 ja3_0 = {
 (jh2, jv2) = JR.call_static($h, "BasicArrayListUtil", "getInstance_0", [])
 $h = jh2
@@ -56,14 +56,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79346)
+return ($h, jrN79395)
     }
 
     jm_NoCacheWaypoint_getPathsListRunnable_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoCacheWaypoint_getPathsListRunnable_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_geographicMapCellPosition = JR.arg(jargs, 0)
-jrN79453 = {
+jrN79502 = {
 (jh4, jv4) = JR.call($h, this, "createPaths_1", [$l_geographicMapCellPosition])
 $h = jh4
 jv4
@@ -71,7 +71,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79453)
+return ($h, jrN79502)
     }
 
     jm_NoCacheWaypoint_getEndGeographicMapCellPosition_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -132,7 +132,7 @@ break
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 5132 {
+if $jj == 5138 {
 $jj = 0
 }
 {}
@@ -154,7 +154,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_endGeographicMapCellPosition, JNull)) {
-jrN80067 = {
+jrN80116 = {
 ja13_0 = {
 (jh12, jv12) = JR.call_static($h, "BasicArrayListUtil", "getInstance_0", [])
 $h = jh12
@@ -167,10 +167,10 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80067)
+return ($h, jrN80116)
 }
 if JR.truth(JR.eq($l_startGeographicMapCellPosition, $l_endGeographicMapCellPosition)) {
-jcN80131 = {
+jcN80180 = {
 ja15_0 = {
 (jh14, jv14) = JR.get_field($h, this, "ownerLayer")
 $h = jh14
@@ -183,8 +183,8 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80131) {
-jrN80205 = {
+if JR.truth(jcN80180) {
+jrN80254 = {
 ja17_0 = {
 (jh16, jv16) = JR.call_static($h, "BasicArrayListUtil", "getInstance_0", [])
 $h = jh16
@@ -197,9 +197,9 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80205)
+return ($h, jrN80254)
 } else {
-jtN80158 = {
+jtN80207 = {
 ja19_1 = [{
 (jh18, jv18) = JR.concat($h, JR.s("Start should not be End: "), $l_endGeographicMapCellPosition)
 $h = jh18
@@ -209,7 +209,7 @@ jv18
 $h = jh19
 jv19
 }
-$h = JR.throw($h, jtN80158)
+$h = JR.throw($h, jtN80207)
 return ($h, JNull)
 }
 }
@@ -351,7 +351,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80932 = JR.lt({
+jcN80981 = JR.lt({
 (jh41, jv41) = JR.call($h, $l_list, "size_0", [])
 $h = jh41
 jv41
@@ -359,13 +359,13 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80932) {
-jtN80965 = {
+if JR.truth(jcN80981) {
+jtN81014 = {
 (jh42, jv42) = JR.new($h, "Exception", [JR.s("Path may have been cleared by clearing caching")])
 $h = jh42
 jv42
 }
-$h = JR.throw($h, jtN80965)
+$h = JR.throw($h, jtN81014)
 return ($h, JNull)
 }
 return ($h, $l_list)
@@ -427,7 +427,7 @@ return ($h, JNull)
 var $h = jh0
 var $jj = 0
 var $l_unitLayer = JR.arg(jargs, 0)
-jcN81321 = JR.ne({
+jcN81370 = JR.ne({
 ja49_0 = {
 (jh48, jv48) = JR.call($h, $l_unitLayer, "getGroupInterface_0", [])
 $h = jh48
@@ -454,7 +454,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81321) {
+if JR.truth(jcN81370) {
 return ($h, JNull)
 }
 var $l_size = JR.as_i({
@@ -480,7 +480,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN81761 = JR.gt({
+jcN81810 = JR.gt({
 ja57_0 = {
 (jh56, jv56) = JR.call_inherited($h, this, "NoCacheWaypoint", "getConnectedWaypointList_0", [])
 $h = jh56
@@ -493,7 +493,7 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN81761) {
+if !JR.truth(jcN81810) {
 break
 }
 var $l_rtsLayer = {
@@ -509,7 +509,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81611 = {
+jcN81660 = {
 (jh60, jv60) = JR.call($h, $l_rtsLayer, "isDestroyed_0", [])
 $h = jh60
 jv60
@@ -517,7 +517,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81611) {
+if JR.truth(jcN81660) {
 _ = {
 ja62_0 = {
 (jh61, jv61) = JR.call_inherited($h, this, "NoCacheWaypoint", "getConnectedWaypointList_0", [])
@@ -557,7 +557,7 @@ return ($h, JNull)
 break
 }
 }
-if $jj == 6068 {
+if $jj == 6074 {
 $jj = 0
 }
 }

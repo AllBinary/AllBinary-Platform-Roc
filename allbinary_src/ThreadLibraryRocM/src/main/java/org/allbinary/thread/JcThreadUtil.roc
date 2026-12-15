@@ -55,7 +55,7 @@ return ($h, JNull)
     jm_ThreadUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThreadUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68672 = {
+jrN68675 = {
 (jh6, jv6) = JR.get_static($h, "ThreadUtil", "instance")
 $h = jh6
 jv6
@@ -63,14 +63,14 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68672)
+return ($h, jrN68675)
     }
 
     jm_ThreadUtil_isRunning_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThreadUtil_isRunning_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_thread = JR.arg(jargs, 0)
-jcN68764 = (if JR.truth(JR.ne($l_thread, JNull)) {
+jcN68767 = (if JR.truth(JR.ne($l_thread, JNull)) {
 {
 (jh7, jv7) = JR.call($h, $l_thread, "isAlive_0", [])
 $h = jh7
@@ -82,7 +82,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68764) {
+if JR.truth(jcN68767) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -94,7 +94,7 @@ return ($h, JZ(Bool.False))
     jm_ThreadUtil_join_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_thread = JR.arg(jargs, 0)
-jcN68881 = {
+jcN68884 = {
 ja9_0 = {
 (jh8, jv8) = JR.call_static($h, "ThreadUtil", "getInstance_0", [])
 $h = jh8
@@ -107,7 +107,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68881) {
+if JR.truth(jcN68884) {
 _ = {
 ja12_0 = {
 (jh10, jv10) = JR.get_field($h, this, "logUtil")

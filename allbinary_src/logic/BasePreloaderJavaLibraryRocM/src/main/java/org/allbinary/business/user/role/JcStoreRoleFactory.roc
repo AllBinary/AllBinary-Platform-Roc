@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_StoreRoleFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StoreRoleFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66587 = {
+jrN66589 = {
 (jh9, jv9) = JR.get_static($h, "StoreRoleFactory", "instance")
 $h = jh9
 jv9
@@ -81,13 +81,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66587)
+return ($h, jrN66589)
     }
 
     jm_StoreRoleFactory_getRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StoreRoleFactory_getRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67065 = {
+jrN67067 = {
 (jh10, jv10) = JR.get_field($h, this, "roles")
 $h = jh10
 jv10
@@ -95,13 +95,13 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67065)
+return ($h, jrN67067)
     }
 
     jm_StoreRoleFactory_getSubscriberRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StoreRoleFactory_getSubscriberRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67114 = {
+jrN67116 = {
 (jh11, jv11) = JR.get_field($h, this, "subscriberRoles")
 $h = jh11
 jv11
@@ -109,13 +109,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67114)
+return ($h, jrN67116)
     }
 
     jm_StoreRoleFactory_getWholesaleRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StoreRoleFactory_getWholesaleRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67163 = {
+jrN67165 = {
 (jh12, jv12) = JR.get_field($h, this, "wholesaleRoles")
 $h = jh12
 jv12
@@ -123,7 +123,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67163)
+return ($h, jrN67165)
     }
 
     jinit_StoreRoleFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

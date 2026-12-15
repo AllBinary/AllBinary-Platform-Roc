@@ -203,7 +203,7 @@ return ($h, JNull)
     jm_Layer_getXP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Layer_getXP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70156 = JR.as_i({
+jrN70161 = JR.as_i({
 (jh26, jv26) = JR.get_field($h, this, "x")
 $h = jh26
 jv26
@@ -211,13 +211,13 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70156)
+return ($h, jrN70161)
     }
 
     jm_Layer_getYP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Layer_getYP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70197 = JR.as_i({
+jrN70202 = JR.as_i({
 (jh27, jv27) = JR.get_field($h, this, "y")
 $h = jh27
 jv27
@@ -225,13 +225,13 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70197)
+return ($h, jrN70202)
     }
 
     jm_Layer_getZP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Layer_getZP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70238 = JR.as_i({
+jrN70243 = JR.as_i({
 (jh28, jv28) = JR.get_field($h, this, "z")
 $h = jh28
 jv28
@@ -239,13 +239,13 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70238)
+return ($h, jrN70243)
     }
 
     jm_Layer_getWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Layer_getWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70279 = JR.as_i({
+jrN70284 = JR.as_i({
 (jh29, jv29) = JR.get_field($h, this, "width")
 $h = jh29
 jv29
@@ -253,13 +253,13 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70279)
+return ($h, jrN70284)
     }
 
     jm_Layer_getHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Layer_getHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70320 = JR.as_i({
+jrN70325 = JR.as_i({
 (jh30, jv30) = JR.get_field($h, this, "height")
 $h = jh30
 jv30
@@ -267,7 +267,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70320)
+return ($h, jrN70325)
     }
 
     jm_Layer_getDepth_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -294,7 +294,7 @@ return ($h, JNull)
     jm_Layer_isVisible_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Layer_isVisible_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70468 = {
+jrN70473 = {
 (jh32, jv32) = JR.get_field($h, this, "visible")
 $h = jh32
 jv32
@@ -302,7 +302,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70468)
+return ($h, jrN70473)
     }
 
     jm_Layer_paint_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -355,12 +355,12 @@ return ($h, JNull)
 var $h = jh0
 var $l_width = JR.as_i(JR.arg(jargs, 0))
 if JR.truth(JR.lt($l_width, JI(0))) {
-jtN70744 = {
+jtN70749 = {
 (jh39, jv39) = JR.new($h, "IllegalArgumentException", [])
 $h = jh39
 jv39
 }
-$h = JR.throw($h, jtN70744)
+$h = JR.throw($h, jtN70749)
 return ($h, JNull)
 }
 _ = {
@@ -379,12 +379,12 @@ return ($h, JNull)
 var $h = jh0
 var $l_height = JR.as_i(JR.arg(jargs, 0))
 if JR.truth(JR.lt($l_height, JI(0))) {
-jtN70857 = {
+jtN70862 = {
 (jh41, jv41) = JR.new($h, "IllegalArgumentException", [])
 $h = jh41
 jv41
 }
-$h = JR.throw($h, jtN70857)
+$h = JR.throw($h, jtN70862)
 return ($h, JNull)
 }
 _ = {

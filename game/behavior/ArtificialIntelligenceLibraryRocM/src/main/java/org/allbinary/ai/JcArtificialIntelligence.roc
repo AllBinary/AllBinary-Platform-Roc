@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ArtificialIntelligence_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ArtificialIntelligence_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67850 = {
+jrN67854 = {
 (jh3, jv3) = JR.get_static($h, "ArtificialIntelligence", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67850)
+return ($h, jrN67854)
     }
 
     jm_ArtificialIntelligence_processAI_1 : Heap, JV, List(JV) -> (Heap, JV)

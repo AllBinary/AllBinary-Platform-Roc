@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_TechEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TechEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66992 = {
+jrN66994 = {
 (jh3, jv3) = JR.get_static($h, "TechEventHandler", "eventHandler")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66992)
+return ($h, jrN66994)
     }
 
     jm_TechEventHandler_process_2 : Heap, JV, List(JV) -> (Heap, JV)

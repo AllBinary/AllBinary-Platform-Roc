@@ -86,7 +86,7 @@ var $h = jh0
 var $h = jh0
 var $jj = 0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jcN77787 = {
+jcN77808 = {
 ja17_0 = {
 ja14_0 = {
 (jh13, jv13) = JR.get_field($h, this, "inputProbability")
@@ -114,7 +114,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77787) {
+if JR.truth(jcN77808) {
 _ = {
 ja22_2 = JR.as_i({
 ja21_0 = {
@@ -157,7 +157,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77988 = (if JR.truth(JR.ne({
+jcN78009 = (if JR.truth(JR.ne({
 (jh25, jv25) = JR.call_inherited($h, this, "BasicRandomAI", "getLastKey_0", [])
 $h = jh25
 jv25
@@ -188,7 +188,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77988) {
+if JR.truth(jcN78009) {
 $l_repeat = JZ(Bool.True)
 }
 if JR.truth(JR.not($l_repeat)) {
@@ -274,7 +274,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78400 = (if JR.truth(JR.ge({
+jcN78421 = (if JR.truth(JR.ge({
 (jh42, jv42) = JR.alen($h, $l_likelyhoodIntegerArray)
 $h = jh42
 jv42
@@ -290,8 +290,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78400) {
-jcN78466 = (if JR.truth(JR.ge({
+if JR.truth(jcN78421) {
+jcN78487 = (if JR.truth(JR.ge({
 (jh44, jv44) = JR.get_field($h, this, "i_random")
 $h = jh44
 jv44
@@ -325,7 +325,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78466) {
+if JR.truth(jcN78487) {
 _ = {
 (jh50, jv50) = JR.call_inherited($h, this, "BasicRandomAI", "setLastKey_1", [$l_key])
 $h = jh50

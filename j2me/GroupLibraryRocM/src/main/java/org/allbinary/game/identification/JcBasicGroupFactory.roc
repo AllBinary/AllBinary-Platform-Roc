@@ -183,7 +183,7 @@ return ($h, JNull)
     jm_BasicGroupFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGroupFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68418 = JR.eq({
+jcN68423 = JR.eq({
 (jh27, jv27) = JR.get_static($h, "BasicGroupFactory", "instance")
 $h = jh27
 jv27
@@ -200,7 +200,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68418) {
+if JR.truth(jcN68423) {
 _ = {
 ja31_2 = {
 (jh30, jv30) = JR.new($h, "BasicGroupFactory", [])
@@ -215,7 +215,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN68511 = {
+jrN68516 = {
 (jh32, jv32) = JR.get_static($h, "BasicGroupFactory", "instance")
 $h = jh32
 jv32
@@ -223,7 +223,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68511)
+return ($h, jrN68516)
     }
 
     jinit_BasicGroupFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

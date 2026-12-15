@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_SWTJOGLProcessor_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SWTJOGLProcessor_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74513 = {
+jrN74523 = {
 (jh3, jv3) = JR.get_static($h, "SWTJOGLProcessor", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74513)
+return ($h, jrN74523)
     }
 
     jm_SWTJOGLProcessor_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -157,12 +157,12 @@ return ($h, JZ(Bool.True))
 var $h = jh0
 var $l_font = JR.arg(jargs, 0)
 var $l_ch = JR.as_c(JR.arg(jargs, 1))
-jtN75215 = {
+jtN75225 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN75215)
+$h = JR.throw($h, jtN75225)
 return ($h, JNull)
     }
 
@@ -173,12 +173,12 @@ var $l_font = JR.arg(jargs, 0)
 var $l_ch = JR.arg(jargs, 1)
 var $l_offset = JR.as_i(JR.arg(jargs, 2))
 var $l_length = JR.as_i(JR.arg(jargs, 3))
-jtN75290 = {
+jtN75300 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN75290)
+$h = JR.throw($h, jtN75300)
 return ($h, JNull)
     }
 
@@ -187,12 +187,12 @@ return ($h, JNull)
 var $h = jh0
 var $l_font = JR.arg(jargs, 0)
 var $l_str = JR.arg(jargs, 1)
-jtN75396 = {
+jtN75406 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN75396)
+$h = JR.throw($h, jtN75406)
 return ($h, JNull)
     }
 
@@ -203,12 +203,12 @@ var $l_font = JR.arg(jargs, 0)
 var $l_str = JR.arg(jargs, 1)
 var $l_offset = JR.as_i(JR.arg(jargs, 2))
 var $l_len = JR.as_i(JR.arg(jargs, 3))
-jtN75475 = {
+jtN75485 = {
 (jh7, jv7) = JR.new($h, "RuntimeException", [])
 $h = jh7
 jv7
 }
-$h = JR.throw($h, jtN75475)
+$h = JR.throw($h, jtN75485)
 return ($h, JNull)
     }
 

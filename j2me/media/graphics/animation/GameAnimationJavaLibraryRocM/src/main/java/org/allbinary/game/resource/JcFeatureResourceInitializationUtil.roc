@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_FeatureResourceInitializationUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FeatureResourceInitializationUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68101 = {
+jrN68105 = {
 (jh5, jv5) = JR.get_static($h, "FeatureResourceInitializationUtil", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68101)
+return ($h, jrN68105)
     }
 
     jm_FeatureResourceInitializationUtil_init_1 : Heap, JV, List(JV) -> (Heap, JV)

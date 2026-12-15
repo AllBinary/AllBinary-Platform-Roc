@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_InputMappingEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InputMappingEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67237 = {
+jrN67241 = {
 (jh3, jv3) = JR.get_static($h, "InputMappingEventHandler", "gameKeyEventHandler")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67237)
+return ($h, jrN67241)
     }
 
     jm_InputMappingEventHandler_process_2 : Heap, JV, List(JV) -> (Heap, JV)

@@ -107,7 +107,7 @@ return ($h, JNull)
     jm_ImageSwtRotationUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageSwtRotationUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN75188 = {
+jrN75153 = {
 (jh14, jv14) = JR.get_static($h, "ImageSwtRotationUtil", "instance")
 $h = jh14
 jv14
@@ -115,7 +115,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75188)
+return ($h, jrN75153)
     }
 
     jm_ImageSwtRotationUtil_getRotatedImage_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -123,7 +123,7 @@ return ($h, jrN75188)
 var $h = jh0
 var $l_bufferedImage = JR.arg(jargs, 0)
 var $l_totalAngle = JR.as_i(JR.arg(jargs, 1))
-jcN75506 = JR.not({
+jcN75471 = JR.not({
 ja18_0 = {
 (jh15, jv15) = JR.get_field($h, this, "features")
 $h = jh15
@@ -146,7 +146,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75506) {
+if JR.truth(jcN75471) {
 _ = {
 ja23_0 = {
 (jh19, jv19) = JR.get_field($h, this, "logUtil")
@@ -186,7 +186,7 @@ var $l_bufferedImage = JR.arg(jargs, 0)
 var $l_newBufferedImage = JR.arg(jargs, 1)
 var $l_gc = JR.arg(jargs, 2)
 var $l_angle = JR.as_f(JR.arg(jargs, 3))
-jcN75727 = JR.not({
+jcN75692 = JR.not({
 ja27_0 = {
 (jh24, jv24) = JR.get_field($h, this, "features")
 $h = jh24
@@ -209,7 +209,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75727) {
+if JR.truth(jcN75692) {
 _ = {
 ja32_0 = {
 (jh28, jv28) = JR.get_field($h, this, "logUtil")
@@ -249,7 +249,7 @@ var $l_originalSwtImage = JR.arg(jargs, 0)
 var $l_newSwtImage = JR.arg(jargs, 1)
 var $l_gc = JR.arg(jargs, 2)
 var $l_totalAngle = JR.as_i(JR.arg(jargs, 3))
-jrN75996 = {
+jrN75961 = {
 (jh33, jv33) = JR.call($h, this, "getRotatedImage2_4", [$l_originalSwtImage, $l_newSwtImage, $l_gc, $l_totalAngle])
 $h = jh33
 jv33
@@ -257,7 +257,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75996)
+return ($h, jrN75961)
     }
 
     jm_ImageSwtRotationUtil_getRotatedImageSWT_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -267,7 +267,7 @@ var $l_bufferedImage = JR.arg(jargs, 0)
 var $l_newSwtImage = JR.arg(jargs, 1)
 var $l_gc = JR.arg(jargs, 2)
 var $l_totalAngle = JR.as_i(JR.arg(jargs, 3))
-jrN76175 = {
+jrN76140 = {
 (jh34, jv34) = JR.call($h, this, "getRotatedImage2_4", [$l_bufferedImage, $l_newSwtImage, $l_gc, $l_totalAngle])
 $h = jh34
 jv34
@@ -275,7 +275,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76175)
+return ($h, jrN76140)
     }
 
     jm_ImageSwtRotationUtil_getRotatedImages_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -333,7 +333,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 4286 {
+if $jj == 4284 {
 $jj = 0
 }
 {}
@@ -367,7 +367,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76986 = JR.ne({
+jcN76951 = JR.ne({
 (jh42, jv42) = JR.rem($h, $l_size, $l_columns)
 $h = jh42
 jv42
@@ -375,7 +375,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76986) {
+if JR.truth(jcN76951) {
 $l_rows = JR.inc($l_rows)
 }
 var $l_firstBufferedImage = {
@@ -461,7 +461,7 @@ while Bool.True {
 if !JR.truth(JR.lt($l_index, $l_size)) {
 break
 }
-jcN77483 = (if JR.truth(JR.ne({
+jcN77448 = (if JR.truth(JR.ne({
 (jh54, jv54) = JR.div($h, $l_index, JI(9))
 $h = jh54
 jv54
@@ -477,7 +477,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77483) {
+if JR.truth(jcN77448) {
 $l_rowIndex = JR.inc($l_rowIndex)
 $l_columnIndex = JR.as_i(JI(0))
 }
@@ -544,7 +544,7 @@ return ($h, JNull)
 $l_columnIndex = JR.inc($l_columnIndex)
 $l_index = JR.inc($l_index)
 }
-if $jj == 4788 {
+if $jj == 4786 {
 $jj = 0
 }
 {}
@@ -594,12 +594,12 @@ return ($h, this)
             statics: [("instance", JNull)],
             methods: [
                 JR.m("getInstance_0", [], Bool.True, jm_ImageSwtRotationUtil_getInstance_0), 
-                JR.m("getRotatedImage_2", ["Image", "int"], Bool.False, jm_ImageSwtRotationUtil_getRotatedImage_2), 
-                JR.m("getRotatedImage2_4", ["Image", "Image", "GC", "float"], Bool.False, jm_ImageSwtRotationUtil_getRotatedImage2_4), 
-                JR.m("rotateImage_4", ["Image", "Image", "GC", "int"], Bool.False, jm_ImageSwtRotationUtil_rotateImage_4), 
-                JR.m("getRotatedImageSWT_4", ["Image", "Image", "GC", "int"], Bool.False, jm_ImageSwtRotationUtil_getRotatedImageSWT_4), 
-                JR.m("getRotatedImages_3", ["Image", "int", "int"], Bool.False, jm_ImageSwtRotationUtil_getRotatedImages_3), 
-                JR.m("createSpriteImage_1", ["ImageArr"], Bool.False, jm_ImageSwtRotationUtil_createSpriteImage_1), 
+                JR.m("getRotatedImage_2", ["EclipseImage", "int"], Bool.False, jm_ImageSwtRotationUtil_getRotatedImage_2), 
+                JR.m("getRotatedImage2_4", ["EclipseImage", "EclipseImage", "GC", "float"], Bool.False, jm_ImageSwtRotationUtil_getRotatedImage2_4), 
+                JR.m("rotateImage_4", ["EclipseImage", "EclipseImage", "GC", "int"], Bool.False, jm_ImageSwtRotationUtil_rotateImage_4), 
+                JR.m("getRotatedImageSWT_4", ["EclipseImage", "EclipseImage", "GC", "int"], Bool.False, jm_ImageSwtRotationUtil_getRotatedImageSWT_4), 
+                JR.m("getRotatedImages_3", ["EclipseImage", "int", "int"], Bool.False, jm_ImageSwtRotationUtil_getRotatedImages_3), 
+                JR.m("createSpriteImage_1", ["EclipseImageArr"], Bool.False, jm_ImageSwtRotationUtil_createSpriteImage_1), 
                 JR.m("jinit_0", [], Bool.False, jinit_ImageSwtRotationUtil_0)],
             init: jf_ImageSwtRotationUtil,
             clinit: jc_ImageSwtRotationUtil,

@@ -22,7 +22,7 @@ var $h = jh0
     jm_HighScoresCanvasNoInputProcessorFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_highScoresCanvas = JR.arg(jargs, 0)
-jrN77562 = {
+jrN77593 = {
 (jh1, jv1) = JR.new($h, "HighScoresCanvasInputProcessor", [$l_highScoresCanvas])
 $h = jh1
 jv1
@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77562)
+return ($h, jrN77593)
     }
 
     jinit_HighScoresCanvasNoInputProcessorFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

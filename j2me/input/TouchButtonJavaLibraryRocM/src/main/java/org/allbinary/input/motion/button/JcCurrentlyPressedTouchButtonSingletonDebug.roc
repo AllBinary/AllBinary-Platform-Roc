@@ -136,7 +136,7 @@ return ($h, JNull)
     jm_CurrentlyPressedTouchButtonSingletonDebug_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentlyPressedTouchButtonSingletonDebug_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67270 = {
+jrN67273 = {
 (jh18, jv18) = JR.get_static($h, "CurrentlyPressedTouchButtonSingletonDebug", "instanceC")
 $h = jh18
 jv18
@@ -144,7 +144,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67270)
+return ($h, jrN67273)
     }
 
     jm_CurrentlyPressedTouchButtonSingletonDebug_appendTouchButtonInput_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -757,7 +757,7 @@ return ($h, JNull)
     jm_CurrentlyPressedTouchButtonSingletonDebug_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentlyPressedTouchButtonSingletonDebug_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69672 = {
+jrN69675 = {
 (jh108, jv108) = JR.get_field($h, this, "string")
 $h = jh108
 jv108
@@ -765,7 +765,7 @@ jv108
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69672)
+return ($h, jrN69675)
     }
 
     jinit_CurrentlyPressedTouchButtonSingletonDebug_0 : Heap, JV, List(JV) -> (Heap, JV)

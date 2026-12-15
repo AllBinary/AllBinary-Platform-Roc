@@ -21,7 +21,7 @@ var $h = jh0
     jm_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory_createFactory_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory_createFactory_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84609 = {
+jrN84649 = {
 (jh1, jv1) = JR.new($h, "TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory", [JR.s("TouchButton Animations")])
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84609)
+return ($h, jrN84649)
     }
 
     jm_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory_init_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -57,7 +57,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_imageCache = JR.arg(jargs, 0)
 var $l_level = JR.as_i(JR.arg(jargs, 1))
-jcN84915 = {
+jcN84955 = {
 (jh4, jv4) = JR.call_inherited($h, this, "TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory", "isInitialized_0", [])
 $h = jh4
 jv4
@@ -65,7 +65,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84915) {
+if JR.truth(jcN84955) {
 return ($h, JNull)
 }
 var $l_portion = JR.as_i(JI(140))
@@ -109,9 +109,9 @@ return ($h, JNull)
 _ = {
 ja11_0 = $l_progressCanvas
 ja11_2 = [$l_portion, $l_loadingString, {
-jtN85186 = $l_index
-$l_index = JR.inc(jtN85186)
-jtN85186
+jtN85226 = $l_index
+$l_index = JR.inc(jtN85226)
+jtN85226
 }]
 (jh11, jv11) = JR.call($h, ja11_0, "addPortion_3", ja11_2)
 $h = jh11
@@ -326,7 +326,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86323 = {
+jcN86363 = {
 ja42_0 = {
 ja41_0 = {
 (jh40, jv40) = JR.call_static($h, "OperatingSystemFactory", "getInstance_0", [])
@@ -344,7 +344,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86323) {
+if JR.truth(jcN86363) {
 _ = {
 ja45_0 = $l_imageCache
 ja45_2 = [{
@@ -368,9 +368,9 @@ return ($h, JNull)
 _ = {
 ja46_0 = $l_progressCanvas
 ja46_2 = [$l_portion, $l_loadingString, {
-jtN86449 = $l_index
-$l_index = JR.inc(jtN86449)
-jtN86449
+jtN86489 = $l_index
+$l_index = JR.inc(jtN86489)
+jtN86489
 }]
 (jh46, jv46) = JR.call($h, ja46_0, "addPortion_3", ja46_2)
 $h = jh46
@@ -390,9 +390,9 @@ return ($h, JNull)
 _ = {
 ja48_0 = $l_progressCanvas
 ja48_2 = [$l_portion, $l_loadingString, {
-jtN86551 = $l_index
-$l_index = JR.inc(jtN86551)
-jtN86551
+jtN86591 = $l_index
+$l_index = JR.inc(jtN86591)
+jtN86591
 }]
 (jh48, jv48) = JR.call($h, ja48_0, "addPortion_3", ja48_2)
 $h = jh48
@@ -453,9 +453,9 @@ return ($h, JNull)
 _ = {
 ja57_0 = $l_progressCanvas
 ja57_2 = [$l_portion, $l_loadingString, {
-jtN86769 = $l_index
-$l_index = JR.inc(jtN86769)
-jtN86769
+jtN86809 = $l_index
+$l_index = JR.inc(jtN86809)
+jtN86809
 }]
 (jh57, jv57) = JR.call($h, ja57_0, "addPortion_3", ja57_2)
 $h = jh57
@@ -516,9 +516,9 @@ return ($h, JNull)
 _ = {
 ja66_0 = $l_progressCanvas
 ja66_2 = [$l_portion, $l_loadingString, {
-jtN86987 = $l_index
-$l_index = JR.inc(jtN86987)
-jtN86987
+jtN87027 = $l_index
+$l_index = JR.inc(jtN87027)
+jtN87027
 }]
 (jh66, jv66) = JR.call($h, ja66_0, "addPortion_3", ja66_2)
 $h = jh66
@@ -566,9 +566,9 @@ return ($h, JNull)
 _ = {
 ja73_0 = $l_progressCanvas
 ja73_2 = [$l_portion, $l_loadingString, {
-jtN87163 = $l_index
-$l_index = JR.inc(jtN87163)
-jtN87163
+jtN87203 = $l_index
+$l_index = JR.inc(jtN87203)
+jtN87203
 }]
 (jh73, jv73) = JR.call($h, ja73_0, "addPortion_3", ja73_2)
 $h = jh73
@@ -629,9 +629,9 @@ return ($h, JNull)
 _ = {
 ja82_0 = $l_progressCanvas
 ja82_2 = [$l_portion, $l_loadingString, {
-jtN87381 = $l_index
-$l_index = JR.inc(jtN87381)
-jtN87381
+jtN87421 = $l_index
+$l_index = JR.inc(jtN87421)
+jtN87421
 }]
 (jh82, jv82) = JR.call($h, ja82_0, "addPortion_3", ja82_2)
 $h = jh82
@@ -692,9 +692,9 @@ return ($h, JNull)
 _ = {
 ja91_0 = $l_progressCanvas
 ja91_2 = [$l_portion, $l_loadingString, {
-jtN87599 = $l_index
-$l_index = JR.inc(jtN87599)
-jtN87599
+jtN87639 = $l_index
+$l_index = JR.inc(jtN87639)
+jtN87639
 }]
 (jh91, jv91) = JR.call($h, ja91_0, "addPortion_3", ja91_2)
 $h = jh91
@@ -755,9 +755,9 @@ return ($h, JNull)
 _ = {
 ja100_0 = $l_progressCanvas
 ja100_2 = [$l_portion, $l_loadingString, {
-jtN87817 = $l_index
-$l_index = JR.inc(jtN87817)
-jtN87817
+jtN87857 = $l_index
+$l_index = JR.inc(jtN87857)
+jtN87857
 }]
 (jh100, jv100) = JR.call($h, ja100_0, "addPortion_3", ja100_2)
 $h = jh100
@@ -818,9 +818,9 @@ return ($h, JNull)
 _ = {
 ja109_0 = $l_progressCanvas
 ja109_2 = [$l_portion, $l_loadingString, {
-jtN88035 = $l_index
-$l_index = JR.inc(jtN88035)
-jtN88035
+jtN88075 = $l_index
+$l_index = JR.inc(jtN88075)
+jtN88075
 }]
 (jh109, jv109) = JR.call($h, ja109_0, "addPortion_3", ja109_2)
 $h = jh109
@@ -881,9 +881,9 @@ return ($h, JNull)
 _ = {
 ja118_0 = $l_progressCanvas
 ja118_2 = [$l_portion, $l_loadingString, {
-jtN88253 = $l_index
-$l_index = JR.inc(jtN88253)
-jtN88253
+jtN88293 = $l_index
+$l_index = JR.inc(jtN88293)
+jtN88293
 }]
 (jh118, jv118) = JR.call($h, ja118_0, "addPortion_3", ja118_2)
 $h = jh118
@@ -941,7 +941,7 @@ jv126
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN88435 = {
+jcN88475 = {
 ja129_0 = {
 ja128_0 = {
 (jh127, jv127) = JR.call_static($h, "OperatingSystemFactory", "getInstance_0", [])
@@ -959,7 +959,7 @@ jv129
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88435) {
+if JR.truth(jcN88475) {
 var $l_touchButtonStartHintResource = {
 ja132_0 = $l_imageCache
 ja132_2 = [{
@@ -1039,7 +1039,7 @@ jv140
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN88851 = JR.eq($l_level, {
+jcN88891 = JR.eq($l_level, {
 ja142_0 = {
 (jh141, jv141) = JR.get_field($h, $l_resourceLoadingLevelFactory, "LOAD_TOUCH")
 $h = jh141
@@ -1052,10 +1052,10 @@ jv142
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88851) {
+if JR.truth(jcN88891) {
 return ($h, JZ(Bool.True))
 } else {
-jrN88896 = {
+jrN88936 = {
 (jh143, jv143) = JR.call_super($h, "BaseResourceAnimationInterfaceFactoryInterfaceFactory", this, "isLoadingLevel_1", [$l_level])
 $h = jh143
 jv143
@@ -1063,7 +1063,7 @@ jv143
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88896)
+return ($h, jrN88936)
 }
 ($h, JNull)
     }
@@ -1071,7 +1071,7 @@ return ($h, jrN88896)
     jm_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory_isFeature_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory_isFeature_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN89000 = JR.not({
+jcN89040 = JR.not({
 ja147_0 = {
 (jh144, jv144) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh144
@@ -1094,7 +1094,7 @@ jv147
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN89000) {
+if JR.truth(jcN89040) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))

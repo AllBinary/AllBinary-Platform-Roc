@@ -70,7 +70,7 @@ return ($h, JNull)
     jm_PathFindingInfo_getStartPathFindingNodeList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PathFindingInfo_getStartPathFindingNodeList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67479 = {
+jrN67481 = {
 (jh10, jv10) = JR.get_field($h, this, "startPathFindingNodeList")
 $h = jh10
 jv10
@@ -78,13 +78,13 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67479)
+return ($h, jrN67481)
     }
 
     jm_PathFindingInfo_getEndPathFindingNodeList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PathFindingInfo_getEndPathFindingNodeList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67535 = {
+jrN67537 = {
 (jh11, jv11) = JR.get_field($h, this, "endPathFindingNodeList")
 $h = jh11
 jv11
@@ -92,13 +92,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67535)
+return ($h, jrN67537)
     }
 
     jm_PathFindingInfo_getPathFinder_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PathFindingInfo_getPathFinder_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67591 = {
+jrN67593 = {
 (jh12, jv12) = JR.get_field($h, this, "pathFinder")
 $h = jh12
 jv12
@@ -106,7 +106,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67591)
+return ($h, jrN67593)
     }
 
     jm_PathFindingInfo_addStartPathFindingNode_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -167,7 +167,7 @@ return ($h, JNull)
     jm_PathFindingInfo_getPathFindingNodeCostInfoFactoryInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PathFindingInfo_getPathFindingNodeCostInfoFactoryInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67878 = {
+jrN67880 = {
 (jh18, jv18) = JR.get_field($h, this, "pathFindingNodeCostInfoFactoryInterface")
 $h = jh18
 jv18
@@ -175,7 +175,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67878)
+return ($h, jrN67880)
     }
 
     jinit_PathFindingInfo_3 : Heap, JV, List(JV) -> (Heap, JV)

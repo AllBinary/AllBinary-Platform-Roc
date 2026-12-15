@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_UpgradableRTSLayerHudPaintable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UpgradableRTSLayerHudPaintable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77535 = {
+jrN77610 = {
 (jh9, jv9) = JR.get_static($h, "UpgradableRTSLayerHudPaintable", "instance")
 $h = jh9
 jv9
@@ -81,7 +81,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77535)
+return ($h, jrN77610)
     }
 
     jm_UpgradableRTSLayerHudPaintable_updateMeasurement_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -219,7 +219,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78392 = JR.gt({
+jcN78467 = JR.gt({
 (jh30, jv30) = JR.call($h, $l_displayInfoSingleton, "getLastWidth_0", [])
 $h = jh30
 jv30
@@ -227,7 +227,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78392) {
+if JR.truth(jcN78467) {
 _ = {
 ja32_2 = {
 (jh31, jv31) = JR.new($h, "UpgradableWideRTSLayerPaintable", [this])
@@ -336,7 +336,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78976 = JR.lt({
+jcN79051 = JR.lt({
 (jh45, jv45) = JR.get_field($h, this, "percentComplete")
 $h = jh45
 jv45
@@ -344,7 +344,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78976) {
+if JR.truth(jcN79051) {
 _ = {
 (jh46, jv46) = JR.set_field($h, this, "percentCompleteX", JR.as_i(JI(32)))
 $h = jh46
@@ -354,7 +354,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN78999 = JR.lt({
+jcN79074 = JR.lt({
 (jh47, jv47) = JR.get_field($h, this, "percentComplete")
 $h = jh47
 jv47
@@ -362,7 +362,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78999) {
+if JR.truth(jcN79074) {
 _ = {
 (jh48, jv48) = JR.set_field($h, this, "percentCompleteX", JR.as_i(JI(24)))
 $h = jh48
@@ -546,7 +546,7 @@ return ($h, JNull)
     jm_UpgradableRTSLayerHudPaintable_getRtsLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UpgradableRTSLayerHudPaintable_getRtsLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79653 = {
+jrN79728 = {
 (jh75, jv75) = JR.get_field($h, this, "rtsLayer")
 $h = jh75
 jv75
@@ -554,7 +554,7 @@ jv75
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79653)
+return ($h, jrN79728)
     }
 
     jinit_UpgradableRTSLayerHudPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)

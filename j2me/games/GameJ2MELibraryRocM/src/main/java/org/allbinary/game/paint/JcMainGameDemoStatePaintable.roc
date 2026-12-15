@@ -54,7 +54,7 @@ return ($h, JNull)
     jm_MainGameDemoStatePaintable_getOwnershipPaintableInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MainGameDemoStatePaintable_getOwnershipPaintableInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66750 = {
+jrN66752 = {
 (jh5, jv5) = JR.get_field($h, this, "ownershipPaintableInterface")
 $h = jh5
 jv5
@@ -62,13 +62,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66750)
+return ($h, jrN66752)
     }
 
     jm_MainGameDemoStatePaintable_getMenuPaintableInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MainGameDemoStatePaintable_getMenuPaintableInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66799 = {
+jrN66801 = {
 (jh6, jv6) = JR.get_field($h, this, "menuPaintableInterface")
 $h = jh6
 jv6
@@ -76,7 +76,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66799)
+return ($h, jrN66801)
     }
 
     jinit_MainGameDemoStatePaintable_2 : Heap, JV, List(JV) -> (Heap, JV)

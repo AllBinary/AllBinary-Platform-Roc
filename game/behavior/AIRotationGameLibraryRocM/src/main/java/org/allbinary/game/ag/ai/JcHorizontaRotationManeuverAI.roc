@@ -170,7 +170,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80122 = (if JR.truth(JR.le(JR.sub({
+jcN80144 = (if JR.truth(JR.le(JR.sub({
 (jh22, jv22) = JR.call($h, $l_ownerLayerInterface, "getXP_0", [])
 $h = jh22
 jv22
@@ -195,7 +195,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80122) {
+if JR.truth(jcN80144) {
 _ = {
 (jh26, jv26) = JR.call($h, this, "reverse_0", [])
 $h = jh26
@@ -221,7 +221,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80301 = (if JR.truth(JR.gt(JR.add({
+jcN80323 = (if JR.truth(JR.gt(JR.add({
 (jh29, jv29) = JR.call($h, $l_ownerLayerInterface, "getX2_0", [])
 $h = jh29
 jv29
@@ -250,7 +250,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80301) {
+if JR.truth(jcN80323) {
 _ = {
 (jh34, jv34) = JR.call($h, this, "reverse_0", [])
 $h = jh34
@@ -289,7 +289,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80506 = (if JR.truth(JR.eq({
+jcN80528 = (if JR.truth(JR.eq({
 ja40_0 = $l_index
 ja40_1 = {
 (jh39, jv39) = JR.get_field($h, this, "currentSpeedDivisor")
@@ -311,7 +311,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80506) {
+if JR.truth(jcN80528) {
 _ = {
 ja43_3 = [{
 (jh42, jv42) = JR.get_static($h, "Canvas", "UP")
@@ -372,7 +372,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80699 = JR.eq($l_frame, {
+jcN80721 = JR.eq($l_frame, {
 ja53_0 = {
 (jh52, jv52) = JR.get_field($h, $l_angleIncrementInfo, "LEFT_FRAME")
 $h = jh52
@@ -385,7 +385,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80699) {
+if JR.truth(jcN80721) {
 _ = {
 ja55_3 = [{
 (jh54, jv54) = JR.get_static($h, "Canvas", "KEY_NUM0")
@@ -400,7 +400,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN80739 = JR.eq($l_frame, {
+jcN80761 = JR.eq($l_frame, {
 ja57_0 = {
 (jh56, jv56) = JR.get_field($h, $l_angleIncrementInfo, "RIGHT_FRAME")
 $h = jh56
@@ -413,7 +413,7 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80739) {
+if JR.truth(jcN80761) {
 _ = {
 ja59_3 = [{
 (jh58, jv58) = JR.get_static($h, "Canvas", "KEY_POUND")
@@ -469,7 +469,7 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81105 = JR.eq($l_frame, {
+jcN81127 = JR.eq($l_frame, {
 ja66_0 = {
 (jh65, jv65) = JR.get_field($h, $l_angleIncrementInfo, "LEFT_FRAME")
 $h = jh65
@@ -482,7 +482,7 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81105) {
+if JR.truth(jcN81127) {
 var $l_rotationAnimationInterfaceCompositeInterface = {
 (jh67, jv67) = JR.call_inherited($h, this, "HorizontaRotationManeuverAI", "getOwnerLayerInterface_0", [])
 $h = jh67
@@ -524,7 +524,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN81145 = JR.eq($l_frame, {
+jcN81167 = JR.eq($l_frame, {
 ja74_0 = {
 (jh73, jv73) = JR.get_field($h, $l_angleIncrementInfo, "RIGHT_FRAME")
 $h = jh73
@@ -537,7 +537,7 @@ jv74
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81145) {
+if JR.truth(jcN81167) {
 var $l_rotationAnimationInterfaceCompositeInterface = {
 (jh75, jv75) = JR.call_inherited($h, this, "HorizontaRotationManeuverAI", "getOwnerLayerInterface_0", [])
 $h = jh75
@@ -586,7 +586,7 @@ return ($h, JNull)
     jm_HorizontaRotationManeuverAI_accelerate_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HorizontaRotationManeuverAI_accelerate_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN81488 = JR.gt({
+jcN81510 = JR.gt({
 (jh81, jv81) = JR.get_field($h, this, "currentSpeedDivisor")
 $h = jh81
 jv81
@@ -594,7 +594,7 @@ jv81
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81488) {
+if JR.truth(jcN81510) {
 _ = {
 ja83_2 = JR.dec({
 (jh82, jv82) = JR.get_field($h, this, "currentSpeedDivisor")
@@ -639,7 +639,7 @@ jv86
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81698 = JR.gt(JR.add({
+jcN81720 = JR.gt(JR.add({
 (jh87, jv87) = JR.call($h, $l_ownerLayerInterface, "getY2_0", [])
 $h = jh87
 jv87
@@ -655,7 +655,7 @@ jv89
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81698) {
+if JR.truth(jcN81720) {
 $l_y = JR.as_i(JI(0))
 } else {
 $l_y = JR.cast_like($l_y, JR.add($l_y, JR.add({
@@ -691,7 +691,7 @@ return ($h, JNull)
     jm_HorizontaRotationManeuverAI_getId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HorizontaRotationManeuverAI_getId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN81925 = JR.as_i({
+jrN81947 = JR.as_i({
 (jh94, jv94) = JR.get_static($h, "ArtificialIntelligence", "AI_ID")
 $h = jh94
 jv94
@@ -699,7 +699,7 @@ jv94
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81925)
+return ($h, jrN81947)
     }
 
     jinit_HorizontaRotationManeuverAI_2 : Heap, JV, List(JV) -> (Heap, JV)

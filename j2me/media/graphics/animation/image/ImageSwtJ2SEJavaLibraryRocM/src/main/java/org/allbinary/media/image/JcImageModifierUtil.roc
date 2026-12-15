@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_ImageModifierUtil_getInstanceOrCreate_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageModifierUtil_getInstanceOrCreate_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73821 = {
+jrN74506 = {
 (jh9, jv9) = JR.get_static($h, "ImageModifierUtil", "instance")
 $h = jh9
 jv9
@@ -81,7 +81,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73821)
+return ($h, jrN74506)
     }
 
     jm_ImageModifierUtil_setBasicColorP_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -100,7 +100,7 @@ var $l_image = JR.arg(jargs, 1)
 var $l_imageIndex = JR.as_i(JR.arg(jargs, 2))
 var $l_basicColor = JR.arg(jargs, 3)
 var $l_newBufferedImage = JNull
-jcN74090 = {
+jcN74775 = {
 (jh10, jv10) = JR.call($h, $l_image, "isMutable_0", [])
 $h = jh10
 jv10
@@ -108,7 +108,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74090) {
+if JR.truth(jcN74775) {
 var $l_swtImage = $l_image
 $l_newBufferedImage = {
 (jh11, jv11) = JR.call($h, $l_swtImage, "getImage_0", [])
@@ -177,7 +177,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN74670 = JR.eq({
+jcN75355 = JR.eq({
 (jh19, jv19) = JR.get_field($h, $l_imageData, "depth")
 $h = jh19
 jv19
@@ -185,7 +185,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74670) {
+if JR.truth(jcN75355) {
 var $l_rx = JR.as_i(JI(0))
 var $l_gx = JR.as_i(JI(0))
 var $l_bx = JR.as_i(JI(0))
@@ -300,7 +300,7 @@ return ($h, JNull)
 }
 $l_index2 = JR.inc($l_index2)
 }
-if $jj == 3532 {
+if $jj == 3784 {
 $jj = 0
 }
 if $jj != 0 {
@@ -310,7 +310,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 3526 {
+if $jj == 3778 {
 $jj = 0
 }
 {}
@@ -327,7 +327,7 @@ var $l_unusedOriginalImage = JR.arg(jargs, 0)
 var $l_image = JR.arg(jargs, 1)
 var $l_imageIndex = JR.as_i(JR.arg(jargs, 2))
 var $l_basicColor = JR.arg(jargs, 3)
-jcN75613 = {
+jcN76298 = {
 ja36_0 = {
 (jh33, jv33) = JR.get_field($h, this, "features")
 $h = jh33
@@ -350,8 +350,8 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75613) {
-jcN75667 = JR.ge({
+if JR.truth(jcN76298) {
+jcN76352 = JR.ge({
 (jh37, jv37) = JR.call($h, $l_image, "getType_0", [])
 $h = jh37
 jv37
@@ -363,7 +363,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75667) {
+if JR.truth(jcN76352) {
 var $l_openGLESImage = {
 (jh39, jv39) = JR.call_static($h, "SwtOpenGLESImageBridge", "getOpenGLESImage_1", [$l_image])
 $h = jh39
@@ -444,7 +444,7 @@ return ($h, JNull)
 }
 }
 var $l_newBufferedImage = JNull
-jcN76033 = {
+jcN76718 = {
 (jh51, jv51) = JR.call($h, $l_image, "isMutable_0", [])
 $h = jh51
 jv51
@@ -452,7 +452,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76033) {
+if JR.truth(jcN76718) {
 var $l_swtImage = $l_image
 $l_newBufferedImage = {
 (jh52, jv52) = JR.call($h, $l_swtImage, "getImage_0", [])
@@ -524,7 +524,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76703 = JR.eq({
+jcN77388 = JR.eq({
 (jh61, jv61) = JR.get_field($h, $l_imageData, "depth")
 $h = jh61
 jv61
@@ -532,7 +532,7 @@ jv61
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76703) {
+if JR.truth(jcN77388) {
 var $l_size = JR.as_i({
 ja63_0 = {
 (jh62, jv62) = JR.get_field($h, $l_imageData, "data")
@@ -635,7 +635,7 @@ return ($h, JNull)
 }
 $l_index = JR.cast_like($l_index, JR.add($l_index, JI(4)))
 }
-if $jj == 4526 {
+if $jj == 4778 {
 $jj = 0
 }
 {}
@@ -651,7 +651,7 @@ var $l_unusedOriginalImage = JR.arg(jargs, 0)
 var $l_image = JR.arg(jargs, 1)
 var $l_imageIndex = JR.as_i(JR.arg(jargs, 2))
 var $l_alphaInt = JR.as_i(JR.arg(jargs, 3))
-jcN77465 = {
+jcN78150 = {
 ja79_0 = {
 (jh76, jv76) = JR.get_field($h, this, "features")
 $h = jh76
@@ -674,8 +674,8 @@ jv79
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77465) {
-jcN77519 = JR.ge({
+if JR.truth(jcN78150) {
+jcN78204 = JR.ge({
 (jh80, jv80) = JR.call($h, $l_image, "getType_0", [])
 $h = jh80
 jv80
@@ -687,7 +687,7 @@ jv81
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77519) {
+if JR.truth(jcN78204) {
 var $l_openGLESImage = {
 (jh82, jv82) = JR.call_static($h, "SwtOpenGLESImageBridge", "getOpenGLESImage_1", [$l_image])
 $h = jh82
@@ -749,7 +749,7 @@ var $l_image = JR.arg(jargs, 0)
 var $l_alphaInt = JR.as_i(JR.arg(jargs, 1))
 var $l_alpha = JR.as_b(JR.to_b($l_alphaInt))
 var $l_newBufferedImage = JNull
-jcN77989 = {
+jcN78674 = {
 (jh89, jv89) = JR.call($h, $l_image, "isMutable_0", [])
 $h = jh89
 jv89
@@ -757,7 +757,7 @@ jv89
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77989) {
+if JR.truth(jcN78674) {
 var $l_swtImage = $l_image
 $l_newBufferedImage = {
 (jh90, jv90) = JR.call($h, $l_swtImage, "getImage_0", [])
@@ -859,7 +859,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 5414 {
+if $jj == 5666 {
 $jj = 0
 }
 if $jj != 0 {
@@ -874,9 +874,9 @@ return ($h, $l_newImageArray)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN78793, jxN78793) = JR.take_exc($h)
-$h = jhN78793
-var $l_e = jxN78793
+(jhN79478, jxN79478) = JR.take_exc($h)
+$h = jhN79478
+var $l_e = jxN79478
 var $l_commonStrings = {
 (jh101, jv101) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh101

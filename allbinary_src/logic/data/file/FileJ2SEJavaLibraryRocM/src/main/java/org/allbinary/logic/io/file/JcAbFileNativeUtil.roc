@@ -22,7 +22,7 @@ var $h = jh0
     jm_AbFileNativeUtil_get_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_file = JR.arg(jargs, 0)
-jrN67011 = {
+jrN67012 = {
 (jh1, jv1) = JR.call($h, $l_file, "getFile_0", [])
 $h = jh1
 jv1
@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67011)
+return ($h, jrN67012)
     }
 
     jinit_AbFileNativeUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -52,7 +52,7 @@ return ($h, JNull)
     jm_ThreedObjResources_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThreedObjResources_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67339 = {
+jrN67388 = {
 (jh6, jv6) = JR.get_static($h, "ThreedObjResources", "instance")
 $h = jh6
 jv6
@@ -60,7 +60,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67339)
+return ($h, jrN67388)
     }
 
     jm_ThreedObjResources_get_1 : Heap, JV, List(JV) -> (Heap, JV)

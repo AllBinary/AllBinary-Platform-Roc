@@ -152,7 +152,7 @@ return ($h, JNull)
     jm_WaypointInfoHudPaintable_getRtsLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointInfoHudPaintable_getRtsLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77201 = {
+jrN77245 = {
 (jh18, jv18) = JR.get_field($h, this, "rtsLayerP")
 $h = jh18
 jv18
@@ -160,7 +160,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77201)
+return ($h, jrN77245)
     }
 
     jm_WaypointInfoHudPaintable_paint_1 : Heap, JV, List(JV) -> (Heap, JV)

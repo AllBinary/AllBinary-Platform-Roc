@@ -21,7 +21,7 @@ var $h = jh0
     jm_StoreAppClientInformation_getLongArrayIdentifier_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StoreAppClientInformation_getLongArrayIdentifier_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67381 = {
+jrN67385 = {
 (jh1, jv1) = JR.get_field($h, this, "longArrayIdentifier")
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67381)
+return ($h, jrN67385)
     }
 
     jinit_StoreAppClientInformation_5 : Heap, JV, List(JV) -> (Heap, JV)

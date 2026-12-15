@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_OpenGLGLU_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLGLU_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67898 = {
+jrN67900 = {
 (jh3, jv3) = JR.get_static($h, "OpenGLGLU", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67898)
+return ($h, jrN67900)
     }
 
     jm_OpenGLGLU_gluLookAt_10 : Heap, JV, List(JV) -> (Heap, JV)
@@ -58,12 +58,12 @@ var $l_centerZ = JR.as_f(JR.arg(jargs, 6))
 var $l_upX = JR.as_f(JR.arg(jargs, 7))
 var $l_upY = JR.as_f(JR.arg(jargs, 8))
 var $l_upZ = JR.as_f(JR.arg(jargs, 9))
-jtN67956 = {
+jtN67958 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN67956)
+$h = JR.throw($h, jtN67958)
 return ($h, JNull)
     }
 
@@ -82,12 +82,12 @@ var $l_view = JR.arg(jargs, 8)
 var $l_viewOffset = JR.as_i(JR.arg(jargs, 9))
 var $l_win = JR.arg(jargs, 10)
 var $l_winOffset = JR.as_i(JR.arg(jargs, 11))
-jtN68204 = {
+jtN68206 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN68204)
+$h = JR.throw($h, jtN68206)
 return ($h, JNull)
     }
 
@@ -106,12 +106,12 @@ var $l_view = JR.arg(jargs, 8)
 var $l_viewOffset = JR.as_i(JR.arg(jargs, 9))
 var $l_obj = JR.arg(jargs, 10)
 var $l_objOffset = JR.as_i(JR.arg(jargs, 11))
-jtN68436 = {
+jtN68438 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN68436)
+$h = JR.throw($h, jtN68438)
 return ($h, JNull)
     }
 
@@ -125,12 +125,12 @@ var $l_btm = JR.as_f(JR.arg(jargs, 3))
 var $l_top = JR.as_f(JR.arg(jargs, 4))
 var $l_zNear = JR.as_f(JR.arg(jargs, 5))
 var $l_zFar = JR.as_f(JR.arg(jargs, 6))
-jtN68738 = {
+jtN68740 = {
 (jh7, jv7) = JR.new($h, "RuntimeException", [])
 $h = jh7
 jv7
 }
-$h = JR.throw($h, jtN68738)
+$h = JR.throw($h, jtN68740)
 return ($h, JNull)
     }
 

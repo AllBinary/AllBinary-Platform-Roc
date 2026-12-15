@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ImageToRotationImageArrayUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageToRotationImageArrayUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70570 = {
+jrN70576 = {
 (jh3, jv3) = JR.get_static($h, "ImageToRotationImageArrayUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70570)
+return ($h, jrN70576)
     }
 
     jm_ImageToRotationImageArrayUtil_generate_3 : Heap, JV, List(JV) -> (Heap, JV)

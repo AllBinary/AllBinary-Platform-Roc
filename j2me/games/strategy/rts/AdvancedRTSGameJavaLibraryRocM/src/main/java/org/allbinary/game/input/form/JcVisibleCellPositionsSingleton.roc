@@ -127,7 +127,7 @@ return ($h, JNull)
     jm_VisibleCellPositionsSingleton_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VisibleCellPositionsSingleton_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69905 = {
+jrN69914 = {
 (jh18, jv18) = JR.get_static($h, "VisibleCellPositionsSingleton", "instance")
 $h = jh18
 jv18
@@ -135,7 +135,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69905)
+return ($h, jrN69914)
     }
 
     jm_VisibleCellPositionsSingleton_init_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -480,7 +480,7 @@ $jj = 0
     jm_VisibleCellPositionsSingleton_update_0 = |jh0, this, jargs| {
 var $h = jh0
 var $jj = 0
-jcN71616 = JR.eq({
+jcN71625 = JR.eq({
 (jh63, jv63) = JR.get_field($h, this, "currentIndex")
 $h = jh63
 jv63
@@ -488,7 +488,7 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71616) {
+if JR.truth(jcN71625) {
 var $l_temp = {
 (jh64, jv64) = JR.get_field($h, this, "currentlyVisibleCellPositions")
 $h = jh64
@@ -624,7 +624,7 @@ jv80
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72052 = JR.gt({
+jcN72061 = JR.gt({
 (jh81, jv81) = JR.get_field($h, this, "currentIndex")
 $h = jh81
 jv81
@@ -632,7 +632,7 @@ jv81
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72052) {
+if JR.truth(jcN72061) {
 _ = {
 (jh82, jv82) = JR.set_field($h, this, "currentIndex", JR.as_i(JI(0)))
 $h = jh82
@@ -648,7 +648,7 @@ return ($h, JNull)
     jm_VisibleCellPositionsSingleton_shouldProcess_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VisibleCellPositionsSingleton_shouldProcess_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN72136 = JR.eq({
+jcN72145 = JR.eq({
 (jh83, jv83) = JR.get_field($h, this, "currentIndex")
 $h = jh83
 jv83
@@ -656,7 +656,7 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72136) {
+if JR.truth(jcN72145) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -757,7 +757,7 @@ $jj = 0
     jm_VisibleCellPositionsSingleton_isVisible_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellPosition = JR.arg(jargs, 0)
-jcN72478 = JR.gt({
+jcN72487 = JR.gt({
 ja100_0 = {
 ja98_0 = {
 (jh96, jv96) = JR.get_field($h, this, "visibleCellPositions")
@@ -785,7 +785,7 @@ jv100
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72478) {
+if JR.truth(jcN72487) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -857,7 +857,7 @@ return ($h, JNull)
     jm_VisibleCellPositionsSingleton_getSimpleTiledLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VisibleCellPositionsSingleton_getSimpleTiledLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72881 = {
+jrN72890 = {
 (jh107, jv107) = JR.get_field($h, this, "simpleTiledLayer")
 $h = jh107
 jv107
@@ -865,7 +865,7 @@ jv107
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72881)
+return ($h, jrN72890)
     }
 
     jinit_VisibleCellPositionsSingleton_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -24,7 +24,7 @@ var $h = jh0
 var $l_cacheableInterfaceFactoryInterface = JR.arg(jargs, 0)
 var $l_cacheType = JR.arg(jargs, 1)
 var $l_cachePolicy = JR.arg(jargs, 2)
-jtN66238 = {
+jtN66239 = {
 ja3_1 = [{
 ja2_0 = JR.s("No such ")
 ja2_1 = {
@@ -40,7 +40,7 @@ jv2
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN66238)
+$h = JR.throw($h, jtN66239)
 return ($h, JNull)
     }
 

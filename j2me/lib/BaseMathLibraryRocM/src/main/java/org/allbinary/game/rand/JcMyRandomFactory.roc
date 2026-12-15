@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_MyRandomFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyRandomFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67069 = {
+jrN67073 = {
 (jh5, jv5) = JR.get_static($h, "MyRandomFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67069)
+return ($h, jrN67073)
     }
 
     jm_MyRandomFactory_setSeed_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -95,7 +95,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67458 = JR.as_i(({
+jrN67462 = JR.as_i(({
 ja12_0 = {
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "rand")
@@ -113,14 +113,14 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67458)
+return ($h, jrN67462)
     }
 
     jm_MyRandomFactory_getAbsoluteNextInt_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyRandomFactory_getAbsoluteNextInt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_range = JR.as_i(JR.arg(jargs, 0))
-jrN67563 = JR.as_i({
+jrN67567 = JR.as_i({
 ja15_0 = {
 (jh13, jv13) = JR.get_field($h, this, "mathUtil")
 $h = jh13
@@ -138,7 +138,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67563)
+return ($h, jrN67567)
     }
 
     jm_MyRandomFactory_getAbsoluteNextIntAllowZero_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -148,7 +148,7 @@ var $l_range = JR.as_i(JR.arg(jargs, 0))
 if JR.truth(JR.eq($l_range, JI(0))) {
 return ($h, JR.as_i(JI(0)))
 } else {
-jrN67689 = JR.as_i({
+jrN67693 = JR.as_i({
 ja18_0 = {
 (jh16, jv16) = JR.get_field($h, this, "mathUtil")
 $h = jh16
@@ -166,7 +166,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67689)
+return ($h, jrN67693)
 }
 ($h, JNull)
     }
@@ -703,7 +703,7 @@ while Bool.True {
 if !JR.truth(JR.lt($l_index2, $l_size)) {
 break
 }
-jcN70437 = JR.eq({
+jcN70441 = JR.eq({
 (jh75, jv75) = JR.aget($h, $l_intArray, $l_index2)
 $h = jh75
 jv75
@@ -711,7 +711,7 @@ jv75
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70437) {
+if JR.truth(jcN70441) {
 $l_found = JZ(Bool.True)
 }
 $l_index2 = JR.inc($l_index2)
@@ -725,12 +725,12 @@ break
 {}
 }
 if JR.truth(JR.not($l_found)) {
-jtN70584 = {
+jtN70588 = {
 (jh76, jv76) = JR.new($h, "RuntimeException", [])
 $h = jh76
 jv76
 }
-$h = JR.throw($h, jtN70584)
+$h = JR.throw($h, jtN70588)
 return ($h, JNull)
 }
 $l_index = JR.inc($l_index)

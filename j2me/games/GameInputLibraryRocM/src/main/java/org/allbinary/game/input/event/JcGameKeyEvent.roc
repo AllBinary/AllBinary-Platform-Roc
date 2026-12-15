@@ -47,7 +47,7 @@ var $h = jh0
 var $l_anyType = JR.arg(jargs, 0)
 var $l_sourceId = JR.as_i(JR.arg(jargs, 1))
 var $l_key = JR.as_i(JR.arg(jargs, 2))
-jrN66426 = {
+jrN66427 = {
 (jh5, jv5) = JR.new($h, "GameKeyEvent", [$l_anyType, $l_sourceId, JI(0), JI(0), $l_key, JZ(Bool.False)])
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66426)
+return ($h, jrN66427)
     }
 
     jm_GameKeyEvent_init_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -91,7 +91,7 @@ return ($h, JNull)
     jm_GameKeyEvent_hasRepeatEvents_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyEvent_hasRepeatEvents_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67217 = {
+jrN67218 = {
 (jh8, jv8) = JR.get_field($h, this, "repeated")
 $h = jh8
 jv8
@@ -99,13 +99,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67217)
+return ($h, jrN67218)
     }
 
     jm_GameKeyEvent_getKey_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyEvent_getKey_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67258 = JR.as_i({
+jrN67259 = JR.as_i({
 (jh9, jv9) = JR.get_field($h, this, "key")
 $h = jh9
 jv9
@@ -113,7 +113,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67258)
+return ($h, jrN67259)
     }
 
     jm_GameKeyEvent_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -149,7 +149,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67403 = {
+jrN67404 = {
 (jh14, jv14) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh14
 jv14
@@ -157,13 +157,13 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67403)
+return ($h, jrN67404)
     }
 
     jm_GameKeyEvent_getOriginalKey_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyEvent_getOriginalKey_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67457 = JR.as_i({
+jrN67458 = JR.as_i({
 (jh15, jv15) = JR.get_field($h, this, "originalKey")
 $h = jh15
 jv15
@@ -171,7 +171,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67457)
+return ($h, jrN67458)
     }
 
     jm_GameKeyEvent_setOriginalKey_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -192,7 +192,7 @@ return ($h, JNull)
     jm_GameKeyEvent_getGameActionKey_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyEvent_getGameActionKey_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67567 = JR.as_i({
+jrN67568 = JR.as_i({
 (jh17, jv17) = JR.get_field($h, this, "gameActionKey")
 $h = jh17
 jv17
@@ -200,7 +200,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67567)
+return ($h, jrN67568)
     }
 
     jm_GameKeyEvent_setGameActionKey_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -221,7 +221,7 @@ return ($h, JNull)
     jm_GameKeyEvent_getSourceId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyEvent_getSourceId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67677 = JR.as_i({
+jrN67678 = JR.as_i({
 (jh19, jv19) = JR.get_field($h, this, "sourceId")
 $h = jh19
 jv19
@@ -229,7 +229,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67677)
+return ($h, jrN67678)
     }
 
     jinit_GameKeyEvent_6 : Heap, JV, List(JV) -> (Heap, JV)

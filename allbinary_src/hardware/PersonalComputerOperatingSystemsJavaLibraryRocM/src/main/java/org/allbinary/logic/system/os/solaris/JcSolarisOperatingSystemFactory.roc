@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_SolarisOperatingSystemFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SolarisOperatingSystemFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68991 = {
+jrN68995 = {
 (jh5, jv5) = JR.get_static($h, "SolarisOperatingSystemFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68991)
+return ($h, jrN68995)
     }
 
     jm_SolarisOperatingSystemFactory_getOperatingSystemInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -85,7 +85,7 @@ if JR.pend($h) {
 break
 }
 var $l_operatingSystemInterface = JNull
-jcN69206 = JR.eq({
+jcN69210 = JR.eq({
 ja10_0 = $l_osName
 ja10_2 = [{
 (jh9, jv9) = JR.get_field($h, $l_operatingSystems, "SOLARIS")
@@ -99,7 +99,7 @@ jv10
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69206) {
+if JR.truth(jcN69210) {
 $l_operatingSystemInterface = {
 (jh11, jv11) = JR.new($h, "SolarisOS", [])
 $h = jh11
@@ -109,7 +109,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN69258 = {
+jcN69262 = {
 (jh12, jv12) = JR.call($h, $l_operatingSystems, "isUnknownSpecificOSAllowed_0", [])
 $h = jh12
 jv12
@@ -117,7 +117,7 @@ jv12
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69258) {
+if JR.truth(jcN69262) {
 $l_operatingSystemInterface = {
 (jh13, jv13) = JR.new($h, "SolarisOS", [])
 $h = jh13
@@ -127,7 +127,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jtN69282 = {
+jtN69286 = {
 ja15_1 = [{
 (jh14, jv14) = JR.concat($h, JR.s("Specific Solaris OS Not Supported: "), $l_osName)
 $h = jh14
@@ -137,7 +137,7 @@ jv14
 $h = jh15
 jv15
 }
-$h = JR.throw($h, jtN69282)
+$h = JR.throw($h, jtN69286)
 break
 }
 }
@@ -145,10 +145,10 @@ return ($h, $l_operatingSystemInterface)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69412, jxN69412) = JR.take_exc($h)
-$h = jhN69412
-var $l_e = jxN69412
-jcN69420 = {
+(jhN69416, jxN69416) = JR.take_exc($h)
+$h = jhN69416
+var $l_e = jxN69416
+jcN69424 = {
 ja19_0 = {
 (jh16, jv16) = JR.get_static($h, "LogConfigTypes", "LOGGING")
 $h = jh16
@@ -171,7 +171,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69420) {
+if JR.truth(jcN69424) {
 var $l_commonStrings = {
 (jh20, jv20) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh20
@@ -203,7 +203,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN69601 = {
+jrN69605 = {
 (jh25, jv25) = JR.get_static($h, "NoOperatingSystem", "NO_OPERATING_SYSTEM")
 $h = jh25
 jv25
@@ -211,7 +211,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69601)
+return ($h, jrN69605)
 }
 if JR.pend($h) {
 return ($h, JNull)

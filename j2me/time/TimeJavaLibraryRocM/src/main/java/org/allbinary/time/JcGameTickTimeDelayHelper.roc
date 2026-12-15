@@ -34,7 +34,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN66511 = JR.as_j({
+jrN66513 = JR.as_j({
 (jh3, jv3) = JR.get_field($h, this, "startTime")
 $h = jh3
 jv3
@@ -42,13 +42,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66511)
+return ($h, jrN66513)
     }
 
     jm_GameTickTimeDelayHelper_loop_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameTickTimeDelayHelper_loop_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN66552 = JR.eq({
+jcN66554 = JR.eq({
 (jh4, jv4) = JR.get_field($h, this, "lastStartTime")
 $h = jh4
 jv4
@@ -60,7 +60,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66552) {
+if JR.truth(jcN66554) {
 _ = {
 (jh6, jv6) = JR.set_field($h, this, "timeDelta", JR.as_j(JJ(0)))
 $h = jh6
@@ -94,7 +94,7 @@ return ($h, JNull)
     jm_GameTickTimeDelayHelper_getTimeFromStart_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameTickTimeDelayHelper_getTimeFromStart_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66703 = JR.as_j(JR.sub({
+jrN66705 = JR.as_j(JR.sub({
 (jh10, jv10) = JR.get_field($h, this, "startTime")
 $h = jh10
 jv10
@@ -106,7 +106,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66703)
+return ($h, jrN66705)
     }
 
     jinit_GameTickTimeDelayHelper_1 : Heap, JV, List(JV) -> (Heap, JV)

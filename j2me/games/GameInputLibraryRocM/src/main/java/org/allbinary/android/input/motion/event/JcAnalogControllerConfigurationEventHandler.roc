@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_AnalogControllerConfigurationEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnalogControllerConfigurationEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67235 = {
+jrN67240 = {
 (jh5, jv5) = JR.get_static($h, "AnalogControllerConfigurationEventHandler", "instance")
 $h = jh5
 jv5
@@ -55,14 +55,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67235)
+return ($h, jrN67240)
     }
 
     jm_AnalogControllerConfigurationEventHandler_addListener_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnalogControllerConfigurationEventHandler_addListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_analogControllerConfigurationEventListenerInterface = JR.arg(jargs, 0)
-jcN67353 = JR.not({
+jcN67358 = JR.not({
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "list")
 $h = jh6
@@ -75,7 +75,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67353) {
+if JR.truth(jcN67358) {
 _ = {
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "list")
@@ -204,9 +204,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN67805, jxN67805) = JR.take_exc($h)
-$h = jhN67805
-var $l_e = jxN67805
+(jhN67810, jxN67810) = JR.take_exc($h)
+$h = jhN67810
+var $l_e = jxN67810
 _ = {
 ja27_0 = {
 (jh22, jv22) = JR.get_inherited($h, this, "AnalogControllerConfigurationEventHandler", "logUtil")

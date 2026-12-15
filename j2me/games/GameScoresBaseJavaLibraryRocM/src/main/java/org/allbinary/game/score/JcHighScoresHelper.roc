@@ -106,7 +106,7 @@ return ($h, JNull)
 }
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN66958 = (if JR.truth(((if JR.truth(JR.lt({
+jcN66959 = (if JR.truth(((if JR.truth(JR.lt({
 (jh13, jv13) = JR.call($h, $l_highScores, "getTotal_0", [])
 $h = jh13
 jv13
@@ -144,7 +144,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN66958) {
+if !JR.truth(jcN66959) {
 break
 }
 _ = {
@@ -213,7 +213,7 @@ return ($h, $l_highScores)
     jm_HighScoresHelper_isAnyHighScores_0 = |jh0, this, jargs| {
 var $h = jh0
 var $jj = 0
-jcN67161 = JR.lt({
+jcN67162 = JR.lt({
 ja29_0 = {
 (jh28, jv28) = JR.get_inherited($h, this, "HighScoresHelper", "highScoresArrayP")
 $h = jh28
@@ -226,7 +226,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67161) {
+if JR.truth(jcN67162) {
 return ($h, JZ(Bool.False))
 }
 var $l_anyScores = JZ(Bool.False)
@@ -262,7 +262,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67314 = JR.gt({
+jcN67315 = JR.gt({
 (jh34, jv34) = JR.call($h, $l_highScores, "getTotal_0", [])
 $h = jh34
 jv34
@@ -270,7 +270,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67314) {
+if JR.truth(jcN67315) {
 $l_anyScores = JZ(Bool.True)
 }
 $l_index = JR.dec($l_index)

@@ -66,7 +66,7 @@ return ($h, JNull)
     jm_SystemProperties_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SystemProperties_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66559 = {
+jrN66562 = {
 (jh7, jv7) = JR.get_static($h, "SystemProperties", "instance")
 $h = jh7
 jv7
@@ -74,13 +74,13 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66559)
+return ($h, jrN66562)
     }
 
     jm_SystemProperties_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SystemProperties_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66787 = {
+jrN66790 = {
 ja9_2 = [{
 (jh8, jv8) = JR.get_field($h, this, "OS_NAME")
 $h = jh8
@@ -93,13 +93,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66787)
+return ($h, jrN66790)
     }
 
     jm_SystemProperties_getArch_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SystemProperties_getArch_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66855 = {
+jrN66858 = {
 ja11_2 = [{
 (jh10, jv10) = JR.get_field($h, this, "OS_ARCH")
 $h = jh10
@@ -112,13 +112,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66855)
+return ($h, jrN66858)
     }
 
     jm_SystemProperties_getVersion_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SystemProperties_getVersion_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66923 = {
+jrN66926 = {
 ja13_2 = [{
 (jh12, jv12) = JR.get_field($h, this, "OS_VERSION")
 $h = jh12
@@ -131,13 +131,13 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66923)
+return ($h, jrN66926)
     }
 
     jm_SystemProperties_getUserHomePath_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SystemProperties_getUserHomePath_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66991 = {
+jrN66994 = {
 ja15_2 = [{
 (jh14, jv14) = JR.get_field($h, this, "USER_HOME")
 $h = jh14
@@ -150,7 +150,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66991)
+return ($h, jrN66994)
     }
 
     jinit_SystemProperties_0 : Heap, JV, List(JV) -> (Heap, JV)

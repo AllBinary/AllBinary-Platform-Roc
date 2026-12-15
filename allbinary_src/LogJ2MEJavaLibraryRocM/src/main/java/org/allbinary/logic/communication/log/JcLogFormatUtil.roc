@@ -183,7 +183,7 @@ return ($h, JNull)
     jm_LogFormatUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LogFormatUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66987 = {
+jrN66988 = {
 (jh25, jv25) = JR.get_static($h, "LogFormatUtil", "instance")
 $h = jh25
 jv25
@@ -191,7 +191,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66987)
+return ($h, jrN66988)
     }
 
     jm_LogFormatUtil_get_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -264,7 +264,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67722 = {
+jrN67723 = {
 (jh35, jv35) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh35
 jv35
@@ -272,7 +272,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67722)
+return ($h, jrN67723)
     }
 
     jm_LogFormatUtil_getS_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -330,7 +330,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68050 = {
+jrN68051 = {
 (jh43, jv43) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh43
 jv43
@@ -338,7 +338,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68050)
+return ($h, jrN68051)
     }
 
     jm_LogFormatUtil_getF_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -438,7 +438,7 @@ return ($h, $l_stringBuffer)
     jm_LogFormatUtil_getO_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_exception = JR.arg(jargs, 0)
-jcN68683 = JR.ne($l_exception, {
+jcN68684 = JR.ne($l_exception, {
 ja57_0 = {
 (jh56, jv56) = JR.get_field($h, this, "nullUtil")
 $h = jh56
@@ -451,7 +451,7 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68683) {
+if JR.truth(jcN68684) {
 var $l_stringBuffer = {
 (jh58, jv58) = JR.new($h, "StringMaker", [])
 $h = jh58
@@ -504,7 +504,7 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68961 = JR.ne($l_exception, {
+jcN68962 = JR.ne($l_exception, {
 ja66_0 = {
 (jh65, jv65) = JR.get_field($h, this, "nullUtil")
 $h = jh65
@@ -517,7 +517,7 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68961) {
+if JR.truth(jcN68962) {
 _ = {
 ja69_0 = $l_stringBuffer
 ja69_2 = [{
@@ -558,7 +558,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN69118 = {
+jrN69119 = {
 (jh73, jv73) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh73
 jv73
@@ -566,9 +566,9 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69118)
+return ($h, jrN69119)
 } else {
-jrN68723 = {
+jrN68724 = {
 ja75_0 = {
 (jh74, jv74) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh74
@@ -581,7 +581,7 @@ jv75
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68723)
+return ($h, jrN68724)
 }
 ($h, JNull)
     }

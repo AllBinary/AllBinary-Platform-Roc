@@ -86,7 +86,7 @@ return ($h, JNull)
 }
 var $l_id = JR.as_i(JI(0))
 while Bool.True {
-jcN70810 = {
+jcN70818 = {
 (jh10, jv10) = JR.call($h, $l_recordEnum, "hasNextElement_0", [])
 $h = jh10
 jv10
@@ -94,7 +94,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN70810) {
+if !JR.truth(jcN70818) {
 break
 }
 $l_id = JR.as_i({
@@ -357,7 +357,7 @@ return ($h, JNull)
 _ = {
 var $l_index2 = JR.as_i(JI(0))
 while Bool.True {
-jcN71533 = JR.lt($l_index2, {
+jcN71541 = JR.lt($l_index2, {
 (jh50, jv50) = JR.call($h, $l_list, "size_0", [])
 $h = jh50
 jv50
@@ -365,7 +365,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71533) {
+if !JR.truth(jcN71541) {
 break
 }
 $l_input = {

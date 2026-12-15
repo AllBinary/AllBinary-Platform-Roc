@@ -242,7 +242,7 @@ return ($h, JNull)
     jm_GameFeatureFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameFeatureFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66413 = {
+jrN66416 = {
 (jh35, jv35) = JR.get_static($h, "GameFeatureFactory", "instance")
 $h = jh35
 jv35
@@ -250,7 +250,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66413)
+return ($h, jrN66416)
     }
 
     jinit_GameFeatureFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

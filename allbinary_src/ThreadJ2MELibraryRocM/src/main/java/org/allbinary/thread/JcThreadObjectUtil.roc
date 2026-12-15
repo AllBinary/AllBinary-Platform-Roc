@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_ThreadObjectUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThreadObjectUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67977 = {
+jrN67980 = {
 (jh5, jv5) = JR.get_static($h, "ThreadObjectUtil", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67977)
+return ($h, jrN67980)
     }
 
     jm_ThreadObjectUtil_notifyObject_1 : Heap, JV, List(JV) -> (Heap, JV)

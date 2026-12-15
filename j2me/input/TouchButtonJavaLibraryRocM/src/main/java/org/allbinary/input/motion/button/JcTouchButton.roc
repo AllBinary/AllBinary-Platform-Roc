@@ -66,7 +66,7 @@ var $l_rawRectangle = JR.arg(jargs, 2)
 var $l_cellPosition = JR.arg(jargs, 3)
 var $l_xBorder = JR.as_i(JR.arg(jargs, 4))
 var $l_yBorder = JR.as_i(JR.arg(jargs, 5))
-jrN69991 = {
+jrN69998 = {
 ja15_1 = [$l_touchButtonInput, {
 ja10_0 = {
 ja9_0 = {
@@ -113,7 +113,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69991)
+return ($h, jrN69998)
     }
 
     jm_TouchButton_paintHint_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -332,9 +332,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN72042, jxN72042) = JR.take_exc($h)
-$h = jhN72042
-var $l_e = jxN72042
+(jhN72049, jxN72049) = JR.take_exc($h)
+$h = jhN72049
+var $l_e = jxN72049
 _ = {
 ja53_0 = {
 (jh50, jv50) = JR.get_field($h, this, "logUtil")
@@ -368,7 +368,7 @@ return ($h, JNull)
     jm_TouchButton_getCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButton_getCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72161 = {
+jrN72168 = {
 (jh54, jv54) = JR.get_field($h, this, "cellPositionP")
 $h = jh54
 jv54
@@ -376,13 +376,13 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72161)
+return ($h, jrN72168)
     }
 
     jm_TouchButton_getRectangle_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButton_getRectangle_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72210 = {
+jrN72217 = {
 (jh55, jv55) = JR.get_field($h, this, "rectangleP")
 $h = jh55
 jv55
@@ -390,13 +390,13 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72210)
+return ($h, jrN72217)
     }
 
     jm_TouchButton_getTouchButtonInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButton_getTouchButtonInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72255 = {
+jrN72262 = {
 (jh56, jv56) = JR.get_field($h, this, "touchButtonInput")
 $h = jh56
 jv56
@@ -404,7 +404,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72255)
+return ($h, jrN72262)
     }
 
     jm_TouchButton_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -526,7 +526,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN72678 = {
+jrN72685 = {
 (jh73, jv73) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh73
 jv73
@@ -534,7 +534,7 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72678)
+return ($h, jrN72685)
     }
 
     jinit_TouchButton_7 : Heap, JV, List(JV) -> (Heap, JV)

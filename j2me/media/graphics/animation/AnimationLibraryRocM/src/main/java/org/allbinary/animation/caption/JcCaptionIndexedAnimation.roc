@@ -21,7 +21,7 @@ var $h = jh0
     jm_CaptionIndexedAnimation_nextFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CaptionIndexedAnimation_nextFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN72529 = {
+jcN72535 = {
 ja4_0 = {
 (jh1, jv1) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh1
@@ -44,7 +44,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72529) {
+if JR.truth(jcN72535) {
 _ = {
 ja6_0 = {
 (jh5, jv5) = JR.get_field($h, this, "movieIndexedAnimationInterface")
@@ -59,7 +59,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN72609 = {
+jcN72615 = {
 (jh7, jv7) = JR.call($h, this, "isLastFrame_0", [])
 $h = jh7
 jv7
@@ -67,7 +67,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72609) {
+if JR.truth(jcN72615) {
 _ = {
 ja10_0 = {
 (jh8, jv8) = JR.call_static($h, "AnimationEventHandler", "getInstance_0", [])
@@ -93,7 +93,7 @@ return ($h, JNull)
     jm_CaptionIndexedAnimation_isLastFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CaptionIndexedAnimation_isLastFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN72720 = JR.eq({
+jcN72726 = JR.eq({
 ja12_0 = {
 (jh11, jv11) = JR.get_field($h, this, "movieIndexedAnimationInterface")
 $h = jh11
@@ -110,7 +110,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72720) {
+if JR.truth(jcN72726) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -160,7 +160,7 @@ return ($h, JNull)
     jm_CaptionIndexedAnimation_getFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CaptionIndexedAnimation_getFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72980 = JR.as_i({
+jrN72986 = JR.as_i({
 ja19_0 = {
 (jh18, jv18) = JR.get_field($h, this, "movieIndexedAnimationInterface")
 $h = jh18
@@ -173,13 +173,13 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72980)
+return ($h, jrN72986)
     }
 
     jm_CaptionIndexedAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CaptionIndexedAnimation_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73040 = JR.as_i({
+jrN73046 = JR.as_i({
 ja21_0 = {
 (jh20, jv20) = JR.get_field($h, this, "movieIndexedAnimationInterface")
 $h = jh20
@@ -192,7 +192,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73040)
+return ($h, jrN73046)
     }
 
     jm_CaptionIndexedAnimation_setSequence_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -205,7 +205,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_CaptionIndexedAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CaptionIndexedAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73153 = {
+jrN73159 = {
 (jh22, jv22) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh22
 jv22
@@ -213,7 +213,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73153)
+return ($h, jrN73159)
     }
 
     jm_CaptionIndexedAnimation_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)

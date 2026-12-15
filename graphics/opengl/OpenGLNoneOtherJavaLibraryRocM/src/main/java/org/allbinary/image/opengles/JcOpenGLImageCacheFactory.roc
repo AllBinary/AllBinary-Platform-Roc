@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_OpenGLImageCacheFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLImageCacheFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68612 = {
+jrN68616 = {
 (jh3, jv3) = JR.get_static($h, "OpenGLImageCacheFactory", "IMAGE_CACHE")
 $h = jh3
 jv3
@@ -42,13 +42,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68612)
+return ($h, jrN68616)
     }
 
     jm_OpenGLImageCacheFactory_init_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLImageCacheFactory_init_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68670 = JR.eq({
+jcN68674 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "OpenGLImageCacheFactory", "IMAGE_CACHE")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68670) {
+if JR.truth(jcN68674) {
 }
 ($h, JNull)
     }

@@ -69,7 +69,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72441 = JR.gt({
+jcN72452 = JR.gt({
 (jh8, jv8) = JR.get_field($h, this, "dropSize")
 $h = jh8
 jv8
@@ -81,7 +81,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72441) {
+if JR.truth(jcN72452) {
 _ = {
 ja11_2 = JR.as_i({
 (jh10, jv10) = JR.get_field($h, this, "dropSize")
@@ -96,7 +96,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN72515 = JR.eq({
+jcN72526 = JR.eq({
 (jh12, jv12) = JR.get_static($h, "CountedLayersHudPaintable", "XXStringWidth")
 $h = jh12
 jv12
@@ -104,7 +104,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72515) {
+if JR.truth(jcN72526) {
 var $l_XXString = JR.s("XX")
 _ = {
 ja14_2 = JR.as_i({
@@ -220,7 +220,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73145 = JR.gt({
+jcN73156 = JR.gt({
 (jh27, jv27) = JR.call($h, $l_countedLayerInterfaceFactory, "getTotal_0", [])
 $h = jh27
 jv27
@@ -228,7 +228,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73145) {
+if JR.truth(jcN73156) {
 $l_pickedUpLayerInterfaceFactoryInterface = {
 (jh28, jv28) = JR.call($h, $l_countedLayerInterfaceFactory, "getCountedPickedUpLayerInterfaceFactory_0", [])
 $h = jh28

@@ -29,7 +29,7 @@ var $l_border = JR.as_i(JR.arg(jargs, 4))
 var $l_moveForSmallScreen = JR.arg(jargs, 5)
 var $l_backgroundBasicColor = JR.arg(jargs, 6)
 var $l_foregroundBasicColor = JR.arg(jargs, 7)
-jcN73165 = {
+jcN73179 = {
 ja4_0 = {
 (jh1, jv1) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh1
@@ -52,7 +52,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73165) {
+if JR.truth(jcN73179) {
 var $l_scrollSelectionForm = {
 (jh5, jv5) = JR.new($h, "CommandCurrentSelectionForm", [$l_title, $l_items, $l_border, $l_moveForSmallScreen, $l_backgroundBasicColor, $l_foregroundBasicColor])
 $h = jh5
@@ -71,7 +71,7 @@ return ($h, JNull)
 }
 return ($h, $l_scrollSelectionForm)
 } else {
-jrN73224 = {
+jrN73238 = {
 (jh7, jv7) = JR.call_static($h, "ScrollSelectionFormNoneFactory", "getInstance_0", [])
 $h = jh7
 jv7
@@ -79,7 +79,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73224)
+return ($h, jrN73238)
 }
 ($h, JNull)
     }

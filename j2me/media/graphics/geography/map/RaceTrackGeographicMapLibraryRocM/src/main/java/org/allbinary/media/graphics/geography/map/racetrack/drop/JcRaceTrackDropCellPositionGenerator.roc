@@ -122,7 +122,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72368 = (if JR.truth(JR.eq($l_raceTrackGeographicMapCellType, {
+jcN72383 = (if JR.truth(JR.eq($l_raceTrackGeographicMapCellType, {
 (jh15, jv15) = JR.get_field($h, $l_raceTrackGeographicMapCellTypeFactory, "HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE")
 $h = jh15
 jv15
@@ -138,7 +138,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72368) {
+if JR.truth(jcN72383) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -224,7 +224,7 @@ return ($h, JNull)
 $l_total = JR.as_i(JI(0))
 $l_ahead = JR.as_i($l_index)
 while Bool.True {
-jcN73187 = {
+jcN73202 = {
 ja26_2 = [{
 (jh25, jv25) = JR.call($h, $l_trackedList, "get_1", [$l_ahead])
 $h = jh25
@@ -237,11 +237,11 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN73187) {
+if !JR.truth(jcN73202) {
 break
 }
 $l_total = JR.inc($l_total)
-jcN73057 = JR.gt($l_total, {
+jcN73072 = JR.gt($l_total, {
 (jh27, jv27) = JR.get_field($h, this, "STRAIGHTAWAY")
 $h = jh27
 jv27
@@ -249,7 +249,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73057) {
+if JR.truth(jcN73072) {
 _ = {
 ja29_0 = {
 (jh28, jv28) = JR.get_field($h, this, "list")
@@ -324,7 +324,7 @@ $jj = 0
     jm_RaceTrackDropCellPositionGenerator_processTick_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jcN73626 = {
+jcN73641 = {
 ja36_0 = {
 (jh33, jv33) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh33
@@ -347,7 +347,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73626) {
+if JR.truth(jcN73641) {
 var $l_index = JR.as_i({
 ja39_0 = {
 (jh37, jv37) = JR.get_field($h, this, "basicArrayListUtil")
@@ -383,7 +383,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
 var $l_index = JR.as_i(JR.arg(jargs, 1))
-jtN73851 = {
+jtN73866 = {
 ja43_1 = [{
 ja42_0 = {
 (jh41, jv41) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
@@ -398,7 +398,7 @@ jv42
 $h = jh43
 jv43
 }
-$h = JR.throw($h, jtN73851)
+$h = JR.throw($h, jtN73866)
 return ($h, JNull)
     }
 

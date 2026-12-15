@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_SimpleShaderInitializer_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleShaderInitializer_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66117 = {
+jrN66118 = {
 (jh3, jv3) = JR.get_static($h, "SimpleShaderInitializer", "instanceC")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66117)
+return ($h, jrN66118)
     }
 
     jinit_SimpleShaderInitializer_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -242,7 +242,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN79897 = JR.lt({
+jcN80008 = JR.lt({
 (jh34, jv34) = JR.call($h, $l_terrainTiledLayer, "getWidth_0", [])
 $h = jh34
 jv34
@@ -254,7 +254,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79897) {
+if JR.truth(jcN80008) {
 var $l_diffX = JR.as_i((JR.shr((JR.sub({
 (jh36, jv36) = JR.call($h, $l_displayInfo, "getLastWidth_0", [])
 $h = jh36
@@ -325,7 +325,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80296 = JR.eq($l_anchor, {
+jcN80407 = JR.eq($l_anchor, {
 (jh45, jv45) = JR.get_static($h, "Graphics", "TOP")
 $h = jh45
 jv45
@@ -333,7 +333,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80296) {
+if JR.truth(jcN80407) {
 _ = {
 ja47_0 = {
 (jh46, jv46) = JR.get_inherited($h, this, "ScrollMapPlayerGameInput", "logUtil")
@@ -348,7 +348,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN80328 = JR.eq($l_anchor, {
+jcN80439 = JR.eq($l_anchor, {
 (jh48, jv48) = JR.get_static($h, "Graphics", "BOTTOM")
 $h = jh48
 jv48
@@ -356,7 +356,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80328) {
+if JR.truth(jcN80439) {
 _ = {
 ja50_0 = {
 (jh49, jv49) = JR.get_inherited($h, this, "ScrollMapPlayerGameInput", "logUtil")
@@ -391,7 +391,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN80360 = JR.eq($l_anchor, {
+jcN80471 = JR.eq($l_anchor, {
 (jh54, jv54) = JR.get_static($h, "Graphics", "VCENTER")
 $h = jh54
 jv54
@@ -399,7 +399,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80360) {
+if JR.truth(jcN80471) {
 _ = {
 ja56_0 = {
 (jh55, jv55) = JR.get_inherited($h, this, "ScrollMapPlayerGameInput", "logUtil")
@@ -439,12 +439,12 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN80397 = {
+jtN80508 = {
 (jh61, jv61) = JR.new($h, "Exception", [JR.s("No Such Anchor Supported")])
 $h = jh61
 jv61
 }
-$h = JR.throw($h, jtN80397)
+$h = JR.throw($h, jtN80508)
 return ($h, JNull)
 }
 }
@@ -473,7 +473,7 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80873 = {
+jcN80984 = {
 (jh65, jv65) = JR.call($h, this, "keepOnMapMinY_1", [$l_y])
 $h = jh65
 jv65
@@ -481,7 +481,7 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80873) {
+if JR.truth(jcN80984) {
 _ = {
 (jh66, jv66) = JR.call($h, this, "move_2", [JI(0), JI(-10)])
 $h = jh66
@@ -515,7 +515,7 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81037 = {
+jcN81148 = {
 (jh70, jv70) = JR.call($h, this, "keepOnMapMaxY_1", [$l_y])
 $h = jh70
 jv70
@@ -523,7 +523,7 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81037) {
+if JR.truth(jcN81148) {
 _ = {
 (jh71, jv71) = JR.call($h, this, "move_2", [JI(0), JI(10)])
 $h = jh71
@@ -557,7 +557,7 @@ jv74
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81191 = {
+jcN81302 = {
 (jh75, jv75) = JR.call($h, this, "keepOnMapMinX_1", [$l_x])
 $h = jh75
 jv75
@@ -565,7 +565,7 @@ jv75
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81191) {
+if JR.truth(jcN81302) {
 _ = {
 (jh76, jv76) = JR.call($h, this, "move_2", [JI(10), JI(0)])
 $h = jh76
@@ -599,7 +599,7 @@ jv79
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81350 = {
+jcN81461 = {
 (jh80, jv80) = JR.call($h, this, "keepOnMapMaxX_1", [$l_x])
 $h = jh80
 jv80
@@ -607,7 +607,7 @@ jv80
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81350) {
+if JR.truth(jcN81461) {
 _ = {
 (jh81, jv81) = JR.call($h, this, "move_2", [JI(-10), JI(0)])
 $h = jh81
@@ -822,7 +822,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 6418 {
+if $jj == 6448 {
 $jj = 0
 }
 if $jj != 0 {
@@ -833,7 +833,7 @@ break
 }
 {}
 }
-jcN82142 = {
+jcN82253 = {
 (jh111, jv111) = JR.get_field($h, this, "isSingleKeyProcessing")
 $h = jh111
 jv111
@@ -841,7 +841,7 @@ jv111
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN82142) {
+if JR.truth(jcN82253) {
 _ = {
 (jh112, jv112) = JR.call_inherited($h, this, "ScrollMapPlayerGameInput", "clear_0", [])
 $h = jh112
@@ -863,9 +863,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN82205, jxN82205) = JR.take_exc($h)
-$h = jhN82205
-var $l_e = jxN82205
+(jhN82316, jxN82316) = JR.take_exc($h)
+$h = jhN82316
+var $l_e = jxN82316
 _ = {
 ja119_0 = {
 (jh114, jv114) = JR.get_inherited($h, this, "ScrollMapPlayerGameInput", "logUtil")
@@ -929,7 +929,7 @@ jv122
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82455 = JR.gt({
+jcN82566 = JR.gt({
 (jh123, jv123) = JR.call($h, $l_terrainTiledLayer, "getHeight_0", [])
 $h = jh123
 jv123
@@ -941,8 +941,8 @@ jv124
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82455) {
-jrN82569 = JR.as_i(JR.sub({
+if JR.truth(jcN82566) {
+jrN82680 = JR.as_i(JR.sub({
 (jh125, jv125) = JR.call($h, $l_terrainTiledLayer, "getHeight_0", [])
 $h = jh125
 jv125
@@ -954,9 +954,9 @@ jv126
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82569)
+return ($h, jrN82680)
 } else {
-jrN82500 = JR.as_i(JR.add(JR.sub({
+jrN82611 = JR.as_i(JR.add(JR.sub({
 (jh127, jv127) = JR.call($h, $l_displayInfo, "getLastHeight_0", [])
 $h = jh127
 jv127
@@ -972,7 +972,7 @@ jv129
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82500)
+return ($h, jrN82611)
 }
 ($h, JNull)
     }
@@ -1001,7 +1001,7 @@ jv132
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82728 = JR.gt({
+jcN82839 = JR.gt({
 (jh133, jv133) = JR.call($h, $l_terrainTiledLayer, "getWidth_0", [])
 $h = jh133
 jv133
@@ -1013,8 +1013,8 @@ jv134
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82728) {
-jrN82842 = JR.as_i(JR.sub({
+if JR.truth(jcN82839) {
+jrN82953 = JR.as_i(JR.sub({
 (jh135, jv135) = JR.call($h, $l_terrainTiledLayer, "getWidth_0", [])
 $h = jh135
 jv135
@@ -1026,9 +1026,9 @@ jv136
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82842)
+return ($h, jrN82953)
 } else {
-jrN82773 = JR.as_i(JR.add(JR.sub({
+jrN82884 = JR.as_i(JR.add(JR.sub({
 (jh137, jv137) = JR.call($h, $l_displayInfo, "getLastWidth_0", [])
 $h = jh137
 jv137
@@ -1044,7 +1044,7 @@ jv139
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82773)
+return ($h, jrN82884)
 }
 ($h, JNull)
     }
@@ -1071,7 +1071,7 @@ jv142
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82966 = JR.gt($l_y, JR.add({
+jcN83077 = JR.gt($l_y, JR.add({
 (jh143, jv143) = JR.get_field($h, this, "maxBottom")
 $h = jh143
 jv143
@@ -1083,7 +1083,7 @@ jv144
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82966) {
+if JR.truth(jcN83077) {
 return ($h, JZ(Bool.False))
 } else {
 return ($h, JZ(Bool.True))
@@ -1113,7 +1113,7 @@ jv147
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83136 = JR.lt($l_y, JR.neg({
+jcN83247 = JR.lt($l_y, JR.neg({
 (jh148, jv148) = JR.get_field($h, this, "border")
 $h = jh148
 jv148
@@ -1121,7 +1121,7 @@ jv148
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83136) {
+if JR.truth(jcN83247) {
 return ($h, JZ(Bool.False))
 } else {
 return ($h, JZ(Bool.True))
@@ -1151,7 +1151,7 @@ jv151
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83295 = JR.lt($l_x, JR.sub(JR.neg({
+jcN83406 = JR.lt($l_x, JR.sub(JR.neg({
 (jh152, jv152) = JR.get_field($h, this, "maxRight")
 $h = jh152
 jv152
@@ -1163,7 +1163,7 @@ jv153
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83295) {
+if JR.truth(jcN83406) {
 return ($h, JZ(Bool.False))
 } else {
 return ($h, JZ(Bool.True))
@@ -1193,7 +1193,7 @@ jv156
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83470 = JR.gt($l_x, {
+jcN83581 = JR.gt($l_x, {
 (jh157, jv157) = JR.get_field($h, this, "border")
 $h = jh157
 jv157
@@ -1201,7 +1201,7 @@ jv157
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83470) {
+if JR.truth(jcN83581) {
 return ($h, JZ(Bool.False))
 } else {
 return ($h, JZ(Bool.True))

@@ -54,7 +54,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78522 = JR.eq($l_direction, {
+jcN78548 = JR.eq($l_direction, {
 (jh5, jv5) = JR.get_field($h, $l_directionFactory, "LEFT")
 $h = jh5
 jv5
@@ -62,8 +62,8 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78522) {
-jcN78849 = (if JR.truth(JR.ne({
+if JR.truth(jcN78548) {
+jcN78875 = (if JR.truth(JR.ne({
 (jh6, jv6) = JR.get_inherited($h, this, "PacePatrolAI", "lastKeyDirection")
 $h = jh6
 jv6
@@ -83,7 +83,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78849) {
+if JR.truth(jcN78875) {
 _ = {
 ja10_3 = [{
 (jh9, jv9) = JR.get_static($h, "Canvas", "LEFT")
@@ -146,7 +146,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN78554 = JR.eq($l_direction, {
+jcN78580 = JR.eq($l_direction, {
 (jh18, jv18) = JR.get_field($h, $l_directionFactory, "RIGHT")
 $h = jh18
 jv18
@@ -154,8 +154,8 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78554) {
-jcN78631 = (if JR.truth(JR.ne({
+if JR.truth(jcN78580) {
+jcN78657 = (if JR.truth(JR.ne({
 (jh19, jv19) = JR.get_inherited($h, this, "PacePatrolAI", "lastKeyDirection")
 $h = jh19
 jv19
@@ -175,7 +175,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78631) {
+if JR.truth(jcN78657) {
 _ = {
 ja23_3 = [{
 (jh22, jv22) = JR.get_static($h, "Canvas", "RIGHT")
@@ -384,7 +384,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.le($l_absYDistance, JI(100))) {
-jcN79861 = JR.lt($l_absXDistance, {
+jcN79887 = JR.lt($l_absXDistance, {
 ja50_0 = {
 (jh49, jv49) = JR.call($h, this, "getFiringDistance_0", [])
 $h = jh49
@@ -397,7 +397,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79861) {
+if JR.truth(jcN79887) {
 $l_directionCompositeInterface = {
 (jh51, jv51) = JR.call_inherited($h, this, "PacePatrolAI", "getOwnerLayerInterface_0", [])
 $h = jh51
@@ -406,7 +406,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN79939 = (if JR.truth(JR.lt($l_xDistance, JI(0))) {
+jcN79965 = (if JR.truth(JR.lt($l_xDistance, JI(0))) {
 JR.eq({
 (jh52, jv52) = JR.call($h, $l_directionCompositeInterface, "getDirection_0", [])
 $h = jh52
@@ -422,7 +422,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79939) {
+if JR.truth(jcN79965) {
 $l_direction = {
 (jh54, jv54) = JR.get_field($h, $l_directionFactory, "RIGHT")
 $h = jh54
@@ -432,7 +432,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN80001 = (if JR.truth(JR.gt($l_xDistance, JI(0))) {
+jcN80027 = (if JR.truth(JR.gt($l_xDistance, JI(0))) {
 JR.eq({
 (jh55, jv55) = JR.call($h, $l_directionCompositeInterface, "getDirection_0", [])
 $h = jh55
@@ -448,7 +448,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80001) {
+if JR.truth(jcN80027) {
 $l_direction = {
 (jh57, jv57) = JR.get_field($h, $l_directionFactory, "LEFT")
 $h = jh57
@@ -538,7 +538,7 @@ return ($h, JNull)
     jm_PacePatrolAI_getFiringDistance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PacePatrolAI_getFiringDistance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80536 = JR.as_i({
+jrN80562 = JR.as_i({
 (jh65, jv65) = JR.get_field($h, this, "firingDistance")
 $h = jh65
 jv65
@@ -546,7 +546,7 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80536)
+return ($h, jrN80562)
     }
 
     jm_PacePatrolAI_setFiringDistance_1 : Heap, JV, List(JV) -> (Heap, JV)

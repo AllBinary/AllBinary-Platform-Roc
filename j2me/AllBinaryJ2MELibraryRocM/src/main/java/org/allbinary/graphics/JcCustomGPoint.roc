@@ -35,7 +35,7 @@ return ($h, JNull)
     jm_CustomGPoint_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_point = JR.arg(jargs, 0)
-jrN66087 = {
+jrN66088 = {
 ja6_1 = [{
 (jh3, jv3) = JR.call($h, $l_point, "getX_0", [])
 $h = jh3
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66087)
+return ($h, jrN66088)
     }
 
     jm_CustomGPoint_getInstance3_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -64,7 +64,7 @@ return ($h, jrN66087)
 var $h = jh0
 var $l_x = JR.as_i(JR.arg(jargs, 0))
 var $l_y = JR.as_i(JR.arg(jargs, 1))
-jrN66215 = {
+jrN66216 = {
 (jh7, jv7) = JR.new($h, "CustomGPoint", [$l_x, $l_y, JI(3)])
 $h = jh7
 jv7
@@ -72,7 +72,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66215)
+return ($h, jrN66216)
     }
 
     jm_CustomGPoint_setX_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -93,7 +93,7 @@ return ($h, JNull)
     jm_CustomGPoint_getX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomGPoint_getX_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66574 = JR.as_i({
+jrN66575 = JR.as_i({
 (jh9, jv9) = JR.get_field($h, this, "cx")
 $h = jh9
 jv9
@@ -101,7 +101,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66574)
+return ($h, jrN66575)
     }
 
     jm_CustomGPoint_setY_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -122,7 +122,7 @@ return ($h, JNull)
     jm_CustomGPoint_getY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomGPoint_getY_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66695 = JR.as_i({
+jrN66696 = JR.as_i({
 (jh11, jv11) = JR.get_field($h, this, "cy")
 $h = jh11
 jv11
@@ -130,7 +130,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66695)
+return ($h, jrN66696)
     }
 
     jm_CustomGPoint_setZ_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -151,7 +151,7 @@ return ($h, JNull)
     jm_CustomGPoint_getZ_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomGPoint_getZ_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66816 = JR.as_i({
+jrN66817 = JR.as_i({
 (jh13, jv13) = JR.get_field($h, this, "cz")
 $h = jh13
 jv13
@@ -159,7 +159,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66816)
+return ($h, jrN66817)
     }
 
     jinit_CustomGPoint_3 : Heap, JV, List(JV) -> (Heap, JV)

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_RTSLayer2LogHelper_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer2LogHelper_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68115 = {
+jrN68137 = {
 (jh3, jv3) = JR.get_static($h, "RTSLayer2LogHelper", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68115)
+return ($h, jrN68137)
     }
 
     jm_RTSLayer2LogHelper_steeringUp_1 : Heap, JV, List(JV) -> (Heap, JV)

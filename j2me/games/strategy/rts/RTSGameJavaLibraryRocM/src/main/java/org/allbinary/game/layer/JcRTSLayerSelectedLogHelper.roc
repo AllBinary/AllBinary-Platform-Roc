@@ -81,7 +81,7 @@ return ($h, JNull)
     jm_RTSLayerSelectedLogHelper_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayerSelectedLogHelper_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70713 = {
+jrN70737 = {
 (jh10, jv10) = JR.get_static($h, "RTSLayerSelectedLogHelper", "instanceC")
 $h = jh10
 jv10
@@ -89,7 +89,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70713)
+return ($h, jrN70737)
     }
 
     jm_RTSLayerSelectedLogHelper_setClosestGeographicMapCellHistory_2 : Heap, JV, List(JV) -> (Heap, JV)

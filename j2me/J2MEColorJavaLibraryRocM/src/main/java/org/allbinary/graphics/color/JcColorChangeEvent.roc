@@ -54,7 +54,7 @@ return ($h, JNull)
     jm_ColorChangeEvent_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ColorChangeEvent_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66577 = {
+jrN66578 = {
 (jh5, jv5) = JR.get_field($h, this, "basicColor")
 $h = jh5
 jv5
@@ -62,7 +62,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66577)
+return ($h, jrN66578)
     }
 
     jinit_ColorChangeEvent_1 : Heap, JV, List(JV) -> (Heap, JV)

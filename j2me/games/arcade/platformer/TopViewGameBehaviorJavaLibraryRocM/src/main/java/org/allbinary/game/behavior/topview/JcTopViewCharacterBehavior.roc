@@ -74,7 +74,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70440 = {
+jcN70466 = {
 ja6_0 = {
 (jh4, jv4) = JR.get_field($h, $l_basicTopViewGeographicMapCellTypeFactory, "BLOCK_CELL_TYPE")
 $h = jh4
@@ -92,12 +92,12 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70440) {
+if JR.truth(jcN70466) {
 return ($h, JZ(Bool.True))
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 1810 {
+if $jj == 1816 {
 $jj = 0
 }
 {}

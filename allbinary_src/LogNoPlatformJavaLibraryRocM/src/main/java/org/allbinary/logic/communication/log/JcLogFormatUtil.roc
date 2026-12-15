@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_LogFormatUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LogFormatUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67001 = {
+jrN67003 = {
 (jh3, jv3) = JR.get_static($h, "LogFormatUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67001)
+return ($h, jrN67003)
     }
 
     jm_LogFormatUtil_get_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -52,12 +52,12 @@ var $l_className = JR.arg(jargs, 0)
 var $l_functionName = JR.arg(jargs, 1)
 var $l_specialMessage = JR.arg(jargs, 2)
 var $l_exception = JR.arg(jargs, 3)
-jtN67073 = {
+jtN67075 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN67073)
+$h = JR.throw($h, jtN67075)
 return ($h, JNull)
     }
 
@@ -67,12 +67,12 @@ var $h = jh0
 var $l_className = JR.arg(jargs, 0)
 var $l_functionName = JR.arg(jargs, 1)
 var $l_specialMessage = JR.arg(jargs, 2)
-jtN67218 = {
+jtN67220 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN67218)
+$h = JR.throw($h, jtN67220)
 return ($h, JNull)
     }
 
@@ -80,12 +80,12 @@ return ($h, JNull)
     jm_LogFormatUtil_getO_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_exception = JR.arg(jargs, 0)
-jtN67339 = {
+jtN67341 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN67339)
+$h = JR.throw($h, jtN67341)
 return ($h, JNull)
     }
 

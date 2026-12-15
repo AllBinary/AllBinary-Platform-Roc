@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_CompleteMotionGestureInputToGameMotionGestureInput_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompleteMotionGestureInputToGameMotionGestureInput_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69572 = {
+jrN69590 = {
 (jh5, jv5) = JR.get_static($h, "CompleteMotionGestureInputToGameMotionGestureInput", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69572)
+return ($h, jrN69590)
     }
 
     jm_CompleteMotionGestureInputToGameMotionGestureInput_init_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -427,9 +427,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN70879, jxN70879) = JR.take_exc($h)
-$h = jhN70879
-var $l_e = jxN70879
+(jhN70897, jxN70897) = JR.take_exc($h)
+$h = jhN70897
+var $l_e = jxN70897
 _ = {
 ja59_0 = {
 (jh56, jv56) = JR.get_field($h, this, "logUtil")

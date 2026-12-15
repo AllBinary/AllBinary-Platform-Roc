@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NullWaitGameRunnable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullWaitGameRunnable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65730 = {
+jrN65731 = {
 (jh3, jv3) = JR.get_static($h, "NullWaitGameRunnable", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65730)
+return ($h, jrN65731)
     }
 
     jinit_NullWaitGameRunnable_0 : Heap, JV, List(JV) -> (Heap, JV)

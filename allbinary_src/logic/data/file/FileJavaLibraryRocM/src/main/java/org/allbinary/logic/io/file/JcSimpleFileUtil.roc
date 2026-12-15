@@ -112,7 +112,7 @@ return ($h, JNull)
     jm_SimpleFileUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleFileUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71473 = {
+jrN71483 = {
 (jh15, jv15) = JR.get_static($h, "SimpleFileUtil", "instance")
 $h = jh15
 jv15
@@ -120,13 +120,13 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71473)
+return ($h, jrN71483)
     }
 
     jm_SimpleFileUtil_nullOutputStream_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleFileUtil_nullOutputStream_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71531 = {
+jrN71541 = {
 (jh16, jv16) = JR.get_static($h, "NullOutputStream", "NULL_OUTPUT_STREAM")
 $h = jh16
 jv16
@@ -134,13 +134,13 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71531)
+return ($h, jrN71541)
     }
 
     jm_SimpleFileUtil_nullWriter_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleFileUtil_nullWriter_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71585 = {
+jrN71595 = {
 (jh17, jv17) = JR.get_static($h, "NullWriter", "NULL_WRITER")
 $h = jh17
 jv17
@@ -148,13 +148,13 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71585)
+return ($h, jrN71595)
     }
 
     jm_SimpleFileUtil_nullReader_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleFileUtil_nullReader_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71639 = {
+jrN71649 = {
 (jh18, jv18) = JR.get_static($h, "NullReader", "NULL_READER")
 $h = jh18
 jv18
@@ -162,7 +162,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71639)
+return ($h, jrN71649)
     }
 
     jm_SimpleFileUtil_loadFileAsList_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -171,7 +171,7 @@ var $h = jh0
 var $l_inputStream = JR.arg(jargs, 0)
 var $l_max = JR.as_i(JR.arg(jargs, 1))
 var $l_byteArray1 = JR.arg(jargs, 2)
-jrN71943 = {
+jrN71953 = {
 (jh19, jv19) = JR.call($h, this, "loadFileAsListReturnLine_4", [$l_inputStream, $l_max, $l_byteArray1, JI(0)])
 $h = jh19
 jv19
@@ -179,7 +179,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71943)
+return ($h, jrN71953)
     }
 
     jm_SimpleFileUtil_loadFileAsListReturnLine_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -252,9 +252,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN72389, jxN72389) = JR.take_exc($h)
-$h = jhN72389
-var $l_e = jxN72389
+(jhN72399, jxN72399) = JR.take_exc($h)
+$h = jhN72399
+var $l_e = jxN72399
 _ = {
 ja29_0 = {
 (jh28, jv28) = JR.get_field($h, this, "streamUtil")
@@ -324,7 +324,7 @@ break
 }
 $l_startIndex = JR.as_i($l_index)
 while Bool.True {
-jcN72762 = (if JR.truth(JR.lt($l_index, JR.sub($l_size, JI(1)))) {
+jcN72772 = (if JR.truth(JR.lt($l_index, JR.sub($l_size, JI(1)))) {
 JR.ne({
 (jh37, jv37) = JR.aget($h, $l_byteArray, $l_index)
 $h = jh37
@@ -336,7 +336,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN72762) {
+if !JR.truth(jcN72772) {
 break
 }
 $l_index = JR.inc($l_index)
@@ -348,7 +348,7 @@ if $jj != 0 {
 break
 }
 if JR.truth(JR.eq($l_includeReturnLine, JI(0))) {
-jcN72860 = (if JR.truth(JR.gt($l_index, JI(0))) {
+jcN72870 = (if JR.truth(JR.gt($l_index, JI(0))) {
 JR.eq({
 (jh38, jv38) = JR.aget($h, $l_byteArray, JR.sub($l_index, JI(1)))
 $h = jh38
@@ -360,7 +360,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72860) {
+if JR.truth(jcN72870) {
 $l_returnLine = JR.as_i(JI(1))
 } else {
 $l_returnLine = JR.as_i(JI(0))
@@ -438,7 +438,7 @@ $jj = 0
 }
 {}
 }
-jrN73530 = {
+jrN73540 = {
 (jh45, jv45) = JR.call($h, $l_stringMaker, "toString_0", [])
 $h = jh45
 jv45
@@ -446,7 +446,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73530)
+return ($h, jrN73540)
     }
 
     jinit_SimpleFileUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

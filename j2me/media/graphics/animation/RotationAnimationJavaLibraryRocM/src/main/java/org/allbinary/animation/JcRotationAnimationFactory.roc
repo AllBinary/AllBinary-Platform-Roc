@@ -34,7 +34,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68284 = {
+jrN68289 = {
 ja6_1 = [$l_totalAngle, JR.to_s(({
 ja5_0 = JR.to_i($l_totalAngle)
 ja5_1 = {
@@ -58,14 +58,14 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68284)
+return ($h, jrN68289)
     }
 
     jm_RotationAnimationFactory_getInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RotationAnimationFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_instanceId = JR.as_i(JR.arg(jargs, 0))
-jrN68553 = {
+jrN68558 = {
 ja11_2 = [{
 ja8_2 = [{
 (jh7, jv7) = JR.get_field($h, this, "angleIncrement")
@@ -91,14 +91,14 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68553)
+return ($h, jrN68558)
     }
 
     jm_RotationAnimationFactory_getInstanceAnimation_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RotationAnimationFactory_getInstanceAnimation_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_animationInterface = JR.arg(jargs, 0)
-jrN68708 = {
+jrN68713 = {
 ja16_2 = [{
 ja13_2 = [{
 (jh12, jv12) = JR.get_field($h, this, "angleIncrement")
@@ -124,7 +124,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68708)
+return ($h, jrN68713)
     }
 
     jm_RotationAnimationFactory_setInitialScale_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -35,7 +35,7 @@ var $h = jh0
     jm_AngleIncrementInfo_getFrameAngle_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_frame = JR.as_i(JR.arg(jargs, 0))
-jrN67463 = JR.as_i({
+jrN67464 = JR.as_i({
 ja5_0 = {
 (jh3, jv3) = JR.get_field($h, this, "frameUtil")
 $h = jh3
@@ -53,13 +53,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67463)
+return ($h, jrN67464)
     }
 
     jm_AngleIncrementInfo_getAngleIncrement_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AngleIncrementInfo_getAngleIncrement_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67569 = JR.as_s({
+jrN67570 = JR.as_s({
 (jh6, jv6) = JR.get_field($h, this, "angleIncrement")
 $h = jh6
 jv6
@@ -67,13 +67,13 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67569)
+return ($h, jrN67570)
     }
 
     jm_AngleIncrementInfo_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AngleIncrementInfo_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67667 = {
+jrN67668 = {
 ja12_0 = {
 ja11_0 = {
 ja9_0 = {
@@ -106,7 +106,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67667)
+return ($h, jrN67668)
     }
 
     jm_AngleIncrementInfo_getClosestGeneralDirection_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -126,7 +126,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67839 = JR.lt(JR.sub({
+jcN67840 = JR.lt(JR.sub({
 ja16_0 = {
 (jh15, jv15) = JR.get_field($h, this, "UP_FRAME")
 $h = jh15
@@ -143,7 +143,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67839) {
+if JR.truth(jcN67840) {
 $l_closestDirection = {
 (jh18, jv18) = JR.get_field($h, this, "UP_FRAME")
 $h = jh18
@@ -153,7 +153,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN67944 = JR.lt(JR.sub({
+jcN67945 = JR.lt(JR.sub({
 ja20_0 = {
 (jh19, jv19) = JR.get_field($h, this, "DOWN_FRAME")
 $h = jh19
@@ -170,7 +170,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67944) {
+if JR.truth(jcN67945) {
 $l_closestDirection = {
 (jh22, jv22) = JR.get_field($h, this, "DOWN_FRAME")
 $h = jh22
@@ -180,7 +180,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN68049 = JR.lt(JR.sub({
+jcN68050 = JR.lt(JR.sub({
 ja24_0 = {
 (jh23, jv23) = JR.get_field($h, this, "LEFT_FRAME")
 $h = jh23
@@ -197,7 +197,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68049) {
+if JR.truth(jcN68050) {
 $l_closestDirection = {
 (jh26, jv26) = JR.get_field($h, this, "LEFT_FRAME")
 $h = jh26
@@ -207,7 +207,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN68154 = JR.lt(JR.sub({
+jcN68155 = JR.lt(JR.sub({
 ja28_0 = {
 (jh27, jv27) = JR.get_field($h, this, "RIGHT_FRAME")
 $h = jh27
@@ -224,7 +224,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68154) {
+if JR.truth(jcN68155) {
 $l_closestDirection = {
 (jh30, jv30) = JR.get_field($h, this, "RIGHT_FRAME")
 $h = jh30
@@ -234,7 +234,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN68259 = JR.as_i({
+jrN68260 = JR.as_i({
 (jh31, jv31) = JR.call($h, $l_closestDirection, "intValue_0", [])
 $h = jh31
 jv31
@@ -242,7 +242,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68259)
+return ($h, jrN68260)
     }
 
     jinit_AngleIncrementInfo_1 : Heap, JV, List(JV) -> (Heap, JV)

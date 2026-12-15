@@ -282,7 +282,7 @@ var $h = jh0
 var $jj = 0
 var $l_ev = JR.arg(jargs, 0)
 while Bool.True {
-jcN69997 = JR.eq({
+jcN70002 = JR.eq({
 (jh27, jv27) = JR.get_field($h, this, "isMouseGestureOccurring")
 $h = jh27
 jv27
@@ -290,7 +290,7 @@ jv27
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69997) {
+if JR.truth(jcN70002) {
 return ($h, JNull)
 }
 _ = {
@@ -335,9 +335,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN70120, jxN70120) = JR.take_exc($h)
-$h = jhN70120
-var $l_e = jxN70120
+(jhN70125, jxN70125) = JR.take_exc($h)
+$h = jhN70125
+var $l_e = jxN70125
 _ = {
 ja44_0 = {
 (jh34, jv34) = JR.get_field($h, this, "logUtil")
@@ -407,7 +407,7 @@ return ($h, JNull)
     jm_ReleaseControlledMotionGestureListener_onMotionGestureEvent_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_ev = JR.arg(jargs, 0)
-jcN70351 = JR.eq({
+jcN70356 = JR.eq({
 (jh45, jv45) = JR.get_field($h, this, "isMouseGestureOccurring")
 $h = jh45
 jv45
@@ -415,7 +415,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70351) {
+if JR.truth(jcN70356) {
 return ($h, JNull)
 }
 var $l_motionGestureInput = {
@@ -426,7 +426,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70425 = JR.eq($l_motionGestureInput, {
+jcN70430 = JR.eq($l_motionGestureInput, {
 ja48_0 = {
 (jh47, jv47) = JR.call_static($h, "TouchMotionGestureFactory", "getInstance_0", [])
 $h = jh47
@@ -439,7 +439,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70425) {
+if JR.truth(jcN70430) {
 _ = {
 (jh49, jv49) = JR.call($h, this, "onPressedMotionGestureEvent_1", [$l_ev])
 $h = jh49
@@ -449,7 +449,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN70465 = JR.eq($l_motionGestureInput, {
+jcN70470 = JR.eq($l_motionGestureInput, {
 ja51_0 = {
 (jh50, jv50) = JR.call_static($h, "TouchMotionGestureFactory", "getInstance_0", [])
 $h = jh50
@@ -462,7 +462,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70465) {
+if JR.truth(jcN70470) {
 _ = {
 (jh52, jv52) = JR.call($h, this, "released_1", [$l_ev])
 $h = jh52
@@ -472,7 +472,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN70510 = JR.ne({
+jcN70515 = JR.ne({
 (jh53, jv53) = JR.get_field($h, this, "currentMotionGesture")
 $h = jh53
 jv53
@@ -480,7 +480,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70510) {
+if JR.truth(jcN70515) {
 _ = {
 (jh54, jv54) = JR.set_field($h, this, "currentMotionGesture", $l_motionGestureInput)
 $h = jh54

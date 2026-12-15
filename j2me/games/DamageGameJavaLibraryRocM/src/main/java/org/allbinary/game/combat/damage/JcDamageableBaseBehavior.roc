@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_DamageableBaseBehavior_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DamageableBaseBehavior_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66041 = {
+jrN66042 = {
 (jh3, jv3) = JR.get_static($h, "DamageableBaseBehavior", "instance")
 $h = jh3
 jv3
@@ -42,13 +42,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66041)
+return ($h, jrN66042)
     }
 
     jm_DamageableBaseBehavior_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DamageableBaseBehavior_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66095 = {
+jrN66096 = {
 ja5_0 = {
 (jh4, jv4) = JR.call_inherited($h, this, "DamageableBaseBehavior", "getClass_0", [])
 $h = jh4
@@ -61,7 +61,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66095)
+return ($h, jrN66096)
     }
 
     jm_DamageableBaseBehavior_damage_2 : Heap, JV, List(JV) -> (Heap, JV)

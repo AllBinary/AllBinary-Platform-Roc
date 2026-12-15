@@ -53,7 +53,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68017 = {
+jrN68019 = {
 (jh5, jv5) = JR.new($h, "BasicTopViewGeographicMapCellType", [$l_name, $l_types, $l_cost])
 $h = jh5
 jv5
@@ -61,14 +61,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68017)
+return ($h, jrN68019)
     }
 
     jm_BasicTopViewGeographicMapCellType_isType_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicTopViewGeographicMapCellType_isType_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_type = JR.arg(jargs, 0)
-jrN68813 = {
+jrN68815 = {
 ja7_2 = [{
 (jh6, jv6) = JR.call($h, $l_type, "getType_0", [])
 $h = jh6
@@ -81,7 +81,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68813)
+return ($h, jrN68815)
     }
 
     jm_BasicTopViewGeographicMapCellType_hasType_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -108,7 +108,7 @@ while Bool.True {
 if !JR.truth(JR.lt($l_index, $l_size)) {
 break
 }
-jcN68957 = JR.eq({
+jcN68959 = JR.eq({
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "types")
 $h = jh10
@@ -121,7 +121,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68957) {
+if JR.truth(jcN68959) {
 return ($h, JZ(Bool.True))
 }
 $l_index = JR.inc($l_index)
@@ -137,7 +137,7 @@ return ($h, JZ(Bool.False))
     jm_BasicTopViewGeographicMapCellType_getTypes_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicTopViewGeographicMapCellType_getTypes_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69135 = {
+jrN69137 = {
 (jh12, jv12) = JR.get_field($h, this, "types")
 $h = jh12
 jv12
@@ -145,7 +145,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69135)
+return ($h, jrN69137)
     }
 
     jm_BasicTopViewGeographicMapCellType_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -220,7 +220,7 @@ $jj = 0
 }
 {}
 }
-jrN69431 = {
+jrN69433 = {
 (jh22, jv22) = JR.call($h, $l_stringMaker, "toString_0", [])
 $h = jh22
 jv22
@@ -228,7 +228,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69431)
+return ($h, jrN69433)
     }
 
     jinit_BasicTopViewGeographicMapCellType_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -294,7 +294,7 @@ jv28
 if JR.pend($h) {
 return ($h, this)
 }
-jcN68424 = JR.eq({
+jcN68426 = JR.eq({
 ja31_0 = {
 ja30_0 = {
 (jh29, jv29) = JR.call_static($h, "GeographicMapCellTypeFactory", "getInstance_0", [])
@@ -312,7 +312,7 @@ jv31
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN68424) {
+if JR.truth(jcN68426) {
 _ = {
 (jh32, jv32) = JR.new($h, "RaceTrackGeographicMapCellType", [$l_name, $l_type, $l_cost, JI(0)])
 $h = jh32

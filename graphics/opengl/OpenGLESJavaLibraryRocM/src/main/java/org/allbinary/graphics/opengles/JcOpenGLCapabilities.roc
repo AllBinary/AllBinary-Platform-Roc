@@ -306,7 +306,7 @@ return ($h, JNull)
     jm_OpenGLCapabilities_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLCapabilities_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72824 = {
+jrN74018 = {
 (jh43, jv43) = JR.get_static($h, "OpenGLCapabilities", "instance")
 $h = jh43
 jv43
@@ -314,13 +314,13 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72824)
+return ($h, jrN74018)
     }
 
     jm_OpenGLCapabilities_isInitialized_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLCapabilities_isInitialized_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73986 = {
+jrN75180 = {
 (jh44, jv44) = JR.get_field($h, this, "initialized")
 $h = jh44
 jv44
@@ -328,7 +328,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73986)
+return ($h, jrN75180)
     }
 
     jm_OpenGLCapabilities_requireInitialization_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -409,7 +409,7 @@ jv53
 if JR.pend($h) {
 break
 }
-jcN74426 = JR.eq({
+jcN75620 = JR.eq({
 (jh54, jv54) = JR.get_field($h, this, "glShaderVersionString")
 $h = jh54
 jv54
@@ -417,7 +417,7 @@ jv54
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN74426) {
+if JR.truth(jcN75620) {
 _ = {
 ja57_2 = {
 ja56_0 = {
@@ -438,7 +438,7 @@ break
 }
 }
 while Bool.True {
-jcN74507 = (if JR.truth(JR.ne({
+jcN75701 = (if JR.truth(JR.ne({
 (jh58, jv58) = JR.get_field($h, this, "glShaderVersionString")
 $h = jh58
 jv58
@@ -459,7 +459,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN74507) {
+if JR.truth(jcN75701) {
 var $l_startIndex = JR.as_i({
 ja62_0 = {
 (jh61, jv61) = JR.get_field($h, this, "glShaderVersionString")
@@ -539,9 +539,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN74833, jxN74833) = JR.take_exc($h)
-$h = jhN74833
-var $l_e = jxN74833
+(jhN76027, jxN76027) = JR.take_exc($h)
+$h = jhN76027
+var $l_e = jxN76027
 var $l_commonStrings = {
 (jh74, jv74) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh74
@@ -632,7 +632,7 @@ jv86
 if JR.pend($h) {
 break
 }
-jcN75139 = JR.ge({
+jcN76333 = JR.ge({
 ja89_0 = {
 (jh87, jv87) = JR.get_field($h, this, "glExtensions")
 $h = jh87
@@ -650,7 +650,7 @@ jv89
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN75139) {
+if JR.truth(jcN76333) {
 _ = {
 (jh90, jv90) = JR.set_field($h, this, "glExtensionGPUShader100", JZ(Bool.True))
 $h = jh90
@@ -669,7 +669,7 @@ if JR.pend($h) {
 break
 }
 }
-jcN75247 = JR.ge({
+jcN76441 = JR.ge({
 ja94_0 = {
 (jh92, jv92) = JR.get_field($h, this, "glExtensions")
 $h = jh92
@@ -687,7 +687,7 @@ jv94
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN75247) {
+if JR.truth(jcN76441) {
 _ = {
 (jh95, jv95) = JR.set_field($h, this, "glExtensionGPUShader4", JZ(Bool.True))
 $h = jh95
@@ -706,7 +706,7 @@ if JR.pend($h) {
 break
 }
 }
-jcN75355 = JR.eq({
+jcN76549 = JR.eq({
 (jh97, jv97) = JR.get_field($h, this, "glRenderer")
 $h = jh97
 jv97
@@ -714,7 +714,7 @@ jv97
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN75355) {
+if JR.truth(jcN76549) {
 _ = {
 ja100_2 = {
 ja99_0 = {
@@ -734,7 +734,7 @@ if JR.pend($h) {
 break
 }
 }
-jcN75424 = JR.ge({
+jcN76618 = JR.ge({
 ja103_0 = {
 ja102_0 = {
 (jh101, jv101) = JR.get_field($h, this, "glRenderer")
@@ -752,7 +752,7 @@ jv103
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN75424) {
+if JR.truth(jcN76618) {
 _ = {
 ja106_2 = {
 ja105_0 = JR.s("Probably Not for ")
@@ -817,7 +817,7 @@ jv112
 if JR.pend($h) {
 break
 }
-jcN75644 = JR.eq({
+jcN76838 = JR.eq({
 (jh113, jv113) = JR.get_field($h, this, "glVersionString")
 $h = jh113
 jv113
@@ -825,7 +825,7 @@ jv113
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN75644) {
+if JR.truth(jcN76838) {
 _ = {
 ja116_2 = {
 ja115_0 = {
@@ -858,7 +858,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN75666 = JR.ge({
+jcN76860 = JR.ge({
 ja120_0 = {
 (jh119, jv119) = JR.get_field($h, this, "glVersionString")
 $h = jh119
@@ -871,7 +871,7 @@ jv120
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN75666) {
+if JR.truth(jcN76860) {
 _ = {
 ja122_2 = {
 (jh121, jv121) = JR.get_field($h, this, "VERSION_1_0")
@@ -886,7 +886,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN75704 = JR.ge({
+jcN76898 = JR.ge({
 ja124_0 = {
 (jh123, jv123) = JR.get_field($h, this, "glVersionString")
 $h = jh123
@@ -899,7 +899,7 @@ jv124
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN75704) {
+if JR.truth(jcN76898) {
 _ = {
 ja126_2 = {
 (jh125, jv125) = JR.get_field($h, this, "VERSION_1_1")
@@ -930,7 +930,7 @@ break
 }
 }
 }
-jcN75936 = {
+jcN77130 = {
 (jh129, jv129) = JR.instance_of($h, $l_gl, "GL11")
 $h = jh129
 jv129
@@ -938,7 +938,7 @@ jv129
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN75936) {
+if JR.truth(jcN77130) {
 _ = {
 ja131_2 = {
 (jh130, jv130) = JR.get_field($h, this, "VERSION_1_1")
@@ -953,7 +953,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN75959 = {
+jcN77153 = {
 (jh132, jv132) = JR.instance_of($h, $l_gl, "GL10")
 $h = jh132
 jv132
@@ -961,7 +961,7 @@ jv132
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN75959) {
+if JR.truth(jcN77153) {
 _ = {
 ja134_2 = {
 (jh133, jv133) = JR.get_field($h, this, "VERSION_1_0")
@@ -977,7 +977,7 @@ break
 }
 }
 }
-jcN76060 = JR.eq({
+jcN77254 = JR.eq({
 (jh135, jv135) = JR.get_field($h, this, "glVendor")
 $h = jh135
 jv135
@@ -985,7 +985,7 @@ jv135
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN76060) {
+if JR.truth(jcN77254) {
 _ = {
 ja138_2 = {
 ja137_0 = {
@@ -1005,7 +1005,7 @@ if JR.pend($h) {
 break
 }
 }
-jcN76129 = JR.eq({
+jcN77323 = JR.eq({
 (jh139, jv139) = JR.get_field($h, this, "glExtensions")
 $h = jh139
 jv139
@@ -1013,7 +1013,7 @@ jv139
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN76129) {
+if JR.truth(jcN77323) {
 _ = {
 ja142_2 = {
 ja141_0 = {
@@ -1033,7 +1033,7 @@ if JR.pend($h) {
 break
 }
 }
-jcN76198 = {
+jcN77392 = {
 (jh143, jv143) = JR.get_field($h, this, "possiblyAccelerated")
 $h = jh143
 jv143
@@ -1041,7 +1041,7 @@ jv143
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN76198) {
+if JR.truth(jcN77392) {
 _ = {
 ja154_2 = [{
 ja153_0 = {
@@ -1099,7 +1099,7 @@ jv154
 if JR.pend($h) {
 break
 }
-jcN76384 = ((if JR.truth(JR.eq({
+jcN77578 = ((if JR.truth(JR.eq({
 (jh155, jv155) = JR.get_field($h, this, "glInstanceVersion")
 $h = jh155
 jv155
@@ -1124,8 +1124,8 @@ jv158
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN76384) {
-jcN76458 = {
+if JR.truth(jcN77578) {
+jcN77652 = {
 (jh159, jv159) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh159
 jv159
@@ -1133,7 +1133,7 @@ jv159
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN76458) {
+if JR.truth(jcN77652) {
 _ = {
 (jh160, jv160) = JR.call_static($h, "PreLogUtil", "put_3", [JR.s("VBO implementation was detected, but disabled by default for Android"), this, $l_METHOD_NAME])
 $h = jh160
@@ -1162,7 +1162,7 @@ jv162
 if JR.pend($h) {
 break
 }
-jcN76624 = {
+jcN77818 = {
 ja164_0 = $l_features
 ja164_2 = [{
 (jh163, jv163) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_AUTO_SELECT")
@@ -1176,8 +1176,8 @@ jv164
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN76624) {
-jcN76844 = {
+if JR.truth(jcN77818) {
+jcN78038 = {
 (jh165, jv165) = JR.get_field($h, this, "vertexBufferObjectSupport")
 $h = jh165
 jv165
@@ -1185,7 +1185,7 @@ jv165
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN76844) {
+if JR.truth(jcN78038) {
 _ = {
 ja167_0 = $l_openGLImageSpecificFactory
 ja167_2 = [{
@@ -1368,9 +1368,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN77293, jxN77293) = JR.take_exc($h)
-$h = jhN77293
-var $l_e = jxN77293
+(jhN78487, jxN78487) = JR.take_exc($h)
+$h = jhN78487
+var $l_e = jxN78487
 var $l_commonStrings = {
 (jh191, jv191) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh191
@@ -1445,7 +1445,7 @@ jv198
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN77652 = {
+jrN78846 = {
 (jh199, jv199) = JR.get_field($h, this, "glExtensionDrawTexture")
 $h = jh199
 jv199
@@ -1453,13 +1453,13 @@ jv199
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77652)
+return ($h, jrN78846)
     }
 
     jm_OpenGLCapabilities_isGlExtensionGPUShader100_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLCapabilities_isGlExtensionGPUShader100_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77693 = {
+jrN78887 = {
 (jh200, jv200) = JR.get_field($h, this, "glExtensionGPUShader100")
 $h = jh200
 jv200
@@ -1467,7 +1467,7 @@ jv200
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77693)
+return ($h, jrN78887)
     }
 
     jm_OpenGLCapabilities_isGlExtensionGPUShader4_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1481,7 +1481,7 @@ jv201
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN77749 = {
+jrN78943 = {
 (jh202, jv202) = JR.get_field($h, this, "glExtensionGPUShader4")
 $h = jh202
 jv202
@@ -1489,7 +1489,7 @@ jv202
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77749)
+return ($h, jrN78943)
     }
 
     jm_OpenGLCapabilities_getGlVersion_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1503,7 +1503,7 @@ jv203
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN77805 = {
+jrN78999 = {
 (jh204, jv204) = JR.get_field($h, this, "glVersion")
 $h = jh204
 jv204
@@ -1511,7 +1511,7 @@ jv204
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77805)
+return ($h, jrN78999)
     }
 
     jm_OpenGLCapabilities_getGlVersionString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1525,7 +1525,7 @@ jv205
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN77865 = {
+jrN79059 = {
 (jh206, jv206) = JR.get_field($h, this, "glVersionString")
 $h = jh206
 jv206
@@ -1533,7 +1533,7 @@ jv206
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77865)
+return ($h, jrN79059)
     }
 
     jm_OpenGLCapabilities_getGlShaderVersion_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1547,7 +1547,7 @@ jv207
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN77925 = {
+jrN79119 = {
 (jh208, jv208) = JR.get_field($h, this, "glShaderVersionString")
 $h = jh208
 jv208
@@ -1555,7 +1555,7 @@ jv208
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77925)
+return ($h, jrN79119)
     }
 
     jm_OpenGLCapabilities_isGlThreedDrawTexture_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1569,7 +1569,7 @@ jv209
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN77985 = {
+jrN79179 = {
 (jh210, jv210) = JR.get_field($h, this, "glThreedDrawTexture")
 $h = jh210
 jv210
@@ -1577,7 +1577,7 @@ jv210
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77985)
+return ($h, jrN79179)
     }
 
     jm_OpenGLCapabilities_getGlRenderer_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1591,7 +1591,7 @@ jv211
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN78041 = {
+jrN79235 = {
 (jh212, jv212) = JR.get_field($h, this, "glRenderer")
 $h = jh212
 jv212
@@ -1599,7 +1599,7 @@ jv212
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78041)
+return ($h, jrN79235)
     }
 
     jm_OpenGLCapabilities_isVertexBufferObjectSupport_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1613,7 +1613,7 @@ jv213
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN78101 = {
+jrN79295 = {
 (jh214, jv214) = JR.get_field($h, this, "vertexBufferObjectSupport")
 $h = jh214
 jv214
@@ -1621,7 +1621,7 @@ jv214
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78101)
+return ($h, jrN79295)
     }
 
     jm_OpenGLCapabilities_isTextureSizeValid_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1636,7 +1636,7 @@ jv215
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78157 = JR.ge({
+jcN79351 = JR.ge({
 (jh216, jv216) = JR.get_field($h, this, "maxTextureSize")
 $h = jh216
 jv216
@@ -1644,7 +1644,7 @@ jv216
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78157) {
+if JR.truth(jcN79351) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -1979,7 +1979,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 6032 {
+if $jj == 6442 {
 $jj = 0
 }
 if $jj != 0 {
@@ -1993,9 +1993,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN79334, jxN79334) = JR.take_exc($h)
-$h = jhN79334
-var $l_e = jxN79334
+(jhN80528, jxN80528) = JR.take_exc($h)
+$h = jhN80528
+var $l_e = jxN80528
 var $l_commonStrings = {
 (jh262, jv262) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh262
@@ -2025,7 +2025,7 @@ return ($h, JNull)
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN79480 = {
+jrN80674 = {
 (jh266, jv266) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh266
 jv266
@@ -2033,7 +2033,7 @@ jv266
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79480)
+return ($h, jrN80674)
     }
 
     jinit_OpenGLCapabilities_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -109,7 +109,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN78089 = {
+jrN78723 = {
 (jh14, jv14) = JR.call($h, this, "createNamedFlagItem_3", [$l_flagResources, $l_name, $l_layerInterfaceFactoryInterface])
 $h = jh14
 jv14
@@ -117,7 +117,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78089)
+return ($h, jrN78723)
     }
 
     jm_UnitItemArrayFactory_createNamedFlagItem_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -194,7 +194,7 @@ return ($h, $l_item)
     jm_UnitItemArrayFactory_getItems_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitItemArrayFactory_getItems_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78658 = {
+jrN79292 = {
 (jh26, jv26) = JR.get_static($h, "UnitItemArrayFactory", "ITEMS")
 $h = jh26
 jv26
@@ -202,13 +202,13 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78658)
+return ($h, jrN79292)
     }
 
     jm_UnitItemArrayFactory_getResources_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitItemArrayFactory_getResources_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78739 = {
+jrN79373 = {
 (jh27, jv27) = JR.get_field($h, this, "resources")
 $h = jh27
 jv27
@@ -216,7 +216,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78739)
+return ($h, jrN79373)
     }
 
     jm_UnitItemArrayFactory_indexOf_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -242,7 +242,7 @@ while Bool.True {
 if !JR.truth(JR.ge($l_index, JI(0))) {
 break
 }
-jcN78797 = JR.eq({
+jcN79431 = JR.eq({
 ja31_0 = {
 (jh30, jv30) = JR.get_field($h, this, "resources")
 $h = jh30
@@ -255,12 +255,12 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78797) {
+if JR.truth(jcN79431) {
 return ($h, JR.as_i($l_index))
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 4952 {
+if $jj == 5178 {
 $jj = 0
 }
 {}

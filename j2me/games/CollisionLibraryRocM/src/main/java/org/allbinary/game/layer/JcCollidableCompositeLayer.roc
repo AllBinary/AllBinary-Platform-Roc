@@ -57,7 +57,7 @@ return ($h, JNull)
     jm_CollidableCompositeLayer_getNullInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableCompositeLayer_getNullInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN70399 = JR.eq({
+jcN70408 = JR.eq({
 (jh7, jv7) = JR.get_static($h, "CollidableCompositeLayer", "NULL_COLLIDABLE_COMPOSITE_LAYER")
 $h = jh7
 jv7
@@ -74,7 +74,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70399) {
+if JR.truth(jcN70408) {
 _ = {
 ja16_2 = {
 ja15_1 = [{
@@ -111,7 +111,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN70567 = {
+jrN70576 = {
 (jh17, jv17) = JR.get_static($h, "CollidableCompositeLayer", "NULL_COLLIDABLE_COMPOSITE_LAYER")
 $h = jh17
 jv17
@@ -119,7 +119,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70567)
+return ($h, jrN70576)
     }
 
     jm_CollidableCompositeLayer_getArtificialIntelligenceInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -143,7 +143,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN70963 = {
+jrN70972 = {
 (jh21, jv21) = JR.call_static($h, "ArtificialIntelligence", "getInstance_0", [])
 $h = jh21
 jv21
@@ -151,13 +151,13 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70963)
+return ($h, jrN70972)
     }
 
     jm_CollidableCompositeLayer_getCollidableInferface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableCompositeLayer_getCollidableInferface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71013 = {
+jrN71022 = {
 (jh22, jv22) = JR.get_field($h, this, "collidableInferface")
 $h = jh22
 jv22
@@ -165,7 +165,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71013)
+return ($h, jrN71022)
     }
 
     jm_CollidableCompositeLayer_setCollidableInferface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -264,7 +264,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN71486 = {
+jrN71495 = {
 (jh33, jv33) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh33
 jv33
@@ -272,7 +272,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71486)
+return ($h, jrN71495)
     }
 
     jinit_CollidableCompositeLayer_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -298,7 +298,7 @@ jv35
 if JR.pend($h) {
 return ($h, this)
 }
-jcN70723 = JR.ne($l_collidableBaseBehaviorFactory, {
+jcN70732 = JR.ne($l_collidableBaseBehaviorFactory, {
 (jh36, jv36) = JR.call_static($h, "CollidableNeverCollideBehaviorFactory", "getInstance_0", [])
 $h = jh36
 jv36
@@ -306,7 +306,7 @@ jv36
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN70723) {
+if JR.truth(jcN70732) {
 _ = {
 ja38_2 = [{
 (jh37, jv37) = JR.call($h, $l_collidableBaseBehaviorFactory, "createBehavior_0", [])

@@ -67,7 +67,7 @@ return ($h, JNull)
     jm_GameInputMapping_getGameKey_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInputMapping_getGameKey_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66421 = {
+jrN66422 = {
 (jh7, jv7) = JR.get_field($h, this, "gameKey")
 $h = jh7
 jv7
@@ -75,7 +75,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66421)
+return ($h, jrN66422)
     }
 
     jm_GameInputMapping_setName_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -96,7 +96,7 @@ return ($h, JNull)
     jm_GameInputMapping_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInputMapping_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66539 = {
+jrN66540 = {
 (jh9, jv9) = JR.get_field($h, this, "name")
 $h = jh9
 jv9
@@ -104,7 +104,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66539)
+return ($h, jrN66540)
     }
 
     jinit_GameInputMapping_2 : Heap, JV, List(JV) -> (Heap, JV)

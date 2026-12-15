@@ -106,7 +106,7 @@ return ($h, JNull)
     jm_BasicHighScoresGameInfoFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicHighScoresGameInfoFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66771 = {
+jrN66773 = {
 (jh17, jv17) = JR.get_static($h, "BasicHighScoresGameInfoFactory", "SINGLETON")
 $h = jh17
 jv17
@@ -114,7 +114,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66771)
+return ($h, jrN66773)
     }
 
     jinit_BasicHighScoresGameInfoFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

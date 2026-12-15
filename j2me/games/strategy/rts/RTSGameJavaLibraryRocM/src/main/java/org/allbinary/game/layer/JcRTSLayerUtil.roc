@@ -78,7 +78,7 @@ return ($h, JNull)
     jm_RTSLayerUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayerUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79985 = {
+jrN80082 = {
 (jh10, jv10) = JR.get_static($h, "RTSLayerUtil", "instance")
 $h = jh10
 jv10
@@ -86,7 +86,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79985)
+return ($h, jrN80082)
     }
 
     jm_RTSLayerUtil_createWeaponProperties_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -229,7 +229,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-if $jj == 5478 {
+if $jj == 5502 {
 $jj = 0
 }
 {}
@@ -326,7 +326,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-if $jj == 5710 {
+if $jj == 5734 {
 $jj = 0
 }
 {}
@@ -346,7 +346,7 @@ return ($h, JNull)
     jm_RTSLayerUtil_getCostExponential_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cost = JR.as_j(JR.arg(jargs, 0))
-jrN81553 = JR.as_j(({
+jrN81650 = JR.as_j(({
 (jh41, jv41) = JR.div($h, (JR.mul(JR.mul($l_cost, $l_cost), $l_cost)), (JR.mul($l_cost, JJ(1000))))
 $h = jh41
 jv41
@@ -354,7 +354,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81553)
+return ($h, jrN81650)
     }
 
     jm_RTSLayerUtil_getWeaponPropertiesCost_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -454,7 +454,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 6162 {
+if $jj == 6186 {
 $jj = 0
 }
 {}
@@ -543,7 +543,7 @@ return ($h, JNull)
 $l_downgradeCost = JR.cast_like($l_downgradeCost, JR.add($l_downgradeCost, (JR.sub($l_currentWeaponCost, $l_downgradeWeaponCost))))
 $l_index = JR.dec($l_index)
 }
-if $jj == 6412 {
+if $jj == 6436 {
 $jj = 0
 }
 {}
@@ -673,7 +673,7 @@ return ($h, JNull)
 $l_upgradeCost = JR.cast_like($l_upgradeCost, JR.add($l_upgradeCost, (JR.sub($l_upgradedWeaponCost, $l_currentWeaponCost))))
 $l_index = JR.dec($l_index)
 }
-if $jj == 6800 {
+if $jj == 6824 {
 $jj = 0
 }
 {}
@@ -751,7 +751,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 7064 {
+if $jj == 7088 {
 $jj = 0
 }
 {}

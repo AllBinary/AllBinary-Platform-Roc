@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_Globals_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Globals_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67899 = {
+jrN67900 = {
 (jh5, jv5) = JR.get_static($h, "Globals", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67899)
+return ($h, jrN67900)
     }
 
     jm_Globals_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -184,7 +184,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68453 = {
+jcN68454 = {
 (jh23, jv23) = JR.call($h, $l_stringValidationUtil, "isEmpty_1", [$l_pathString])
 $h = jh23
 jv23
@@ -192,7 +192,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68453) {
+if JR.truth(jcN68454) {
 _ = {
 ja25_0 = $l_stringBuffer
 ja25_2 = [JI(0), {

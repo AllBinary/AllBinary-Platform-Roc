@@ -21,7 +21,7 @@ var $h = jh0
     jm_TerrainEventFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TerrainEventFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66318 = {
+jrN66319 = {
 ja3_1 = [{
 ja2_0 = {
 (jh1, jv1) = JR.call_static($h, "NullUtil", "getInstance_0", [])
@@ -39,7 +39,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66318)
+return ($h, jrN66319)
     }
 
     jinit_TerrainEventFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

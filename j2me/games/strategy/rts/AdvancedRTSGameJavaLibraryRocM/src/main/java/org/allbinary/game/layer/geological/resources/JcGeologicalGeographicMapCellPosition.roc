@@ -21,7 +21,7 @@ var $h = jh0
     jm_GeologicalGeographicMapCellPosition_getGeologicalResource_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeologicalGeographicMapCellPosition_getGeologicalResource_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66543 = {
+jrN66547 = {
 (jh1, jv1) = JR.get_field($h, this, "geologicalResource")
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66543)
+return ($h, jrN66547)
     }
 
     jinit_GeologicalGeographicMapCellPosition_7 : Heap, JV, List(JV) -> (Heap, JV)

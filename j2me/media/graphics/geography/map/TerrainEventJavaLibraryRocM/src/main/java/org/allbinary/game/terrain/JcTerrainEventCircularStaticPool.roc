@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_TerrainEventCircularStaticPool_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TerrainEventCircularStaticPool_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66387 = {
+jrN66390 = {
 (jh5, jv5) = JR.get_static($h, "TerrainEventCircularStaticPool", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66387)
+return ($h, jrN66390)
     }
 
     jm_TerrainEventCircularStaticPool_init_0 : Heap, JV, List(JV) -> (Heap, JV)

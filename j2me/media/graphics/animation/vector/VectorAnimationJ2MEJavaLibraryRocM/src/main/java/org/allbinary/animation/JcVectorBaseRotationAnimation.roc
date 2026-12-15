@@ -39,7 +39,7 @@ var $h = jh0
     jm_VectorBaseRotationAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorBaseRotationAnimation_getAnimationSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69048 = JR.as_i({
+jrN69053 = JR.as_i({
 (jh4, jv4) = JR.call($h, this, "getSize_0", [])
 $h = jh4
 jv4
@@ -47,13 +47,13 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69048)
+return ($h, jrN69053)
     }
 
     jm_VectorBaseRotationAnimation_getFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorBaseRotationAnimation_getFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69115 = JR.as_i({
+jrN69120 = JR.as_i({
 ja6_0 = {
 (jh5, jv5) = JR.get_inherited($h, this, "VectorBaseRotationAnimation", "circularIndexUtil")
 $h = jh5
@@ -66,7 +66,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69115)
+return ($h, jrN69120)
     }
 
     jm_VectorBaseRotationAnimation_setFrame_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -130,7 +130,7 @@ return ($h, JNull)
     jm_VectorBaseRotationAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorBaseRotationAnimation_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69379 = JR.as_i({
+jrN69384 = JR.as_i({
 ja14_0 = {
 (jh13, jv13) = JR.get_field($h, this, "currentPoints")
 $h = jh13
@@ -143,7 +143,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69379)
+return ($h, jrN69384)
     }
 
     jm_VectorBaseRotationAnimation_setSequence_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -156,7 +156,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_VectorBaseRotationAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorBaseRotationAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69499 = {
+jrN69504 = {
 (jh15, jv15) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh15
 jv15
@@ -164,7 +164,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69499)
+return ($h, jrN69504)
     }
 
     jm_VectorBaseRotationAnimation_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -303,9 +303,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN70257, jxN70257) = JR.take_exc($h)
-$h = jhN70257
-var $l_e = jxN70257
+(jhN70262, jxN70262) = JR.take_exc($h)
+$h = jhN70262
+var $l_e = jxN70262
 _ = {
 ja34_0 = {
 (jh31, jv31) = JR.get_inherited($h, this, "VectorBaseRotationAnimation", "logUtil")
@@ -340,7 +340,7 @@ return ($h, JNull)
     jm_VectorBaseRotationAnimation_getPoints_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_frame = JR.as_i(JR.arg(jargs, 0))
-jrN70450 = {
+jrN70455 = {
 ja36_0 = {
 (jh35, jv35) = JR.get_field($h, this, "currentPoints")
 $h = jh35
@@ -353,7 +353,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70450)
+return ($h, jrN70455)
     }
 
     jm_VectorBaseRotationAnimation_setPoints_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -397,7 +397,7 @@ return ($h, JNull)
     jm_VectorBaseRotationAnimation_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorBaseRotationAnimation_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70696 = {
+jrN70701 = {
 (jh42, jv42) = JR.call_super($h, "RotationAnimation", this, "getBasicColorP_0", [])
 $h = jh42
 jv42
@@ -405,7 +405,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70696)
+return ($h, jrN70701)
     }
 
     jm_VectorBaseRotationAnimation_setBasicColorP_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -21,7 +21,7 @@ var $h = jh0
     jm_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory_createFactory_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory_createFactory_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70352 = {
+jrN70364 = {
 (jh1, jv1) = JR.new($h, "TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory", [JR.s("TouchButton Animations")])
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70352)
+return ($h, jrN70364)
     }
 
     jm_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory_init_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -57,7 +57,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_imageCache = JR.arg(jargs, 0)
 var $l_level = JR.as_i(JR.arg(jargs, 1))
-jcN70644 = {
+jcN70656 = {
 (jh4, jv4) = JR.call_inherited($h, this, "TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory", "isInitialized_0", [])
 $h = jh4
 jv4
@@ -65,7 +65,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70644) {
+if JR.truth(jcN70656) {
 return ($h, JNull)
 }
 _ = {
@@ -91,7 +91,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70818 = JR.eq($l_level, {
+jcN70830 = JR.eq($l_level, {
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, $l_resourceLoadingLevelFactory, "LOAD_TOUCH")
 $h = jh7
@@ -104,10 +104,10 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70818) {
+if JR.truth(jcN70830) {
 return ($h, JZ(Bool.True))
 } else {
-jrN70863 = {
+jrN70875 = {
 (jh9, jv9) = JR.call_super($h, "BaseResourceAnimationInterfaceFactoryInterfaceFactory", this, "isLoadingLevel_1", [$l_level])
 $h = jh9
 jv9
@@ -115,7 +115,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70863)
+return ($h, jrN70875)
 }
 ($h, JNull)
     }
@@ -123,7 +123,7 @@ return ($h, jrN70863)
     jm_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory_isFeature_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory_isFeature_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN70960 = JR.not({
+jcN70972 = JR.not({
 ja13_0 = {
 (jh10, jv10) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh10
@@ -146,7 +146,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70960) {
+if JR.truth(jcN70972) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))

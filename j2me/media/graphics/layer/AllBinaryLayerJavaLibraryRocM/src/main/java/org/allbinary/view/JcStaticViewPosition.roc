@@ -21,7 +21,7 @@ var $h = jh0
     jm_StaticViewPosition_getX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StaticViewPosition_getX_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66806 = JR.as_i({
+jrN66810 = JR.as_i({
 (jh1, jv1) = JR.call_inherited($h, this, "StaticViewPosition", "getRawX_0", [])
 $h = jh1
 jv1
@@ -29,13 +29,13 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66806)
+return ($h, jrN66810)
     }
 
     jm_StaticViewPosition_getY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StaticViewPosition_getY_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66858 = JR.as_i({
+jrN66862 = JR.as_i({
 (jh2, jv2) = JR.call_inherited($h, this, "StaticViewPosition", "getRawY_0", [])
 $h = jh2
 jv2
@@ -43,13 +43,13 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66858)
+return ($h, jrN66862)
     }
 
     jm_StaticViewPosition_getZ_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StaticViewPosition_getZ_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66910 = JR.as_i({
+jrN66914 = JR.as_i({
 (jh3, jv3) = JR.call_inherited($h, this, "StaticViewPosition", "getRawZ_0", [])
 $h = jh3
 jv3
@@ -57,7 +57,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66910)
+return ($h, jrN66914)
     }
 
     jinit_StaticViewPosition_3 : Heap, JV, List(JV) -> (Heap, JV)

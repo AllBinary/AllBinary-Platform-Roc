@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_OpenGLTextureFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLTextureFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72809 = {
+jrN72847 = {
 (jh5, jv5) = JR.get_static($h, "OpenGLTextureFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72809)
+return ($h, jrN72847)
     }
 
     jm_OpenGLTextureFactory_load_6 : Heap, JV, List(JV) -> (Heap, JV)
@@ -67,12 +67,12 @@ var $l_level = JR.as_i(JR.arg(jargs, 2))
 var $l_image = JR.arg(jargs, 3)
 var $l_border = JR.as_i(JR.arg(jargs, 4))
 var $l_flip = JR.arg(jargs, 5)
-jtN72931 = {
+jtN72969 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN72931)
+$h = JR.throw($h, jtN72969)
 return ($h, JNull)
     }
 

@@ -35,7 +35,7 @@ return ($h, JNull)
     jm_BaseSecretComposite_encrypt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_array = JR.arg(jargs, 0)
-jrN66228 = {
+jrN66229 = {
 ja4_0 = {
 (jh3, jv3) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh3
@@ -48,14 +48,14 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66228)
+return ($h, jrN66229)
     }
 
     jm_BaseSecretComposite_decrypt_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseSecretComposite_decrypt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_array = JR.arg(jargs, 0)
-jrN66326 = {
+jrN66327 = {
 ja6_0 = {
 (jh5, jv5) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh5
@@ -68,7 +68,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66326)
+return ($h, jrN66327)
     }
 
     jinit_BaseSecretComposite_0 : Heap, JV, List(JV) -> (Heap, JV)

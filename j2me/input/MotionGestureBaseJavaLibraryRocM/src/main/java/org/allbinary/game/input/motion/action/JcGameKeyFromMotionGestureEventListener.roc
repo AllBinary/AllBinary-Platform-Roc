@@ -84,7 +84,7 @@ jv8
 if JR.pend($h) {
 break
 }
-jcN69330 = JR.ne($l_gameKeyEvent, {
+jcN69342 = JR.ne($l_gameKeyEvent, {
 (jh9, jv9) = JR.get_field($h, this, "previousGameKeyEvent")
 $h = jh9
 jv9
@@ -92,8 +92,8 @@ jv9
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69330) {
-jcN69362 = JR.ne({
+if JR.truth(jcN69342) {
+jcN69374 = JR.ne({
 (jh10, jv10) = JR.get_field($h, this, "previousGameKeyEvent")
 $h = jh10
 jv10
@@ -105,7 +105,7 @@ jv11
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69362) {
+if JR.truth(jcN69374) {
 _ = {
 ja14_0 = {
 (jh12, jv12) = JR.call_static($h, "UpGameKeyEventHandler", "getInstance_0", [])
@@ -133,7 +133,7 @@ jv15
 if JR.pend($h) {
 break
 }
-jcN69487 = (if JR.truth(JR.ne($l_gameKeyEvent, JNull)) {
+jcN69499 = (if JR.truth(JR.ne($l_gameKeyEvent, JNull)) {
 JR.ne($l_gameKeyEvent, {
 (jh16, jv16) = JR.get_static($h, "GameKeyEvent", "NONE")
 $h = jh16
@@ -145,7 +145,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69487) {
+if JR.truth(jcN69499) {
 _ = {
 ja18_0 = {
 (jh17, jv17) = JR.call_static($h, "DownGameKeyEventHandler", "getInstance_0", [])
@@ -164,9 +164,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69602, jxN69602) = JR.take_exc($h)
-$h = jhN69602
-var $l_e = jxN69602
+(jhN69614, jxN69614) = JR.take_exc($h)
+$h = jhN69614
+var $l_e = jxN69614
 var $l_commonStrings = {
 (jh19, jv19) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh19

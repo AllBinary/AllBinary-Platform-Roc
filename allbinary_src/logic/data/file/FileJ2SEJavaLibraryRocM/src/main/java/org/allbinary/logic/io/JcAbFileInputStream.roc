@@ -22,7 +22,7 @@ var $h = jh0
     jm_AbFileInputStream_createFromAbFile_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_file = JR.arg(jargs, 0)
-jrN68609 = {
+jrN68613 = {
 ja3_1 = [{
 ja2_0 = {
 (jh1, jv1) = JR.call_static($h, "AbFileNativeUtil", "get_1", [$l_file])
@@ -40,14 +40,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68609)
+return ($h, jrN68613)
     }
 
     jm_AbFileInputStream_createFromFile_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AbFileInputStream_createFromFile_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_file = JR.arg(jargs, 0)
-jrN68739 = {
+jrN68743 = {
 ja5_1 = [{
 (jh4, jv4) = JR.call($h, $l_file, "getPath_0", [])
 $h = jh4
@@ -60,7 +60,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68739)
+return ($h, jrN68743)
     }
 
     jinit_AbFileInputStream_1 : Heap, JV, List(JV) -> (Heap, JV)

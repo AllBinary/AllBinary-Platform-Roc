@@ -257,7 +257,7 @@ return ($h, JNull)
     jm_SimpleTextPaintable_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleTextPaintable_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70416 = {
+jrN70421 = {
 (jh35, jv35) = JR.get_field($h, this, "basicColor")
 $h = jh35
 jv35
@@ -265,7 +265,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70416)
+return ($h, jrN70421)
     }
 
     jm_SimpleTextPaintable_setText_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -299,7 +299,7 @@ return ($h, JNull)
     jm_SimpleTextPaintable_getText_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleTextPaintable_getText_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70572 = {
+jrN70577 = {
 (jh39, jv39) = JR.get_field($h, this, "text")
 $h = jh39
 jv39
@@ -307,7 +307,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70572)
+return ($h, jrN70577)
     }
 
     jinit_SimpleTextPaintable_2 : Heap, JV, List(JV) -> (Heap, JV)

@@ -76,7 +76,7 @@ return ($h, JNull)
     jm_CircleFilledAnimation_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CircleFilledAnimation_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67748 = {
+jrN67750 = {
 (jh8, jv8) = JR.call_super($h, "Animation", this, "getBasicColorP_0", [])
 $h = jh8
 jv8
@@ -84,7 +84,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67748)
+return ($h, jrN67750)
     }
 
     jm_CircleFilledAnimation_setBasicColorP_1 : Heap, JV, List(JV) -> (Heap, JV)

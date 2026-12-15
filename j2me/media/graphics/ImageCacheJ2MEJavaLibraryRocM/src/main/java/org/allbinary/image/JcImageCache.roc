@@ -99,7 +99,7 @@ while Bool.True {
 if !JR.truth(JR.lt($l_index, $l_size)) {
 break
 }
-jcN75564 = JR.eq({
+jcN75577 = JR.eq({
 (jh10, jv10) = JR.aget($h, $l_resourceStringArray, $l_index)
 $h = jh10
 jv10
@@ -107,7 +107,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75564) {
+if JR.truth(jcN75577) {
 return ($h, JR.as_i($l_index))
 }
 $l_index = JR.inc($l_index)
@@ -169,12 +169,12 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN75815 = {
+jtN75828 = {
 (jh21, jv21) = JR.new($h, "RuntimeException", [])
 $h = jh21
 jv21
 }
-$h = JR.throw($h, jtN75815)
+$h = JR.throw($h, jtN75828)
 return ($h, JNull)
     }
 
@@ -200,7 +200,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76002 = JR.eq($l_image, {
+jcN76015 = JR.eq($l_image, {
 (jh24, jv24) = JR.get_static($h, "NullImage", "NULL_IMAGE")
 $h = jh24
 jv24
@@ -208,7 +208,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76002) {
+if JR.truth(jcN76015) {
 _ = {
 ja27_3 = JR.cast_like({
 (jh25, jv25) = JR.get_inherited($h, this, "ImageCache", "volume")
@@ -226,7 +226,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76080 = JR.gt({
+jcN76093 = JR.gt({
 (jh28, jv28) = JR.get_inherited($h, this, "ImageCache", "volume")
 $h = jh28
 jv28
@@ -234,7 +234,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76080) {
+if JR.truth(jcN76093) {
 _ = {
 ja30_0 = {
 (jh29, jv29) = JR.get_field($h, this, "tsUtil")
@@ -273,7 +273,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76271 = JR.gt({
+jcN76284 = JR.gt({
 (jh34, jv34) = JR.get_inherited($h, this, "ImageCache", "nextIndex")
 $h = jh34
 jv34
@@ -285,7 +285,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76271) {
+if JR.truth(jcN76284) {
 if JR.truth(JR.eq($l_foundIndex, JI(-1))) {
 $l_foundIndex = JR.as_i({
 (jh36, jv36) = JR.get_inherited($h, this, "ImageCache", "nextIndex")
@@ -377,7 +377,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76716 = JR.eq($l_image, {
+jcN76729 = JR.eq($l_image, {
 (jh48, jv48) = JR.get_static($h, "NullImage", "NULL_IMAGE")
 $h = jh48
 jv48
@@ -385,7 +385,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76716) {
+if JR.truth(jcN76729) {
 var $l_resourceUtil = {
 (jh49, jv49) = JR.call_static($h, "ResourceUtil", "getInstance_0", [])
 $h = jh49
@@ -403,7 +403,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_resourceInputStream, JNull)) {
-jtN76900 = {
+jtN76913 = {
 ja57_1 = [{
 ja56_0 = {
 ja55_0 = {
@@ -438,7 +438,7 @@ jv56
 $h = jh57
 jv57
 }
-$h = JR.throw($h, jtN76900)
+$h = JR.throw($h, jtN76913)
 return ($h, JNull)
 }
 while Bool.True {
@@ -453,9 +453,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN77066, jxN77066) = JR.take_exc($h)
-$h = jhN77066
-var $l_e = jxN77066
+(jhN77079, jxN77079) = JR.take_exc($h)
+$h = jhN77079
+var $l_e = jxN77079
 _ = {
 ja62_0 = {
 (jh59, jv59) = JR.get_inherited($h, this, "ImageCache", "logUtil")
@@ -604,7 +604,7 @@ return ($h, JNull)
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77469 = {
+jcN77482 = {
 (jh84, jv84) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
 $h = jh84
 jv84
@@ -612,7 +612,7 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77469) {
+if JR.truth(jcN77482) {
 } else {
 _ = {
 (jh85, jv85) = JR.call($h, $l_resourceInputStream, "close_0", [])

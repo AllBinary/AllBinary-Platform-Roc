@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_PlatformFormInputMappingFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformFormInputMappingFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68511 = JR.eq({
+jcN68516 = JR.eq({
 (jh8, jv8) = JR.get_static($h, "PlatformFormInputMappingFactory", "instance")
 $h = jh8
 jv8
@@ -82,7 +82,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68511) {
+if JR.truth(jcN68516) {
 _ = {
 ja12_2 = {
 (jh11, jv11) = JR.new($h, "PlatformFormInputMappingFactory", [])
@@ -97,7 +97,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN68604 = {
+jrN68609 = {
 (jh13, jv13) = JR.get_static($h, "PlatformFormInputMappingFactory", "instance")
 $h = jh13
 jv13
@@ -105,7 +105,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68604)
+return ($h, jrN68609)
     }
 
     jm_PlatformFormInputMappingFactory_getOrCreate_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -113,7 +113,7 @@ return ($h, jrN68604)
 var $h = jh0
 var $jj = 0
 while Bool.True {
-jcN68774 = JR.eq({
+jcN68779 = JR.eq({
 (jh14, jv14) = JR.get_field($h, this, "inputToGameKeyMapping")
 $h = jh14
 jv14
@@ -125,7 +125,7 @@ jv15
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN68774) {
+if JR.truth(jcN68779) {
 var $l_inputToGameKeyMapping = {
 (jh16, jv16) = JR.new($h, "InputToGameKeyMapping", [])
 $h = jh16
@@ -244,9 +244,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69217, jxN69217) = JR.take_exc($h)
-$h = jhN69217
-var $l_e = jxN69217
+(jhN69222, jxN69222) = JR.take_exc($h)
+$h = jhN69222
+var $l_e = jxN69222
 var $l_commonStrings = {
 (jh34, jv34) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh34
@@ -281,7 +281,7 @@ return ($h, JNull)
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69366 = {
+jrN69371 = {
 (jh39, jv39) = JR.get_field($h, this, "inputToGameKeyMapping")
 $h = jh39
 jv39
@@ -289,7 +289,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69366)
+return ($h, jrN69371)
     }
 
     jinit_PlatformFormInputMappingFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

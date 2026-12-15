@@ -62,7 +62,7 @@ return ($h, JNull)
     jm_GameKeyMappingFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyMappingFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN66853 = JR.eq({
+jcN66854 = JR.eq({
 (jh8, jv8) = JR.get_static($h, "GameKeyMappingFactory", "instance")
 $h = jh8
 jv8
@@ -79,7 +79,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66853) {
+if JR.truth(jcN66854) {
 _ = {
 ja12_2 = {
 (jh11, jv11) = JR.new($h, "GameKeyMappingFactory", [])
@@ -94,7 +94,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN66946 = {
+jrN66947 = {
 (jh13, jv13) = JR.get_static($h, "GameKeyMappingFactory", "instance")
 $h = jh13
 jv13
@@ -102,14 +102,14 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66946)
+return ($h, jrN66947)
     }
 
     jm_GameKeyMappingFactory_getGameKey_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyMappingFactory_getGameKey_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_key = JR.as_i(JR.arg(jargs, 0))
-jrN67982 = {
+jrN67983 = {
 ja15_0 = {
 (jh14, jv14) = JR.get_field($h, this, "intKeyToGameKey")
 $h = jh14
@@ -122,7 +122,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67982)
+return ($h, jrN67983)
     }
 
     jm_GameKeyMappingFactory_setGameKey_1 : Heap, JV, List(JV) -> (Heap, JV)

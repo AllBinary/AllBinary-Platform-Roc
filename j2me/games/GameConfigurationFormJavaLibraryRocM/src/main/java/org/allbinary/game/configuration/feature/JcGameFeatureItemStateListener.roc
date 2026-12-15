@@ -48,7 +48,7 @@ return ($h, JNull)
     jm_GameFeatureItemStateListener_add_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameFeature = JR.arg(jargs, 0)
-jcN80176 = JR.not({
+jcN80572 = JR.not({
 ja6_0 = {
 (jh5, jv5) = JR.get_static($h, "GameFeatureItemStateListener", "toggleList")
 $h = jh5
@@ -61,7 +61,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80176) {
+if JR.truth(jcN80572) {
 _ = {
 ja8_0 = {
 (jh7, jv7) = JR.get_static($h, "GameFeatureItemStateListener", "toggleList")
@@ -136,7 +136,7 @@ jv17
 if JR.pend($h) {
 break
 }
-jcN80473 = {
+jcN80869 = {
 (jh18, jv18) = JR.instance_of($h, $l_item, "GameConfigurationGauge")
 $h = jh18
 jv18
@@ -144,7 +144,7 @@ jv18
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN80473) {
+if JR.truth(jcN80869) {
 _ = {
 ja21_0 = {
 (jh19, jv19) = JR.call_static($h, "GameConfigurationUtil", "getInstance_0", [])
@@ -164,7 +164,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN80496 = {
+jcN80892 = {
 (jh22, jv22) = JR.instance_of($h, $l_item, "ChoiceGroup")
 $h = jh22
 jv22
@@ -172,7 +172,7 @@ jv22
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN80496) {
+if JR.truth(jcN80892) {
 var $l_gameFeatureUtil = {
 (jh23, jv23) = JR.call_static($h, "GameFeatureUtil", "getInstance_0", [])
 $h = jh23
@@ -181,7 +181,7 @@ jv23
 if JR.pend($h) {
 break
 }
-jcN80567 = {
+jcN80963 = {
 (jh24, jv24) = JR.call($h, $l_gameFeatureUtil, "isExclusive_1", [$l_itemLabel])
 $h = jh24
 jv24
@@ -189,7 +189,7 @@ jv24
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN80567) {
+if JR.truth(jcN80963) {
 _ = {
 (jh25, jv25) = JR.call($h, $l_gameFeatureUtil, "updateExclusiveForChoiceGroup_1", [$l_item])
 $h = jh25
@@ -213,9 +213,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN80775, jxN80775) = JR.take_exc($h)
-$h = jhN80775
-var $l_e = jxN80775
+(jhN81171, jxN81171) = JR.take_exc($h)
+$h = jhN81171
+var $l_e = jxN81171
 var $l_commonStrings = {
 (jh27, jv27) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh27

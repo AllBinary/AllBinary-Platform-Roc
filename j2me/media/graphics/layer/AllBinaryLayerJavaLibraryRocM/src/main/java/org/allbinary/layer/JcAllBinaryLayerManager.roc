@@ -93,7 +93,7 @@ var $h = jh0
     jm_AllBinaryLayerManager_getLayerProcessorArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryLayerManager_getLayerProcessorArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69834 = {
+jrN69844 = {
 (jh13, jv13) = JR.get_field($h, this, "basicLayerProcessorArray")
 $h = jh13
 jv13
@@ -101,7 +101,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69834)
+return ($h, jrN69844)
     }
 
     jm_AllBinaryLayerManager_setLayerProcessorArray_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -169,7 +169,7 @@ $jj = 0
     jm_AllBinaryLayerManager_append_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jcN70176 = JR.not({
+jcN70186 = JR.not({
 (jh19, jv19) = JR.call_inherited($h, this, "AllBinaryLayerManager", "contains_1", [$l_layerInterface])
 $h = jh19
 jv19
@@ -177,7 +177,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70176) {
+if JR.truth(jcN70186) {
 _ = {
 (jh20, jv20) = JR.call($h, this, "appendProcessors_1", [$l_layerInterface])
 $h = jh20
@@ -203,7 +203,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
 var $l_index = JR.as_i(JR.arg(jargs, 1))
-jcN70340 = JR.not({
+jcN70350 = JR.not({
 (jh22, jv22) = JR.call_inherited($h, this, "AllBinaryLayerManager", "contains_1", [$l_layerInterface])
 $h = jh22
 jv22
@@ -211,7 +211,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70340) {
+if JR.truth(jcN70350) {
 _ = {
 (jh23, jv23) = JR.call($h, this, "appendProcessors_1", [$l_layerInterface])
 $h = jh23
@@ -303,7 +303,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70682 = {
+jcN70692 = {
 (jh34, jv34) = JR.call($h, $l_layerProcessorInterface, "isProcessorLayer_1", [$l_layerInterface])
 $h = jh34
 jv34
@@ -311,7 +311,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70682) {
+if JR.truth(jcN70692) {
 _ = {
 ja36_0 = {
 (jh35, jv35) = JR.call($h, $l_layerProcessorInterface, "getLayerManager_0", [])

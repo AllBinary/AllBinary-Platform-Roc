@@ -21,7 +21,7 @@ var $h = jh0
     jm_RaceTrackGeographicMapCellType_getTravelCost_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackGeographicMapCellType_getTravelCost_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66688 = JR.as_i({
+jrN66689 = JR.as_i({
 (jh1, jv1) = JR.get_field($h, this, "travelCost")
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66688)
+return ($h, jrN66689)
     }
 
     jinit_RaceTrackGeographicMapCellType_4 : Heap, JV, List(JV) -> (Heap, JV)

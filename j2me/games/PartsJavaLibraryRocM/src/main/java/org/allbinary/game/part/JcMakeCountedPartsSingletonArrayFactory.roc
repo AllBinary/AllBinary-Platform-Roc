@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_MakeCountedPartsSingletonArrayFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MakeCountedPartsSingletonArrayFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69404 = {
+jrN69411 = {
 (jh8, jv8) = JR.get_static($h, "MakeCountedPartsSingletonArrayFactory", "instance")
 $h = jh8
 jv8
@@ -73,7 +73,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69404)
+return ($h, jrN69411)
     }
 
     jm_MakeCountedPartsSingletonArrayFactory_getUpdated_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -97,7 +97,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN69650 = JR.lt($l_index, {
+jcN69657 = JR.lt($l_index, {
 (jh11, jv11) = JR.alen($h, $l_partInterfaceArray)
 $h = jh11
 jv11
@@ -105,7 +105,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN69650) {
+if !JR.truth(jcN69657) {
 break
 }
 _ = {

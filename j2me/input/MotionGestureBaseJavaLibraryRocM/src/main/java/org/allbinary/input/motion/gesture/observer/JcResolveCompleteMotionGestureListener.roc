@@ -79,7 +79,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69597 = JR.eq({
+jcN69606 = JR.eq({
 (jh8, jv8) = JR.call($h, $l_association, "isMotionGestureArrayEquals_1", [$l_list])
 $h = jh8
 jv8
@@ -87,7 +87,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69597) {
+if JR.truth(jcN69606) {
 var $l_completeMotionGestureInputEvent = {
 (jh9, jv9) = JR.call($h, $l_association, "getCommandAction_0", [])
 $h = jh9

@@ -295,7 +295,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN98968 = JR.eq($l_motionGestureInput, {
+jcN99175 = JR.eq($l_motionGestureInput, {
 (jh42, jv42) = JR.get_field($h, this, "PRESSED")
 $h = jh42
 jv42
@@ -303,7 +303,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN98968) {
+if JR.truth(jcN99175) {
 var $l_point = {
 (jh43, jv43) = JR.call($h, $l_motionGestureEvent, "getCurrentPoint_0", [])
 $h = jh43
@@ -312,7 +312,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN99586 = {
+jcN99793 = {
 ja46_0 = {
 ja45_0 = {
 (jh44, jv44) = JR.call_inherited($h, this, "HumanRTSPlayerGameInput", "getRtsPlayerLayerInterface_0", [])
@@ -330,7 +330,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN99586) {
+if JR.truth(jcN99793) {
 _ = {
 ja50_2 = {
 ja49_0 = $l_rtsFormInput
@@ -356,7 +356,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN98995 = JR.eq($l_motionGestureInput, {
+jcN99202 = JR.eq($l_motionGestureInput, {
 (jh51, jv51) = JR.get_field($h, this, "RELEASED")
 $h = jh51
 jv51
@@ -364,7 +364,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN98995) {
+if JR.truth(jcN99202) {
 var $l_point = {
 (jh52, jv52) = JR.call($h, $l_motionGestureEvent, "getCurrentPoint_0", [])
 $h = jh52
@@ -373,7 +373,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN99077 = {
+jcN99284 = {
 ja55_0 = {
 ja54_0 = {
 (jh53, jv53) = JR.call_inherited($h, this, "HumanRTSPlayerGameInput", "getRtsPlayerLayerInterface_0", [])
@@ -391,7 +391,7 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN99077) {
+if JR.truth(jcN99284) {
 _ = {
 ja58_0 = $l_rtsFormInput
 ja58_2 = [{
@@ -411,7 +411,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN99118 = {
+jcN99325 = {
 (jh59, jv59) = JR.call($h, $l_rtsFormInput, "isStickyItemSelected_0", [])
 $h = jh59
 jv59
@@ -419,7 +419,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN99118) {
+if JR.truth(jcN99325) {
 var $l_previousRtsFormInput = $l_rtsFormInput
 _ = {
 (jh60, jv60) = JR.call_inherited($h, this, "HumanRTSPlayerGameInput", "select_1", [$l_motionGestureEvent])
@@ -916,7 +916,7 @@ jv129
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN101405 = {
+jcN101612 = {
 ja135_0 = {
 (jh130, jv130) = JR.get_field($h, this, "rectangleCollisionUtil")
 $h = jh130
@@ -946,7 +946,7 @@ jv135
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN101405) {
+if JR.truth(jcN101612) {
 _ = {
 ja144_0 = {
 (jh136, jv136) = JR.get_inherited($h, this, "HumanRTSPlayerGameInput", "logUtil")
@@ -1018,7 +1018,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 13134 {
+if $jj == 13184 {
 $jj = 0
 }
 {}
@@ -1036,7 +1036,7 @@ jv149
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN101847 = JR.ne($l_gameLayer, {
+jcN102054 = JR.ne($l_gameLayer, {
 (jh150, jv150) = JR.call_static($h, "CollidableDestroyableDamageableLayer", "getNullInstance_0", [])
 $h = jh150
 jv150
@@ -1044,9 +1044,9 @@ jv150
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN101847) {
+if JR.truth(jcN102054) {
 var $l_lastRTSLayer = $l_gameLayer
-jcN101938 = JR.ne({
+jcN102145 = JR.ne({
 (jh151, jv151) = JR.call($h, $l_lastRTSLayer, "getScrollSelectionForm_0", [])
 $h = jh151
 jv151
@@ -1058,7 +1058,7 @@ jv152
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN101938) {
+if JR.truth(jcN102145) {
 _ = {
 ja155_2 = [{
 (jh153, jv153) = JR.call($h, $l_lastRTSLayer, "getScrollSelectionForm_0", [])
@@ -1149,7 +1149,7 @@ jv163
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN102289 = JR.eq($l_motionGestureInput, {
+jcN102496 = JR.eq($l_motionGestureInput, {
 ja165_0 = {
 (jh164, jv164) = JR.get_field($h, this, "touchMotionGestureFactory")
 $h = jh164
@@ -1162,7 +1162,7 @@ jv165
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN102289) {
+if JR.truth(jcN102496) {
 _ = {
 (jh166, jv166) = JR.set_field($h, this, "startPoint", $l_point)
 $h = jh166
@@ -1180,7 +1180,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN102324 = JR.eq($l_motionGestureInput, {
+jcN102531 = JR.eq($l_motionGestureInput, {
 ja169_0 = {
 (jh168, jv168) = JR.get_field($h, this, "touchMotionGestureFactory")
 $h = jh168
@@ -1193,7 +1193,7 @@ jv169
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN102324) {
+if JR.truth(jcN102531) {
 _ = {
 (jh170, jv170) = JR.set_field($h, this, "endPoint", $l_point)
 $h = jh170
@@ -1259,7 +1259,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 13762 {
+if $jj == 13812 {
 $jj = 0
 }
 {}
@@ -1271,7 +1271,7 @@ $jj = 0
     jm_HumanRTSPlayerGameInput_processMotionInput_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerManager = JR.arg(jargs, 0)
-jcN102758 = JR.gt({
+jcN102965 = JR.gt({
 ja180_0 = {
 (jh179, jv179) = JR.call_inherited($h, this, "HumanRTSPlayerGameInput", "getMotionGestureInputList_0", [])
 $h = jh179
@@ -1284,7 +1284,7 @@ jv180
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN102758) {
+if JR.truth(jcN102965) {
 var $l_endDrag = {
 (jh181, jv181) = JR.call($h, this, "processDraggingMotionInput_1", [$l_layerManager])
 $h = jh181
@@ -1293,7 +1293,7 @@ jv181
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN102839 = JR.not({
+jcN103046 = JR.not({
 (jh182, jv182) = JR.get_field($h, this, "isDragging")
 $h = jh182
 jv182
@@ -1301,7 +1301,7 @@ jv182
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN102839) {
+if JR.truth(jcN103046) {
 _ = {
 (jh183, jv183) = JR.call($h, this, "processSelectionBoxMotionInput_1", [$l_layerManager])
 $h = jh183
@@ -1439,7 +1439,7 @@ jv201
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN103404 = (if JR.truth(JR.ne($l_scrollSelectionForm, {
+jcN103611 = (if JR.truth(JR.ne($l_scrollSelectionForm, {
 (jh202, jv202) = JR.call_static($h, "ScrollSelectionForm", "getNullScrollSelectionForm_0", [])
 $h = jh202
 jv202
@@ -1474,7 +1474,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN103404) {
+if JR.truth(jcN103611) {
 _ = {
 ja209_2 = [$l_scrollSelectionForm, {
 (jh208, jv208) = JR.call($h, $l_rtsLayer, "getRTSFormInput_0", [])
@@ -1612,7 +1612,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_rtSLayer = JR.arg(jargs, 0)
 var $l_geographicMapCellPosition = JR.arg(jargs, 1)
-jcN103950 = (if JR.truth(JR.ne($l_rtSLayer, {
+jcN104157 = (if JR.truth(JR.ne($l_rtSLayer, {
 (jh227, jv227) = JR.call_static($h, "CollidableDestroyableDamageableLayer", "getNullInstance_0", [])
 $h = jh227
 jv227
@@ -1647,7 +1647,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN103950) {
+if JR.truth(jcN104157) {
 _ = {
 ja235_0 = {
 (jh233, jv233) = JR.call_inherited($h, this, "HumanRTSPlayerGameInput", "getRtsPlayerLayerInterface_0", [])
@@ -1694,7 +1694,7 @@ jv239
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN104187 = JR.ne($l_rtSLayer, {
+jcN104394 = JR.ne($l_rtSLayer, {
 (jh240, jv240) = JR.call_static($h, "CollidableDestroyableDamageableLayer", "getNullInstance_0", [])
 $h = jh240
 jv240
@@ -1702,7 +1702,7 @@ jv240
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104187) {
+if JR.truth(jcN104394) {
 _ = {
 ja243_0 = {
 (jh241, jv241) = JR.call_inherited($h, this, "HumanRTSPlayerGameInput", "getRtsPlayerLayerInterface_0", [])
@@ -1738,7 +1738,7 @@ jv245
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN104780 = JR.eq({
+jcN104987 = JR.eq({
 (jh246, jv246) = JR.call($h, $l_gameCanvas, "getGameState_0", [])
 $h = jh246
 jv246
@@ -1755,8 +1755,8 @@ jv248
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104780) {
-jcN104984 = {
+if JR.truth(jcN104987) {
+jcN105191 = {
 (jh249, jv249) = JR.call($h, $l_rtsLayer, "isSelfUpgradeable_0", [])
 $h = jh249
 jv249
@@ -1764,7 +1764,7 @@ jv249
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104984) {
+if JR.truth(jcN105191) {
 _ = {
 ja251_0 = $l_gameCanvas
 ja251_2 = [{
@@ -1804,7 +1804,7 @@ jv254
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN104874 = JR.ne({
+jcN105081 = JR.ne({
 (jh255, jv255) = JR.get_field($h, this, "touchButtonsBuilderFactory")
 $h = jh255
 jv255
@@ -1812,7 +1812,7 @@ jv255
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104874) {
+if JR.truth(jcN105081) {
 _ = {
 ja258_0 = $l_endLevelTouchButtonsBuilder
 ja258_2 = [{
@@ -1915,7 +1915,7 @@ jv271
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN104389 = JR.eq({
+jcN104596 = JR.eq({
 (jh272, jv272) = JR.call($h, $l_gameCanvas, "getGameState_0", [])
 $h = jh272
 jv272
@@ -1932,7 +1932,7 @@ jv274
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104389) {
+if JR.truth(jcN104596) {
 _ = {
 ja276_0 = $l_gameCanvas
 ja276_2 = [{
@@ -1956,7 +1956,7 @@ jv277
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN104483 = JR.ne({
+jcN104690 = JR.ne({
 (jh278, jv278) = JR.get_field($h, this, "touchButtonsBuilderFactory")
 $h = jh278
 jv278
@@ -1964,7 +1964,7 @@ jv278
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104483) {
+if JR.truth(jcN104690) {
 _ = {
 ja281_0 = $l_endLevelNoBuildingSelectedTouchButtonsBuilder
 ja281_2 = [{
@@ -2048,7 +2048,7 @@ jv289
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN105374 = JR.gt({
+jcN105581 = JR.gt({
 (jh290, jv290) = JR.call($h, $l_list, "size_0", [])
 $h = jh290
 jv290
@@ -2056,7 +2056,7 @@ jv290
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN105374) {
+if JR.truth(jcN105581) {
 var $l_geographicMapCompositeInterface = {
 (jh291, jv291) = JR.call_inherited($h, this, "HumanRTSPlayerGameInput", "getGameCanvas_0", [])
 $h = jh291
@@ -2128,7 +2128,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN105402 = JR.eq({
+jcN105609 = JR.eq({
 (jh302, jv302) = JR.call($h, $l_list, "size_0", [])
 $h = jh302
 jv302
@@ -2136,7 +2136,7 @@ jv302
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN105402) {
+if JR.truth(jcN105609) {
 var $l_rtsLayer = {
 (jh303, jv303) = JR.call($h, $l_list, "get_1", [JI(0)])
 $h = jh303
@@ -2199,7 +2199,7 @@ jv310
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN105889 = (if JR.truth(JR.ne({
+jcN106096 = (if JR.truth(JR.ne({
 (jh311, jv311) = JR.get_field($h, this, "startPoint")
 $h = jh311
 jv311
@@ -2233,7 +2233,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN105889) {
+if JR.truth(jcN106096) {
 _ = {
 ja320_0 = $l_graphics
 ja320_2 = [{
@@ -2384,7 +2384,7 @@ var $l_motionGestureEvent = JR.arg(jargs, 0)
     jm_HumanRTSPlayerGameInput_getSelectedRtsLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HumanRTSPlayerGameInput_getSelectedRtsLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN106691 = {
+jrN106898 = {
 (jh336, jv336) = JR.get_field($h, this, "selectedRtsLayer")
 $h = jh336
 jv336
@@ -2392,7 +2392,7 @@ jv336
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN106691)
+return ($h, jrN106898)
     }
 
     jm_HumanRTSPlayerGameInput_setSelectedRtsLayer_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -231,9 +231,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71176, jxN71176) = JR.take_exc($h)
-$h = jhN71176
-var $l_e = jxN71176
+(jhN71182, jxN71182) = JR.take_exc($h)
+$h = jhN71182
+var $l_e = jxN71182
 _ = {
 ja38_0 = {
 (jh35, jv35) = JR.get_field($h, this, "logUtil")
@@ -267,7 +267,7 @@ return ($h, JNull)
     jm_TouchButton_getCellPositionP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButton_getCellPositionP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71295 = {
+jrN71301 = {
 (jh39, jv39) = JR.get_field($h, this, "cellPosition")
 $h = jh39
 jv39
@@ -275,13 +275,13 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71295)
+return ($h, jrN71301)
     }
 
     jm_TouchButton_getRectangleP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButton_getRectangleP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71344 = {
+jrN71350 = {
 (jh40, jv40) = JR.get_field($h, this, "rectangle")
 $h = jh40
 jv40
@@ -289,13 +289,13 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71344)
+return ($h, jrN71350)
     }
 
     jm_TouchButton_getTouchButtonInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButton_getTouchButtonInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71389 = {
+jrN71395 = {
 (jh41, jv41) = JR.get_field($h, this, "touchButtonInput")
 $h = jh41
 jv41
@@ -303,7 +303,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71389)
+return ($h, jrN71395)
     }
 
     jm_TouchButton_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -425,7 +425,7 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN71812 = {
+jrN71818 = {
 (jh58, jv58) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh58
 jv58
@@ -433,7 +433,7 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71812)
+return ($h, jrN71818)
     }
 
     jinit_TouchButton_6 : Heap, JV, List(JV) -> (Heap, JV)

@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_AssignWaypointsUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AssignWaypointsUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78910 = {
+jrN78961 = {
 (jh8, jv8) = JR.get_static($h, "AssignWaypointsUtil", "instance")
 $h = jh8
 jv8
@@ -73,7 +73,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78910)
+return ($h, jrN78961)
     }
 
     jm_AssignWaypointsUtil_set_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -154,7 +154,7 @@ break
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 4852 {
+if $jj == 4858 {
 $jj = 0
 }
 if $jj != 0 {
@@ -178,7 +178,7 @@ jv19
 if JR.pend($h) {
 break
 }
-jcN79426 = JR.ne($l_waypointLayer, {
+jcN79477 = JR.ne($l_waypointLayer, {
 (jh20, jv20) = JR.get_static($h, "NullPathFindingLayer", "NULL_PATH_FINDING_LAYER")
 $h = jh20
 jv20
@@ -186,7 +186,7 @@ jv20
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN79426) {
+if JR.truth(jcN79477) {
 _ = {
 ja22_0 = {
 (jh21, jv21) = JR.get_field($h, this, "WAYPOINT_EVENT")
@@ -218,9 +218,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN79538, jxN79538) = JR.take_exc($h)
-$h = jhN79538
-var $l_e = jxN79538
+(jhN79589, jxN79589) = JR.take_exc($h)
+$h = jhN79589
+var $l_e = jxN79589
 var $l_commonStrings = {
 (jh25, jv25) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh25

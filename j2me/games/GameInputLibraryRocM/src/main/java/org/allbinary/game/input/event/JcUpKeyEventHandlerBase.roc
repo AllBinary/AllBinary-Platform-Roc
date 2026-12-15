@@ -35,7 +35,7 @@ var $h = jh0
     jm_UpKeyEventHandlerBase_addListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_playerGameInput = JR.arg(jargs, 0)
-jcN67783 = JR.not({
+jcN67788 = JR.not({
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "list")
 $h = jh3
@@ -48,7 +48,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67783) {
+if JR.truth(jcN67788) {
 _ = {
 ja6_0 = {
 (jh5, jv5) = JR.get_field($h, this, "list")
@@ -205,9 +205,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68343, jxN68343) = JR.take_exc($h)
-$h = jhN68343
-var $l_e = jxN68343
+(jhN68348, jxN68348) = JR.take_exc($h)
+$h = jhN68348
+var $l_e = jxN68348
 _ = {
 ja27_0 = {
 (jh22, jv22) = JR.get_inherited($h, this, "UpKeyEventHandlerBase", "logUtil")
@@ -256,7 +256,7 @@ $jj = 0
 var $l_index = JR.as_i(JI(0))
 var $l_eventListenerInterface = JNull
 while Bool.True {
-jcN68815 = JR.lt($l_index, {
+jcN68820 = JR.lt($l_index, {
 ja29_0 = {
 (jh28, jv28) = JR.get_inherited($h, this, "UpKeyEventHandlerBase", "eventListenerInterfaceList")
 $h = jh28
@@ -269,7 +269,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN68815) {
+if !JR.truth(jcN68820) {
 break
 }
 while Bool.True {
@@ -297,9 +297,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68686, jxN68686) = JR.take_exc($h)
-$h = jhN68686
-var $l_e = jxN68686
+(jhN68691, jxN68691) = JR.take_exc($h)
+$h = jhN68691
+var $l_e = jxN68691
 _ = {
 ja38_0 = {
 (jh33, jv33) = JR.get_inherited($h, this, "UpKeyEventHandlerBase", "logUtil")
@@ -426,7 +426,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN69606 = JR.lt($l_index, {
+jcN69611 = JR.lt($l_index, {
 ja49_0 = {
 (jh48, jv48) = JR.get_field($h, this, "list")
 $h = jh48
@@ -439,7 +439,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN69606) {
+if !JR.truth(jcN69611) {
 break
 }
 while Bool.True {
@@ -487,9 +487,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69499, jxN69499) = JR.take_exc($h)
-$h = jhN69499
-var $l_e = jxN69499
+(jhN69504, jxN69504) = JR.take_exc($h)
+$h = jhN69504
+var $l_e = jxN69504
 _ = {
 ja61_0 = {
 (jh56, jv56) = JR.get_inherited($h, this, "UpKeyEventHandlerBase", "logUtil")
@@ -536,7 +536,7 @@ $jj = 0
 }
 {}
 }
-jrN69681 = {
+jrN69686 = {
 (jh62, jv62) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh62
 jv62
@@ -544,7 +544,7 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69681)
+return ($h, jrN69686)
     }
 
     jinit_UpKeyEventHandlerBase_0 : Heap, JV, List(JV) -> (Heap, JV)

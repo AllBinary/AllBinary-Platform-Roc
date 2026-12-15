@@ -63,7 +63,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68455 = {
+jrN68457 = {
 ja11_1 = [{
 (jh7, jv7) = JR.get_field($h, $l_stringUtil, "NULL_STRING")
 $h = jh7
@@ -88,7 +88,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68455)
+return ($h, jrN68457)
     }
 
     jinit_ClientInformationFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

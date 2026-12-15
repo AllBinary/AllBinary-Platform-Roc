@@ -78,7 +78,7 @@ return ($h, JNull)
     jm_WeaponProperties_getReloadTime_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponProperties_getReloadTime_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68133 = JR.as_j({
+jrN68134 = JR.as_j({
 (jh8, jv8) = JR.get_field($h, this, "reloadTime")
 $h = jh8
 jv8
@@ -86,7 +86,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68133)
+return ($h, jrN68134)
     }
 
     jm_WeaponProperties_setTargetingTime_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -107,7 +107,7 @@ return ($h, JNull)
     jm_WeaponProperties_getTargetingTime_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponProperties_getTargetingTime_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68243 = JR.as_j({
+jrN68244 = JR.as_j({
 (jh10, jv10) = JR.get_field($h, this, "targetingTime")
 $h = jh10
 jv10
@@ -115,13 +115,13 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68243)
+return ($h, jrN68244)
     }
 
     jm_WeaponProperties_getSpeed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponProperties_getSpeed_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68284 = {
+jrN68285 = {
 (jh11, jv11) = JR.get_field($h, this, "speed")
 $h = jh11
 jv11
@@ -129,7 +129,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68284)
+return ($h, jrN68285)
     }
 
     jm_WeaponProperties_setSpeed_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -151,7 +151,7 @@ return ($h, JNull)
     jm_WeaponProperties_getDamageI_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_range = JR.as_i(JR.arg(jargs, 0))
-jrN68410 = JR.as_i(JR.sub({
+jrN68411 = JR.as_i(JR.sub({
 (jh13, jv13) = JR.call_inherited($h, this, "WeaponProperties", "getDamage_0", [])
 $h = jh13
 jv13
@@ -178,7 +178,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68410)
+return ($h, jrN68411)
     }
 
     jm_WeaponProperties_toStringArray_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -204,9 +204,9 @@ return ($h, JNull)
 _ = {
 ja25_0 = $l_stringArray
 ja25_1 = {
-jtN68799 = $l_index
-$l_index = JR.inc(jtN68799)
-jtN68799
+jtN68800 = $l_index
+$l_index = JR.inc(jtN68800)
+jtN68800
 }
 ja25_2 = {
 ja24_0 = {
@@ -258,9 +258,9 @@ return ($h, JNull)
 _ = {
 ja33_0 = $l_stringArray
 ja33_1 = {
-jtN68941 = $l_index
-$l_index = JR.inc(jtN68941)
-jtN68941
+jtN68942 = $l_index
+$l_index = JR.inc(jtN68942)
+jtN68942
 }
 ja33_2 = {
 ja32_0 = {
@@ -312,9 +312,9 @@ return ($h, JNull)
 _ = {
 ja41_0 = $l_stringArray
 ja41_1 = {
-jtN69087 = $l_index
-$l_index = JR.inc(jtN69087)
-jtN69087
+jtN69088 = $l_index
+$l_index = JR.inc(jtN69088)
+jtN69088
 }
 ja41_2 = {
 ja40_0 = {
@@ -473,7 +473,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69546 = {
+jrN69547 = {
 (jh61, jv61) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh61
 jv61
@@ -481,7 +481,7 @@ jv61
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69546)
+return ($h, jrN69547)
     }
 
     jinit_WeaponProperties_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -508,7 +508,7 @@ jv63
 if JR.pend($h) {
 return ($h, this)
 }
-jcN67255 = (if JR.truth((if JR.truth(JR.lt($l_speed, {
+jcN67256 = (if JR.truth((if JR.truth(JR.lt($l_speed, {
 (jh64, jv64) = JR.get_field($h, this, "MAX")
 $h = jh64
 jv64
@@ -528,7 +528,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN67255) {
+if JR.truth(jcN67256) {
 var $l_MESSAGE = JR.s("Danger Danger Danger: Speed probably to slow if using 1 degree calculations as velocity for a single axis could be below 1024: ")
 var $l_commonStrings = {
 (jh66, jv66) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
@@ -624,7 +624,7 @@ jv79
 if JR.pend($h) {
 return ($h, this)
 }
-jcN67704 = JR.ne($l_dissipation, {
+jcN67705 = JR.ne($l_dissipation, {
 (jh80, jv80) = JR.get_field($h, this, "ZERO")
 $h = jh80
 jv80
@@ -632,7 +632,7 @@ jv80
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN67704) {
+if JR.truth(jcN67705) {
 var $l_unscaledDamage = JR.as_j(JR.mul({
 ja82_0 = {
 (jh81, jv81) = JR.get_field($h, this, "speed")

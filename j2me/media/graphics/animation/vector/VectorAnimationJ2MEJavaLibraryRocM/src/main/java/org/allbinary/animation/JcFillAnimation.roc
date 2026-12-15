@@ -23,7 +23,7 @@ var $h = jh0
 var $h = jh0
 var $l_basicColor = JR.arg(jargs, 0)
 var $l_changed = JZ(Bool.False)
-jcN68105 = (if JR.truth(JR.eq({
+jcN68108 = (if JR.truth(JR.eq({
 (jh1, jv1) = JR.call_inherited($h, this, "FillAnimation", "getBasicColorP_0", [])
 $h = jh1
 jv1
@@ -48,7 +48,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68105) {
+if JR.truth(jcN68108) {
 $l_changed = JZ(Bool.True)
 }
 _ = {
@@ -77,7 +77,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_basicColor = JR.arg(jargs, 0)
 var $l_changed = JZ(Bool.False)
-jcN68355 = (if JR.truth(JR.eq({
+jcN68358 = (if JR.truth(JR.eq({
 (jh7, jv7) = JR.call_inherited($h, this, "FillAnimation", "getChangeBasicColor_0", [])
 $h = jh7
 jv7
@@ -102,7 +102,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68355) {
+if JR.truth(jcN68358) {
 $l_changed = JZ(Bool.True)
 }
 _ = {
@@ -131,7 +131,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_alpha = JR.as_i(JR.arg(jargs, 0))
 var $l_changed = JZ(Bool.False)
-jcN68609 = JR.ne({
+jcN68612 = JR.ne({
 (jh13, jv13) = JR.get_inherited($h, this, "FillAnimation", "alphaP")
 $h = jh13
 jv13
@@ -139,7 +139,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68609) {
+if JR.truth(jcN68612) {
 $l_changed = JZ(Bool.True)
 }
 _ = {

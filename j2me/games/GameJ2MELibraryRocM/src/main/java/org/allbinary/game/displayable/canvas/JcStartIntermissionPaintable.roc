@@ -287,7 +287,7 @@ while Bool.True {
 if !JR.truth(JR.ge($l_index, JI(0))) {
 break
 }
-jcN83808 = {
+jcN83842 = {
 (jh40, jv40) = JR.get_field($h, this, "hasChanged")
 $h = jh40
 jv40
@@ -295,7 +295,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83808) {
+if JR.truth(jcN83842) {
 _ = {
 ja46_0 = {
 (jh41, jv41) = JR.get_field($h, this, "lastWidth")
@@ -546,7 +546,7 @@ return ($h, JNull)
     jm_StartIntermissionPaintable_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartIntermissionPaintable_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84803 = {
+jrN84837 = {
 (jh77, jv77) = JR.get_field($h, this, "basicColor")
 $h = jh77
 jv77
@@ -554,7 +554,7 @@ jv77
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84803)
+return ($h, jrN84837)
     }
 
     jinit_StartIntermissionPaintable_4 : Heap, JV, List(JV) -> (Heap, JV)

@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_PlatformFormInputMappingFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformFormInputMappingFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN70200 = JR.eq({
+jcN70207 = JR.eq({
 (jh8, jv8) = JR.get_static($h, "PlatformFormInputMappingFactory", "instance")
 $h = jh8
 jv8
@@ -82,7 +82,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70200) {
+if JR.truth(jcN70207) {
 _ = {
 ja12_2 = {
 (jh11, jv11) = JR.new($h, "PlatformFormInputMappingFactory", [])
@@ -97,7 +97,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN70293 = {
+jrN70300 = {
 (jh13, jv13) = JR.get_static($h, "PlatformFormInputMappingFactory", "instance")
 $h = jh13
 jv13
@@ -105,7 +105,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70293)
+return ($h, jrN70300)
     }
 
     jm_PlatformFormInputMappingFactory_getOrCreate_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -113,7 +113,7 @@ return ($h, jrN70293)
 var $h = jh0
 var $jj = 0
 while Bool.True {
-jcN70463 = JR.eq({
+jcN70470 = JR.eq({
 (jh14, jv14) = JR.get_field($h, this, "inputToGameKeyMapping")
 $h = jh14
 jv14
@@ -125,7 +125,7 @@ jv15
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70463) {
+if JR.truth(jcN70470) {
 var $l_pcKeyFactory = {
 (jh16, jv16) = JR.call_static($h, "PCKeyFactory", "getInstance_0", [])
 $h = jh16
@@ -332,9 +332,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71226, jxN71226) = JR.take_exc($h)
-$h = jhN71226
-var $l_e = jxN71226
+(jhN71233, jxN71233) = JR.take_exc($h)
+$h = jhN71233
+var $l_e = jxN71233
 var $l_commonStrings = {
 (jh48, jv48) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh48
@@ -369,7 +369,7 @@ return ($h, JNull)
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN71375 = {
+jrN71382 = {
 (jh53, jv53) = JR.get_field($h, this, "inputToGameKeyMapping")
 $h = jh53
 jv53
@@ -377,7 +377,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71375)
+return ($h, jrN71382)
     }
 
     jinit_PlatformFormInputMappingFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

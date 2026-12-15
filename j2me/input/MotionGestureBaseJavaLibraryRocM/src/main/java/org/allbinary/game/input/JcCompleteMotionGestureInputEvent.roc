@@ -85,7 +85,7 @@ return ($h, JNull)
     jm_CompleteMotionGestureInputEvent_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompleteMotionGestureInputEvent_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68272 = {
+jrN68275 = {
 (jh10, jv10) = JR.get_field($h, this, "name")
 $h = jh10
 jv10
@@ -93,7 +93,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68272)
+return ($h, jrN68275)
     }
 
     jm_CompleteMotionGestureInputEvent_setMotionGestureInput_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -114,7 +114,7 @@ return ($h, JNull)
     jm_CompleteMotionGestureInputEvent_getMotionGestureInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompleteMotionGestureInputEvent_getMotionGestureInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68401 = {
+jrN68404 = {
 (jh12, jv12) = JR.get_field($h, this, "motionGestureInput")
 $h = jh12
 jv12
@@ -122,7 +122,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68401)
+return ($h, jrN68404)
     }
 
     jinit_CompleteMotionGestureInputEvent_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -167,9 +167,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68003, jxN68003) = JR.take_exc($h)
-$h = jhN68003
-var $l_e = jxN68003
+(jhN68006, jxN68006) = JR.take_exc($h)
+$h = jhN68006
+var $l_e = jxN68006
 var $l_commonStrings = {
 (jh17, jv17) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh17

@@ -67,7 +67,7 @@ return ($h, JNull)
     jm_MineLayerCircularStaticPool_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MineLayerCircularStaticPool_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69241 = {
+jrN69256 = {
 (jh7, jv7) = JR.get_static($h, "MineLayerCircularStaticPool", "WEAPON_LAYER_CIRCULAR_STATIC_POOL")
 $h = jh7
 jv7
@@ -75,7 +75,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69241)
+return ($h, jrN69256)
     }
 
     jinit_MineLayerCircularStaticPool_0 : Heap, JV, List(JV) -> (Heap, JV)

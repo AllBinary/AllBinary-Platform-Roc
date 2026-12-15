@@ -175,9 +175,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69886, jxN69886) = JR.take_exc($h)
-$h = jhN69886
-var $l_e = jxN69886
+(jhN69892, jxN69892) = JR.take_exc($h)
+$h = jhN69892
+var $l_e = jxN69892
 _ = {
 ja27_0 = {
 (jh23, jv23) = JR.get_field($h, this, "logUtil")
@@ -215,7 +215,7 @@ return ($h, JNull)
     jm_BasicHighScoresFactory_createHighScoresHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicHighScoresFactory_createHighScoresHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70090 = {
+jrN70096 = {
 (jh28, jv28) = JR.new($h, "HighScoresHelper2", [])
 $h = jh28
 jv28
@@ -223,7 +223,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70090)
+return ($h, jrN70096)
     }
 
     jm_BasicHighScoresFactory_loaded_1 : Heap, JV, List(JV) -> (Heap, JV)

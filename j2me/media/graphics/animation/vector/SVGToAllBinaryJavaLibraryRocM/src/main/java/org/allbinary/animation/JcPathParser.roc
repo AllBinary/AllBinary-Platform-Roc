@@ -42,7 +42,7 @@ return ($h, JNull)
 _ = {
 var $l_i = JR.as_i(JI(0))
 while Bool.True {
-jcN68443 = JR.lt($l_i, {
+jcN68451 = JR.lt($l_i, {
 (jh3, jv3) = JR.call($h, $l_d, "length_0", [])
 $h = jh3
 jv3
@@ -50,7 +50,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN68443) {
+if !JR.truth(jcN68451) {
 break
 }
 var $l_c = JR.as_c({
@@ -78,7 +78,7 @@ JZ(Bool.True)
 } else {
 JR.eq($l_c, JC(13))
 })) {
-jcN68336 = JR.gt({
+jcN68344 = JR.gt({
 (jh5, jv5) = JR.call($h, $l_sb, "length_0", [])
 $h = jh5
 jv5
@@ -86,7 +86,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68336) {
+if JR.truth(jcN68344) {
 _ = {
 ja7_0 = $l_tokens
 ja7_2 = [{
@@ -148,7 +148,7 @@ JZ(Bool.True)
 } else {
 JR.eq($l_c, JC(122))
 })) {
-jcN68176 = JR.gt({
+jcN68184 = JR.gt({
 (jh9, jv9) = JR.call($h, $l_sb, "length_0", [])
 $h = jh9
 jv9
@@ -156,7 +156,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68176) {
+if JR.truth(jcN68184) {
 _ = {
 ja11_0 = $l_tokens
 ja11_2 = [{
@@ -212,7 +212,7 @@ $jj = 0
 }
 {}
 }
-jcN68515 = JR.gt({
+jcN68523 = JR.gt({
 (jh16, jv16) = JR.call($h, $l_sb, "length_0", [])
 $h = jh16
 jv16
@@ -220,7 +220,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68515) {
+if JR.truth(jcN68523) {
 _ = {
 ja18_0 = $l_tokens
 ja18_2 = [{
@@ -298,7 +298,7 @@ var $l_startX = JR.as_i(JI(0))
 var $l_startY = JR.as_i(JI(0))
 var $l_idx = JR.as_i(JI(0))
 while Bool.True {
-jcN72532 = JR.lt($l_idx, {
+jcN72540 = JR.lt($l_idx, {
 (jh25, jv25) = JR.alen($h, $l_tokens)
 $h = jh25
 jv25
@@ -306,15 +306,15 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN72532) {
+if !JR.truth(jcN72540) {
 break
 }
 var $l_tok = {
 ja26_0 = $l_tokens
 ja26_1 = {
-jtN69052 = $l_idx
-$l_idx = JR.inc(jtN69052)
-jtN69052
+jtN69060 = $l_idx
+$l_idx = JR.inc(jtN69060)
+jtN69060
 }
 (jh26, jv26) = JR.aget($h, ja26_0, ja26_1)
 $h = jh26
@@ -342,9 +342,9 @@ ja30_2 = [{
 ja29_2 = [{
 ja28_0 = $l_tokens
 ja28_1 = {
-jtN71161 = $l_idx
-$l_idx = JR.inc(jtN71161)
-jtN71161
+jtN71169 = $l_idx
+$l_idx = JR.inc(jtN71169)
+jtN71169
 }
 (jh28, jv28) = JR.aget($h, ja28_0, ja28_1)
 $h = jh28
@@ -367,9 +367,9 @@ ja33_2 = [{
 ja32_2 = [{
 ja31_0 = $l_tokens
 ja31_1 = {
-jtN71247 = $l_idx
-$l_idx = JR.inc(jtN71247)
-jtN71247
+jtN71255 = $l_idx
+$l_idx = JR.inc(jtN71255)
+jtN71255
 }
 (jh31, jv31) = JR.aget($h, ja31_0, ja31_1)
 $h = jh31
@@ -449,9 +449,9 @@ ja42_2 = [{
 ja41_2 = [{
 ja40_0 = $l_tokens
 ja40_1 = {
-jtN70738 = $l_idx
-$l_idx = JR.inc(jtN70738)
-jtN70738
+jtN70746 = $l_idx
+$l_idx = JR.inc(jtN70746)
+jtN70746
 }
 (jh40, jv40) = JR.aget($h, ja40_0, ja40_1)
 $h = jh40
@@ -474,9 +474,9 @@ ja45_2 = [{
 ja44_2 = [{
 ja43_0 = $l_tokens
 ja43_1 = {
-jtN70824 = $l_idx
-$l_idx = JR.inc(jtN70824)
-jtN70824
+jtN70832 = $l_idx
+$l_idx = JR.inc(jtN70832)
+jtN70832
 }
 (jh43, jv43) = JR.aget($h, ja43_0, ja43_1)
 $h = jh43
@@ -554,9 +554,9 @@ ja54_2 = [{
 ja53_2 = [{
 ja52_0 = $l_tokens
 ja52_1 = {
-jtN70451 = $l_idx
-$l_idx = JR.inc(jtN70451)
-jtN70451
+jtN70459 = $l_idx
+$l_idx = JR.inc(jtN70459)
+jtN70459
 }
 (jh52, jv52) = JR.aget($h, ja52_0, ja52_1)
 $h = jh52
@@ -632,9 +632,9 @@ ja63_2 = [{
 ja62_2 = [{
 ja61_0 = $l_tokens
 ja61_1 = {
-jtN69572 = $l_idx
-$l_idx = JR.inc(jtN69572)
-jtN69572
+jtN69580 = $l_idx
+$l_idx = JR.inc(jtN69580)
+jtN69580
 }
 (jh61, jv61) = JR.aget($h, ja61_0, ja61_1)
 $h = jh61
@@ -657,9 +657,9 @@ ja66_2 = [{
 ja65_2 = [{
 ja64_0 = $l_tokens
 ja64_1 = {
-jtN69658 = $l_idx
-$l_idx = JR.inc(jtN69658)
-jtN69658
+jtN69666 = $l_idx
+$l_idx = JR.inc(jtN69666)
+jtN69666
 }
 (jh64, jv64) = JR.aget($h, ja64_0, ja64_1)
 $h = jh64
@@ -682,9 +682,9 @@ ja69_2 = [{
 ja68_2 = [{
 ja67_0 = $l_tokens
 ja67_1 = {
-jtN69744 = $l_idx
-$l_idx = JR.inc(jtN69744)
-jtN69744
+jtN69752 = $l_idx
+$l_idx = JR.inc(jtN69752)
+jtN69752
 }
 (jh67, jv67) = JR.aget($h, ja67_0, ja67_1)
 $h = jh67
@@ -707,9 +707,9 @@ ja72_2 = [{
 ja71_2 = [{
 ja70_0 = $l_tokens
 ja70_1 = {
-jtN69830 = $l_idx
-$l_idx = JR.inc(jtN69830)
-jtN69830
+jtN69838 = $l_idx
+$l_idx = JR.inc(jtN69838)
+jtN69838
 }
 (jh70, jv70) = JR.aget($h, ja70_0, ja70_1)
 $h = jh70
@@ -732,9 +732,9 @@ ja75_2 = [{
 ja74_2 = [{
 ja73_0 = $l_tokens
 ja73_1 = {
-jtN69916 = $l_idx
-$l_idx = JR.inc(jtN69916)
-jtN69916
+jtN69924 = $l_idx
+$l_idx = JR.inc(jtN69924)
+jtN69924
 }
 (jh73, jv73) = JR.aget($h, ja73_0, ja73_1)
 $h = jh73
@@ -757,9 +757,9 @@ ja78_2 = [{
 ja77_2 = [{
 ja76_0 = $l_tokens
 ja76_1 = {
-jtN70002 = $l_idx
-$l_idx = JR.inc(jtN70002)
-jtN70002
+jtN70010 = $l_idx
+$l_idx = JR.inc(jtN70010)
+jtN70010
 }
 (jh76, jv76) = JR.aget($h, ja76_0, ja76_1)
 $h = jh76
@@ -856,7 +856,7 @@ return ($h, JNull)
 }
 }
 while Bool.True {
-jcN72455 = (if JR.truth(JR.lt($l_idx, {
+jcN72463 = (if JR.truth(JR.lt($l_idx, {
 (jh87, jv87) = JR.alen($h, $l_tokens)
 $h = jh87
 jv87
@@ -877,7 +877,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN72455) {
+if !JR.truth(jcN72463) {
 break
 }
 if JR.truth((if JR.truth((if JR.truth((if JR.truth(JR.eq($l_cmd, JC(77))) {
@@ -899,9 +899,9 @@ ja92_2 = [{
 ja91_2 = [{
 ja90_0 = $l_tokens
 ja90_1 = {
-jtN72057 = $l_idx
-$l_idx = JR.inc(jtN72057)
-jtN72057
+jtN72065 = $l_idx
+$l_idx = JR.inc(jtN72065)
+jtN72065
 }
 (jh90, jv90) = JR.aget($h, ja90_0, ja90_1)
 $h = jh90
@@ -924,9 +924,9 @@ ja95_2 = [{
 ja94_2 = [{
 ja93_0 = $l_tokens
 ja93_1 = {
-jtN72143 = $l_idx
-$l_idx = JR.inc(jtN72143)
-jtN72143
+jtN72151 = $l_idx
+$l_idx = JR.inc(jtN72151)
+jtN72151
 }
 (jh93, jv93) = JR.aget($h, ja93_0, ja93_1)
 $h = jh93
@@ -1008,9 +1008,9 @@ ja104_2 = [{
 ja103_2 = [{
 ja102_0 = $l_tokens
 ja102_1 = {
-jtN71770 = $l_idx
-$l_idx = JR.inc(jtN71770)
-jtN71770
+jtN71778 = $l_idx
+$l_idx = JR.inc(jtN71778)
+jtN71778
 }
 (jh102, jv102) = JR.aget($h, ja102_0, ja102_1)
 $h = jh102
@@ -1087,7 +1087,7 @@ break
 if $jj == 1438 {
 $jj = 0
 }
-jrN72562 = JR.as_i({
+jrN72570 = JR.as_i({
 (jh111, jv111) = JR.aget($h, $l_count, JI(0))
 $h = jh111
 jv111
@@ -1095,7 +1095,7 @@ jv111
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72562)
+return ($h, jrN72570)
     }
 
     jm_PathParser_isCommand_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1110,7 +1110,7 @@ jv112
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN72727 = JR.ge({
+jrN72735 = JR.ge({
 (jh113, jv113) = JR.call($h, JR.s("MmLlVvCcZz"), "indexOf_1", [$l_c])
 $h = jh113
 jv113
@@ -1118,7 +1118,7 @@ jv113
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72727)
+return ($h, jrN72735)
     }
 
     jinit_PathParser_0 : Heap, JV, List(JV) -> (Heap, JV)

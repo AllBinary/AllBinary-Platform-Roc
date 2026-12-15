@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_PressGameKeyEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PressGameKeyEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68512 = {
+jrN68518 = {
 (jh5, jv5) = JR.get_static($h, "PressGameKeyEventHandler", "instance")
 $h = jh5
 jv5
@@ -55,14 +55,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68512)
+return ($h, jrN68518)
     }
 
     jm_PressGameKeyEventHandler_addListener_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PressGameKeyEventHandler_addListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_playerGameInput = JR.arg(jargs, 0)
-jcN68630 = JR.not({
+jcN68636 = JR.not({
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "list")
 $h = jh6
@@ -75,7 +75,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68630) {
+if JR.truth(jcN68636) {
 _ = {
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "list")
@@ -204,9 +204,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69082, jxN69082) = JR.take_exc($h)
-$h = jhN69082
-var $l_e = jxN69082
+(jhN69088, jxN69088) = JR.take_exc($h)
+$h = jhN69088
+var $l_e = jxN69088
 _ = {
 ja27_0 = {
 (jh22, jv22) = JR.get_inherited($h, this, "PressGameKeyEventHandler", "logUtil")

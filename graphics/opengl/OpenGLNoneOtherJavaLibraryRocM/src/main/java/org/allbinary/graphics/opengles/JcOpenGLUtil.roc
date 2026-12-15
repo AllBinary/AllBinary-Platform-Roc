@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_OpenGLUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71304 = {
+jrN71309 = {
 (jh3, jv3) = JR.get_static($h, "OpenGLUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71304)
+return ($h, jrN71309)
     }
 
     jm_OpenGLUtil_addImage_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NotificationUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NotificationUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68115 = {
+jrN68116 = {
 (jh3, jv3) = JR.get_static($h, "NotificationUtil", "SINGLETON")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68115)
+return ($h, jrN68116)
     }
 
     jm_NotificationUtil_notify_3 : Heap, JV, List(JV) -> (Heap, JV)

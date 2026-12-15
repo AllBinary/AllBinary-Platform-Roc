@@ -21,7 +21,7 @@ var $h = jh0
     jm_NormalJ2MEGameInputMapping_getDefault_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NormalJ2MEGameInputMapping_getDefault_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67496 = {
+jrN67505 = {
 ja2_0 = {
 (jh1, jv1) = JR.new($h, "NormalJ2MEDefaultGameInputMapping", [])
 $h = jh1
@@ -34,7 +34,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67496)
+return ($h, jrN67505)
     }
 
     jinit_NormalJ2MEGameInputMapping_0 : Heap, JV, List(JV) -> (Heap, JV)

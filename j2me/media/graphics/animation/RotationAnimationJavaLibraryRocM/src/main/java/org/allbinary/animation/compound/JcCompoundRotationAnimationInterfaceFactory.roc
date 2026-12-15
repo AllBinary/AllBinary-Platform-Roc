@@ -22,7 +22,7 @@ var $h = jh0
     jm_CompoundRotationAnimationInterfaceFactory_createArray_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_size = JR.as_i(JR.arg(jargs, 0))
-jrN68018 = {
+jrN68022 = {
 (jh1, jv1) = JR.new_array($h, "L", 1, [$l_size])
 $h = jh1
 jv1
@@ -30,14 +30,14 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68018)
+return ($h, jrN68022)
     }
 
     jm_CompoundRotationAnimationInterfaceFactory_createAnimation_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompoundRotationAnimationInterfaceFactory_createAnimation_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_animationInterfaceArray = JR.arg(jargs, 0)
-jrN68118 = {
+jrN68122 = {
 ja4_1 = [$l_animationInterfaceArray, {
 ja3_0 = {
 (jh2, jv2) = JR.get_inherited($h, this, "CompoundRotationAnimationInterfaceFactory", "animationBehaviorFactory")
@@ -55,7 +55,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68118)
+return ($h, jrN68122)
     }
 
     jinit_CompoundRotationAnimationInterfaceFactory_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -79,7 +79,7 @@ jv6
 if JR.pend($h) {
 return ($h, this)
 }
-jcN67870 = JR.eq($l_animationBehaviorFactory, {
+jcN67874 = JR.eq($l_animationBehaviorFactory, {
 (jh7, jv7) = JR.call_static($h, "AnimationBehaviorFactory", "getInstance_0", [])
 $h = jh7
 jv7
@@ -87,7 +87,7 @@ jv7
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN67870) {
+if JR.truth(jcN67874) {
 _ = {
 (jh8, jv8) = JR.call_static($h, "ForcedLogUtil", "log_2", [JR.s("Using default AnimationBehaviorFactory with IndexedAnimationFactory"), this])
 $h = jh8

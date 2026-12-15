@@ -21,12 +21,12 @@ var $h = jh0
     jm_CollidableBaseBehaviorFactory_createBehavior_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableBaseBehaviorFactory_createBehavior_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN66546 = {
+jtN66548 = {
 (jh1, jv1) = JR.new($h, "RuntimeException", [])
 $h = jh1
 jv1
 }
-$h = JR.throw($h, jtN66546)
+$h = JR.throw($h, jtN66548)
 return ($h, JNull)
     }
 

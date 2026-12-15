@@ -176,7 +176,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_imageCanBeNull, JNull)) {
-jrN75288 = {
+jrN75304 = {
 (jh25, jv25) = JR.get_static($h, "NullImage", "NULL_IMAGE")
 $h = jh25
 jv25
@@ -184,7 +184,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75288)
+return ($h, jrN75304)
 }
 return ($h, $l_imageCanBeNull)
     }
@@ -331,7 +331,7 @@ while Bool.True {
 if !JR.truth(JR.lt($l_index, $l_size)) {
 break
 }
-jcN75779 = (if JR.truth(JR.eq({
+jcN75795 = (if JR.truth(JR.eq({
 ja46_0 = {
 (jh45, jv45) = JR.get_field($h, this, "widths")
 $h = jh45
@@ -357,7 +357,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75779) {
+if JR.truth(jcN75795) {
 $l_foundIndex = JR.as_i($l_index)
 return ($h, JR.as_i($l_foundIndex))
 }
@@ -378,7 +378,7 @@ var $l_foundIndex = JR.as_i(JR.arg(jargs, 0))
 var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
 if JR.truth(JR.ne($l_foundIndex, JI(-1))) {
-jcN76081 = JR.gt({
+jcN76097 = JR.gt({
 ja51_0 = {
 ja50_0 = {
 (jh49, jv49) = JR.get_field($h, this, "availableListOfList")
@@ -396,7 +396,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76081) {
+if JR.truth(jcN76097) {
 var $l_list = {
 ja53_0 = {
 (jh52, jv52) = JR.get_field($h, this, "availableListOfList")
@@ -410,7 +410,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN76183 = {
+jrN76199 = {
 ja55_0 = $l_list
 ja55_2 = [JR.sub({
 (jh54, jv54) = JR.call($h, $l_list, "size_0", [])
@@ -424,10 +424,10 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76183)
+return ($h, jrN76199)
 }
 }
-jrN76249 = {
+jrN76265 = {
 (jh56, jv56) = JR.get_static($h, "NullImage", "NULL_IMAGE")
 $h = jh56
 jv56
@@ -435,7 +435,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76249)
+return ($h, jrN76265)
     }
 
     jm_ImageCacheBase_get_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -444,12 +444,12 @@ var $h = jh0
 var $l_caller = JR.arg(jargs, 0)
 var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
-jtN76362 = {
+jtN76378 = {
 (jh57, jv57) = JR.new($h, "RuntimeException", [])
 $h = jh57
 jv57
 }
-$h = JR.throw($h, jtN76362)
+$h = JR.throw($h, jtN76378)
 return ($h, JNull)
     }
 
@@ -457,12 +457,12 @@ return ($h, JNull)
     jm_ImageCacheBase_getWithKey_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_key = JR.arg(jargs, 0)
-jtN76490 = {
+jtN76506 = {
 (jh58, jv58) = JR.new($h, "RuntimeException", [])
 $h = jh58
 jv58
 }
-$h = JR.throw($h, jtN76490)
+$h = JR.throw($h, jtN76506)
 return ($h, JNull)
     }
 
@@ -472,7 +472,7 @@ var $h = jh0
 var $l_caller = JR.arg(jargs, 0)
 var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
-jrN76574 = {
+jrN76590 = {
 ja60_0 = {
 (jh59, jv59) = JR.get_field($h, this, "imageFactory")
 $h = jh59
@@ -485,7 +485,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76574)
+return ($h, jrN76590)
     }
 
     jm_ImageCacheBase_createImageFromInputStream_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -493,7 +493,7 @@ return ($h, jrN76574)
 var $h = jh0
 var $l_key = JR.arg(jargs, 0)
 var $l_inputStream = JR.arg(jargs, 1)
-jrN76732 = {
+jrN76748 = {
 ja62_0 = {
 (jh61, jv61) = JR.get_field($h, this, "imageFactory")
 $h = jh61
@@ -506,7 +506,7 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76732)
+return ($h, jrN76748)
     }
 
     jm_ImageCacheBase_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -697,7 +697,7 @@ $jj = 0
 }
 {}
 }
-jrN77525 = {
+jrN77541 = {
 (jh88, jv88) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh88
 jv88
@@ -705,13 +705,13 @@ jv88
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77525)
+return ($h, jrN77541)
     }
 
     jm_ImageCacheBase_getHashtableP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageCacheBase_getHashtableP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77575 = {
+jrN77591 = {
 (jh89, jv89) = JR.get_field($h, this, "hashtable")
 $h = jh89
 jv89
@@ -719,7 +719,7 @@ jv89
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77575)
+return ($h, jrN77591)
     }
 
     jm_ImageCacheBase_init_1 : Heap, JV, List(JV) -> (Heap, JV)

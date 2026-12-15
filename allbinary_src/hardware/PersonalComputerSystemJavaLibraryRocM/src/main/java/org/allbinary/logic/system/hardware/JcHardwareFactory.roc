@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_HardwareFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HardwareFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68122 = {
+jrN68125 = {
 (jh3, jv3) = JR.get_static($h, "HardwareFactory", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68122)
+return ($h, jrN68125)
     }
 
     jm_HardwareFactory_getInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -59,7 +59,7 @@ jv4
 if JR.pend($h) {
 break
 }
-jcN68256 = JR.eq({
+jcN68259 = JR.eq({
 ja7_0 = {
 (jh5, jv5) = JR.call($h, $l_os, "getName_0", [])
 $h = jh5
@@ -77,8 +77,8 @@ jv7
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN68256) {
-jrN68407 = {
+if JR.truth(jcN68259) {
+jrN68410 = {
 (jh8, jv8) = JR.new($h, "LinuxHardware", [])
 $h = jh8
 jv8
@@ -86,9 +86,9 @@ jv8
 if JR.pend($h) {
 break
 }
-return ($h, jrN68407)
+return ($h, jrN68410)
 } else {
-jcN68311 = JR.ge({
+jcN68314 = JR.ge({
 ja11_0 = {
 (jh9, jv9) = JR.call($h, $l_os, "getName_0", [])
 $h = jh9
@@ -106,8 +106,8 @@ jv11
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN68311) {
-jrN68371 = {
+if JR.truth(jcN68314) {
+jrN68374 = {
 (jh12, jv12) = JR.new($h, "WindowsHardware", [])
 $h = jh12
 jv12
@@ -115,10 +115,10 @@ jv12
 if JR.pend($h) {
 break
 }
-return ($h, jrN68371)
+return ($h, jrN68374)
 }
 }
-jtN68438 = {
+jtN68441 = {
 ja15_1 = [{
 ja14_0 = JR.s("No Hardware Imp for: ")
 ja14_1 = {
@@ -134,16 +134,16 @@ jv14
 $h = jh15
 jv15
 }
-$h = JR.throw($h, jtN68438)
+$h = JR.throw($h, jtN68441)
 break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68490, jxN68490) = JR.take_exc($h)
-$h = jhN68490
-var $l_e = jxN68490
-jtN68498 = $l_e
-$h = JR.throw($h, jtN68498)
+(jhN68493, jxN68493) = JR.take_exc($h)
+$h = jhN68493
+var $l_e = jxN68493
+jtN68501 = $l_e
+$h = JR.throw($h, jtN68501)
 return ($h, JNull)
 }
 if JR.pend($h) {

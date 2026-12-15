@@ -86,7 +86,7 @@ return ($h, JNull)
     jm_VectorExplosionGenerator_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorExplosionGenerator_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67054 = {
+jrN67057 = {
 (jh11, jv11) = JR.get_static($h, "VectorExplosionGenerator", "instance")
 $h = jh11
 jv11
@@ -94,7 +94,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67054)
+return ($h, jrN67057)
     }
 
     jm_VectorExplosionGenerator_createList_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -185,7 +185,7 @@ $jj = 0
 }
 {}
 }
-jrN67649 = {
+jrN67652 = {
 (jh22, jv22) = JR.call($h, this, "createListFromPoints_4", [$l_list, $l_points, $l_howMuch, $l_type])
 $h = jh22
 jv22
@@ -193,7 +193,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67649)
+return ($h, jrN67652)
     }
 
     jm_VectorExplosionGenerator_getInstance_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -336,11 +336,11 @@ return ($h, $l_pointsBasicArrayList)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68655, jxN68655) = JR.take_exc($h)
-$h = jhN68655
-var $l_e = jxN68655
-jtN68663 = $l_e
-$h = JR.throw($h, jtN68663)
+(jhN68658, jxN68658) = JR.take_exc($h)
+$h = jhN68658
+var $l_e = jxN68658
+jtN68666 = $l_e
+$h = JR.throw($h, jtN68666)
 return ($h, JNull)
 }
 if JR.pend($h) {
@@ -368,7 +368,7 @@ return ($h, JNull)
 }
 var $l_sectionBasicArrayList = JNull
 while Bool.True {
-jcN69660 = JR.lt($l_index, {
+jcN69663 = JR.lt($l_index, {
 (jh38, jv38) = JR.alen($h, $l_points)
 $h = jh38
 jv38
@@ -376,7 +376,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN69660) {
+if !JR.truth(jcN69663) {
 break
 }
 $l_sectionBasicArrayList = {
@@ -388,7 +388,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN69147 = JR.ne({
+jcN69150 = JR.ne({
 ja41_0 = {
 (jh40, jv40) = JR.aget($h, $l_points, $l_index)
 $h = jh40
@@ -401,7 +401,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN69147) {
+if !JR.truth(jcN69150) {
 break
 }
 _ = {
@@ -424,7 +424,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
-jcN69102 = JR.ge($l_index, {
+jcN69105 = JR.ge($l_index, {
 (jh45, jv45) = JR.alen($h, $l_points)
 $h = jh45
 jv45
@@ -432,7 +432,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69102) {
+if JR.truth(jcN69105) {
 break
 }
 }
@@ -450,7 +450,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69245 = JR.eq($l_type, {
+jcN69248 = JR.eq($l_type, {
 (jh47, jv47) = JR.get_field($h, this, "ROTATION")
 $h = jh47
 jv47
@@ -458,7 +458,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69245) {
+if JR.truth(jcN69248) {
 $l_sectionBasicArrayList = {
 ja49_0 = {
 (jh48, jv48) = JR.get_field($h, this, "randomRotationFactory")
@@ -516,7 +516,7 @@ break
 }
 {}
 }
-jcN69499 = JR.ge($l_index, {
+jcN69502 = JR.ge($l_index, {
 (jh54, jv54) = JR.alen($h, $l_points)
 $h = jh54
 jv54
@@ -524,10 +524,10 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69499) {
+if JR.truth(jcN69502) {
 break
 } else {
-jcN69531 = JR.eq({
+jcN69534 = JR.eq({
 ja56_0 = {
 (jh55, jv55) = JR.aget($h, $l_points, $l_index)
 $h = jh55
@@ -540,7 +540,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69531) {
+if JR.truth(jcN69534) {
 _ = {
 ja59_0 = $l_pointBasicArrayList
 ja59_2 = [{
@@ -575,7 +575,7 @@ return ($h, $l_pointBasicArrayList)
 var $h = jh0
 var $jj = 0
 var $l_points = JR.arg(jargs, 0)
-jcN69848 = JR.eq({
+jcN69851 = JR.eq({
 (jh60, jv60) = JR.alen($h, $l_points)
 $h = jh60
 jv60
@@ -583,13 +583,13 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69848) {
-jtN69881 = {
+if JR.truth(jcN69851) {
+jtN69884 = {
 (jh61, jv61) = JR.new($h, "Exception", [JR.s("Not Points Provided")])
 $h = jh61
 jv61
 }
-$h = JR.throw($h, jtN69881)
+$h = JR.throw($h, jtN69884)
 return ($h, JNull)
 }
 var $l_firstPointBasicArrayList = {
@@ -616,7 +616,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN70130 = JR.lt($l_index, {
+jcN70133 = JR.lt($l_index, {
 (jh65, jv65) = JR.alen($h, $l_points)
 $h = jh65
 jv65
@@ -624,7 +624,7 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN70130) {
+if !JR.truth(jcN70133) {
 break
 }
 _ = {

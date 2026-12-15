@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_SWTRunnableProcessor_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SWTRunnableProcessor_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65762 = {
+jrN67673 = {
 (jh3, jv3) = JR.get_static($h, "SWTRunnableProcessor", "instanceR")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65762)
+return ($h, jrN67673)
     }
 
     jm_SWTRunnableProcessor_process_1 : Heap, JV, List(JV) -> (Heap, JV)

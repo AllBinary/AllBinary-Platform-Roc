@@ -22,7 +22,7 @@ var $h = jh0
     jm_AbFileOutputStream_createFromAbFile_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_file = JR.arg(jargs, 0)
-jrN67282 = {
+jrN67285 = {
 ja2_1 = [{
 (jh1, jv1) = JR.call($h, $l_file, "getPath_0", [])
 $h = jh1
@@ -35,7 +35,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67282)
+return ($h, jrN67285)
     }
 
     jm_AbFileOutputStream_createFromAbFileAppend_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -43,7 +43,7 @@ return ($h, jrN67282)
 var $h = jh0
 var $l_file = JR.arg(jargs, 0)
 var $l_append = JR.arg(jargs, 1)
-jrN67393 = {
+jrN67396 = {
 ja4_1 = [{
 (jh3, jv3) = JR.call($h, $l_file, "getPath_0", [])
 $h = jh3
@@ -56,14 +56,14 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67393)
+return ($h, jrN67396)
     }
 
     jm_AbFileOutputStream_createFromFilePath_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AbFileOutputStream_createFromFilePath_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_name = JR.arg(jargs, 0)
-jrN67528 = {
+jrN67531 = {
 (jh5, jv5) = JR.new($h, "AbFileOutputStream", [$l_name, JZ(Bool.False)])
 $h = jh5
 jv5
@@ -71,7 +71,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67528)
+return ($h, jrN67531)
     }
 
     jm_AbFileOutputStream_createFromFilePathAppend_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -79,7 +79,7 @@ return ($h, jrN67528)
 var $h = jh0
 var $l_name = JR.arg(jargs, 0)
 var $l_append = JR.arg(jargs, 1)
-jrN67631 = {
+jrN67634 = {
 (jh6, jv6) = JR.new($h, "AbFileOutputStream", [$l_name, $l_append])
 $h = jh6
 jv6
@@ -87,7 +87,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67631)
+return ($h, jrN67634)
     }
 
     jinit_AbFileOutputStream_2 : Heap, JV, List(JV) -> (Heap, JV)

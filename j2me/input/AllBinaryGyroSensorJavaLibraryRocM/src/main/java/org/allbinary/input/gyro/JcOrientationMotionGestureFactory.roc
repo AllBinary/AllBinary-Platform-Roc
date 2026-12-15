@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_OrientationMotionGestureFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OrientationMotionGestureFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN66786 = JR.eq({
+jcN66787 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "OrientationMotionGestureFactory", "instance")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66786) {
+if JR.truth(jcN66787) {
 _ = {
 ja8_2 = {
 (jh7, jv7) = JR.new($h, "OrientationMotionGestureFactory", [])
@@ -71,7 +71,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN66879 = {
+jrN66880 = {
 (jh9, jv9) = JR.get_static($h, "OrientationMotionGestureFactory", "instance")
 $h = jh9
 jv9
@@ -79,7 +79,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66879)
+return ($h, jrN66880)
     }
 
     jinit_OrientationMotionGestureFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

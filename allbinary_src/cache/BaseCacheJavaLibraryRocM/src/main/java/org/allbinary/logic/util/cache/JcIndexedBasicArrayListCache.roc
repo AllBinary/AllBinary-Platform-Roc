@@ -75,7 +75,7 @@ return ($h, $l_indexedBasicArrayListCache)
 var $h = jh0
 var $jj = 0
 var $l_size = JR.as_i(JR.arg(jargs, 0))
-jcN67091 = JR.lt({
+jcN67093 = JR.lt({
 (jh7, jv7) = JR.get_field($h, this, "size")
 $h = jh7
 jv7
@@ -83,7 +83,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67091) {
+if JR.truth(jcN67093) {
 _ = {
 ja9_0 = {
 (jh8, jv8) = JR.get_inherited($h, this, "IndexedBasicArrayListCache", "list")
@@ -100,7 +100,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JR.sub($l_size, JI(1)))
 while Bool.True {
-jcN67182 = JR.ge($l_index, {
+jcN67184 = JR.ge($l_index, {
 (jh10, jv10) = JR.get_field($h, this, "size")
 $h = jh10
 jv10
@@ -108,7 +108,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN67182) {
+if !JR.truth(jcN67184) {
 break
 }
 _ = {
@@ -142,7 +142,7 @@ return ($h, JNull)
     jm_IndexedBasicArrayListCache_getAt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jrN67360 = {
+jrN67362 = {
 ja15_0 = {
 ja14_0 = {
 (jh13, jv13) = JR.get_inherited($h, this, "IndexedBasicArrayListCache", "list")
@@ -160,7 +160,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67360)
+return ($h, jrN67362)
     }
 
     jm_IndexedBasicArrayListCache_addDefault_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -213,12 +213,12 @@ return ($h, JNull)
     jm_IndexedBasicArrayListCache_addArray_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cacheableInterfaces = JR.arg(jargs, 0)
-jtN67705 = {
+jtN67707 = {
 (jh20, jv20) = JR.new($h, "Exception", [JR.s("No Imple")])
 $h = jh20
 jv20
 }
-$h = JR.throw($h, jtN67705)
+$h = JR.throw($h, jtN67707)
 return ($h, JNull)
     }
 

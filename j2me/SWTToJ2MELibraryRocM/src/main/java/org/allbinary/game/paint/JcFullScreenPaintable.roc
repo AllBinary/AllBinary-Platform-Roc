@@ -68,7 +68,7 @@ var $h = jh0
     jm_FullScreenPaintable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FullScreenPaintable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69202 = {
+jrN69207 = {
 (jh8, jv8) = JR.new($h, "FullScreenPaintable", [])
 $h = jh8
 jv8
@@ -76,7 +76,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69202)
+return ($h, jrN69207)
     }
 
     jm_FullScreenPaintable_updateMeasurement_1 : Heap, JV, List(JV) -> (Heap, JV)

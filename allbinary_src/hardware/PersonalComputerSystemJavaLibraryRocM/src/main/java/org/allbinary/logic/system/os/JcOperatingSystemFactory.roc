@@ -81,7 +81,7 @@ return ($h, JNull)
     jm_OperatingSystemFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OperatingSystemFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69760 = {
+jrN69765 = {
 (jh10, jv10) = JR.get_static($h, "OperatingSystemFactory", "instance")
 $h = jh10
 jv10
@@ -89,7 +89,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69760)
+return ($h, jrN69765)
     }
 
     jm_OperatingSystemFactory_getOperatingSystemInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -137,7 +137,7 @@ jv15
 if JR.pend($h) {
 break
 }
-jcN70220 = JR.not({
+jcN70225 = JR.not({
 (jh16, jv16) = JR.get_field($h, this, "hasDetected")
 $h = jh16
 jv16
@@ -145,7 +145,7 @@ jv16
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70220) {
+if JR.truth(jcN70225) {
 _ = {
 ja21_0 = {
 (jh17, jv17) = JR.get_field($h, this, "logUtil")
@@ -181,7 +181,7 @@ jv22
 if JR.pend($h) {
 break
 }
-jcN70333 = JR.ge({
+jcN70338 = JR.ge({
 ja24_0 = $l_osName
 ja24_2 = [{
 (jh23, jv23) = JR.get_field($h, $l_operatingSystems, "LINUX")
@@ -195,8 +195,8 @@ jv24
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70333) {
-jcN70891 = {
+if JR.truth(jcN70338) {
+jcN70896 = {
 ja28_0 = {
 (jh25, jv25) = JR.get_static($h, "LogConfigTypes", "LOGGING")
 $h = jh25
@@ -219,7 +219,7 @@ jv28
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70891) {
+if JR.truth(jcN70896) {
 _ = {
 ja32_0 = {
 (jh29, jv29) = JR.get_field($h, this, "logUtil")
@@ -263,7 +263,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN70380 = JR.ge({
+jcN70385 = JR.ge({
 ja37_0 = $l_osName
 ja37_2 = [{
 (jh36, jv36) = JR.get_field($h, $l_operatingSystems, "WINDOWS")
@@ -277,8 +277,8 @@ jv37
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70380) {
-jcN70725 = {
+if JR.truth(jcN70385) {
+jcN70730 = {
 ja41_0 = {
 (jh38, jv38) = JR.get_static($h, "LogConfigTypes", "LOGGING")
 $h = jh38
@@ -301,7 +301,7 @@ jv41
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70725) {
+if JR.truth(jcN70730) {
 _ = {
 ja45_0 = {
 (jh42, jv42) = JR.get_field($h, this, "logUtil")
@@ -345,7 +345,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN70427 = JR.ge({
+jcN70432 = JR.ge({
 ja50_0 = $l_osName
 ja50_2 = [{
 (jh49, jv49) = JR.get_field($h, $l_operatingSystems, "SOLARIS")
@@ -359,8 +359,8 @@ jv50
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70427) {
-jcN70559 = {
+if JR.truth(jcN70432) {
+jcN70564 = {
 ja54_0 = {
 (jh51, jv51) = JR.get_static($h, "LogConfigTypes", "LOGGING")
 $h = jh51
@@ -383,7 +383,7 @@ jv54
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70559) {
+if JR.truth(jcN70564) {
 _ = {
 ja58_0 = {
 (jh55, jv55) = JR.get_field($h, this, "logUtil")
@@ -427,7 +427,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jtN70479 = {
+jtN70484 = {
 ja66_1 = [{
 ja65_0 = {
 ja64_0 = {
@@ -452,7 +452,7 @@ jv65
 $h = jh66
 jv66
 }
-$h = JR.throw($h, jtN70479)
+$h = JR.throw($h, jtN70484)
 break
 }
 }
@@ -541,7 +541,7 @@ if JR.pend($h) {
 break
 }
 }
-jrN71288 = {
+jrN71293 = {
 (jh82, jv82) = JR.get_field($h, this, "genericOperatingSystem")
 $h = jh82
 jv82
@@ -549,14 +549,14 @@ jv82
 if JR.pend($h) {
 break
 }
-return ($h, jrN71288)
+return ($h, jrN71293)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71307, jxN71307) = JR.take_exc($h)
-$h = jhN71307
-var $l_e = jxN71307
-jcN71315 = {
+(jhN71312, jxN71312) = JR.take_exc($h)
+$h = jhN71312
+var $l_e = jxN71312
+jcN71320 = {
 ja86_0 = {
 (jh83, jv83) = JR.get_static($h, "LogConfigTypes", "LOGGING")
 $h = jh83
@@ -579,7 +579,7 @@ jv86
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71315) {
+if JR.truth(jcN71320) {
 _ = {
 ja92_0 = {
 (jh87, jv87) = JR.get_field($h, this, "logUtil")
@@ -613,7 +613,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN71452 = {
+jrN71457 = {
 (jh93, jv93) = JR.get_static($h, "NoOperatingSystem", "NO_OPERATING_SYSTEM")
 $h = jh93
 jv93
@@ -621,7 +621,7 @@ jv93
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71452)
+return ($h, jrN71457)
 }
 if JR.pend($h) {
 return ($h, JNull)

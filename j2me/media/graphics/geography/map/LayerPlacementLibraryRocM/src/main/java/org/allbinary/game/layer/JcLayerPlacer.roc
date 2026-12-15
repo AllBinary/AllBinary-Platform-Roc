@@ -126,7 +126,7 @@ var $l_y = JR.as_i(JI(0))
 var $l_z = JR.as_i(JI(0))
 var $l_layerInterface = JNull
 while Bool.True {
-jcN71092 = {
+jcN71100 = {
 ja12_0 = {
 (jh11, jv11) = JR.get_field($h, this, "enumerationUtil")
 $h = jh11
@@ -139,7 +139,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71092) {
+if !JR.truth(jcN71100) {
 break
 }
 $l_point = {
@@ -247,7 +247,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71286 = JR.eq($l_layerPlacementType, {
+jcN71294 = JR.eq($l_layerPlacementType, {
 ja28_0 = {
 (jh27, jv27) = JR.call_static($h, "LayerPlacementTypeFactory", "getInstance_0", [])
 $h = jh27
@@ -260,7 +260,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71286) {
+if JR.truth(jcN71294) {
 var $l_width = JR.as_i({
 (jh29, jv29) = JR.call($h, $l_layerPlacementInterface, "getWidth_0", [])
 $h = jh29
@@ -313,7 +313,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN71912 = {
+jrN71920 = {
 (jh37, jv37) = JR.call($h, $l_pointFactory, "createXY_2", [$l_x, $l_y])
 $h = jh37
 jv37
@@ -321,9 +321,9 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71912)
+return ($h, jrN71920)
 } else {
-jcN71326 = JR.eq($l_layerPlacementType, {
+jcN71334 = JR.eq($l_layerPlacementType, {
 ja39_0 = {
 (jh38, jv38) = JR.call_static($h, "LayerPlacementTypeFactory", "getInstance_0", [])
 $h = jh38
@@ -336,7 +336,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71326) {
+if JR.truth(jcN71334) {
 var $l_width = JR.as_i({
 (jh40, jv40) = JR.call($h, $l_layerPlacementInterface, "getWidth_0", [])
 $h = jh40
@@ -372,7 +372,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 var $l_y = JR.as_i(JR.neg($l_height))
-jrN71615 = {
+jrN71623 = {
 (jh45, jv45) = JR.call($h, $l_pointFactory, "createXY_2", [$l_x, $l_y])
 $h = jh45
 jv45
@@ -380,14 +380,14 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71615)
+return ($h, jrN71623)
 } else {
-jtN71371 = {
+jtN71379 = {
 (jh46, jv46) = JR.new($h, "Exception", [JR.s("PlacementType Not Recognized")])
 $h = jh46
 jv46
 }
-$h = JR.throw($h, jtN71371)
+$h = JR.throw($h, jtN71379)
 return ($h, JNull)
 }
 }

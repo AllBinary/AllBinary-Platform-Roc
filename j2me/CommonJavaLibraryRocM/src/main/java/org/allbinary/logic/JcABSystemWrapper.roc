@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ABSystemWrapper_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABSystemWrapper_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66408 = {
+jrN66410 = {
 (jh3, jv3) = JR.get_static($h, "ABSystemWrapper", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66408)
+return ($h, jrN66410)
     }
 
     jm_ABSystemWrapper_arraycopy_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -67,7 +67,7 @@ return ($h, JNull)
     jm_ABSystemWrapper_currentTimeMillis_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABSystemWrapper_currentTimeMillis_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66665 = JR.as_j({
+jrN66667 = JR.as_j({
 (jh5, jv5) = JR.call_static($h, "System", "currentTimeMillis_0", [])
 $h = jh5
 jv5
@@ -75,7 +75,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66665)
+return ($h, jrN66667)
     }
 
     jinit_ABSystemWrapper_0 : Heap, JV, List(JV) -> (Heap, JV)

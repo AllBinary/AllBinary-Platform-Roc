@@ -99,7 +99,7 @@ return ($h, JNull)
     jm_AdjustedCircleAnimation_init_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_innerWidth = JR.as_i(JR.arg(jargs, 0))
-jcN68127 = {
+jcN68130 = {
 (jh7, jv7) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh7
 jv7
@@ -107,7 +107,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68127) {
+if JR.truth(jcN68130) {
 var $l_widthPortion = JR.as_i(({
 ja9_0 = (JR.mul(({
 (jh8, jv8) = JR.div($h, $l_innerWidth, JI(3))

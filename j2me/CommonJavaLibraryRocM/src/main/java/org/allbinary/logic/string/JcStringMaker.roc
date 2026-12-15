@@ -105,17 +105,17 @@ $h = jh12
 jv12
 }
 ja15_1 = {
-jtN67140 = {
+jtN67142 = {
 (jh13, jv13) = JR.get_field($h, this, "currentLength")
 $h = jh13
 jv13
 }
 _ = {
-(jh14, jv14) = JR.set_field($h, this, "currentLength", JR.inc(jtN67140))
+(jh14, jv14) = JR.set_field($h, this, "currentLength", JR.inc(jtN67142))
 $h = jh14
 jv14
 }
-jtN67140
+jtN67142
 }
 (jh15, jv15) = JR.aset($h, ja15_0, ja15_1, JR.as_c($l_c))
 $h = jh15
@@ -160,17 +160,17 @@ $h = jh18
 jv18
 }
 ja22_1 = {
-jtN67330 = {
+jtN67332 = {
 (jh19, jv19) = JR.get_field($h, this, "currentLength")
 $h = jh19
 jv19
 }
 _ = {
-(jh20, jv20) = JR.set_field($h, this, "currentLength", JR.inc(jtN67330))
+(jh20, jv20) = JR.set_field($h, this, "currentLength", JR.inc(jtN67332))
 $h = jh20
 jv20
 }
-jtN67330
+jtN67332
 }
 ja22_2 = JR.as_c({
 (jh21, jv21) = JR.aget($h, $l_charArray, $l_index)
@@ -319,17 +319,17 @@ $h = jh35
 jv35
 }
 ja38_1 = {
-jtN68488 = {
+jtN68490 = {
 (jh36, jv36) = JR.get_field($h, this, "currentLength")
 $h = jh36
 jv36
 }
 _ = {
-(jh37, jv37) = JR.set_field($h, this, "currentLength", JR.inc(jtN68488))
+(jh37, jv37) = JR.set_field($h, this, "currentLength", JR.inc(jtN68490))
 $h = jh37
 jv37
 }
-jtN68488
+jtN68490
 }
 (jh38, jv38) = JR.aset($h, ja38_0, ja38_1, JR.as_c(JC(116)))
 $h = jh38
@@ -345,17 +345,17 @@ $h = jh39
 jv39
 }
 ja42_1 = {
-jtN68532 = {
+jtN68534 = {
 (jh40, jv40) = JR.get_field($h, this, "currentLength")
 $h = jh40
 jv40
 }
 _ = {
-(jh41, jv41) = JR.set_field($h, this, "currentLength", JR.inc(jtN68532))
+(jh41, jv41) = JR.set_field($h, this, "currentLength", JR.inc(jtN68534))
 $h = jh41
 jv41
 }
-jtN68532
+jtN68534
 }
 (jh42, jv42) = JR.aset($h, ja42_0, ja42_1, JR.as_c(JC(114)))
 $h = jh42
@@ -371,17 +371,17 @@ $h = jh43
 jv43
 }
 ja46_1 = {
-jtN68576 = {
+jtN68578 = {
 (jh44, jv44) = JR.get_field($h, this, "currentLength")
 $h = jh44
 jv44
 }
 _ = {
-(jh45, jv45) = JR.set_field($h, this, "currentLength", JR.inc(jtN68576))
+(jh45, jv45) = JR.set_field($h, this, "currentLength", JR.inc(jtN68578))
 $h = jh45
 jv45
 }
-jtN68576
+jtN68578
 }
 (jh46, jv46) = JR.aset($h, ja46_0, ja46_1, JR.as_c(JC(117)))
 $h = jh46
@@ -397,17 +397,17 @@ $h = jh47
 jv47
 }
 ja50_1 = {
-jtN68620 = {
+jtN68622 = {
 (jh48, jv48) = JR.get_field($h, this, "currentLength")
 $h = jh48
 jv48
 }
 _ = {
-(jh49, jv49) = JR.set_field($h, this, "currentLength", JR.inc(jtN68620))
+(jh49, jv49) = JR.set_field($h, this, "currentLength", JR.inc(jtN68622))
 $h = jh49
 jv49
 }
-jtN68620
+jtN68622
 }
 (jh50, jv50) = JR.aset($h, ja50_0, ja50_1, JR.as_c(JC(101)))
 $h = jh50
@@ -437,17 +437,17 @@ $h = jh53
 jv53
 }
 ja56_1 = {
-jtN68223 = {
+jtN68225 = {
 (jh54, jv54) = JR.get_field($h, this, "currentLength")
 $h = jh54
 jv54
 }
 _ = {
-(jh55, jv55) = JR.set_field($h, this, "currentLength", JR.inc(jtN68223))
+(jh55, jv55) = JR.set_field($h, this, "currentLength", JR.inc(jtN68225))
 $h = jh55
 jv55
 }
-jtN68223
+jtN68225
 }
 (jh56, jv56) = JR.aset($h, ja56_0, ja56_1, JR.as_c(JC(102)))
 $h = jh56
@@ -463,17 +463,17 @@ $h = jh57
 jv57
 }
 ja60_1 = {
-jtN68267 = {
+jtN68269 = {
 (jh58, jv58) = JR.get_field($h, this, "currentLength")
 $h = jh58
 jv58
 }
 _ = {
-(jh59, jv59) = JR.set_field($h, this, "currentLength", JR.inc(jtN68267))
+(jh59, jv59) = JR.set_field($h, this, "currentLength", JR.inc(jtN68269))
 $h = jh59
 jv59
 }
-jtN68267
+jtN68269
 }
 (jh60, jv60) = JR.aset($h, ja60_0, ja60_1, JR.as_c(JC(97)))
 $h = jh60
@@ -489,17 +489,17 @@ $h = jh61
 jv61
 }
 ja64_1 = {
-jtN68311 = {
+jtN68313 = {
 (jh62, jv62) = JR.get_field($h, this, "currentLength")
 $h = jh62
 jv62
 }
 _ = {
-(jh63, jv63) = JR.set_field($h, this, "currentLength", JR.inc(jtN68311))
+(jh63, jv63) = JR.set_field($h, this, "currentLength", JR.inc(jtN68313))
 $h = jh63
 jv63
 }
-jtN68311
+jtN68313
 }
 (jh64, jv64) = JR.aset($h, ja64_0, ja64_1, JR.as_c(JC(108)))
 $h = jh64
@@ -515,17 +515,17 @@ $h = jh65
 jv65
 }
 ja68_1 = {
-jtN68355 = {
+jtN68357 = {
 (jh66, jv66) = JR.get_field($h, this, "currentLength")
 $h = jh66
 jv66
 }
 _ = {
-(jh67, jv67) = JR.set_field($h, this, "currentLength", JR.inc(jtN68355))
+(jh67, jv67) = JR.set_field($h, this, "currentLength", JR.inc(jtN68357))
 $h = jh67
 jv67
 }
-jtN68355
+jtN68357
 }
 (jh68, jv68) = JR.aset($h, ja68_0, ja68_1, JR.as_c(JC(115)))
 $h = jh68
@@ -541,17 +541,17 @@ $h = jh69
 jv69
 }
 ja72_1 = {
-jtN68399 = {
+jtN68401 = {
 (jh70, jv70) = JR.get_field($h, this, "currentLength")
 $h = jh70
 jv70
 }
 _ = {
-(jh71, jv71) = JR.set_field($h, this, "currentLength", JR.inc(jtN68399))
+(jh71, jv71) = JR.set_field($h, this, "currentLength", JR.inc(jtN68401))
 $h = jh71
 jv71
 }
-jtN68399
+jtN68401
 }
 (jh72, jv72) = JR.aset($h, ja72_0, ja72_1, JR.as_c(JC(101)))
 $h = jh72
@@ -677,7 +677,7 @@ return ($h, this)
     jm_StringMaker_length_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StringMaker_length_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69432 = JR.as_i({
+jrN69434 = JR.as_i({
 (jh85, jv85) = JR.get_field($h, this, "currentLength")
 $h = jh85
 jv85
@@ -685,13 +685,13 @@ jv85
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69432)
+return ($h, jrN69434)
     }
 
     jm_StringMaker_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StringMaker_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69484 = {
+jrN69486 = {
 ja88_1 = [{
 (jh86, jv86) = JR.get_field($h, this, "charArray")
 $h = jh86
@@ -708,7 +708,7 @@ jv88
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69484)
+return ($h, jrN69486)
     }
 
     jinit_StringMaker_0 : Heap, JV, List(JV) -> (Heap, JV)

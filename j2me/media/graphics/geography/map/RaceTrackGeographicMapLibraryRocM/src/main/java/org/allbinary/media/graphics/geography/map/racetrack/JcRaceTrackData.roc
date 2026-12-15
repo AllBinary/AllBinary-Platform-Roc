@@ -156,7 +156,7 @@ return ($h, JNull)
     jm_RaceTrackData_getMapArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackData_getMapArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71516 = {
+jrN71549 = {
 (jh20, jv20) = JR.get_field($h, this, "mapArray")
 $h = jh20
 jv20
@@ -164,7 +164,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71516)
+return ($h, jrN71549)
     }
 
     jm_RaceTrackData_setCellTypeIdToGeographicMapCellTypeArray_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -185,7 +185,7 @@ return ($h, JNull)
     jm_RaceTrackData_getCellTypeIdToGeographicMapCellTypeArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackData_getCellTypeIdToGeographicMapCellTypeArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71641 = {
+jrN71674 = {
 (jh22, jv22) = JR.get_field($h, this, "cellTypeIdToGeographicMapCellTypeArray")
 $h = jh22
 jv22
@@ -193,7 +193,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71641)
+return ($h, jrN71674)
     }
 
     jm_RaceTrackData_setCellWidth_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -214,7 +214,7 @@ return ($h, JNull)
     jm_RaceTrackData_getCellWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackData_getCellWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71756 = JR.as_i({
+jrN71789 = JR.as_i({
 (jh24, jv24) = JR.get_field($h, this, "cellWidth")
 $h = jh24
 jv24
@@ -222,7 +222,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71756)
+return ($h, jrN71789)
     }
 
     jm_RaceTrackData_setCellHeight_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -243,7 +243,7 @@ return ($h, JNull)
     jm_RaceTrackData_getCellHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackData_getCellHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71866 = JR.as_i({
+jrN71899 = JR.as_i({
 (jh26, jv26) = JR.get_field($h, this, "cellHeight")
 $h = jh26
 jv26
@@ -251,13 +251,13 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71866)
+return ($h, jrN71899)
     }
 
     jm_RaceTrackData_getOverPassGeographicMapCellPositionArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackData_getOverPassGeographicMapCellPositionArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71907 = {
+jrN71940 = {
 (jh27, jv27) = JR.get_field($h, this, "overPassGeographicMapCellPositionArray")
 $h = jh27
 jv27
@@ -265,7 +265,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71907)
+return ($h, jrN71940)
     }
 
     jm_RaceTrackData_setOverPassGeographicMapCellPositionArray_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -286,7 +286,7 @@ return ($h, JNull)
     jm_RaceTrackData_getTileSetImage_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackData_getTileSetImage_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72035 = {
+jrN72068 = {
 (jh29, jv29) = JR.get_field($h, this, "tileSetImage")
 $h = jh29
 jv29
@@ -294,7 +294,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72035)
+return ($h, jrN72068)
     }
 
     jm_RaceTrackData_setTileSetImage_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -315,7 +315,7 @@ return ($h, JNull)
     jm_RaceTrackData_getMiniTileSetImage_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackData_getMiniTileSetImage_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72153 = {
+jrN72186 = {
 (jh31, jv31) = JR.get_field($h, this, "miniTileSetImage")
 $h = jh31
 jv31
@@ -323,7 +323,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72153)
+return ($h, jrN72186)
     }
 
     jm_RaceTrackData_setMiniTileSetImage_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -344,7 +344,7 @@ return ($h, JNull)
     jm_RaceTrackData_getMiniCellWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackData_getMiniCellWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72271 = JR.as_i({
+jrN72304 = JR.as_i({
 (jh33, jv33) = JR.get_field($h, this, "miniCellWidth")
 $h = jh33
 jv33
@@ -352,7 +352,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72271)
+return ($h, jrN72304)
     }
 
     jm_RaceTrackData_setMiniCellWidth_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -373,7 +373,7 @@ return ($h, JNull)
     jm_RaceTrackData_getMiniCellHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackData_getMiniCellHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72381 = JR.as_i({
+jrN72414 = JR.as_i({
 (jh35, jv35) = JR.get_field($h, this, "miniCellHeight")
 $h = jh35
 jv35
@@ -381,7 +381,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72381)
+return ($h, jrN72414)
     }
 
     jm_RaceTrackData_setMiniCellHeight_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -417,7 +417,7 @@ return ($h, JNull)
     jm_RaceTrackData_getId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackData_getId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72564 = {
+jrN72597 = {
 (jh38, jv38) = JR.get_field($h, this, "id")
 $h = jh38
 jv38
@@ -425,7 +425,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72564)
+return ($h, jrN72597)
     }
 
     jinit_RaceTrackData_7 : Heap, JV, List(JV) -> (Heap, JV)

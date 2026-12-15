@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_E_newInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_E_newInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67099 = {
+jrN67101 = {
 (jh3, jv3) = JR.get_static($h, "E", "e")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67099)
+return ($h, jrN67101)
     }
 
     jinit_E_0 : Heap, JV, List(JV) -> (Heap, JV)

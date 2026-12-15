@@ -340,7 +340,7 @@ return ($h, JNull)
     jm_DisplayInfoSingleton_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78049 = {
+jrN78065 = {
 (jh45, jv45) = JR.get_static($h, "DisplayInfoSingleton", "SINGLETON")
 $h = jh45
 jv45
@@ -348,13 +348,13 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78049)
+return ($h, jrN78065)
     }
 
     jm_DisplayInfoSingleton_getLastHalf_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getLastHalf_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79244 = {
+jrN79260 = {
 (jh46, jv46) = JR.get_field($h, this, "lastHalf")
 $h = jh46
 jv46
@@ -362,13 +362,13 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79244)
+return ($h, jrN79260)
     }
 
     jm_DisplayInfoSingleton_getLast_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getLast_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79290 = {
+jrN79306 = {
 (jh47, jv47) = JR.get_field($h, this, "last")
 $h = jh47
 jv47
@@ -376,13 +376,13 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79290)
+return ($h, jrN79306)
     }
 
     jm_DisplayInfoSingleton_getFull_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getFull_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79336 = {
+jrN79352 = {
 (jh48, jv48) = JR.get_field($h, this, "full")
 $h = jh48
 jv48
@@ -390,13 +390,13 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79336)
+return ($h, jrN79352)
     }
 
     jm_DisplayInfoSingleton_getScaleLargestTo_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getScaleLargestTo_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79386 = JR.as_f({
+jrN79402 = JR.as_f({
 (jh49, jv49) = JR.get_field($h, this, "scaleLargestTo")
 $h = jh49
 jv49
@@ -404,7 +404,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79386)
+return ($h, jrN79402)
     }
 
     jm_DisplayInfoSingleton_setScaleLargestTo_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -428,7 +428,7 @@ var $h = jh0
 var $l_aLastWidth = JR.as_i(JR.arg(jargs, 0))
 var $l_aLastHeight = JR.as_i(JR.arg(jargs, 1))
 var $l_reason = JR.arg(jargs, 2)
-jcN79785 = (if JR.truth(JR.ne({
+jcN79801 = (if JR.truth(JR.ne({
 ja53_0 = {
 (jh51, jv51) = JR.get_field($h, this, "full")
 $h = jh51
@@ -464,7 +464,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79785) {
+if JR.truth(jcN79801) {
 _ = {
 (jh57, jv57) = JR.call($h, this, "setLastSizeForce_3", [$l_aLastWidth, $l_aLastHeight, $l_reason])
 $h = jh57
@@ -626,7 +626,7 @@ jv82
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80510 = {
+jcN80526 = {
 (jh83, jv83) = JR.call($h, $l_operatingSystemInterface, "isOverScan_0", [])
 $h = jh83
 jv83
@@ -634,7 +634,7 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80510) {
+if JR.truth(jcN80526) {
 $l_aLastWidth = JR.as_i({
 ja85_0 = JR.mul($l_aLastWidth, {
 (jh84, jv84) = JR.call($h, $l_operatingSystemInterface, "getOverScanXPercent_0", [])
@@ -662,7 +662,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN80647 = {
+jcN80663 = {
 (jh88, jv88) = JR.call($h, $l_operatingSystemInterface, "isScalable_0", [])
 $h = jh88
 jv88
@@ -670,8 +670,8 @@ jv88
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80647) {
-jcN80671 = {
+if JR.truth(jcN80663) {
+jcN80687 = {
 (jh89, jv89) = JR.call($h, this, "isPortraitWH_2", [$l_aLastWidth, $l_aLastHeight])
 $h = jh89
 jv89
@@ -679,8 +679,8 @@ jv89
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80671) {
-jcN81213 = JR.gt(JR.to_f($l_aLastHeight), {
+if JR.truth(jcN80687) {
+jcN81229 = JR.gt(JR.to_f($l_aLastHeight), {
 (jh90, jv90) = JR.get_field($h, this, "scaleLargestTo")
 $h = jh90
 jv90
@@ -688,7 +688,7 @@ jv90
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81213) {
+if JR.truth(jcN81229) {
 _ = {
 ja93_2 = JR.as_f({
 ja92_0 = {
@@ -846,7 +846,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN80709 = JR.gt(JR.to_f($l_aLastWidth), {
+jcN80725 = JR.gt(JR.to_f($l_aLastWidth), {
 (jh116, jv116) = JR.get_field($h, this, "scaleLargestTo")
 $h = jh116
 jv116
@@ -854,7 +854,7 @@ jv116
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80709) {
+if JR.truth(jcN80725) {
 _ = {
 ja119_2 = JR.as_f({
 ja118_0 = {
@@ -1330,7 +1330,7 @@ return ($h, JZ(Bool.False))
     jm_DisplayInfoSingleton_isPortrait_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_isPortrait_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82702 = {
+jrN82718 = {
 ja199_2 = [{
 ja195_0 = {
 (jh193, jv193) = JR.get_field($h, this, "last")
@@ -1367,7 +1367,7 @@ jv199
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82702)
+return ($h, jrN82718)
     }
 
     jm_DisplayInfoSingleton_add_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1477,7 +1477,7 @@ return ($h, JNull)
 var $h = jh0
 var $jj = 0
 while Bool.True {
-jcN83356 = JR.gt({
+jcN83372 = JR.gt({
 ja217_0 = {
 (jh216, jv216) = JR.get_field($h, this, "list")
 $h = jh216
@@ -1490,7 +1490,7 @@ jv217
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN83356) {
+if JR.truth(jcN83372) {
 _ = {
 (jh218, jv218) = JR.call($h, this, "processForced_0", [])
 $h = jh218
@@ -1516,9 +1516,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN83437, jxN83437) = JR.take_exc($h)
-$h = jhN83437
-var $l_e = jxN83437
+(jhN83453, jxN83453) = JR.take_exc($h)
+$h = jhN83453
+var $l_e = jxN83453
 _ = {
 ja224_2 = [{
 ja222_0 = {
@@ -1616,9 +1616,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN83742, jxN83742) = JR.take_exc($h)
-$h = jhN83742
-var $l_e = jxN83742
+(jhN83758, jxN83758) = JR.take_exc($h)
+$h = jhN83758
+var $l_e = jxN83758
 _ = {
 ja237_2 = [{
 ja235_0 = {
@@ -1803,7 +1803,7 @@ jv262
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84460 = (if JR.truth((if JR.truth(JR.not({
+jcN84476 = (if JR.truth((if JR.truth(JR.not({
 ja264_0 = $l_features
 ja264_2 = [{
 (jh263, jv263) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL")
@@ -1853,7 +1853,7 @@ jv270
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84460) {
+if JR.truth(jcN84476) {
 _ = {
 ja272_0 = $l_stringMaker
 ja272_2 = [JI(0), {
@@ -1919,7 +1919,7 @@ jv281
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84783 = {
+jcN84799 = {
 (jh282, jv282) = JR.call($h, $l_operatingSystemInterface, "isOverScan_0", [])
 $h = jh282
 jv282
@@ -1927,7 +1927,7 @@ jv282
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84783) {
+if JR.truth(jcN84799) {
 $l_aLastWidth = JR.as_i({
 ja284_0 = JR.mul($l_aLastWidth, {
 (jh283, jv283) = JR.call($h, $l_operatingSystemInterface, "getOverScanXPercent_0", [])
@@ -1955,7 +1955,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN84920 = {
+jcN84936 = {
 (jh287, jv287) = JR.call($h, $l_operatingSystemInterface, "isScalable_0", [])
 $h = jh287
 jv287
@@ -1963,8 +1963,8 @@ jv287
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84920) {
-jcN84944 = {
+if JR.truth(jcN84936) {
+jcN84960 = {
 (jh288, jv288) = JR.call($h, this, "isPortraitWH_2", [$l_aLastWidth, $l_aLastHeight])
 $h = jh288
 jv288
@@ -1972,8 +1972,8 @@ jv288
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84944) {
-jcN85498 = JR.gt(JR.to_f($l_aLastHeight), {
+if JR.truth(jcN84960) {
+jcN85514 = JR.gt(JR.to_f($l_aLastHeight), {
 (jh289, jv289) = JR.get_field($h, this, "scaleLargestTo")
 $h = jh289
 jv289
@@ -1981,7 +1981,7 @@ jv289
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85498) {
+if JR.truth(jcN85514) {
 _ = {
 ja292_2 = JR.as_f({
 ja291_0 = {
@@ -2144,7 +2144,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN84982 = JR.gt(JR.to_f($l_aLastWidth), {
+jcN84998 = JR.gt(JR.to_f($l_aLastWidth), {
 (jh316, jv316) = JR.get_field($h, this, "scaleLargestTo")
 $h = jh316
 jv316
@@ -2152,7 +2152,7 @@ jv316
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84982) {
+if JR.truth(jcN84998) {
 _ = {
 ja319_2 = JR.as_f({
 ja318_0 = {
@@ -2650,7 +2650,7 @@ jv398
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN87123 = {
+jrN87139 = {
 (jh399, jv399) = JR.call($h, this, "toStringAppend_1", [$l_stringBuffer])
 $h = jh399
 jv399
@@ -2658,7 +2658,7 @@ jv399
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN87123)
+return ($h, jrN87139)
     }
 
     jm_DisplayInfoSingleton_toStringAppend_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3161,7 +3161,7 @@ jv477
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN88275 = {
+jrN88291 = {
 (jh478, jv478) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh478
 jv478
@@ -3169,13 +3169,13 @@ jv478
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88275)
+return ($h, jrN88291)
     }
 
     jm_DisplayInfoSingleton_getTop_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getTop_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88352 = JR.as_i({
+jrN88368 = JR.as_i({
 (jh479, jv479) = JR.get_field($h, this, "top")
 $h = jh479
 jv479
@@ -3183,13 +3183,13 @@ jv479
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88352)
+return ($h, jrN88368)
     }
 
     jm_DisplayInfoSingleton_getLeft_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getLeft_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88397 = JR.as_i({
+jrN88413 = JR.as_i({
 (jh480, jv480) = JR.get_field($h, this, "left")
 $h = jh480
 jv480
@@ -3197,13 +3197,13 @@ jv480
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88397)
+return ($h, jrN88413)
     }
 
     jm_DisplayInfoSingleton_getLastWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getLastWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88442 = JR.as_i({
+jrN88458 = JR.as_i({
 ja483_0 = {
 (jh481, jv481) = JR.get_field($h, this, "last")
 $h = jh481
@@ -3221,13 +3221,13 @@ jv483
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88442)
+return ($h, jrN88458)
     }
 
     jm_DisplayInfoSingleton_getLastHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getLastHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88498 = JR.as_i({
+jrN88514 = JR.as_i({
 ja486_0 = {
 (jh484, jv484) = JR.get_field($h, this, "last")
 $h = jh484
@@ -3245,13 +3245,13 @@ jv486
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88498)
+return ($h, jrN88514)
     }
 
     jm_DisplayInfoSingleton_getLastHalfWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getLastHalfWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88554 = JR.as_i({
+jrN88570 = JR.as_i({
 ja489_0 = {
 (jh487, jv487) = JR.get_field($h, this, "lastHalf")
 $h = jh487
@@ -3269,13 +3269,13 @@ jv489
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88554)
+return ($h, jrN88570)
     }
 
     jm_DisplayInfoSingleton_getLastHalfHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getLastHalfHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88610 = JR.as_i({
+jrN88626 = JR.as_i({
 ja492_0 = {
 (jh490, jv490) = JR.get_field($h, this, "lastHalf")
 $h = jh490
@@ -3293,13 +3293,13 @@ jv492
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88610)
+return ($h, jrN88626)
     }
 
     jm_DisplayInfoSingleton_getCustomLastWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getCustomLastWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88666 = JR.as_i({
+jrN88682 = JR.as_i({
 ja495_0 = {
 (jh493, jv493) = JR.get_field($h, this, "last")
 $h = jh493
@@ -3317,13 +3317,13 @@ jv495
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88666)
+return ($h, jrN88682)
     }
 
     jm_DisplayInfoSingleton_getCustomLastHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getCustomLastHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88722 = JR.as_i({
+jrN88738 = JR.as_i({
 ja498_0 = {
 (jh496, jv496) = JR.get_field($h, this, "last")
 $h = jh496
@@ -3341,13 +3341,13 @@ jv498
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88722)
+return ($h, jrN88738)
     }
 
     jm_DisplayInfoSingleton_getRawLastWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getRawLastWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88778 = JR.as_i({
+jrN88794 = JR.as_i({
 ja501_0 = {
 (jh499, jv499) = JR.get_field($h, this, "last")
 $h = jh499
@@ -3365,13 +3365,13 @@ jv501
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88778)
+return ($h, jrN88794)
     }
 
     jm_DisplayInfoSingleton_getRawLastHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getRawLastHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88834 = JR.as_i({
+jrN88850 = JR.as_i({
 ja504_0 = {
 (jh502, jv502) = JR.get_field($h, this, "last")
 $h = jh502
@@ -3389,7 +3389,7 @@ jv504
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88834)
+return ($h, jrN88850)
     }
 
     jm_DisplayInfoSingleton_setCustom_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3520,7 +3520,7 @@ return ($h, JNull)
     jm_DisplayInfoSingleton_getScalableListener_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getScalableListener_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89269 = {
+jrN89285 = {
 (jh524, jv524) = JR.get_field($h, this, "scalableListener")
 $h = jh524
 jv524
@@ -3528,13 +3528,13 @@ jv524
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89269)
+return ($h, jrN89285)
     }
 
     jm_DisplayInfoSingleton_getRatio_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getRatio_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89314 = JR.as_f({
+jrN89330 = JR.as_f({
 (jh525, jv525) = JR.get_field($h, this, "ratio")
 $h = jh525
 jv525
@@ -3542,13 +3542,13 @@ jv525
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89314)
+return ($h, jrN89330)
     }
 
     jm_DisplayInfoSingleton_getDisplayRatio_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getDisplayRatio_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89359 = JR.as_f({
+jrN89375 = JR.as_f({
 (jh526, jv526) = JR.get_field($h, this, "displayRatio")
 $h = jh526
 jv526
@@ -3556,7 +3556,7 @@ jv526
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89359)
+return ($h, jrN89375)
     }
 
     jm_DisplayInfoSingleton_setOffset_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3578,7 +3578,7 @@ return ($h, JNull)
     jm_DisplayInfoSingleton_getxOffset_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getxOffset_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89486 = JR.as_i({
+jrN89502 = JR.as_i({
 (jh528, jv528) = JR.get_field($h, this, "xOffset")
 $h = jh528
 jv528
@@ -3586,13 +3586,13 @@ jv528
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89486)
+return ($h, jrN89502)
     }
 
     jm_DisplayInfoSingleton_getyOffset_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisplayInfoSingleton_getyOffset_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89531 = JR.as_i({
+jrN89547 = JR.as_i({
 (jh529, jv529) = JR.get_field($h, this, "yOffset")
 $h = jh529
 jv529
@@ -3600,7 +3600,7 @@ jv529
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89531)
+return ($h, jrN89547)
     }
 
     jinit_DisplayInfoSingleton_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3688,7 +3688,7 @@ $jj = 0
 }
 {}
 }
-jcN79124 = {
+jcN79140 = {
 (jh540, jv540) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh540
 jv540
@@ -3696,7 +3696,7 @@ jv540
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN79124) {
+if JR.truth(jcN79140) {
 _ = {
 (jh541, jv541) = JR.set_field($h, this, "scaleLargestTo", JR.as_f(JF(640.0)))
 $h = jh541

@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN74503 = {
+jcN74514 = {
 (jh2, jv2) = JR.call_static($h, "AppletUtil", "isAppletLoader_1", [$l_canvas])
 $h = jh2
 jv2
@@ -38,9 +38,9 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74503) {
+if JR.truth(jcN74514) {
 } else {
-jcN74533 = {
+jcN74544 = {
 (jh3, jv3) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
 $h = jh3
 jv3
@@ -48,7 +48,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74533) {
+if JR.truth(jcN74544) {
 } else {
 _ = {
 ja5_0 = $l_canvas

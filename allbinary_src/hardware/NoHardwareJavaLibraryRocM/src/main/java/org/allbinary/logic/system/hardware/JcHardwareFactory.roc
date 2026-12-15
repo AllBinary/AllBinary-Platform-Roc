@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_HardwareFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HardwareFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66803 = {
+jrN66806 = {
 (jh5, jv5) = JR.get_static($h, "HardwareFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66803)
+return ($h, jrN66806)
     }
 
     jm_HardwareFactory_getInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -64,7 +64,7 @@ var $h = jh0
 var $jj = 0
 var $l_os = JR.arg(jargs, 0)
 while Bool.True {
-jrN66937 = {
+jrN66940 = {
 (jh6, jv6) = JR.get_field($h, this, "SINGLETON")
 $h = jh6
 jv6
@@ -72,15 +72,15 @@ jv6
 if JR.pend($h) {
 break
 }
-return ($h, jrN66937)
+return ($h, jrN66940)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN66960, jxN66960) = JR.take_exc($h)
-$h = jhN66960
-var $l_e = jxN66960
-jtN66968 = $l_e
-$h = JR.throw($h, jtN66968)
+(jhN66963, jxN66963) = JR.take_exc($h)
+$h = jhN66963
+var $l_e = jxN66963
+jtN66971 = $l_e
+$h = JR.throw($h, jtN66971)
 return ($h, JNull)
 }
 if JR.pend($h) {

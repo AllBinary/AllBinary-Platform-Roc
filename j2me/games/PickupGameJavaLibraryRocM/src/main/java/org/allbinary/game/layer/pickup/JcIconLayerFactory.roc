@@ -24,7 +24,7 @@ var $h = jh0
 var $l_animationInterface = JR.arg(jargs, 0)
 var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
-jrN68679 = {
+jrN68686 = {
 (jh1, jv1) = JR.new($h, "IconLayer", [$l_animationInterface, $l_width, $l_height])
 $h = jh1
 jv1
@@ -32,7 +32,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68679)
+return ($h, jrN68686)
     }
 
     jinit_IconLayerFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

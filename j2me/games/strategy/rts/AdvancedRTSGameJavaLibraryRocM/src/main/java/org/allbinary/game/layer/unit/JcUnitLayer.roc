@@ -615,7 +615,7 @@ return ($h, JNull)
     jm_UnitLayer_updateSensorGeographicMapCellPositionList_0 = |jh0, this, jargs| {
 var $h = jh0
 var $jj = 0
-jcN104282 = {
+jcN105342 = {
 ja94_0 = {
 (jh93, jv93) = JR.call_static($h, "VisibleCellPositionsSingleton", "getInstance_0", [])
 $h = jh93
@@ -628,7 +628,7 @@ jv94
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104282) {
+if JR.truth(jcN105342) {
 var $l_currentGeographicMapCellPosition = {
 (jh95, jv95) = JR.call($h, this, "getCurrentGeographicMapCellPosition_0", [])
 $h = jh95
@@ -749,7 +749,7 @@ return ($h, JNull)
 }
 var $l_lastColumn = JR.as_i(JR.add($l_column, $l_totalCells))
 var $l_lastRow = JR.as_i(JR.add($l_row, $l_totalCells))
-jcN104953 = JR.gt($l_lastColumn, {
+jcN106013 = JR.gt($l_lastColumn, {
 (jh112, jv112) = JR.call($h, $l_tiledLayer, "getColumns_0", [])
 $h = jh112
 jv112
@@ -757,7 +757,7 @@ jv112
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104953) {
+if JR.truth(jcN106013) {
 $l_lastColumn = JR.as_i({
 (jh113, jv113) = JR.call($h, $l_tiledLayer, "getColumns_0", [])
 $h = jh113
@@ -767,7 +767,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN105026 = JR.gt($l_lastRow, {
+jcN106086 = JR.gt($l_lastRow, {
 (jh114, jv114) = JR.call($h, $l_tiledLayer, "getRows_0", [])
 $h = jh114
 jv114
@@ -775,7 +775,7 @@ jv114
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN105026) {
+if JR.truth(jcN106086) {
 $l_lastRow = JR.as_i({
 (jh115, jv115) = JR.call($h, $l_tiledLayer, "getRows_0", [])
 $h = jh115
@@ -813,7 +813,7 @@ jv116
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN105370 = JR.not({
+jcN106430 = JR.not({
 ja118_0 = {
 (jh117, jv117) = JR.get_field($h, this, "sensorGeographicMapCellPositionList")
 $h = jh117
@@ -826,7 +826,7 @@ jv118
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN105370) {
+if JR.truth(jcN106430) {
 _ = {
 ja120_0 = {
 (jh119, jv119) = JR.get_field($h, this, "sensorGeographicMapCellPositionList")
@@ -843,7 +843,7 @@ return ($h, JNull)
 }
 $l_index2 = JR.dec($l_index2)
 }
-if $jj == 15068 {
+if $jj == 15402 {
 $jj = 0
 }
 if $jj != 0 {
@@ -853,7 +853,7 @@ break
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 15062 {
+if $jj == 15396 {
 $jj = 0
 }
 {}
@@ -865,7 +865,7 @@ $jj = 0
     jm_UnitLayer_getSensorGeographicMapCellPositionList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitLayer_getSensorGeographicMapCellPositionList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN105651 = {
+jrN106711 = {
 (jh121, jv121) = JR.get_field($h, this, "sensorGeographicMapCellPositionList")
 $h = jh121
 jv121
@@ -873,7 +873,7 @@ jv121
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN105651)
+return ($h, jrN106711)
     }
 
     jm_UnitLayer_select_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -948,7 +948,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth($l_selected) {
-jcN106023 = {
+jcN107083 = {
 (jh130, jv130) = JR.get_inherited($h, this, "UnitLayer", "debug")
 $h = jh130
 jv130
@@ -956,7 +956,7 @@ jv130
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN106023) {
+if JR.truth(jcN107083) {
 _ = {
 ja132_2 = {
 (jh131, jv131) = JR.call_static($h, "RTSLayerSelectedLogHelper", "getInstance_0", [])
@@ -985,7 +985,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN105922 = {
+jcN106982 = {
 (jh135, jv135) = JR.get_inherited($h, this, "UnitLayer", "debug")
 $h = jh135
 jv135
@@ -993,7 +993,7 @@ jv135
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN105922) {
+if JR.truth(jcN106982) {
 _ = {
 ja137_2 = {
 (jh136, jv136) = JR.call_static($h, "RTSLayerLogHelper", "getInstance_0", [])
@@ -1119,7 +1119,7 @@ $l_closestIndex = JR.as_i($l_index)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 15600 {
+if $jj == 15934 {
 $jj = 0
 }
 {}
@@ -1183,7 +1183,7 @@ jv155
 if JR.pend($h) {
 break
 }
-jcN107186 = JR.ne({
+jcN108246 = JR.ne({
 ja157_0 = {
 (jh156, jv156) = JR.call($h, $l_layerInterface, "getGroupInterface_0", [])
 $h = jh156
@@ -1205,7 +1205,7 @@ jv159
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN107186) {
+if JR.truth(jcN108246) {
 _ = {
 ja162_0 = {
 ja161_0 = {
@@ -1242,9 +1242,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN107333, jxN107333) = JR.take_exc($h)
-$h = jhN107333
-var $l_e = jxN107333
+(jhN108393, jxN108393) = JR.take_exc($h)
+$h = jhN108393
+var $l_e = jxN108393
 _ = {
 ja168_0 = {
 (jh165, jv165) = JR.get_inherited($h, this, "UnitLayer", "logUtil")
@@ -1287,7 +1287,7 @@ jv169
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN107548 = JR.ne({
+jcN108608 = JR.ne({
 ja171_0 = {
 (jh170, jv170) = JR.call($h, $l_layerInterface, "getGroupInterface_0", [])
 $h = jh170
@@ -1309,7 +1309,7 @@ jv173
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN107548) {
+if JR.truth(jcN108608) {
 _ = {
 ja176_0 = {
 ja175_0 = {
@@ -1486,7 +1486,7 @@ return ($h, JNull)
     jm_UnitLayer_processBuiltTick_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jcN108276 = JR.not({
+jcN109336 = JR.not({
 ja203_0 = {
 (jh202, jv202) = JR.call_inherited($h, this, "UnitLayer", "getHealthInterface_0", [])
 $h = jh202
@@ -1499,8 +1499,8 @@ jv203
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN108276) {
-jcN108341 = {
+if JR.truth(jcN109336) {
+jcN109401 = {
 (jh204, jv204) = JR.call_inherited($h, this, "UnitLayer", "isReadyForExplosion_0", [])
 $h = jh204
 jv204
@@ -1508,7 +1508,7 @@ jv204
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN108341) {
+if JR.truth(jcN109401) {
 var $l_currentFrame = JR.as_i({
 ja206_0 = {
 (jh205, jv205) = JR.get_inherited($h, this, "UnitLayer", "destroyAnimationInterface")
@@ -1536,7 +1536,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_currentFrame, $l_size)) {
-jcN108723 = JR.not({
+jcN109783 = JR.not({
 ja210_0 = {
 (jh209, jv209) = JR.call_inherited($h, this, "UnitLayer", "getHealthInterface_0", [])
 $h = jh209
@@ -1549,7 +1549,7 @@ jv210
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN108723) {
+if JR.truth(jcN109783) {
 _ = {
 (jh211, jv211) = JR.call($h, this, "setDestroyed_1", [JZ(Bool.True)])
 $h = jh211
@@ -1780,7 +1780,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 var $l_raceTrackGeographicMap = $l_geographicMapInterface
-jcN109414 = JR.not({
+jcN110474 = JR.not({
 (jh245, jv245) = JR.call($h, $l_raceTrackGeographicMap, "isValid_1", [$l_geographicMapCellPosition])
 $h = jh245
 jv245
@@ -1788,8 +1788,8 @@ jv245
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN109414) {
-jtN109454 = {
+if JR.truth(jcN110474) {
+jtN110514 = {
 ja247_1 = [{
 (jh246, jv246) = JR.concat($h, JR.s("Position is not really on the map: "), $l_geographicMapCellPosition)
 $h = jh246
@@ -1799,7 +1799,7 @@ jv246
 $h = jh247
 jv247
 }
-$h = JR.throw($h, jtN109454)
+$h = JR.throw($h, jtN110514)
 return ($h, JNull)
 }
 return ($h, $l_geographicMapCellPosition)
@@ -1810,7 +1810,7 @@ return ($h, $l_geographicMapCellPosition)
 var $h = jh0
 var $l_layerManager = JR.arg(jargs, 0)
 var $l_gameKeyEvent = JR.arg(jargs, 1)
-jcN109557 = {
+jcN110617 = {
 ja249_0 = {
 (jh248, jv248) = JR.get_inherited($h, this, "UnitLayer", "fireTimeHelper")
 $h = jh248
@@ -1823,7 +1823,7 @@ jv249
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN109557) {
+if JR.truth(jcN110617) {
 _ = {
 (jh250, jv250) = JR.call($h, this, "fireAll_1", [$l_layerManager])
 $h = jh250
@@ -1951,7 +1951,7 @@ jv265
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN110030 = JR.not({
+jcN111090 = JR.not({
 (jh266, jv266) = JR.call($h, $l_velocityProperties, "isOverXYMaxForwardVelocity_0", [])
 $h = jh266
 jv266
@@ -1959,7 +1959,7 @@ jv266
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN110030) {
+if JR.truth(jcN111090) {
 _ = {
 ja268_2 = [{
 (jh267, jv267) = JR.get_field($h, this, "decelerationBasicDecimal")
@@ -1993,7 +1993,7 @@ jv270
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN110180 = JR.not({
+jcN111240 = JR.not({
 (jh271, jv271) = JR.call($h, $l_velocityProperties, "isOverXYMaxForwardVelocity_0", [])
 $h = jh271
 jv271
@@ -2001,7 +2001,7 @@ jv271
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN110180) {
+if JR.truth(jcN111240) {
 _ = {
 ja273_2 = [{
 (jh272, jv272) = JR.get_field($h, this, "accelerationBasicDecimal")
@@ -2249,7 +2249,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 17938 {
+if $jj == 18272 {
 $jj = 0
 }
 {}
@@ -2428,7 +2428,7 @@ return ($h, JNull)
     jm_UnitLayer_downgrade_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitLayer_downgrade_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN111731 = JR.gt({
+jcN112791 = JR.gt({
 (jh335, jv335) = JR.call_inherited($h, this, "UnitLayer", "getLevel_0", [])
 $h = jh335
 jv335
@@ -2436,7 +2436,7 @@ jv335
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN111731) {
+if JR.truth(jcN112791) {
 _ = {
 (jh336, jv336) = JR.call_super($h, "AdvancedRTSGameLayer", this, "downgrade_0", [])
 $h = jh336
@@ -2646,7 +2646,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 var $l_evading = JZ(Bool.False)
-jcN112828 = JR.eq({
+jcN113888 = JR.eq({
 ja363_0 = {
 (jh362, jv362) = JR.call($h, this, "getUnitWaypointBehavior_0", [])
 $h = jh362
@@ -2668,7 +2668,7 @@ jv365
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN112828) {
+if JR.truth(jcN113888) {
 _ = {
 ja367_0 = {
 (jh366, jv366) = JR.get_field($h, this, "rtsLogHelper")
@@ -2762,7 +2762,7 @@ return ($h, JNull)
 }
 return ($h, JZ(Bool.True))
 } else {
-jcN113285 = JR.eq((JR.to_i({
+jcN114345 = JR.eq((JR.to_i({
 ja380_0 = {
 (jh379, jv379) = JR.get_field($h, this, "movementAngle")
 $h = jh379
@@ -2775,8 +2775,8 @@ jv380
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN113285) {
-jcN113980 = (if JR.truth(JR.gt($l_dx, JI(0))) {
+if JR.truth(jcN114345) {
+jcN115040 = (if JR.truth(JR.gt($l_dx, JI(0))) {
 JR.eq({
 (jh381, jv381) = JR.get_field($h, this, "movementAngle")
 $h = jh381
@@ -2797,7 +2797,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN113980) {
+if JR.truth(jcN115040) {
 _ = {
 ja385_0 = {
 (jh384, jv384) = JR.get_field($h, this, "rtsLogHelper")
@@ -2813,7 +2813,7 @@ return ($h, JNull)
 }
 return ($h, JZ(Bool.False))
 }
-jcN114085 = (if JR.truth(JR.lt($l_dx, JI(0))) {
+jcN115145 = (if JR.truth(JR.lt($l_dx, JI(0))) {
 JR.eq({
 (jh386, jv386) = JR.get_field($h, this, "movementAngle")
 $h = jh386
@@ -2834,7 +2834,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN114085) {
+if JR.truth(jcN115145) {
 _ = {
 ja390_0 = {
 (jh389, jv389) = JR.get_field($h, this, "rtsLogHelper")
@@ -2850,7 +2850,7 @@ return ($h, JNull)
 }
 return ($h, JZ(Bool.False))
 }
-jcN114190 = (if JR.truth(JR.gt($l_dy, JI(0))) {
+jcN115250 = (if JR.truth(JR.gt($l_dy, JI(0))) {
 JR.eq({
 (jh391, jv391) = JR.get_field($h, this, "movementAngle")
 $h = jh391
@@ -2871,7 +2871,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN114190) {
+if JR.truth(jcN115250) {
 _ = {
 ja395_0 = {
 (jh394, jv394) = JR.get_field($h, this, "rtsLogHelper")
@@ -2887,7 +2887,7 @@ return ($h, JNull)
 }
 return ($h, JZ(Bool.False))
 }
-jcN114295 = (if JR.truth(JR.lt($l_dy, JI(0))) {
+jcN115355 = (if JR.truth(JR.lt($l_dy, JI(0))) {
 JR.eq({
 (jh396, jv396) = JR.get_field($h, this, "movementAngle")
 $h = jh396
@@ -2908,7 +2908,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN114295) {
+if JR.truth(jcN115355) {
 _ = {
 ja400_0 = {
 (jh399, jv399) = JR.get_field($h, this, "rtsLogHelper")
@@ -2937,7 +2937,7 @@ jv402
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN114429 = (if JR.truth(JR.eq({
+jcN115489 = (if JR.truth(JR.eq({
 (jh403, jv403) = JR.get_field($h, this, "movementAngle")
 $h = jh403
 jv403
@@ -2971,7 +2971,7 @@ jv408
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN114429) {
+if JR.truth(jcN115489) {
 _ = {
 (jh409, jv409) = JR.call($h, this, "handleDeltalY_2", [$l_dx, $l_dy])
 $h = jh409
@@ -2981,7 +2981,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN114507 = (if JR.truth(JR.eq({
+jcN115567 = (if JR.truth(JR.eq({
 (jh410, jv410) = JR.get_field($h, this, "movementAngle")
 $h = jh410
 jv410
@@ -3015,7 +3015,7 @@ jv415
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN114507) {
+if JR.truth(jcN115567) {
 _ = {
 (jh416, jv416) = JR.call($h, this, "handleDeltalX_2", [$l_dx, $l_dy])
 $h = jh416
@@ -3028,7 +3028,7 @@ return ($h, JNull)
 }
 return ($h, JZ(Bool.True))
 } else {
-jcN113337 = JR.ne($l_nextUnvisitedPathGeographicMapCellPosition, {
+jcN114397 = JR.ne($l_nextUnvisitedPathGeographicMapCellPosition, {
 (jh417, jv417) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh417
 jv417
@@ -3036,8 +3036,8 @@ jv417
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN113337) {
-jcN113410 = JR.ne({
+if JR.truth(jcN114397) {
+jcN114470 = JR.ne({
 (jh418, jv418) = JR.get_field($h, this, "steeringInsideGeographicMapCellPosition")
 $h = jh418
 jv418
@@ -3045,8 +3045,8 @@ jv418
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN113410) {
-jcN113442 = (if JR.truth(JR.gt({
+if JR.truth(jcN114470) {
+jcN114502 = (if JR.truth(JR.gt({
 (jh419, jv419) = JR.call_static($h, "Math", "abs_1", [$l_dx])
 $h = jh419
 jv419
@@ -3062,7 +3062,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN113442) {
+if JR.truth(jcN114502) {
 _ = {
 (jh421, jv421) = JR.call($h, this, "handleDeltalY_2", [$l_dx, $l_dy])
 $h = jh421
@@ -3419,7 +3419,7 @@ jv467
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN115647 = JR.gt({
+jcN116707 = JR.gt({
 (jh468, jv468) = JR.call($h, $l_list, "size_0", [])
 $h = jh468
 jv468
@@ -3427,7 +3427,7 @@ jv468
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN115647) {
+if JR.truth(jcN116707) {
 _ = {
 var $l_index = JR.as_i(JR.sub({
 (jh469, jv469) = JR.call($h, $l_list, "size_0", [])
@@ -3469,7 +3469,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 20526 {
+if $jj == 20860 {
 $jj = 0
 }
 {}
@@ -3483,7 +3483,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN115675 = JR.not({
+jcN116735 = JR.not({
 (jh474, jv474) = JR.call($h, this, "turnTo_3", [$l_dx, $l_dy, $l_targetAngle])
 $h = jh474
 jv474
@@ -3491,7 +3491,7 @@ jv474
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN115675) {
+if JR.truth(jcN116735) {
 _ = {
 (jh475, jv475) = JR.call($h, this, "fireOrMove_0", [])
 $h = jh475
@@ -3516,7 +3516,7 @@ jv476
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN116244 = {
+jcN117304 = {
 ja478_0 = {
 (jh477, jv477) = JR.call($h, this, "getUnitWaypointBehavior_0", [])
 $h = jh477
@@ -3529,7 +3529,7 @@ jv478
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN116244) {
+if JR.truth(jcN117304) {
 _ = {
 ja480_0 = {
 (jh479, jv479) = JR.get_inherited($h, this, "UnitLayer", "rtsLayer2LogHelper")
@@ -3543,7 +3543,7 @@ jv480
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN116534 = (if JR.truth({
+jcN117594 = (if JR.truth({
 (jh481, jv481) = JR.get_inherited($h, this, "UnitLayer", "showMoreCaptionStates")
 $h = jh481
 jv481
@@ -3564,7 +3564,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN116534) {
+if JR.truth(jcN117594) {
 _ = {
 ja488_0 = {
 (jh484, jv484) = JR.get_field($h, this, "captionAnimationHelper")
@@ -3849,7 +3849,7 @@ jv527
 if JR.pend($h) {
 break
 }
-jcN117331 = JR.eq($l_cellPosition, {
+jcN118391 = JR.eq($l_cellPosition, {
 ja529_0 = {
 (jh528, jv528) = JR.get_field($h, this, "cellPositionFactory")
 $h = jh528
@@ -3862,7 +3862,7 @@ jv529
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN117331) {
+if JR.truth(jcN118391) {
 var $l_tiledLayer = {
 (jh530, jv530) = JR.call($h, $l_geographicMapInterface, "getAllBinaryTiledLayer_0", [])
 $h = jh530
@@ -3978,7 +3978,7 @@ break
 }
 }
 }
-jcN117906 = {
+jcN118966 = {
 ja547_0 = {
 (jh546, jv546) = JR.call($h, this, "getUnitWaypointBehavior_0", [])
 $h = jh546
@@ -3991,7 +3991,7 @@ jv547
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN117906) {
+if JR.truth(jcN118966) {
 _ = {
 ja550_0 = {
 (jh548, jv548) = JR.call_static($h, "TrackingEventHandler", "getInstance_0", [])
@@ -4025,7 +4025,7 @@ if JR.pend($h) {
 break
 }
 }
-jcN118019 = (if JR.truth({
+jcN119079 = (if JR.truth({
 ja554_0 = {
 (jh553, jv553) = JR.call($h, this, "getUnitWaypointBehavior_0", [])
 $h = jh553
@@ -4046,7 +4046,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN118019) {
+if JR.truth(jcN119079) {
 _ = {
 ja558_0 = {
 (jh556, jv556) = JR.call_static($h, "SecondaryPlayerQueueFactory", "getInstance_0", [])
@@ -4069,9 +4069,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN118111, jxN118111) = JR.take_exc($h)
-$h = jhN118111
-var $l_e = jxN118111
+(jhN119171, jxN119171) = JR.take_exc($h)
+$h = jhN119171
+var $l_e = jxN119171
 _ = {
 ja562_0 = {
 (jh559, jv559) = JR.get_inherited($h, this, "UnitLayer", "logUtil")
@@ -4151,7 +4151,7 @@ return ($h, JNull)
     jm_UnitLayer_paint_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_graphics = JR.arg(jargs, 0)
-jcN118396 = {
+jcN119456 = {
 (jh569, jv569) = JR.call_inherited($h, this, "UnitLayer", "isVisible_0", [])
 $h = jh569
 jv569
@@ -4159,7 +4159,7 @@ jv569
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN118396) {
+if JR.truth(jcN119456) {
 _ = {
 (jh570, jv570) = JR.call_super($h, "AdvancedRTSGameLayer", this, "paint_1", [$l_graphics])
 $h = jh570
@@ -4331,7 +4331,7 @@ return ($h, JNull)
     jm_UnitLayer_getVehicleProperties_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitLayer_getVehicleProperties_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN119151 = {
+jrN120211 = {
 (jh593, jv593) = JR.get_field($h, this, "vehicleProperties")
 $h = jh593
 jv593
@@ -4339,7 +4339,7 @@ jv593
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN119151)
+return ($h, jrN120211)
     }
 
     jm_UnitLayer_damage_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -4428,7 +4428,7 @@ jv603
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN119581 = {
+jcN120641 = {
 (jh604, jv604) = JR.call_inherited($h, this, "UnitLayer", "isDestroyed_0", [])
 $h = jh604
 jv604
@@ -4436,7 +4436,7 @@ jv604
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN119581) {
+if JR.truth(jcN120641) {
 _ = {
 ja609_0 = {
 ja607_2 = [{
@@ -4491,7 +4491,7 @@ jv613
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN119732 = JR.not({
+jcN120792 = JR.not({
 ja615_0 = {
 (jh614, jv614) = JR.call_inherited($h, this, "UnitLayer", "getHealthInterface_0", [])
 $h = jh614
@@ -4504,7 +4504,7 @@ jv615
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN119732) {
+if JR.truth(jcN120792) {
 var $l_damage = JR.as_i({
 ja617_0 = {
 (jh616, jv616) = JR.call_inherited($h, this, "UnitLayer", "getHealthInterface_0", [])
@@ -4647,7 +4647,7 @@ return ($h, JNull)
     jm_UnitLayer_getLoad_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitLayer_getLoad_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN120270 = JR.as_i({
+jrN121330 = JR.as_i({
 (jh636, jv636) = JR.get_field($h, this, "resourceLoad")
 $h = jh636
 jv636
@@ -4655,7 +4655,7 @@ jv636
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN120270)
+return ($h, jrN121330)
     }
 
     jm_UnitLayer_clearResourceAnimation_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -4749,7 +4749,7 @@ return ($h, JNull)
     jm_UnitLayer_handleCost_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_ownerLayer = JR.arg(jargs, 0)
-jcN120719 = JR.gt({
+jcN121779 = JR.gt({
 (jh647, jv647) = JR.call($h, this, "getLoad_0", [])
 $h = jh647
 jv647
@@ -4757,7 +4757,7 @@ jv647
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN120719) {
+if JR.truth(jcN121779) {
 _ = {
 ja650_0 = {
 (jh648, jv648) = JR.get_field($h, this, "CAPITAL_EVENT")
@@ -4886,7 +4886,7 @@ return ($h, JR.as_i(JI(1)))
     jm_UnitLayer_getUnitWaypointBehavior_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitLayer_getUnitWaypointBehavior_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN121306 = {
+jrN122366 = {
 (jh663, jv663) = JR.call_inherited($h, this, "UnitLayer", "getWaypointBehavior_0", [])
 $h = jh663
 jv663
@@ -4894,13 +4894,13 @@ jv663
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN121306)
+return ($h, jrN122366)
     }
 
     jm_UnitLayer_getTrackingEvent_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitLayer_getTrackingEvent_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN121363 = {
+jrN122423 = {
 (jh664, jv664) = JR.get_field($h, this, "trackingEvent")
 $h = jh664
 jv664
@@ -4908,13 +4908,13 @@ jv664
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN121363)
+return ($h, jrN122423)
     }
 
     jm_UnitLayer_getCaptionAnimationHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitLayer_getCaptionAnimationHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN121419 = {
+jrN122479 = {
 (jh665, jv665) = JR.get_field($h, this, "captionAnimationHelper")
 $h = jh665
 jv665
@@ -4922,7 +4922,7 @@ jv665
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN121419)
+return ($h, jrN122479)
     }
 
     jm_UnitLayer_isSelfUpgradeable_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -4934,7 +4934,7 @@ return ($h, JZ(Bool.False))
     jm_UnitLayer_getMaxResourceLoad_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitLayer_getMaxResourceLoad_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN121520 = JR.as_s({
+jrN122580 = JR.as_s({
 (jh666, jv666) = JR.get_field($h, this, "maxResourceLoad")
 $h = jh666
 jv666
@@ -4942,13 +4942,13 @@ jv666
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN121520)
+return ($h, jrN122580)
     }
 
     jm_UnitLayer_getPartialpositionlist_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitLayer_getPartialpositionlist_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN121561 = {
+jrN122621 = {
 (jh667, jv667) = JR.get_static($h, "UnitLayer", "partialPositionList")
 $h = jh667
 jv667
@@ -4956,7 +4956,7 @@ jv667
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN121561)
+return ($h, jrN122621)
     }
 
     jinit_UnitLayer_25 : Heap, JV, List(JV) -> (Heap, JV)
@@ -5050,7 +5050,7 @@ jv676
 if JR.pend($h) {
 return ($h, this)
 }
-jcN101665 = {
+jcN102725 = {
 ja680_0 = {
 (jh677, jv677) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh677
@@ -5073,7 +5073,7 @@ jv680
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN101665) {
+if JR.truth(jcN102725) {
 _ = {
 ja682_2 = {
 (jh681, jv681) = JR.new($h, "PtsDamageFloaters", [this])
@@ -5128,7 +5128,7 @@ if JR.pend($h) {
 return ($h, this)
 }
 }
-jcN101871 = {
+jcN102931 = {
 ja692_0 = {
 (jh689, jv689) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh689
@@ -5151,7 +5151,7 @@ jv692
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN101871) {
+if JR.truth(jcN102931) {
 _ = {
 ja698_2 = {
 ja697_1 = [this, {

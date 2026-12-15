@@ -33,7 +33,7 @@ var $l_x = JR.as_i(JR.arg(jargs, 0))
 var $l_y = JR.as_i(JR.arg(jargs, 1))
 var $l_deviceId = JR.as_i(JR.arg(jargs, 2))
 var $l_modifiers = JR.as_i(JR.arg(jargs, 3))
-jcN66968 = {
+jcN66975 = {
 ja3_0 = {
 (jh2, jv2) = JR.get_field($h, this, "touchButtonRecognizer")
 $h = jh2
@@ -46,7 +46,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66968) {
+if JR.truth(jcN66975) {
 _ = {
 (jh4, jv4) = JR.set_field($h, this, "touchButtonProcessing", JZ(Bool.True))
 $h = jh4
@@ -66,7 +66,7 @@ var $l_x = JR.as_i(JR.arg(jargs, 0))
 var $l_y = JR.as_i(JR.arg(jargs, 1))
 var $l_deviceId = JR.as_i(JR.arg(jargs, 2))
 var $l_modifiers = JR.as_i(JR.arg(jargs, 3))
-jcN67155 = {
+jcN67162 = {
 (jh5, jv5) = JR.get_field($h, this, "touchButtonProcessing")
 $h = jh5
 jv5
@@ -74,7 +74,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67155) {
+if JR.truth(jcN67162) {
 _ = {
 (jh6, jv6) = JR.set_field($h, this, "touchButtonProcessing", JZ(Bool.False))
 $h = jh6
@@ -84,7 +84,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN67201 = {
+jcN67208 = {
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, this, "touchButtonRecognizer")
 $h = jh7
@@ -97,7 +97,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67201) {
+if JR.truth(jcN67208) {
 return ($h, JNull)
 }
 ($h, JNull)
@@ -110,7 +110,7 @@ var $l_x = JR.as_i(JR.arg(jargs, 0))
 var $l_y = JR.as_i(JR.arg(jargs, 1))
 var $l_deviceId = JR.as_i(JR.arg(jargs, 2))
 var $l_modifiers = JR.as_i(JR.arg(jargs, 3))
-jcN67368 = {
+jcN67375 = {
 (jh9, jv9) = JR.get_field($h, this, "touchButtonProcessing")
 $h = jh9
 jv9
@@ -118,7 +118,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67368) {
+if JR.truth(jcN67375) {
 _ = {
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "touchButtonRecognizer")

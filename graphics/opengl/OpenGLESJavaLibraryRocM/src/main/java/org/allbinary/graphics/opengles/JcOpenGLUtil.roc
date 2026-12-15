@@ -180,7 +180,7 @@ return ($h, JNull)
     jm_OpenGLUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN86716 = {
+jrN86862 = {
 (jh25, jv25) = JR.get_static($h, "OpenGLUtil", "instance")
 $h = jh25
 jv25
@@ -188,7 +188,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN86716)
+return ($h, jrN86862)
     }
 
     jm_OpenGLUtil_onSurfaceCreated_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -197,7 +197,7 @@ var $h = jh0
 var $jj = 0
 var $l_gl = JR.arg(jargs, 0)
 while Bool.True {
-jcN87242 = JR.not({
+jcN87388 = JR.not({
 (jh26, jv26) = JR.get_field($h, this, "created")
 $h = jh26
 jv26
@@ -205,7 +205,7 @@ jv26
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN87242) {
+if JR.truth(jcN87388) {
 _ = {
 (jh27, jv27) = JR.set_field($h, this, "created", JZ(Bool.True))
 $h = jh27
@@ -260,9 +260,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN87395, jxN87395) = JR.take_exc($h)
-$h = jhN87395
-var $l_e = jxN87395
+(jhN87541, jxN87541) = JR.take_exc($h)
+$h = jhN87541
+var $l_e = jxN87541
 _ = {
 ja41_0 = {
 (jh36, jv36) = JR.get_field($h, this, "logUtil")
@@ -333,9 +333,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN87638, jxN87638) = JR.take_exc($h)
-$h = jhN87638
-var $l_e = jxN87638
+(jhN87784, jxN87784) = JR.take_exc($h)
+$h = jhN87784
+var $l_e = jxN87784
 _ = {
 ja50_0 = {
 (jh45, jv45) = JR.get_field($h, this, "logUtil")
@@ -380,7 +380,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_gl = JR.arg(jargs, 0)
 var $l_graphics = JR.arg(jargs, 1)
-jcN87849 = JR.not({
+jcN87995 = JR.not({
 (jh51, jv51) = JR.get_field($h, this, "surfaceCreatedAndInitialized")
 $h = jh51
 jv51
@@ -388,7 +388,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87849) {
+if JR.truth(jcN87995) {
 _ = {
 (jh52, jv52) = JR.call($h, $l_graphics, "init_0", [])
 $h = jh52
@@ -552,7 +552,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-jcN88535 = JR.not({
+jcN88681 = JR.not({
 ja71_0 = {
 (jh70, jv70) = JR.get_field($h, this, "runnableList")
 $h = jh70
@@ -565,7 +565,7 @@ jv71
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88535) {
+if JR.truth(jcN88681) {
 _ = {
 ja73_0 = {
 (jh72, jv72) = JR.get_field($h, this, "runnableList")
@@ -664,7 +664,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 8760 {
+if $jj == 8804 {
 $jj = 0
 }
 {}
@@ -735,7 +735,7 @@ return ($h, JNull)
 }
 $l_index2 = JR.inc($l_index2)
 }
-if $jj == 8914 {
+if $jj == 8958 {
 $jj = 0
 }
 {}

@@ -42,7 +42,7 @@ var $h = jh0
     jm_EndGameProcessor_process_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_EndGameProcessor_process_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN81217 = {
+jcN81250 = {
 ja5_0 = {
 (jh4, jv4) = JR.get_field($h, this, "gameCanvas")
 $h = jh4
@@ -55,8 +55,8 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81217) {
-jcN81244 = {
+if JR.truth(jcN81250) {
+jcN81277 = {
 ja9_0 = {
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "gameCanvas")
@@ -79,8 +79,8 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81244) {
-jcN81293 = JR.eq({
+if JR.truth(jcN81277) {
+jcN81326 = JR.eq({
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "gameCanvas")
 $h = jh10
@@ -102,7 +102,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81293) {
+if JR.truth(jcN81326) {
 var $l_highScoresBase = {
 ja15_0 = {
 (jh14, jv14) = JR.get_field($h, this, "gameCanvas")
@@ -124,7 +124,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN81600 = JR.ne($l_highScores, {
+jcN81633 = JR.ne($l_highScores, {
 (jh17, jv17) = JR.call_static($h, "NullHighScoresSingletonFactory", "getInstance_0", [])
 $h = jh17
 jv17
@@ -132,7 +132,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81600) {
+if JR.truth(jcN81633) {
 _ = {
 (jh18, jv18) = JR.call($h, $l_highScoresBase, "selectHighScores_0", [])
 $h = jh18
@@ -207,7 +207,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN81339 = JR.eq({
+jcN81372 = JR.eq({
 ja31_0 = {
 (jh30, jv30) = JR.get_field($h, this, "gameCanvas")
 $h = jh30
@@ -229,7 +229,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN81339) {
+if JR.truth(jcN81372) {
 _ = {
 ja37_0 = {
 (jh34, jv34) = JR.get_field($h, this, "gameCanvas")

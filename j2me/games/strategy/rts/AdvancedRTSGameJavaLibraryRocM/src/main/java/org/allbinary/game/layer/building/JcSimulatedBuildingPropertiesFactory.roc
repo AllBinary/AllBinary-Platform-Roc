@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_SimulatedBuildingPropertiesFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimulatedBuildingPropertiesFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76755 = {
+jrN76851 = {
 (jh3, jv3) = JR.get_static($h, "SimulatedBuildingPropertiesFactory", "instanceC")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76755)
+return ($h, jrN76851)
     }
 
     jm_SimulatedBuildingPropertiesFactory_getEfficiencyPerLevel_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -79,7 +79,7 @@ return ($h, $l_damageFloaters)
     jm_SimulatedBuildingPropertiesFactory_getHealthBar_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_buildingLayer = JR.arg(jargs, 0)
-jrN77043 = {
+jrN77139 = {
 (jh6, jv6) = JR.call_static($h, "NullPaintable", "getInstance_0", [])
 $h = jh6
 jv6
@@ -87,13 +87,13 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77043)
+return ($h, jrN77139)
     }
 
     jm_SimulatedBuildingPropertiesFactory_getHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimulatedBuildingPropertiesFactory_getHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77142 = {
+jrN77238 = {
 ja8_0 = {
 (jh7, jv7) = JR.call_static($h, "StdUtil", "getInstance_0", [])
 $h = jh7
@@ -106,14 +106,14 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77142)
+return ($h, jrN77238)
     }
 
     jm_SimulatedBuildingPropertiesFactory_getTrackingEvent_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimulatedBuildingPropertiesFactory_getTrackingEvent_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_buildingLayer = JR.arg(jargs, 0)
-jrN77230 = {
+jrN77326 = {
 ja10_1 = [{
 (jh9, jv9) = JR.call_static($h, "TrackingEventHandler", "getInstance_0", [])
 $h = jh9
@@ -126,7 +126,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77230)
+return ($h, jrN77326)
     }
 
     jinit_SimulatedBuildingPropertiesFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

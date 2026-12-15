@@ -74,7 +74,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN67677 = {
+jcN67679 = {
 (jh9, jv9) = JR.call($h, $l_tmpIn, "ready_0", [])
 $h = jh9
 jv9
@@ -82,7 +82,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN67677) {
+if !JR.truth(jcN67679) {
 break
 }
 $l_line = {

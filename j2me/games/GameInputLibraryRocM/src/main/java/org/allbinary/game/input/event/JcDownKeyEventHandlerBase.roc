@@ -35,7 +35,7 @@ var $h = jh0
     jm_DownKeyEventHandlerBase_addListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_playerGameInput = JR.arg(jargs, 0)
-jcN67941 = JR.not({
+jcN67947 = JR.not({
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "list")
 $h = jh3
@@ -48,7 +48,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67941) {
+if JR.truth(jcN67947) {
 _ = {
 ja6_0 = {
 (jh5, jv5) = JR.get_field($h, this, "list")
@@ -205,9 +205,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68519, jxN68519) = JR.take_exc($h)
-$h = jhN68519
-var $l_e = jxN68519
+(jhN68525, jxN68525) = JR.take_exc($h)
+$h = jhN68525
+var $l_e = jxN68525
 _ = {
 ja27_0 = {
 (jh22, jv22) = JR.get_inherited($h, this, "DownKeyEventHandlerBase", "logUtil")
@@ -256,7 +256,7 @@ $jj = 0
 var $l_index = JR.as_i(JI(0))
 var $l_eventListenerInterface = JNull
 while Bool.True {
-jcN68995 = JR.lt($l_index, {
+jcN69001 = JR.lt($l_index, {
 ja29_0 = {
 (jh28, jv28) = JR.get_inherited($h, this, "DownKeyEventHandlerBase", "eventListenerInterfaceList")
 $h = jh28
@@ -269,7 +269,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN68995) {
+if !JR.truth(jcN69001) {
 break
 }
 while Bool.True {
@@ -297,9 +297,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68866, jxN68866) = JR.take_exc($h)
-$h = jhN68866
-var $l_e = jxN68866
+(jhN68872, jxN68872) = JR.take_exc($h)
+$h = jhN68872
+var $l_e = jxN68872
 _ = {
 ja38_0 = {
 (jh33, jv33) = JR.get_inherited($h, this, "DownKeyEventHandlerBase", "logUtil")
@@ -404,9 +404,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69269, jxN69269) = JR.take_exc($h)
-$h = jhN69269
-var $l_e = jxN69269
+(jhN69275, jxN69275) = JR.take_exc($h)
+$h = jhN69275
+var $l_e = jxN69275
 _ = {
 ja50_0 = {
 (jh45, jv45) = JR.get_inherited($h, this, "DownKeyEventHandlerBase", "logUtil")
@@ -455,7 +455,7 @@ $jj = 0
 var $l_index = JR.as_i(JI(0))
 var $l_eventListenerInterface = JNull
 while Bool.True {
-jcN69730 = JR.lt($l_index, {
+jcN69736 = JR.lt($l_index, {
 ja52_0 = {
 (jh51, jv51) = JR.get_inherited($h, this, "DownKeyEventHandlerBase", "eventListenerInterfaceList")
 $h = jh51
@@ -468,7 +468,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN69730) {
+if !JR.truth(jcN69736) {
 break
 }
 while Bool.True {
@@ -496,9 +496,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69601, jxN69601) = JR.take_exc($h)
-$h = jhN69601
-var $l_e = jxN69601
+(jhN69607, jxN69607) = JR.take_exc($h)
+$h = jhN69607
+var $l_e = jxN69607
 _ = {
 ja61_0 = {
 (jh56, jv56) = JR.get_inherited($h, this, "DownKeyEventHandlerBase", "logUtil")
@@ -643,7 +643,7 @@ var $l_eventListenerInterface = JNull
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN70710 = JR.lt($l_index, {
+jcN70716 = JR.lt($l_index, {
 ja73_0 = {
 (jh72, jv72) = JR.get_field($h, this, "list")
 $h = jh72
@@ -656,7 +656,7 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN70710) {
+if !JR.truth(jcN70716) {
 break
 }
 while Bool.True {
@@ -704,9 +704,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN70603, jxN70603) = JR.take_exc($h)
-$h = jhN70603
-var $l_e = jxN70603
+(jhN70609, jxN70609) = JR.take_exc($h)
+$h = jhN70609
+var $l_e = jxN70609
 _ = {
 ja85_0 = {
 (jh80, jv80) = JR.get_inherited($h, this, "DownKeyEventHandlerBase", "logUtil")
@@ -753,7 +753,7 @@ $jj = 0
 }
 {}
 }
-jrN70785 = {
+jrN70791 = {
 (jh86, jv86) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh86
 jv86
@@ -761,7 +761,7 @@ jv86
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70785)
+return ($h, jrN70791)
     }
 
     jinit_DownKeyEventHandlerBase_0 : Heap, JV, List(JV) -> (Heap, JV)

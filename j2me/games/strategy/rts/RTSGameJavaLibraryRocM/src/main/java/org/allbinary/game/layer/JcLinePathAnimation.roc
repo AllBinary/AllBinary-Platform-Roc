@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_LinePathAnimation_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LinePathAnimation_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67806 = {
+jrN67808 = {
 (jh3, jv3) = JR.get_static($h, "LinePathAnimation", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67806)
+return ($h, jrN67808)
     }
 
     jm_LinePathAnimation_paint_4 : Heap, JV, List(JV) -> (Heap, JV)

@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_StaticTileLayerIntoPositionViewPosition_getX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StaticTileLayerIntoPositionViewPosition_getX_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68549 = JR.as_i(JR.sub({
+jrN68573 = JR.as_i(JR.sub({
 (jh5, jv5) = JR.call_super($h, "ViewPosition", this, "getX_0", [])
 $h = jh5
 jv5
@@ -64,13 +64,13 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68549)
+return ($h, jrN68573)
     }
 
     jm_StaticTileLayerIntoPositionViewPosition_getY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StaticTileLayerIntoPositionViewPosition_getY_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68630 = JR.as_i(JR.sub({
+jrN68654 = JR.as_i(JR.sub({
 (jh8, jv8) = JR.call_super($h, "ViewPosition", this, "getY_0", [])
 $h = jh8
 jv8
@@ -87,13 +87,13 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68630)
+return ($h, jrN68654)
     }
 
     jm_StaticTileLayerIntoPositionViewPosition_getZ_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StaticTileLayerIntoPositionViewPosition_getZ_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68711 = JR.as_i(JR.sub({
+jrN68735 = JR.as_i(JR.sub({
 (jh11, jv11) = JR.call_super($h, "ViewPosition", this, "getZ_0", [])
 $h = jh11
 jv11
@@ -110,7 +110,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68711)
+return ($h, jrN68735)
     }
 
     jm_StaticTileLayerIntoPositionViewPosition_setTiledLayer_1 : Heap, JV, List(JV) -> (Heap, JV)

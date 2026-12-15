@@ -157,7 +157,7 @@ return ($h, JNull)
     jm_ImageCopyUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageCopyUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82751 = {
+jrN83538 = {
 (jh21, jv21) = JR.get_static($h, "ImageCopyUtil", "instance")
 $h = jh21
 jv21
@@ -165,14 +165,14 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82751)
+return ($h, jrN83538)
     }
 
     jm_ImageCopyUtil_createImageForRotation_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageCopyUtil_createImageForRotation_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_originalImage = JR.arg(jargs, 0)
-jcN83215 = {
+jcN84002 = {
 ja25_0 = {
 (jh22, jv22) = JR.get_field($h, this, "features")
 $h = jh22
@@ -195,7 +195,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83215) {
+if JR.truth(jcN84002) {
 var $l_image = $l_originalImage
 $l_image = {
 ja27_2 = [{
@@ -212,7 +212,7 @@ return ($h, JNull)
 }
 return ($h, $l_image)
 } else {
-jrN83264 = {
+jrN84051 = {
 (jh28, jv28) = JR.call($h, this, "createImage_1", [$l_originalImage])
 $h = jh28
 jv28
@@ -220,7 +220,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN83264)
+return ($h, jrN84051)
 }
 ($h, JNull)
     }
@@ -229,7 +229,7 @@ return ($h, jrN83264)
     jm_ImageCopyUtil_createImage_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_originalImage = JR.arg(jargs, 0)
-jcN83470 = JR.not({
+jcN84257 = JR.not({
 ja32_0 = {
 (jh29, jv29) = JR.get_field($h, this, "features")
 $h = jh29
@@ -252,7 +252,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83470) {
+if JR.truth(jcN84257) {
 _ = {
 ja37_0 = {
 (jh33, jv33) = JR.get_field($h, this, "logUtil")
@@ -283,7 +283,7 @@ return ($h, JNull)
 return ($h, $l_originalImage)
 }
 var $l_originalImage2 = $l_originalImage
-jcN83633 = {
+jcN84420 = {
 ja41_0 = {
 (jh38, jv38) = JR.get_field($h, this, "features")
 $h = jh38
@@ -306,8 +306,8 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83633) {
-jcN83682 = JR.ge({
+if JR.truth(jcN84420) {
+jcN84469 = JR.ge({
 (jh42, jv42) = JR.call($h, $l_originalImage, "getType_0", [])
 $h = jh42
 jv42
@@ -319,7 +319,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83682) {
+if JR.truth(jcN84469) {
 var $l_openGLESImage = {
 (jh44, jv44) = JR.call_static($h, "SwtOpenGLESImageBridge", "getOpenGLESImage_1", [$l_originalImage])
 $h = jh44
@@ -339,7 +339,7 @@ return ($h, JNull)
 }
 }
 var $l_image = JNull
-jcN83876 = {
+jcN84663 = {
 (jh46, jv46) = JR.call($h, $l_originalImage2, "isMutable_0", [])
 $h = jh46
 jv46
@@ -347,7 +347,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83876) {
+if JR.truth(jcN84663) {
 var $l_originalMutableImage = $l_originalImage2
 $l_image = {
 ja50_1 = [{
@@ -422,7 +422,7 @@ var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
 var $l_mutable = JR.arg(jargs, 3)
 var $l_originalImage2 = $l_originalImage
-jcN84358 = JR.not({
+jcN85145 = JR.not({
 ja60_0 = {
 (jh57, jv57) = JR.get_field($h, this, "features")
 $h = jh57
@@ -445,7 +445,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84358) {
+if JR.truth(jcN85145) {
 _ = {
 ja65_0 = {
 (jh61, jv61) = JR.get_field($h, this, "logUtil")
@@ -475,7 +475,7 @@ return ($h, JNull)
 }
 return ($h, $l_originalImage)
 }
-jcN84486 = {
+jcN85273 = {
 ja69_0 = {
 (jh66, jv66) = JR.get_field($h, this, "features")
 $h = jh66
@@ -498,8 +498,8 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84486) {
-jcN84535 = {
+if JR.truth(jcN85273) {
+jcN85322 = {
 ja71_2 = [{
 (jh70, jv70) = JR.get_field($h, this, "openGLESImageExclusionUtil")
 $h = jh70
@@ -512,8 +512,8 @@ jv71
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84535) {
-jrN84581 = {
+if JR.truth(jcN85322) {
+jrN85368 = {
 (jh72, jv72) = JR.call($h, this, "createImage2_4", [$l_originalImage, $l_width, $l_height, $l_mutable])
 $h = jh72
 jv72
@@ -521,9 +521,9 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84581)
+return ($h, jrN85368)
 }
-jcN84634 = JR.ge({
+jcN85421 = JR.ge({
 (jh73, jv73) = JR.call($h, $l_originalImage, "getType_0", [])
 $h = jh73
 jv73
@@ -535,7 +535,7 @@ jv74
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84634) {
+if JR.truth(jcN85421) {
 var $l_openGLESImage = {
 (jh75, jv75) = JR.call_static($h, "SwtOpenGLESImageBridge", "getOpenGLESImage_1", [$l_originalImage])
 $h = jh75
@@ -555,7 +555,7 @@ return ($h, JNull)
 }
 }
 var $l_image = JNull
-jcN84828 = (if JR.truth({
+jcN85615 = (if JR.truth({
 (jh77, jv77) = JR.call($h, $l_originalImage2, "isMutable_0", [])
 $h = jh77
 jv77
@@ -567,9 +567,9 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84828) {
+if JR.truth(jcN85615) {
 var $l_originalMutableImage = $l_originalImage2
-jcN85483 = JR.ne({
+jcN86270 = JR.ne({
 (jh78, jv78) = JR.call($h, $l_originalMutableImage, "getImage_0", [])
 $h = jh78
 jv78
@@ -577,7 +577,7 @@ jv78
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85483) {
+if JR.truth(jcN86270) {
 var $l_imageData2 = {
 ja80_0 = {
 (jh79, jv79) = JR.get_field($h, $l_originalMutableImage, "image")
@@ -633,7 +633,7 @@ return ($h, JNull)
 }
 } else {
 var $l_originalImmutableImage = $l_originalImage2
-jcN84919 = JR.ne({
+jcN85706 = JR.ne({
 (jh87, jv87) = JR.call($h, $l_originalImmutableImage, "getImage_0", [])
 $h = jh87
 jv87
@@ -641,7 +641,7 @@ jv87
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84919) {
+if JR.truth(jcN85706) {
 var $l_imageData2 = {
 ja89_0 = {
 (jh88, jv88) = JR.get_field($h, $l_originalImmutableImage, "image")
@@ -775,7 +775,7 @@ var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
 var $l_mutable = JR.arg(jargs, 3)
 var $l_originalImage2 = $l_originalImage
-jcN86095 = JR.not({
+jcN86882 = JR.not({
 ja110_0 = {
 (jh107, jv107) = JR.get_field($h, this, "features")
 $h = jh107
@@ -798,7 +798,7 @@ jv110
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86095) {
+if JR.truth(jcN86882) {
 _ = {
 ja115_0 = {
 (jh111, jv111) = JR.get_field($h, this, "logUtil")
@@ -829,7 +829,7 @@ return ($h, JNull)
 return ($h, $l_originalImage)
 }
 var $l_image = JNull
-jcN86253 = {
+jcN87040 = {
 ja119_0 = {
 (jh116, jv116) = JR.get_field($h, this, "features")
 $h = jh116
@@ -852,7 +852,7 @@ jv119
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86253) {
+if JR.truth(jcN87040) {
 var $l_displayInfoSingleton = {
 (jh120, jv120) = JR.call_static($h, "DisplayInfoSingleton", "getInstance_0", [])
 $h = jh120
@@ -861,7 +861,7 @@ jv120
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN87195 = JR.ge({
+jcN87982 = JR.ge({
 (jh121, jv121) = JR.call($h, $l_originalImage, "getType_0", [])
 $h = jh121
 jv121
@@ -873,7 +873,7 @@ jv122
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87195) {
+if JR.truth(jcN87982) {
 var $l_openGLESImage = {
 (jh123, jv123) = JR.call_static($h, "SwtOpenGLESImageBridge", "getOpenGLESImage_1", [$l_originalImage])
 $h = jh123
@@ -994,7 +994,7 @@ jv140
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN88999 = JR.ne({
+jcN89786 = JR.ne({
 ja142_0 = {
 (jh141, jv141) = JR.call($h, $l_originalImage, "getHeight_0", [])
 $h = jh141
@@ -1007,7 +1007,7 @@ jv142
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88999) {
+if JR.truth(jcN89786) {
 _ = {
 ja146_0 = $l_openGLESImageProperties
 ja146_2 = JR.cast_like({
@@ -1151,7 +1151,7 @@ jv165
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN87608 = {
+jcN88395 = {
 ja168_0 = {
 (jh166, jv166) = JR.call($h, $l_image, "getName_0", [])
 $h = jh166
@@ -1169,7 +1169,7 @@ jv168
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87608) {
+if JR.truth(jcN88395) {
 _ = {
 ja170_0 = $l_openGLESImage
 ja170_2 = {
@@ -1307,7 +1307,7 @@ jv189
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN87758 = {
+jcN88545 = {
 ja192_0 = {
 (jh190, jv190) = JR.call($h, $l_image, "getName_0", [])
 $h = jh190
@@ -1325,7 +1325,7 @@ jv192
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87758) {
+if JR.truth(jcN88545) {
 _ = {
 ja194_0 = $l_openGLESImage
 ja194_2 = {
@@ -1378,7 +1378,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN87986 = {
+jcN88773 = {
 ja203_0 = {
 (jh201, jv201) = JR.call($h, $l_image, "getName_0", [])
 $h = jh201
@@ -1396,7 +1396,7 @@ jv203
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87986) {
+if JR.truth(jcN88773) {
 } else {
 _ = {
 (jh204, jv204) = JR.set_field($h, $l_openGLESImageProperties, "scaleX", JR.as_f(JF(1.0)))
@@ -1426,7 +1426,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN86302 = (if JR.truth({
+jcN87089 = (if JR.truth({
 (jh207, jv207) = JR.call($h, $l_originalImage2, "isMutable_0", [])
 $h = jh207
 jv207
@@ -1438,9 +1438,9 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86302) {
+if JR.truth(jcN87089) {
 var $l_originalMutableImage = $l_originalImage2
-jcN86773 = JR.ne({
+jcN87560 = JR.ne({
 (jh208, jv208) = JR.call($h, $l_originalMutableImage, "getImage_0", [])
 $h = jh208
 jv208
@@ -1448,7 +1448,7 @@ jv208
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86773) {
+if JR.truth(jcN87560) {
 var $l_imageData2 = {
 ja210_0 = {
 (jh209, jv209) = JR.get_field($h, $l_originalMutableImage, "image")
@@ -1504,7 +1504,7 @@ return ($h, JNull)
 }
 } else {
 var $l_originalImmutableImage = $l_originalImage2
-jcN86393 = JR.ne({
+jcN87180 = JR.ne({
 (jh217, jv217) = JR.call($h, $l_originalImmutableImage, "getImage_0", [])
 $h = jh217
 jv217
@@ -1512,7 +1512,7 @@ jv217
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86393) {
+if JR.truth(jcN87180) {
 var $l_imageData2 = {
 ja219_0 = {
 (jh218, jv218) = JR.get_field($h, $l_originalImmutableImage, "image")
@@ -1595,7 +1595,7 @@ var $jj = 0
 var $l_originalImage = JR.arg(jargs, 0)
 var $l_canvasScale = JR.as_f(JR.arg(jargs, 1))
 var $l_resize = JR.arg(jargs, 2)
-jcN89334 = JR.not({
+jcN90121 = JR.not({
 ja232_0 = {
 (jh229, jv229) = JR.get_field($h, this, "features")
 $h = jh229
@@ -1618,7 +1618,7 @@ jv232
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN89334) {
+if JR.truth(jcN90121) {
 _ = {
 ja237_0 = {
 (jh233, jv233) = JR.get_field($h, this, "logUtil")
@@ -1680,7 +1680,7 @@ jv240
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN89807 = {
+jcN90594 = {
 (jh241, jv241) = JR.call($h, $l_image, "isMutable_0", [])
 $h = jh241
 jv241
@@ -1688,7 +1688,7 @@ jv241
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN89807) {
+if JR.truth(jcN90594) {
 var $l_originalImageData = {
 ja243_0 = ({
 (jh242, jv242) = JR.call($h, $l_originalImage, "getImage_0", [])
@@ -1795,7 +1795,7 @@ return ($h, JNull)
 }
 $l_i = JR.inc($l_i)
 }
-if $jj == 10682 {
+if $jj == 10968 {
 $jj = 0
 }
 {}
@@ -1829,7 +1829,7 @@ return ($h, JNull)
 }
 $l_index2 = JR.inc($l_index2)
 }
-if $jj == 10764 {
+if $jj == 11050 {
 $jj = 0
 }
 if $jj != 0 {
@@ -1839,7 +1839,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 10758 {
+if $jj == 11044 {
 $jj = 0
 }
 {}
@@ -1975,7 +1975,7 @@ return ($h, JNull)
 }
 $l_i = JR.inc($l_i)
 }
-if $jj == 10100 {
+if $jj == 10386 {
 $jj = 0
 }
 {}
@@ -2009,7 +2009,7 @@ return ($h, JNull)
 }
 $l_index2 = JR.inc($l_index2)
 }
-if $jj == 10182 {
+if $jj == 10468 {
 $jj = 0
 }
 if $jj != 0 {
@@ -2019,7 +2019,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 10176 {
+if $jj == 10462 {
 $jj = 0
 }
 {}

@@ -23,7 +23,7 @@ var $h = jh0
 var $h = jh0
 var $l_util = JR.arg(jargs, 0)
 var $l_image = JR.arg(jargs, 1)
-jrN71803 = {
+jrN71837 = {
 (jh1, jv1) = JR.call($h, $l_util, "addImage_1", [$l_image])
 $h = jh1
 jv1
@@ -31,7 +31,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71803)
+return ($h, jrN71837)
     }
 
     jm_SwtOpenGLESImageBridge_isCustomScaling_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -39,7 +39,7 @@ return ($h, jrN71803)
 var $h = jh0
 var $l_util = JR.arg(jargs, 0)
 var $l_image = JR.arg(jargs, 1)
-jrN71915 = {
+jrN71949 = {
 (jh2, jv2) = JR.call($h, $l_util, "isCustomScaling_1", [$l_image])
 $h = jh2
 jv2
@@ -47,7 +47,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71915)
+return ($h, jrN71949)
     }
 
     jm_SwtOpenGLESImageBridge_getOpenGLESImage_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -61,7 +61,7 @@ return ($h, $l_image)
     jm_SwtOpenGLESImageBridge_getBitmapImage_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_image = JR.arg(jargs, 0)
-jrN72104 = {
+jrN72138 = {
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, $l_image, "openGLBitmap")
 $h = jh3
@@ -74,7 +74,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72104)
+return ($h, jrN72138)
     }
 
     jm_SwtOpenGLESImageBridge_asImage_1 : Heap, JV, List(JV) -> (Heap, JV)

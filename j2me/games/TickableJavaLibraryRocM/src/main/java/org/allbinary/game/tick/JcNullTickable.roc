@@ -42,7 +42,7 @@ return ($h, JNull)
     jm_NullTickable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullTickable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67810 = {
+jrN67814 = {
 (jh4, jv4) = JR.get_static($h, "NullTickable", "SINGLETON")
 $h = jh4
 jv4
@@ -50,7 +50,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67810)
+return ($h, jrN67814)
     }
 
     jm_NullTickable_processTick_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -63,7 +63,7 @@ var $l_allBinaryLayerManager = JR.arg(jargs, 0)
     jm_NullTickable_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullTickable_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67969 = {
+jrN67973 = {
 (jh5, jv5) = JR.get_field($h, this, "NAME")
 $h = jh5
 jv5
@@ -71,7 +71,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67969)
+return ($h, jrN67973)
     }
 
     jinit_NullTickable_0 : Heap, JV, List(JV) -> (Heap, JV)

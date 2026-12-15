@@ -22,7 +22,7 @@ var $h = jh0
     jm_PreGameLockableFormPaintableFactory_getInstanceItemPaintable_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_paintableForm = JR.arg(jargs, 0)
-jrN71099 = {
+jrN71227 = {
 ja2_1 = [$l_paintableForm, {
 (jh1, jv1) = JR.get_field($h, this, "lockedIndex")
 $h = jh1
@@ -35,7 +35,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71099)
+return ($h, jrN71227)
     }
 
     jinit_PreGameLockableFormPaintableFactory_1 : Heap, JV, List(JV) -> (Heap, JV)

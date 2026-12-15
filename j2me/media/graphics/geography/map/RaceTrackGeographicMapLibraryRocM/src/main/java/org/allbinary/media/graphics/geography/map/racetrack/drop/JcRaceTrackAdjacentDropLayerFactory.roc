@@ -79,7 +79,7 @@ return ($h, JNull)
     jm_RaceTrackAdjacentDropLayerFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackAdjacentDropLayerFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67350 = {
+jrN67353 = {
 (jh9, jv9) = JR.get_static($h, "RaceTrackAdjacentDropLayerFactory", "DROP_LAYER_FACTORY")
 $h = jh9
 jv9
@@ -87,13 +87,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67350)
+return ($h, jrN67353)
     }
 
     jm_RaceTrackAdjacentDropLayerFactory_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackAdjacentDropLayerFactory_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67404 = JR.as_i({
+jrN67407 = JR.as_i({
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "list")
 $h = jh10
@@ -106,13 +106,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67404)
+return ($h, jrN67407)
     }
 
     jm_RaceTrackAdjacentDropLayerFactory_getRandomInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RaceTrackAdjacentDropLayerFactory_getRandomInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67507 = {
+jrN67510 = {
 ja14_0 = {
 (jh12, jv12) = JR.get_field($h, this, "basicArrayListUtil")
 $h = jh12
@@ -130,7 +130,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67507)
+return ($h, jrN67510)
     }
 
     jm_RaceTrackAdjacentDropLayerFactory_add_1 : Heap, JV, List(JV) -> (Heap, JV)

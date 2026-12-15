@@ -72,7 +72,7 @@ var $l_location = JR.as_i(JR.arg(jargs, 0))
 var $l_direction = JR.as_i(JR.arg(jargs, 1))
 var $l_basicColor = JR.arg(jargs, 2)
 var $l_timer = JR.arg(jargs, 3)
-jrN69561 = {
+jrN69565 = {
 (jh8, jv8) = JR.new($h, "TimeHudWidget", [$l_location, $l_direction, JI(2), $l_basicColor, $l_timer])
 $h = jh8
 jv8
@@ -80,7 +80,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69561)
+return ($h, jrN69565)
     }
 
     jm_TimeHudWidget_updateMeasurement_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -214,7 +214,7 @@ return ($h, JNull)
     jm_TimeHudWidget_getTimer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TimeHudWidget_getTimer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70657 = {
+jrN70661 = {
 (jh26, jv26) = JR.get_field($h, this, "timer")
 $h = jh26
 jv26
@@ -222,7 +222,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70657)
+return ($h, jrN70661)
     }
 
     jm_TimeHudWidget_paint_1 : Heap, JV, List(JV) -> (Heap, JV)

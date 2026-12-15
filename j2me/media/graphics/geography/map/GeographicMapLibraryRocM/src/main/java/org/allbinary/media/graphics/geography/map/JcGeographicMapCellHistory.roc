@@ -183,7 +183,7 @@ return ($h, JNull)
     jm_GeographicMapCellHistory_getTotalVisited_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellHistory_getTotalVisited_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73767 = JR.as_i({
+jrN73780 = JR.as_i({
 (jh25, jv25) = JR.get_field($h, this, "totalVisited")
 $h = jh25
 jv25
@@ -191,13 +191,13 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73767)
+return ($h, jrN73780)
     }
 
     jm_GeographicMapCellHistory_getTotalNotVisited_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellHistory_getTotalNotVisited_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73808 = JR.as_i(JR.sub({
+jrN73821 = JR.as_i(JR.sub({
 (jh26, jv26) = JR.call($h, this, "getSize_0", [])
 $h = jh26
 jv26
@@ -209,13 +209,13 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73808)
+return ($h, jrN73821)
     }
 
     jm_GeographicMapCellHistory_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellHistory_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73865 = JR.as_i({
+jrN73878 = JR.as_i({
 ja29_0 = {
 (jh28, jv28) = JR.get_field($h, this, "list")
 $h = jh28
@@ -228,7 +228,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73865)
+return ($h, jrN73878)
     }
 
     jm_GeographicMapCellHistory_trackAll_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -307,7 +307,7 @@ $jj = 0
     jm_GeographicMapCellHistory_track_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_geographicMapCellPosition = JR.arg(jargs, 0)
-jcN74263 = JR.not({
+jcN74276 = JR.not({
 ja38_0 = {
 (jh37, jv37) = JR.get_field($h, this, "list")
 $h = jh37
@@ -320,7 +320,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74263) {
+if JR.truth(jcN74276) {
 _ = {
 ja40_0 = {
 (jh39, jv39) = JR.get_field($h, this, "list")
@@ -364,7 +364,7 @@ return ($h, JNull)
     jm_GeographicMapCellHistory_getTracked_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellHistory_getTracked_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74444 = {
+jrN74457 = {
 (jh45, jv45) = JR.get_field($h, this, "list")
 $h = jh45
 jv45
@@ -372,13 +372,13 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74444)
+return ($h, jrN74457)
     }
 
     jm_GeographicMapCellHistory_getVisited_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellHistory_getVisited_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74489 = {
+jrN74502 = {
 (jh46, jv46) = JR.get_field($h, this, "visitedList")
 $h = jh46
 jv46
@@ -386,7 +386,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74489)
+return ($h, jrN74502)
     }
 
     jm_GeographicMapCellHistory_getAfterIfNotLast_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -409,7 +409,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN74636 = JR.gt({
+jcN74649 = JR.gt({
 (jh49, jv49) = JR.call($h, $l_localList, "size_0", [])
 $h = jh49
 jv49
@@ -417,8 +417,8 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74636) {
-jrN74682 = {
+if JR.truth(jcN74649) {
+jrN74695 = {
 (jh50, jv50) = JR.call($h, $l_localList, "get_1", [JR.add($l_index, JI(1))])
 $h = jh50
 jv50
@@ -426,7 +426,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74682)
+return ($h, jrN74695)
 }
 return ($h, $l_geographicMapCellPosition)
     }
@@ -479,7 +479,7 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75033 = JR.eq($l_value, {
+jcN75046 = JR.eq($l_value, {
 ja57_0 = {
 (jh56, jv56) = JR.get_field($h, this, "booleanFactory")
 $h = jh56
@@ -492,8 +492,8 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75033) {
-jrN75073 = {
+if JR.truth(jcN75046) {
+jrN75086 = {
 (jh58, jv58) = JR.call($h, $l_localList, "get_1", [$l_index])
 $h = jh58
 jv58
@@ -501,7 +501,7 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75073)
+return ($h, jrN75086)
 }
 $l_index = JR.inc($l_index)
 }
@@ -510,7 +510,7 @@ $jj = 0
 }
 {}
 }
-jrN75185 = {
+jrN75198 = {
 (jh59, jv59) = JR.call($h, $l_localList, "get_1", [JI(0)])
 $h = jh59
 jv59
@@ -518,7 +518,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75185)
+return ($h, jrN75198)
     }
 
     jm_GeographicMapCellHistory_getFirstUnvisitedIndex_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -561,7 +561,7 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75425 = JR.eq($l_value, {
+jcN75438 = JR.eq($l_value, {
 ja65_0 = {
 (jh64, jv64) = JR.get_field($h, this, "booleanFactory")
 $h = jh64
@@ -574,7 +574,7 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75425) {
+if JR.truth(jcN75438) {
 return ($h, JR.as_i($l_index))
 }
 $l_index = JR.inc($l_index)
@@ -631,7 +631,7 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75808 = JR.not({
+jcN75821 = JR.not({
 (jh70, jv70) = JR.call($h, $l_localList, "contains_1", [$l_geographicMapCellPosition])
 $h = jh70
 jv70
@@ -639,7 +639,7 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75808) {
+if JR.truth(jcN75821) {
 _ = {
 (jh71, jv71) = JR.call($h, $l_inPathButNotTrackedList, "add_1", [$l_geographicMapCellPosition])
 $h = jh71
@@ -690,7 +690,7 @@ jv75
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76165 = JR.eq($l_value, {
+jcN76178 = JR.eq($l_value, {
 ja77_0 = {
 (jh76, jv76) = JR.get_field($h, this, "booleanFactory")
 $h = jh76
@@ -703,7 +703,7 @@ jv77
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76165) {
+if JR.truth(jcN76178) {
 return ($h, JZ(Bool.True))
 }
 } else {
@@ -793,7 +793,7 @@ return ($h, JZ(Bool.False))
     jm_GeographicMapCellHistory_isAllVisited_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellHistory_isAllVisited_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN76671 = JR.eq({
+jcN76684 = JR.eq({
 (jh88, jv88) = JR.get_field($h, this, "totalVisited")
 $h = jh88
 jv88
@@ -805,7 +805,7 @@ jv89
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76671) {
+if JR.truth(jcN76684) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -816,7 +816,7 @@ return ($h, JZ(Bool.False))
     jm_GeographicMapCellHistory_isAllVisited2_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellHistory_isAllVisited2_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN76782 = JR.eq({
+jcN76795 = JR.eq({
 (jh90, jv90) = JR.get_field($h, this, "totalVisited")
 $h = jh90
 jv90
@@ -828,7 +828,7 @@ jv91
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76782) {
+if JR.truth(jcN76795) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -981,7 +981,7 @@ jv107
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77672 = JR.eq({
+jcN77685 = JR.eq({
 (jh108, jv108) = JR.get_field($h, this, "halfWidth")
 $h = jh108
 jv108
@@ -989,7 +989,7 @@ jv108
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77672) {
+if JR.truth(jcN77685) {
 _ = {
 ja112_2 = JR.as_i((JR.shr({
 ja111_0 = {
@@ -1125,7 +1125,7 @@ jv125
 if JR.pend($h) {
 break
 }
-jcN78425 = JR.not({
+jcN78438 = JR.not({
 (jh126, jv126) = JR.call($h, $l_isCellVisitedBoolean, "booleanValue_0", [])
 $h = jh126
 jv126
@@ -1133,7 +1133,7 @@ jv126
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN78425) {
+if JR.truth(jcN78438) {
 _ = {
 ja129_2 = [$l_graphics, {
 (jh127, jv127) = JR.call($h, $l_geographicMapInterface, "getAllBinaryTiledLayer_0", [])
@@ -1167,9 +1167,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN78578, jxN78578) = JR.take_exc($h)
-$h = jhN78578
-var $l_e = jxN78578
+(jhN78591, jxN78591) = JR.take_exc($h)
+$h = jhN78591
+var $l_e = jxN78591
 var $l_commonStrings = {
 (jh130, jv130) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh130

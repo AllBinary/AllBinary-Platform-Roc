@@ -42,7 +42,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.gt($l_size, JI(0))) {
-jrN66834 = {
+jrN66836 = {
 ja4_0 = {
 (jh3, jv3) = JR.get_inherited($h, this, "BasicArrayListResetablePool", "buffers")
 $h = jh3
@@ -55,9 +55,9 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66834)
+return ($h, jrN66836)
 } else {
-jrN66793 = {
+jrN66795 = {
 ja6_0 = {
 (jh5, jv5) = JR.get_inherited($h, this, "BasicArrayListResetablePool", "cacheableInterfaceFactoryInterface")
 $h = jh5
@@ -70,7 +70,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66793)
+return ($h, jrN66795)
 }
 ($h, JNull)
     }

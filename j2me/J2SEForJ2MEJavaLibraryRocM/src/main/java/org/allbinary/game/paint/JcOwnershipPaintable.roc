@@ -117,7 +117,7 @@ var $h = jh0
     jm_OwnershipPaintable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OwnershipPaintable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70305 = {
+jrN70310 = {
 (jh16, jv16) = JR.new($h, "OwnershipPaintable", [])
 $h = jh16
 jv16
@@ -125,7 +125,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70305)
+return ($h, jrN70310)
     }
 
     jm_OwnershipPaintable_updateMeasurement_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -219,7 +219,7 @@ return ($h, JNull)
     jm_OwnershipPaintable_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OwnershipPaintable_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71141 = {
+jrN71146 = {
 (jh28, jv28) = JR.get_field($h, this, "basicColor")
 $h = jh28
 jv28
@@ -227,7 +227,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71141)
+return ($h, jrN71146)
     }
 
     jm_OwnershipPaintable_paint_1 : Heap, JV, List(JV) -> (Heap, JV)

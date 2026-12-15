@@ -84,7 +84,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67802 = {
+jrN69018 = {
 ja15_0 = {
 (jh14, jv14) = JR.get_static($h, "WaypointEventHandlerFactory", "eventHandlerArray")
 $h = jh14
@@ -97,7 +97,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67802)
+return ($h, jrN69018)
     }
 
     jm_WaypointEventHandlerFactory_removeAll_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -142,7 +142,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 918 {
+if $jj == 1338 {
 $jj = 0
 }
 {}

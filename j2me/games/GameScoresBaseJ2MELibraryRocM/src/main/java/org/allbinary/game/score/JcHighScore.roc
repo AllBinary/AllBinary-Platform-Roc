@@ -21,7 +21,7 @@ var $h = jh0
     jm_HighScore_getId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScore_getId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68222 = JR.as_i({
+jrN68229 = JR.as_i({
 (jh1, jv1) = JR.get_field($h, this, "id")
 $h = jh1
 jv1
@@ -29,13 +29,13 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68222)
+return ($h, jrN68229)
     }
 
     jm_HighScore_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScore_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68263 = {
+jrN68270 = {
 (jh2, jv2) = JR.get_field($h, this, "name")
 $h = jh2
 jv2
@@ -43,13 +43,13 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68263)
+return ($h, jrN68270)
     }
 
     jm_HighScore_getScore_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScore_getScore_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68308 = JR.as_j({
+jrN68315 = JR.as_j({
 (jh3, jv3) = JR.get_field($h, this, "score")
 $h = jh3
 jv3
@@ -57,7 +57,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68308)
+return ($h, jrN68315)
     }
 
     jm_HighScore_getAsBytes_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -107,7 +107,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68520 = {
+jrN68527 = {
 (jh10, jv10) = JR.call($h, $l_byteArrayOutputStream, "toByteArray_0", [])
 $h = jh10
 jv10
@@ -115,13 +115,13 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68520)
+return ($h, jrN68527)
     }
 
     jm_HighScore_getGameInfo_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScore_getGameInfo_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68582 = {
+jrN68589 = {
 (jh11, jv11) = JR.get_field($h, this, "gameInfo")
 $h = jh11
 jv11
@@ -129,13 +129,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68582)
+return ($h, jrN68589)
     }
 
     jm_HighScore_getScoreString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScore_getScoreString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68627 = {
+jrN68634 = {
 (jh12, jv12) = JR.get_field($h, this, "scoreString")
 $h = jh12
 jv12
@@ -143,7 +143,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68627)
+return ($h, jrN68634)
     }
 
     jm_HighScore_setName_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -172,7 +172,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68795 = {
+jrN68802 = {
 ja26_0 = {
 ja25_0 = {
 ja23_0 = {
@@ -235,7 +235,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68795)
+return ($h, jrN68802)
     }
 
     jinit_HighScore_4 : Heap, JV, List(JV) -> (Heap, JV)

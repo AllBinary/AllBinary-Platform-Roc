@@ -249,7 +249,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN76955 = {
+jcN76991 = {
 (jh31, jv31) = JR.call($h, $l_geographicMapCellHistory, "isVisited_1", [$l_geographicMapCellPosition])
 $h = jh31
 jv31
@@ -257,7 +257,7 @@ jv31
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN76955) {
+if JR.truth(jcN76991) {
 _ = {
 ja33_3 = [{
 (jh32, jv32) = JR.get_field($h, this, "endColor")
@@ -378,7 +378,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 4242 {
+if $jj == 4248 {
 $jj = 0
 }
 if $jj != 0 {
@@ -394,9 +394,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN77605, jxN77605) = JR.take_exc($h)
-$h = jhN77605
-var $l_e = jxN77605
+(jhN77641, jxN77641) = JR.take_exc($h)
+$h = jhN77641
+var $l_e = jxN77641
 _ = {
 ja53_0 = {
 (jh50, jv50) = JR.get_field($h, this, "logUtil")

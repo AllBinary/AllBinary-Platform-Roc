@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_TouchButtonUpgradeResource_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButtonUpgradeResource_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66003 = {
+jrN66004 = {
 (jh3, jv3) = JR.get_static($h, "TouchButtonUpgradeResource", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66003)
+return ($h, jrN66004)
     }
 
     jinit_TouchButtonUpgradeResource_0 : Heap, JV, List(JV) -> (Heap, JV)

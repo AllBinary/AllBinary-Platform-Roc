@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_DisposalUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DisposalUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70846 = {
+jrN70882 = {
 (jh5, jv5) = JR.get_static($h, "DisposalUtil", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70846)
+return ($h, jrN70882)
     }
 
     jm_DisposalUtil_disposeImage_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -65,7 +65,7 @@ var $l_image = JR.arg(jargs, 0)
 if JR.truth(JR.eq($l_image, JNull)) {
 return ($h, JNull)
 }
-jcN70984 = {
+jcN71020 = {
 (jh6, jv6) = JR.call($h, $l_image, "isMutable_0", [])
 $h = jh6
 jv6
@@ -73,7 +73,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70984) {
+if JR.truth(jcN71020) {
 var $l_mutableImage = $l_image
 _ = {
 ja8_2 = [{
@@ -97,7 +97,7 @@ return ($h, JNull)
     jm_DisposalUtil_disposeResource_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_resource = JR.arg(jargs, 0)
-jcN71166 = JR.not({
+jcN71202 = JR.not({
 (jh9, jv9) = JR.call($h, $l_resource, "isDisposed_0", [])
 $h = jh9
 jv9
@@ -105,7 +105,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71166) {
+if JR.truth(jcN71202) {
 _ = {
 ja13_0 = {
 (jh10, jv10) = JR.get_static($h, "System", "out")

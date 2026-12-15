@@ -21,7 +21,7 @@ var $h = jh0
     jm_GameFeatureEvent_getWhatChanged_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameFeatureEvent_getWhatChanged_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66237 = {
+jrN66238 = {
 (jh1, jv1) = JR.get_field($h, this, "whatChanged")
 $h = jh1
 jv1
@@ -29,13 +29,13 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66237)
+return ($h, jrN66238)
     }
 
     jm_GameFeatureEvent_getGameOption_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameFeatureEvent_getGameOption_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66282 = {
+jrN66283 = {
 (jh2, jv2) = JR.call_inherited($h, this, "GameFeatureEvent", "getSource_0", [])
 $h = jh2
 jv2
@@ -43,7 +43,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66282)
+return ($h, jrN66283)
     }
 
     jinit_GameFeatureEvent_2 : Heap, JV, List(JV) -> (Heap, JV)

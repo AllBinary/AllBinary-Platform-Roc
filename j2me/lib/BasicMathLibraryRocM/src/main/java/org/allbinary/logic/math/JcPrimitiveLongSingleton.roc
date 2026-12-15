@@ -150,7 +150,7 @@ return ($h, JNull)
     jm_PrimitiveLongSingleton_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PrimitiveLongSingleton_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66160 = {
+jrN66161 = {
 (jh25, jv25) = JR.get_static($h, "PrimitiveLongSingleton", "instance")
 $h = jh25
 jv25
@@ -158,7 +158,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66160)
+return ($h, jrN66161)
     }
 
     jm_PrimitiveLongSingleton_getNumberFromChar_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -185,7 +185,7 @@ while Bool.True {
 if !JR.truth(JR.lt($l_index, $l_size)) {
 break
 }
-jcN66725 = JR.eq({
+jcN66726 = JR.eq({
 ja29_0 = {
 (jh28, jv28) = JR.get_field($h, this, "NUMBER_CHAR_ARRAY")
 $h = jh28
@@ -198,8 +198,8 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66725) {
-jrN66769 = JR.as_b({
+if JR.truth(jcN66726) {
+jrN66770 = JR.as_b({
 ja31_0 = {
 (jh30, jv30) = JR.get_field($h, this, "NUMBER_ARRAY")
 $h = jh30
@@ -212,7 +212,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66769)
+return ($h, jrN66770)
 }
 $l_index = JR.inc($l_index)
 }
@@ -221,7 +221,7 @@ $jj = 0
 }
 {}
 }
-jtN66865 = {
+jtN66866 = {
 ja36_1 = [{
 ja35_0 = {
 ja34_0 = {
@@ -246,7 +246,7 @@ jv35
 $h = jh36
 jv36
 }
-$h = JR.throw($h, jtN66865)
+$h = JR.throw($h, jtN66866)
 return ($h, JNull)
     }
 

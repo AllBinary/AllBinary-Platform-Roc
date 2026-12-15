@@ -186,7 +186,7 @@ return ($h, JNull)
     jm_CurrentDisplayableFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentDisplayableFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN88978 = {
+jrN89036 = {
 (jh25, jv25) = JR.get_static($h, "CurrentDisplayableFactory", "instance")
 $h = jh25
 jv25
@@ -194,14 +194,14 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88978)
+return ($h, jrN89036)
     }
 
     jm_CurrentDisplayableFactory_setMyCanvas_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentDisplayableFactory_setMyCanvas_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_displayable = JR.arg(jargs, 0)
-jcN89878 = {
+jcN89936 = {
 ja27_0 = {
 (jh26, jv26) = JR.get_field($h, this, "displayable")
 $h = jh26
@@ -214,8 +214,8 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN89878) {
-jcN89909 = {
+if JR.truth(jcN89936) {
+jcN89967 = {
 ja29_0 = $l_displayable
 ja29_2 = [{
 (jh28, jv28) = JR.get_field($h, this, "displayable")
@@ -229,7 +229,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN89909) {
+if JR.truth(jcN89967) {
 _ = {
 ja37_2 = [{
 ja35_0 = {
@@ -335,7 +335,7 @@ return ($h, JNull)
     jm_CurrentDisplayableFactory_getOpenGlReadydisplayable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentDisplayableFactory_getOpenGlReadydisplayable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN90368 = {
+jrN90426 = {
 (jh43, jv43) = JR.get_field($h, this, "openGlReadydisplayable")
 $h = jh43
 jv43
@@ -343,7 +343,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN90368)
+return ($h, jrN90426)
     }
 
     jm_CurrentDisplayableFactory_setRunnable_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -405,7 +405,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN90561 = JR.ne({
+jcN90619 = JR.ne({
 (jh54, jv54) = JR.get_field($h, this, "usedRunnable")
 $h = jh54
 jv54
@@ -417,7 +417,7 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90561) {
+if JR.truth(jcN90619) {
 _ = {
 (jh56, jv56) = JR.call($h, this, "update_0", [])
 $h = jh56
@@ -602,7 +602,7 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN91194 = (if JR.truth({
+jcN91252 = (if JR.truth({
 (jh85, jv85) = JR.get_static($h, "SWTUtil", "isSWT")
 $h = jh85
 jv85
@@ -629,7 +629,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN91194) {
+if JR.truth(jcN91252) {
 _ = {
 ja104_2 = [{
 ja101_0 = {
@@ -727,7 +727,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN91266 = {
+jcN91324 = {
 (jh107, jv107) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
 $h = jh107
 jv107
@@ -735,7 +735,7 @@ jv107
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN91266) {
+if JR.truth(jcN91324) {
 _ = {
 ja124_2 = [{
 ja121_0 = {
@@ -838,7 +838,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN91285 = (if JR.truth((if JR.truth({
+jcN91343 = (if JR.truth((if JR.truth({
 ja128_0 = {
 (jh127, jv127) = JR.get_field($h, this, "openGlReadydisplayable")
 $h = jh127
@@ -883,7 +883,7 @@ jv133
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN91285) {
+if JR.truth(jcN91343) {
 _ = {
 ja151_2 = [{
 ja148_0 = {
@@ -1068,7 +1068,7 @@ return ($h, JNull)
     jm_CurrentDisplayableFactory_getDisplayable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentDisplayableFactory_getDisplayable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN92360 = {
+jrN92418 = {
 (jh166, jv166) = JR.get_field($h, this, "displayable")
 $h = jh166
 jv166
@@ -1076,13 +1076,13 @@ jv166
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92360)
+return ($h, jrN92418)
     }
 
     jm_CurrentDisplayableFactory_getUsedRunnable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentDisplayableFactory_getUsedRunnable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN92409 = {
+jrN92467 = {
 (jh167, jv167) = JR.get_field($h, this, "usedRunnable")
 $h = jh167
 jv167
@@ -1090,7 +1090,7 @@ jv167
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92409)
+return ($h, jrN92467)
     }
 
     jm_CurrentDisplayableFactory_setUsedRunnable_1 : Heap, JV, List(JV) -> (Heap, JV)

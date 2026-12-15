@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_RTSLayerHudPaintable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayerHudPaintable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76874 = {
+jrN76919 = {
 (jh8, jv8) = JR.get_static($h, "RTSLayerHudPaintable", "instance")
 $h = jh8
 jv8
@@ -73,7 +73,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76874)
+return ($h, jrN76919)
     }
 
     jm_RTSLayerHudPaintable_updateMeasurement_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -135,7 +135,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77337 = JR.not({
+jcN77382 = JR.not({
 (jh18, jv18) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh18
 jv18
@@ -143,7 +143,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77337) {
+if JR.truth(jcN77382) {
 _ = {
 ja20_2 = JR.as_i({
 (jh19, jv19) = JR.get_field($h, this, "costY1")
@@ -326,7 +326,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 4526 {
+if $jj == 4532 {
 $jj = 0
 }
 {}
@@ -352,7 +352,7 @@ return ($h, JNull)
     jm_RTSLayerHudPaintable_getRtsLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayerHudPaintable_getRtsLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78179 = {
+jrN78224 = {
 (jh47, jv47) = JR.get_field($h, this, "rtsLayer")
 $h = jh47
 jv47
@@ -360,7 +360,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78179)
+return ($h, jrN78224)
     }
 
     jinit_RTSLayerHudPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)

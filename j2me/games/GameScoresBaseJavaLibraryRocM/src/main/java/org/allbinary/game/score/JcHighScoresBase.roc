@@ -36,12 +36,12 @@ var $h = jh0
 var $h = jh0
 var $l_gameInfo = JR.arg(jargs, 0)
 var $l_highScoresResultsListener = JR.arg(jargs, 1)
-jtN67350 = {
+jtN67354 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN67350)
+$h = JR.throw($h, jtN67354)
 return ($h, JNull)
     }
 
@@ -51,24 +51,24 @@ var $h = jh0
 var $l_gameInfo = JR.arg(jargs, 0)
 var $l_highScoresResultsListener = JR.arg(jargs, 1)
 var $l_preload = JR.arg(jargs, 2)
-jtN67453 = {
+jtN67457 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN67453)
+$h = JR.throw($h, jtN67457)
 return ($h, JNull)
     }
 
     jm_HighScoresBase_createHighScoresHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScoresBase_createHighScoresHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN67576 = {
+jtN67580 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN67576)
+$h = JR.throw($h, jtN67580)
 return ($h, JNull)
     }
 

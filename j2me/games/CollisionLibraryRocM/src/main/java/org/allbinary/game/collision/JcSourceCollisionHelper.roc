@@ -22,7 +22,7 @@ var $h = jh0
     jm_SourceCollisionHelper_isCollidable_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jcN69271 = JR.ne({
+jcN69279 = JR.ne({
 (jh1, jv1) = JR.get_inherited($h, this, "SourceCollisionHelper", "sourceLayerInterface")
 $h = jh1
 jv1
@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69271) {
+if JR.truth(jcN69279) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))

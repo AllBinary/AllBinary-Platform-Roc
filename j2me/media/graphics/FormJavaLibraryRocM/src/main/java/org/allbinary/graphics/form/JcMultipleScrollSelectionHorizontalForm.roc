@@ -208,7 +208,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76049 = JR.eq($l_formType, {
+jcN76069 = JR.eq($l_formType, {
 (jh27, jv27) = JR.get_field($h, $l_formTypeFactory, "HORIZONTAL_FORM")
 $h = jh27
 jv27
@@ -216,7 +216,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76049) {
+if JR.truth(jcN76069) {
 _ = {
 ja29_2 = {
 (jh28, jv28) = JR.new($h, "MultipleScrollSelectionFormHorizontalPaintable", [this])
@@ -231,7 +231,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN76081 = JR.eq($l_formType, {
+jcN76101 = JR.eq($l_formType, {
 (jh30, jv30) = JR.get_field($h, $l_formTypeFactory, "VERTICAL_CENTER_FORM")
 $h = jh30
 jv30
@@ -239,7 +239,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76081) {
+if JR.truth(jcN76101) {
 _ = {
 ja32_2 = {
 (jh31, jv31) = JR.new($h, "MultipleScrollSelectionFormVerticalPaintable", [this])
@@ -254,7 +254,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN76113 = JR.eq($l_formType, {
+jcN76133 = JR.eq($l_formType, {
 (jh33, jv33) = JR.get_field($h, $l_formTypeFactory, "NULL_FORM_TYPE")
 $h = jh33
 jv33
@@ -262,9 +262,9 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76113) {
+if JR.truth(jcN76133) {
 } else {
-jtN76150 = {
+jtN76170 = {
 ja35_1 = [{
 (jh34, jv34) = JR.get_field($h, $l_formTypeFactory, "UNK")
 $h = jh34
@@ -274,7 +274,7 @@ jv34
 $h = jh35
 jv35
 }
-$h = JR.throw($h, jtN76150)
+$h = JR.throw($h, jtN76170)
 return ($h, JNull)
 }
 }
@@ -395,7 +395,7 @@ return ($h, JR.as_i($l_dx))
     jm_MultipleScrollSelectionHorizontalForm_getStartIndex_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MultipleScrollSelectionHorizontalForm_getStartIndex_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77169 = JR.as_i({
+jrN77189 = JR.as_i({
 (jh48, jv48) = JR.call_inherited($h, this, "MultipleScrollSelectionHorizontalForm", "getSelectedIndex_0", [])
 $h = jh48
 jv48
@@ -403,7 +403,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77169)
+return ($h, jrN77189)
     }
 
     jm_MultipleScrollSelectionHorizontalForm_paint_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -511,7 +511,7 @@ jv62
 if JR.pend($h) {
 break
 }
-jcN77604 = JR.ge($l_dx, {
+jcN77624 = JR.ge($l_dx, {
 ja64_0 = {
 (jh63, jv63) = JR.get_inherited($h, this, "MultipleScrollSelectionHorizontalForm", "rectangle")
 $h = jh63
@@ -524,8 +524,8 @@ jv64
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN77604) {
-jcN77644 = {
+if JR.truth(jcN77624) {
+jcN77664 = {
 (jh65, jv65) = JR.get_field($h, this, "logged")
 $h = jh65
 jv65
@@ -533,7 +533,7 @@ jv65
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN77644) {
+if JR.truth(jcN77664) {
 } else {
 _ = {
 (jh66, jv66) = JR.set_field($h, this, "logged", JZ(Bool.True))
@@ -621,9 +621,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN77959, jxN77959) = JR.take_exc($h)
-$h = jhN77959
-var $l_e = jxN77959
+(jhN77979, jxN77979) = JR.take_exc($h)
+$h = jhN77979
+var $l_e = jxN77979
 _ = {
 ja82_2 = [{
 ja79_0 = {
@@ -683,7 +683,7 @@ jv84
 if JR.pend($h) {
 return ($h, this)
 }
-jcN75529 = (if JR.truth({
+jcN75549 = (if JR.truth({
 (jh85, jv85) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh85
 jv85
@@ -699,7 +699,7 @@ jv86
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN75529) {
+if JR.truth(jcN75549) {
 } else {
 _ = {
 ja88_2 = {

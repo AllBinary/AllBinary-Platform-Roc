@@ -34,7 +34,7 @@ var $h = jh0
     jm_BasicPlatormGeographicMapCellTypeFactory_getStartType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicPlatormGeographicMapCellTypeFactory_getStartType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69212 = JR.as_i(JR.sub({
+jrN69258 = JR.as_i(JR.sub({
 (jh3, jv3) = JR.get_field($h, this, "maxTileId")
 $h = jh3
 jv3
@@ -42,13 +42,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69212)
+return ($h, jrN69258)
     }
 
     jm_BasicPlatormGeographicMapCellTypeFactory_getEndType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicPlatormGeographicMapCellTypeFactory_getEndType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69277 = JR.as_i(JR.sub({
+jrN69323 = JR.as_i(JR.sub({
 (jh4, jv4) = JR.get_field($h, this, "maxTileId")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69277)
+return ($h, jrN69323)
     }
 
     jm_BasicPlatormGeographicMapCellTypeFactory_getEmptyType_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -69,7 +69,7 @@ return ($h, JR.as_i(JI(0)))
     jm_BasicPlatormGeographicMapCellTypeFactory_isPath_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellType = JR.arg(jargs, 0)
-jcN69387 = JR.eq({
+jcN69433 = JR.eq({
 (jh5, jv5) = JR.call($h, $l_cellType, "getType_0", [])
 $h = jh5
 jv5
@@ -77,7 +77,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69387) {
+if JR.truth(jcN69433) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -176,7 +176,7 @@ var $l_idsWithTypeList = JNull
 var $l_key = JNull
 var $l_basicPlatormGeographicMapCellType = JNull
 while Bool.True {
-jcN68923 = {
+jcN68969 = {
 ja18_0 = {
 (jh17, jv17) = JR.get_field($h, this, "enumerationUtil")
 $h = jh17
@@ -189,7 +189,7 @@ jv18
 if JR.pend($h) {
 return ($h, this)
 }
-if !JR.truth(jcN68923) {
+if !JR.truth(jcN68969) {
 break
 }
 $l_key = {
@@ -239,7 +239,7 @@ jv25
 if JR.pend($h) {
 return ($h, this)
 }
-jcN68732 = {
+jcN68778 = {
 (jh26, jv26) = JR.call($h, $l_key, "equals_1", [$l_PLATFORM])
 $h = jh26
 jv26
@@ -247,10 +247,10 @@ jv26
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN68732) {
+if JR.truth(jcN68778) {
 $l_BLOCK_CELL_TYPE = $l_basicPlatormGeographicMapCellType
 }
-jcN68795 = {
+jcN68841 = {
 (jh27, jv27) = JR.call($h, $l_key, "equals_1", [$l_JUMP_TRHU])
 $h = jh27
 jv27
@@ -258,10 +258,10 @@ jv27
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN68795) {
+if JR.truth(jcN68841) {
 $l_JUMP_THRU_CELL_TYPE = $l_basicPlatormGeographicMapCellType
 }
-jcN68858 = {
+jcN68904 = {
 (jh28, jv28) = JR.call($h, $l_key, "equals_1", [$l_LADDER])
 $h = jh28
 jv28
@@ -269,11 +269,11 @@ jv28
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN68858) {
+if JR.truth(jcN68904) {
 $l_LADDER_CELL_TYPE = $l_basicPlatormGeographicMapCellType
 }
 }
-if $jj == 1206 {
+if $jj == 1224 {
 $jj = 0
 }
 _ = {

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_DestroyableBaseBehavior_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DestroyableBaseBehavior_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66360 = {
+jrN66361 = {
 (jh3, jv3) = JR.get_static($h, "DestroyableBaseBehavior", "instance")
 $h = jh3
 jv3
@@ -42,13 +42,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66360)
+return ($h, jrN66361)
     }
 
     jm_DestroyableBaseBehavior_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DestroyableBaseBehavior_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66414 = {
+jrN66415 = {
 ja5_0 = {
 (jh4, jv4) = JR.call_inherited($h, this, "DestroyableBaseBehavior", "getClass_0", [])
 $h = jh4
@@ -61,13 +61,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66414)
+return ($h, jrN66415)
     }
 
     jm_DestroyableBaseBehavior_isDestroyed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DestroyableBaseBehavior_isDestroyed_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN66478 = {
+jtN66479 = {
 ja8_1 = [{
 ja7_0 = {
 (jh6, jv6) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
@@ -82,7 +82,7 @@ jv7
 $h = jh8
 jv8
 }
-$h = JR.throw($h, jtN66478)
+$h = JR.throw($h, jtN66479)
 return ($h, JNull)
     }
 

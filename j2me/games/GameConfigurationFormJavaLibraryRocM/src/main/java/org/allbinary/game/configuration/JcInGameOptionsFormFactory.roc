@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_InGameOptionsFormFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InGameOptionsFormFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN76343 = JR.eq({
+jcN76357 = JR.eq({
 (jh8, jv8) = JR.get_static($h, "InGameOptionsFormFactory", "instance")
 $h = jh8
 jv8
@@ -82,7 +82,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76343) {
+if JR.truth(jcN76357) {
 _ = {
 ja12_2 = {
 (jh11, jv11) = JR.new($h, "InGameOptionsFormFactory", [])
@@ -97,7 +97,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN76436 = {
+jrN76450 = {
 (jh13, jv13) = JR.get_static($h, "InGameOptionsFormFactory", "instance")
 $h = jh13
 jv13
@@ -105,7 +105,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76436)
+return ($h, jrN76450)
     }
 
     jm_InGameOptionsFormFactory_init_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -118,7 +118,7 @@ var $l_title = JR.arg(jargs, 2)
 var $l_backgrounBasicColor = JR.arg(jargs, 3)
 var $l_foregroundBasicColor = JR.arg(jargs, 4)
 while Bool.True {
-jcN76556 = JR.eq({
+jcN76570 = JR.eq({
 (jh14, jv14) = JR.get_field($h, this, "SINGLETON")
 $h = jh14
 jv14
@@ -130,7 +130,7 @@ jv15
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN76556) {
+if JR.truth(jcN76570) {
 _ = {
 (jh16, jv16) = JR.call($h, $l_initInterface, "init_0", [])
 $h = jh16
@@ -156,9 +156,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN76690, jxN76690) = JR.take_exc($h)
-$h = jhN76690
-var $l_e = jxN76690
+(jhN76704, jxN76704) = JR.take_exc($h)
+$h = jhN76704
+var $l_e = jxN76704
 var $l_commonStrings = {
 (jh19, jv19) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh19
@@ -199,7 +199,7 @@ return ($h, JNull)
     jm_InGameOptionsFormFactory_get_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InGameOptionsFormFactory_get_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76952 = {
+jrN76966 = {
 (jh24, jv24) = JR.get_field($h, this, "SINGLETON")
 $h = jh24
 jv24
@@ -207,7 +207,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76952)
+return ($h, jrN76966)
     }
 
     jinit_InGameOptionsFormFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

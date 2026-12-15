@@ -201,7 +201,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN90369 = (if JR.truth({
+jcN91197 = (if JR.truth({
 (jh28, jv28) = JR.call_inherited($h, this, "WaypointRTSFormInput", "isStickyItemSelected_0", [])
 $h = jh28
 jv28
@@ -217,8 +217,8 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90369) {
-jcN90503 = (if JR.truth({
+if JR.truth(jcN91197) {
+jcN91331 = (if JR.truth({
 (jh30, jv30) = JR.call_inherited($h, this, "WaypointRTSFormInput", "isStickyItemSelected_0", [])
 $h = jh30
 jv30
@@ -234,7 +234,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90503) {
+if JR.truth(jcN91331) {
 var $l_geographicMapCompositeInterface = $l_layerManager
 var $l_geographicMapInterface = {
 ja33_0 = {
@@ -298,7 +298,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN90556 = JR.not({
+jcN91384 = JR.not({
 (jh41, jv41) = JR.call($h, $l_rtsPlayerLayerInterface, "implmentsArtificialIntelligenceCompositeInterface_0", [])
 $h = jh41
 jv41
@@ -306,7 +306,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90556) {
+if JR.truth(jcN91384) {
 _ = {
 ja44_0 = {
 (jh42, jv42) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
@@ -328,7 +328,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN90422 = JR.not({
+jcN91250 = JR.not({
 (jh45, jv45) = JR.call($h, $l_rtsPlayerLayerInterface, "implmentsArtificialIntelligenceCompositeInterface_0", [])
 $h = jh45
 jv45
@@ -336,7 +336,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90422) {
+if JR.truth(jcN91250) {
 _ = {
 ja48_0 = {
 (jh46, jv46) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
@@ -374,7 +374,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN91216 = JR.eq({
+jcN92044 = JR.eq({
 ja51_0 = {
 (jh50, jv50) = JR.get_inherited($h, this, "WaypointRTSFormInput", "newUnconstructedRTSLayerInterfaceArray")
 $h = jh50
@@ -391,7 +391,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN91216) {
+if JR.truth(jcN92044) {
 _ = {
 ja56_0 = {
 (jh53, jv53) = JR.get_inherited($h, this, "WaypointRTSFormInput", "newUnconstructedRTSLayerInterfaceArray")
@@ -658,7 +658,7 @@ jv89
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN92478 = (if JR.truth({
+jcN93306 = (if JR.truth({
 ja91_0 = {
 (jh90, jv90) = JR.call_static($h, "DropCellPositionHistory", "getInstance_0", [])
 $h = jh90
@@ -684,7 +684,7 @@ jv93
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN92478) {
+if JR.truth(jcN93306) {
 _ = {
 ja95_0 = $l_rtsPlayerLayerInterface
 ja95_2 = [{
@@ -699,7 +699,7 @@ jv95
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN92600 = JR.not({
+jcN93428 = JR.not({
 (jh96, jv96) = JR.call($h, $l_rtsPlayerLayerInterface, "implmentsArtificialIntelligenceCompositeInterface_0", [])
 $h = jh96
 jv96
@@ -707,7 +707,7 @@ jv96
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN92600) {
+if JR.truth(jcN93428) {
 _ = {
 ja99_0 = {
 (jh97, jv97) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
@@ -782,7 +782,7 @@ jv105
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN92977 = {
+jcN93805 = {
 (jh106, jv106) = JR.call($h, $l_raceTrackGeographicMapCellTypeFactory, "isPath_1", [$l_geographicMapCellType])
 $h = jh106
 jv106
@@ -790,7 +790,7 @@ jv106
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN92977) {
+if JR.truth(jcN93805) {
 _ = {
 ja108_0 = $l_rtsPlayerLayerInterface
 ja108_2 = [{
@@ -805,7 +805,7 @@ jv108
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN93051 = JR.not({
+jcN93879 = JR.not({
 (jh109, jv109) = JR.call($h, $l_rtsPlayerLayerInterface, "implmentsArtificialIntelligenceCompositeInterface_0", [])
 $h = jh109
 jv109
@@ -813,7 +813,7 @@ jv109
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN93051) {
+if JR.truth(jcN93879) {
 _ = {
 ja112_0 = {
 (jh110, jv110) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
@@ -836,7 +836,7 @@ return ($h, JNull)
 return ($h, JZ(Bool.False))
 }
 }
-if $jj == 10402 {
+if $jj == 10666 {
 $jj = 0
 }
 {}
@@ -943,7 +943,7 @@ jv126
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN93566 = JR.le($l_cost, {
+jcN94394 = JR.le($l_cost, {
 (jh127, jv127) = JR.call($h, $l_capital, "getTotalMoney_0", [])
 $h = jh127
 jv127
@@ -951,7 +951,7 @@ jv127
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN93566) {
+if JR.truth(jcN94394) {
 _ = {
 (jh128, jv128) = JR.call($h, $l_layerInterface, "construct_1", [$l_rtsPlayerLayerInterface])
 $h = jh128
@@ -1090,7 +1090,7 @@ jv147
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN94391 = JR.not({
+jcN95219 = JR.not({
 (jh148, jv148) = JR.call($h, $l_rtsPlayerLayerInterface, "implmentsArtificialIntelligenceCompositeInterface_0", [])
 $h = jh148
 jv148
@@ -1098,7 +1098,7 @@ jv148
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN94391) {
+if JR.truth(jcN95219) {
 _ = {
 ja151_0 = {
 (jh149, jv149) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
@@ -1134,7 +1134,7 @@ jv153
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN93642 = JR.not({
+jcN94470 = JR.not({
 (jh154, jv154) = JR.call($h, $l_rtsPlayerLayerInterface, "implmentsArtificialIntelligenceCompositeInterface_0", [])
 $h = jh154
 jv154
@@ -1142,7 +1142,7 @@ jv154
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN93642) {
+if JR.truth(jcN94470) {
 _ = {
 ja157_0 = {
 (jh155, jv155) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
@@ -1213,7 +1213,7 @@ jv163
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN94801 = {
+jcN95629 = {
 (jh164, jv164) = JR.get_field($h, this, "isPrimaryWaypointCreator")
 $h = jh164
 jv164
@@ -1221,7 +1221,7 @@ jv164
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN94801) {
+if JR.truth(jcN95629) {
 _ = {
 ja166_0 = {
 (jh165, jv165) = JR.call_static($h, "PrimaryWaypointHelper", "getInstance_0", [])

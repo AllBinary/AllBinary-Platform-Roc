@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_CellPositionFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CellPositionFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67693 = {
+jrN67695 = {
 (jh9, jv9) = JR.get_static($h, "CellPositionFactory", "SINGLETON")
 $h = jh9
 jv9
@@ -81,7 +81,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67693)
+return ($h, jrN67695)
     }
 
     jm_CellPositionFactory_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -236,7 +236,7 @@ var $jj = 0
 var $l_i_column = JR.as_i(JR.arg(jargs, 0))
 var $l_i_row = JR.as_i(JR.arg(jargs, 1))
 while Bool.True {
-jrN68405 = {
+jrN68407 = {
 ja27_0 = {
 ja26_0 = {
 (jh25, jv25) = JR.get_field($h, this, "cellPositionArray")
@@ -254,13 +254,13 @@ jv27
 if JR.pend($h) {
 break
 }
-return ($h, jrN68405)
+return ($h, jrN68407)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68448, jxN68448) = JR.take_exc($h)
-$h = jhN68448
-var $l_e = jxN68448
+(jhN68450, jxN68450) = JR.take_exc($h)
+$h = jhN68450
+var $l_e = jxN68450
 var $l_commonStrings = {
 (jh28, jv28) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh28
@@ -346,7 +346,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68721 = {
+jrN68723 = {
 (jh44, jv44) = JR.get_field($h, this, "NONE")
 $h = jh44
 jv44
@@ -354,7 +354,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68721)
+return ($h, jrN68723)
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -428,7 +428,7 @@ return ($h, $l_cellPositionCanBeNull)
     jm_CellPositionFactory_getColumns_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CellPositionFactory_getColumns_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69099 = JR.as_i({
+jrN69101 = JR.as_i({
 (jh54, jv54) = JR.get_field($h, this, "columns")
 $h = jh54
 jv54
@@ -436,13 +436,13 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69099)
+return ($h, jrN69101)
     }
 
     jm_CellPositionFactory_getRows_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CellPositionFactory_getRows_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69140 = JR.as_i({
+jrN69142 = JR.as_i({
 (jh55, jv55) = JR.get_field($h, this, "rows")
 $h = jh55
 jv55
@@ -450,7 +450,7 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69140)
+return ($h, jrN69142)
     }
 
     jinit_CellPositionFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

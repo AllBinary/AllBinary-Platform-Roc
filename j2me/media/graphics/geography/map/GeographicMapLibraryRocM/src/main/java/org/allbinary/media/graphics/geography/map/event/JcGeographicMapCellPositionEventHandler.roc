@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_GeographicMapCellPositionEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPositionEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70079 = {
+jrN70109 = {
 (jh5, jv5) = JR.get_static($h, "GeographicMapCellPositionEventHandler", "instance")
 $h = jh5
 jv5
@@ -55,14 +55,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70079)
+return ($h, jrN70109)
     }
 
     jm_GeographicMapCellPositionEventHandler_addListener_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPositionEventHandler_addListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_miniMapLayer = JR.arg(jargs, 0)
-jcN70197 = JR.not({
+jcN70227 = JR.not({
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "list")
 $h = jh6
@@ -75,7 +75,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70197) {
+if JR.truth(jcN70227) {
 _ = {
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "list")
@@ -199,9 +199,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN70644, jxN70644) = JR.take_exc($h)
-$h = jhN70644
-var $l_e = jxN70644
+(jhN70674, jxN70674) = JR.take_exc($h)
+$h = jhN70674
+var $l_e = jxN70674
 _ = {
 ja26_0 = {
 (jh21, jv21) = JR.get_inherited($h, this, "GeographicMapCellPositionEventHandler", "logUtil")
@@ -242,7 +242,7 @@ if $jj != 0 {
 break
 }
 }
-if $jj == 1878 {
+if $jj == 1884 {
 $jj = 0
 }
 {}
@@ -317,9 +317,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71083, jxN71083) = JR.take_exc($h)
-$h = jhN71083
-var $l_e = jxN71083
+(jhN71113, jxN71113) = JR.take_exc($h)
+$h = jhN71113
+var $l_e = jxN71113
 _ = {
 ja39_0 = {
 (jh34, jv34) = JR.get_inherited($h, this, "GeographicMapCellPositionEventHandler", "logUtil")
@@ -360,7 +360,7 @@ if $jj != 0 {
 break
 }
 }
-if $jj == 2108 {
+if $jj == 2114 {
 $jj = 0
 }
 {}
@@ -402,9 +402,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71519, jxN71519) = JR.take_exc($h)
-$h = jhN71519
-var $l_e = jxN71519
+(jhN71549, jxN71549) = JR.take_exc($h)
+$h = jhN71549
+var $l_e = jxN71549
 _ = {
 ja48_0 = {
 (jh43, jv43) = JR.get_inherited($h, this, "GeographicMapCellPositionEventHandler", "logUtil")
@@ -446,7 +446,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2320 {
+if $jj == 2326 {
 $jj = 0
 }
 {}

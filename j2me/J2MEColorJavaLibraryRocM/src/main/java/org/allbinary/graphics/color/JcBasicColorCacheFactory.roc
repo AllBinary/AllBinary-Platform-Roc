@@ -52,7 +52,7 @@ return ($h, JNull)
     jm_BasicColorCacheFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicColorCacheFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67823 = {
+jrN67829 = {
 (jh6, jv6) = JR.get_static($h, "BasicColorCacheFactory", "instance")
 $h = jh6
 jv6
@@ -60,7 +60,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67823)
+return ($h, jrN67829)
     }
 
     jm_BasicColorCacheFactory_add_1 : Heap, JV, List(JV) -> (Heap, JV)

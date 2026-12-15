@@ -23,7 +23,7 @@ var $h = jh0
 var $h = jh0
 var $l_gameInfo = JR.arg(jargs, 0)
 var $l_maxLevel = JR.as_i(JR.arg(jargs, 1))
-jrN66634 = {
+jrN66636 = {
 ja5_1 = [{
 (jh1, jv1) = JR.call($h, $l_gameInfo, "getGameType_0", [])
 $h = jh1
@@ -48,14 +48,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66634)
+return ($h, jrN66636)
     }
 
     jm_GameInfoCopyFactory_getInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInfoCopyFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameInfo = JR.arg(jargs, 0)
-jrN66810 = {
+jrN66812 = {
 ja11_1 = [{
 (jh6, jv6) = JR.call($h, $l_gameInfo, "getGameType_0", [])
 $h = jh6
@@ -84,7 +84,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66810)
+return ($h, jrN66812)
     }
 
     jinit_GameInfoCopyFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

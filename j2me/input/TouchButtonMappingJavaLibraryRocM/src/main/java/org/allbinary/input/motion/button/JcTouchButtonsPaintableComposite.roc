@@ -176,7 +176,7 @@ jv21
 if JR.pend($h) {
 break
 }
-jcN70437 = JR.eq($l_motionGestureInput, {
+jcN70448 = JR.eq($l_motionGestureInput, {
 (jh22, jv22) = JR.get_field($h, $l_touchMotionGestureFactory, "RELEASED")
 $h = jh22
 jv22
@@ -184,7 +184,7 @@ jv22
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70437) {
+if JR.truth(jcN70448) {
 _ = {
 ja26_0 = {
 (jh23, jv23) = JR.get_field($h, this, "logUtil")
@@ -217,7 +217,7 @@ break
 }
 return ($h, JNull)
 }
-jcN70559 = (if JR.truth(JR.eq($l_motionGestureInput, {
+jcN70570 = (if JR.truth(JR.eq($l_motionGestureInput, {
 ja29_0 = {
 (jh28, jv28) = JR.call_static($h, "TouchMotionGestureFactory", "getInstance_0", [])
 $h = jh28
@@ -243,7 +243,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70559) {
+if JR.truth(jcN70570) {
 _ = {
 ja35_0 = {
 (jh32, jv32) = JR.get_field($h, this, "logUtil")
@@ -268,7 +268,7 @@ break
 }
 return ($h, JNull)
 }
-jcN70694 = JR.not({
+jcN70705 = JR.not({
 (jh36, jv36) = JR.get_field($h, this, "released")
 $h = jh36
 jv36
@@ -276,7 +276,7 @@ jv36
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70694) {
+if JR.truth(jcN70705) {
 _ = {
 ja40_0 = {
 (jh37, jv37) = JR.get_field($h, this, "logUtil")
@@ -392,9 +392,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71031, jxN71031) = JR.take_exc($h)
-$h = jhN71031
-var $l_e = jxN71031
+(jhN71042, jxN71042) = JR.take_exc($h)
+$h = jhN71042
+var $l_e = jxN71042
 _ = {
 ja61_0 = {
 (jh57, jv57) = JR.get_field($h, this, "logUtil")

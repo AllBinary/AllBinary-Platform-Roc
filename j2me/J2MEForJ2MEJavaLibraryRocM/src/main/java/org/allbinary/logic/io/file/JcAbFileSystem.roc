@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_AbFileSystem_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AbFileSystem_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68891 = {
+jrN68893 = {
 (jh7, jv7) = JR.get_static($h, "AbFileSystem", "instance")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68891)
+return ($h, jrN68893)
     }
 
     jm_AbFileSystem_isDirectoryOrFile_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -89,7 +89,7 @@ return ($h, JZ(Bool.False))
     jm_AbFileSystem_getFilesAsStringArrayForPath_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_currentDirPath = JR.arg(jargs, 0)
-jrN69175 = {
+jrN69177 = {
 ja9_0 = {
 (jh8, jv8) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh8
@@ -102,7 +102,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69175)
+return ($h, jrN69177)
     }
 
     jm_AbFileSystem_readAsString_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -117,7 +117,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69323 = {
+jrN69325 = {
 (jh11, jv11) = JR.call($h, this, "readAsString_2", [$l_fileName, $l_bytes])
 $h = jh11
 jv11
@@ -125,7 +125,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69323)
+return ($h, jrN69325)
     }
 
     jm_AbFileSystem_readAsString_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -133,7 +133,7 @@ return ($h, jrN69323)
 var $h = jh0
 var $l_fileName = JR.arg(jargs, 0)
 var $l_bytes = JR.arg(jargs, 1)
-jrN69414 = {
+jrN69416 = {
 ja13_0 = {
 (jh12, jv12) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh12
@@ -146,7 +146,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69414)
+return ($h, jrN69416)
     }
 
     jm_AbFileSystem_close_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -170,9 +170,9 @@ return ($h, JZ(Bool.True))
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69657, jxN69657) = JR.take_exc($h)
-$h = jhN69657
-var $l_e = jxN69657
+(jhN69659, jxN69659) = JR.take_exc($h)
+$h = jhN69659
+var $l_e = jxN69659
 _ = {
 ja20_0 = {
 (jh15, jv15) = JR.get_field($h, this, "logUtil")

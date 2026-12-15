@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_SpecialAnimation_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SpecialAnimation_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66993 = {
+jrN66996 = {
 (jh4, jv4) = JR.get_static($h, "SpecialAnimation", "NULL_SPECIAL_ANIMATION")
 $h = jh4
 jv4
@@ -47,7 +47,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66993)
+return ($h, jrN66996)
     }
 
     jm_SpecialAnimation_nextFrame_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -72,7 +72,7 @@ return ($h, JNull)
     jm_ColorFillBasePaintable_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ColorFillBasePaintable_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67409 = {
+jrN67411 = {
 (jh8, jv8) = JR.get_field($h, this, "basicColor")
 $h = jh8
 jv8
@@ -80,13 +80,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67409)
+return ($h, jrN67411)
     }
 
     jm_ColorFillBasePaintable_getColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ColorFillBasePaintable_getColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67469 = JR.as_i({
+jrN67471 = JR.as_i({
 (jh9, jv9) = JR.get_field($h, this, "colorP")
 $h = jh9
 jv9
@@ -94,7 +94,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67469)
+return ($h, jrN67471)
     }
 
     jm_ColorFillBasePaintable_setColor_1 : Heap, JV, List(JV) -> (Heap, JV)

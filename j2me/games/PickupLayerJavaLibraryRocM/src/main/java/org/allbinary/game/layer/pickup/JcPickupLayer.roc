@@ -189,7 +189,7 @@ return ($h, JNull)
     jm_PickupLayer_getPickedUpLayerInterfaceFactoryInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PickupLayer_getPickedUpLayerInterfaceFactoryInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73998 = {
+jrN74019 = {
 (jh20, jv20) = JR.get_field($h, this, "pickedUpLayerInterfaceFactoryInterface")
 $h = jh20
 jv20
@@ -197,7 +197,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73998)
+return ($h, jrN74019)
     }
 
     jm_PickupLayer_setPickedUp_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -217,7 +217,7 @@ return ($h, JNull)
     jm_PickupLayer_isDestroyed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PickupLayer_isDestroyed_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74112 = {
+jrN74133 = {
 (jh22, jv22) = JR.get_field($h, this, "destroyed")
 $h = jh22
 jv22
@@ -225,7 +225,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74112)
+return ($h, jrN74133)
     }
 
     jm_PickupLayer_setDestroyed_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -240,7 +240,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN74192 = {
+jcN74213 = {
 (jh24, jv24) = JR.call($h, this, "isDestroyed_0", [])
 $h = jh24
 jv24
@@ -248,7 +248,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74192) {
+if JR.truth(jcN74213) {
 _ = {
 ja26_0 = {
 (jh25, jv25) = JR.call_static($h, "DestroyedLayerProcessor", "getInstance_0", [])

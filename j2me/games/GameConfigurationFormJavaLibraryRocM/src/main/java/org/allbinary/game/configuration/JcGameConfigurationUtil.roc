@@ -92,7 +92,7 @@ return ($h, JNull)
     jm_GameConfigurationUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfigurationUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78626 = {
+jrN79015 = {
 (jh11, jv11) = JR.get_static($h, "GameConfigurationUtil", "instance")
 $h = jh11
 jv11
@@ -100,7 +100,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78626)
+return ($h, jrN79015)
     }
 
     jm_GameConfigurationUtil_change_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -515,7 +515,7 @@ jv68
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80342 = JR.eq($l_gameConfiguration, {
+jcN80731 = JR.eq($l_gameConfiguration, {
 (jh69, jv69) = JR.get_field($h, $l_gameConfigurationCentral, "CHALLENGE_LEVEL")
 $h = jh69
 jv69
@@ -523,7 +523,7 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80342) {
+if JR.truth(jcN80731) {
 _ = {
 ja73_0 = {
 (jh70, jv70) = JR.get_field($h, this, "logUtil")
@@ -641,7 +641,7 @@ jv87
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80727 = {
+jcN81116 = {
 (jh88, jv88) = JR.instance_of($h, $l_item, "GameConfigurationGauge")
 $h = jh88
 jv88
@@ -649,7 +649,7 @@ jv88
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80727) {
+if JR.truth(jcN81116) {
 var $l_gauge = $l_item
 var $l_name = {
 (jh89, jv89) = JR.call($h, $l_item, "getLabel_0", [])
@@ -667,7 +667,7 @@ jv90
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80899 = JR.eq($l_nextGameConfiguration, {
+jcN81288 = JR.eq($l_nextGameConfiguration, {
 (jh91, jv91) = JR.get_field($h, $l_gameConfigurationCentral, "COLLIDE_DAMAGE")
 $h = jh91
 jv91
@@ -675,7 +675,7 @@ jv91
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80899) {
+if JR.truth(jcN81288) {
 _ = {
 ja97_0 = $l_gauge
 ja97_2 = [JR.sub({
@@ -710,7 +710,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN80931 = JR.eq($l_nextGameConfiguration, {
+jcN81320 = JR.eq($l_nextGameConfiguration, {
 (jh98, jv98) = JR.get_field($h, $l_gameConfigurationCentral, "DURABILITY_CHALLENGE_LEVEL")
 $h = jh98
 jv98
@@ -718,7 +718,7 @@ jv98
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80931) {
+if JR.truth(jcN81320) {
 _ = {
 ja104_0 = $l_gauge
 ja104_2 = [JR.sub({
@@ -753,7 +753,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN80963 = JR.eq($l_nextGameConfiguration, {
+jcN81352 = JR.eq($l_nextGameConfiguration, {
 (jh105, jv105) = JR.get_field($h, $l_gameConfigurationCentral, "ATTACK_CHALLENGE_LEVEL")
 $h = jh105
 jv105
@@ -761,7 +761,7 @@ jv105
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80963) {
+if JR.truth(jcN81352) {
 _ = {
 ja111_0 = $l_gauge
 ja111_2 = [JR.sub({
@@ -796,7 +796,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN80995 = JR.eq($l_nextGameConfiguration, {
+jcN81384 = JR.eq($l_nextGameConfiguration, {
 (jh112, jv112) = JR.get_field($h, $l_gameConfigurationCentral, "SPEED_CHALLENGE_LEVEL")
 $h = jh112
 jv112
@@ -804,7 +804,7 @@ jv112
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80995) {
+if JR.truth(jcN81384) {
 _ = {
 ja118_0 = $l_gauge
 ja118_2 = [JR.sub({
@@ -845,7 +845,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 5780 {
+if $jj == 5914 {
 $jj = 0
 }
 {}
@@ -972,7 +972,7 @@ return ($h, JNull)
     jm_GameConfigurationUtil_getCompetitionValue_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfigurationUtil_getCompetitionValue_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN81897 = JR.as_i({
+jrN82286 = JR.as_i({
 (jh139, jv139) = JR.get_field($h, this, "COMPETITION_VALUE")
 $h = jh139
 jv139
@@ -980,7 +980,7 @@ jv139
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81897)
+return ($h, jrN82286)
     }
 
     jinit_GameConfigurationUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

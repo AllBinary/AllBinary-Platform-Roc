@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_TimeStampUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TimeStampUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66479 = {
+jrN66481 = {
 (jh3, jv3) = JR.get_static($h, "TimeStampUtil", "instance")
 $h = jh3
 jv3
@@ -42,18 +42,18 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66479)
+return ($h, jrN66481)
     }
 
     jm_TimeStampUtil_getAsString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TimeStampUtil_getAsString_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN66551 = {
+jtN66553 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN66551)
+$h = JR.throw($h, jtN66553)
 return ($h, JNull)
     }
 

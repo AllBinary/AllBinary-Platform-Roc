@@ -222,7 +222,7 @@ jv27
 if JR.pend($h) {
 break
 }
-jcN84829 = {
+jcN84868 = {
 (jh28, jv28) = JR.call($h, $l_platformKeyFactory, "isSubmission_1", [$l_input])
 $h = jh28
 jv28
@@ -230,7 +230,7 @@ jv28
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN84829) {
+if JR.truth(jcN84868) {
 _ = {
 (jh29, jv29) = JR.call($h, this, "submit_0", [])
 $h = jh29
@@ -257,9 +257,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN84927, jxN84927) = JR.take_exc($h)
-$h = jhN84927
-var $l_e = jxN84927
+(jhN84966, jxN84966) = JR.take_exc($h)
+$h = jhN84966
+var $l_e = jxN84966
 _ = {
 ja37_0 = {
 (jh32, jv32) = JR.get_inherited($h, this, "CustomTextBox", "logUtil")
@@ -367,7 +367,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN85331 = JR.not({
+jcN85370 = JR.not({
 (jh47, jv47) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh47
 jv47
@@ -375,7 +375,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85331) {
+if JR.truth(jcN85370) {
 _ = {
 ja49_0 = $l_graphics
 ja49_2 = [{
@@ -445,7 +445,7 @@ return ($h, JNull)
     jm_CustomTextBox_getTextFieldItem_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomTextBox_getTextFieldItem_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN85707 = {
+jrN85746 = {
 (jh56, jv56) = JR.get_field($h, this, "textFieldItem")
 $h = jh56
 jv56
@@ -453,7 +453,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85707)
+return ($h, jrN85746)
     }
 
     jinit_CustomTextBox_8 : Heap, JV, List(JV) -> (Heap, JV)

@@ -112,7 +112,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN74055 = JR.as_i({
+jrN74078 = JR.as_i({
 (jh12, jv12) = JR.call_inherited($h, this, "MineLayer", "getInitDamage_0", [])
 $h = jh12
 jv12
@@ -120,7 +120,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74055)
+return ($h, jrN74078)
     }
 
     jm_MineLayer_setDestroyed_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -135,7 +135,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN74149 = {
+jcN74172 = {
 (jh14, jv14) = JR.call_inherited($h, this, "MineLayer", "isDestroyed_0", [])
 $h = jh14
 jv14
@@ -143,7 +143,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74149) {
+if JR.truth(jcN74172) {
 _ = {
 ja16_0 = {
 (jh15, jv15) = JR.get_field($h, this, "viewPositionEventHandler")

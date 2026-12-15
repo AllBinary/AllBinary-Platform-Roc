@@ -35,7 +35,7 @@ var $h = jh0
     jm_DownGameKeyEventHandlerBase_addListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_playerGameInput = JR.arg(jargs, 0)
-jcN67815 = JR.not({
+jcN67821 = JR.not({
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "list")
 $h = jh3
@@ -48,7 +48,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67815) {
+if JR.truth(jcN67821) {
 _ = {
 ja6_0 = {
 (jh5, jv5) = JR.get_field($h, this, "list")
@@ -205,9 +205,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68391, jxN68391) = JR.take_exc($h)
-$h = jhN68391
-var $l_e = jxN68391
+(jhN68397, jxN68397) = JR.take_exc($h)
+$h = jhN68397
+var $l_e = jxN68397
 _ = {
 ja27_0 = {
 (jh22, jv22) = JR.get_inherited($h, this, "DownGameKeyEventHandlerBase", "logUtil")
@@ -404,9 +404,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69350, jxN69350) = JR.take_exc($h)
-$h = jhN69350
-var $l_e = jxN69350
+(jhN69356, jxN69356) = JR.take_exc($h)
+$h = jhN69356
+var $l_e = jxN69356
 _ = {
 ja51_0 = {
 (jh46, jv46) = JR.get_inherited($h, this, "DownGameKeyEventHandlerBase", "logUtil")
@@ -451,7 +451,7 @@ $l_index = JR.inc($l_index)
 if $jj == 1576 {
 $jj = 0
 }
-jrN69496 = {
+jrN69502 = {
 (jh52, jv52) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh52
 jv52
@@ -459,7 +459,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69496)
+return ($h, jrN69502)
     }
 
     jinit_DownGameKeyEventHandlerBase_0 : Heap, JV, List(JV) -> (Heap, JV)

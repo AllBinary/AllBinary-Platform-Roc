@@ -36,7 +36,7 @@ var $h = jh0
 var $h = jh0
 var $l_animationInterface = JR.arg(jargs, 0)
 var $l_weaponLayerCircularStaticPool = JR.arg(jargs, 1)
-jrN73282 = {
+jrN73304 = {
 ja7_1 = [$l_animationInterface, {
 (jh3, jv3) = JR.get_static($h, "AllBinaryLayer", "NULL_ALLBINARY_LAYER")
 $h = jh3
@@ -61,7 +61,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73282)
+return ($h, jrN73304)
     }
 
     jm_StraightMultiProjectileWeaponPart_processScore_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -144,7 +144,7 @@ var $l_next = JR.as_i(JR.neg($l_halfWidth))
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN74863 = JR.lt($l_index, {
+jcN74885 = JR.lt($l_index, {
 (jh17, jv17) = JR.get_field($h, this, "total")
 $h = jh17
 jv17
@@ -152,7 +152,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN74863) {
+if !JR.truth(jcN74885) {
 break
 }
 $l_sine = JR.as_j((JR.mul(JR.to_j($l_next), {

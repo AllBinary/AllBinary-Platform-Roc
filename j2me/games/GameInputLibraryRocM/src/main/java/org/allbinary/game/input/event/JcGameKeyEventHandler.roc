@@ -99,7 +99,7 @@ return ($h, JNull)
     jm_GameKeyEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68139 = {
+jrN68144 = {
 (jh13, jv13) = JR.get_static($h, "GameKeyEventHandler", "instance")
 $h = jh13
 jv13
@@ -107,7 +107,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68139)
+return ($h, jrN68144)
     }
 
     jm_GameKeyEventHandler_removeAllListeners_0 : Heap, JV, List(JV) -> (Heap, JV)

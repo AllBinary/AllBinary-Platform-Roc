@@ -229,7 +229,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior2_getNextUnvisitedPathGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior2_getNextUnvisitedPathGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82578 = {
+jrN82640 = {
 (jh32, jv32) = JR.get_field($h, this, "nextUnvisitedPathGeographicMapCellPosition")
 $h = jh32
 jv32
@@ -237,13 +237,13 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82578)
+return ($h, jrN82640)
     }
 
     jm_UnitWaypointBehavior2_isRunning_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior2_isRunning_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN82634 = {
+jcN82696 = {
 ja34_0 = {
 (jh33, jv33) = JR.get_field($h, this, "waypointPathRunnable")
 $h = jh33
@@ -256,7 +256,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82634) {
+if JR.truth(jcN82696) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -268,7 +268,7 @@ return ($h, JZ(Bool.False))
     jm_UnitWaypointBehavior2_processTick_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jcN82724 = {
+jcN82786 = {
 ja36_0 = {
 (jh35, jv35) = JR.get_field($h, this, "waypointPathRunnable")
 $h = jh35
@@ -281,8 +281,8 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82724) {
-jcN82751 = JR.ne({
+if JR.truth(jcN82786) {
+jcN82813 = JR.ne({
 (jh37, jv37) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "waypointPathsListP")
 $h = jh37
 jv37
@@ -294,7 +294,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82751) {
+if JR.truth(jcN82813) {
 _ = {
 ja40_0 = {
 (jh39, jv39) = JR.get_field($h, this, "waypointPathRunnable")
@@ -308,7 +308,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82831 = {
+jcN82893 = {
 (jh41, jv41) = JR.get_field($h, this, "waitingOnTargetPath")
 $h = jh41
 jv41
@@ -316,7 +316,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82831) {
+if JR.truth(jcN82893) {
 _ = {
 (jh42, jv42) = JR.call($h, this, "setTargetPath_0", [])
 $h = jh42
@@ -326,7 +326,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN82845 = {
+jcN82907 = {
 (jh43, jv43) = JR.get_field($h, this, "waitingOnWaypointPath")
 $h = jh43
 jv43
@@ -334,7 +334,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82845) {
+if JR.truth(jcN82907) {
 _ = {
 ja46_2 = [{
 ja45_0 = {
@@ -354,12 +354,12 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN82864 = {
+jtN82926 = {
 (jh47, jv47) = JR.new($h, "Exception", [JR.s("Should not happen")])
 $h = jh47
 jv47
 }
-$h = JR.throw($h, jtN82864)
+$h = JR.throw($h, jtN82926)
 return ($h, JNull)
 }
 }
@@ -375,7 +375,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82998 = JR.not({
+jcN83060 = JR.not({
 ja50_0 = {
 (jh49, jv49) = JR.get_field($h, this, "waypointPathRunnable")
 $h = jh49
@@ -388,7 +388,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82998) {
+if JR.truth(jcN83060) {
 _ = {
 (jh51, jv51) = JR.call($h, this, "processWaypoint_0", [])
 $h = jh51
@@ -400,7 +400,7 @@ return ($h, JNull)
 } else {
 return ($h, JNull)
 }
-jcN83058 = JR.not({
+jcN83120 = JR.not({
 ja53_0 = {
 (jh52, jv52) = JR.get_field($h, this, "waypointPathRunnable")
 $h = jh52
@@ -413,7 +413,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83058) {
+if JR.truth(jcN83120) {
 _ = {
 (jh54, jv54) = JR.call($h, this, "processTargeting_0", [])
 $h = jh54
@@ -425,7 +425,7 @@ return ($h, JNull)
 } else {
 return ($h, JNull)
 }
-jcN83118 = JR.not({
+jcN83180 = JR.not({
 ja56_0 = {
 (jh55, jv55) = JR.get_field($h, this, "waypointPathRunnable")
 $h = jh55
@@ -438,7 +438,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83118) {
+if JR.truth(jcN83180) {
 _ = {
 (jh57, jv57) = JR.call($h, this, "teleportIfNoProgress_0", [])
 $h = jh57
@@ -475,7 +475,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83324 = JR.eq($l_layerInterface, {
+jcN83386 = JR.eq($l_layerInterface, {
 (jh61, jv61) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentTargetLayerInterfaceP")
 $h = jh61
 jv61
@@ -483,7 +483,7 @@ jv61
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83324) {
+if JR.truth(jcN83386) {
 _ = {
 (jh62, jv62) = JR.call_inherited($h, this, "UnitWaypointBehavior2", "setCurrentTargetDistance_1", [$l_anotherTargetDistance])
 $h = jh62
@@ -566,7 +566,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83696 = (if JR.truth((if JR.truth({
+jcN83758 = (if JR.truth((if JR.truth({
 (jh73, jv73) = JR.call($h, this, "isWaypointListEmptyOrOnlyTargets_0", [])
 $h = jh73
 jv73
@@ -590,7 +590,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83696) {
+if JR.truth(jcN83758) {
 _ = {
 ja78_0 = {
 ja76_0 = {
@@ -623,7 +623,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN83783 = (if JR.truth({
+jcN83845 = (if JR.truth({
 (jh80, jv80) = JR.call($h, this, "isCloseRange_2", [$l_layerInterface, $l_anotherTargetDistance])
 $h = jh80
 jv80
@@ -639,7 +639,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83783) {
+if JR.truth(jcN83845) {
 _ = {
 ja84_0 = {
 ja82_0 = {
@@ -679,7 +679,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior2_teleportIfNoProgress_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior2_teleportIfNoProgress_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN84149 = (if JR.truth({
+jcN84211 = (if JR.truth({
 (jh86, jv86) = JR.call_inherited($h, this, "UnitWaypointBehavior2", "isTrackingWaypoint_0", [])
 $h = jh86
 jv86
@@ -705,8 +705,8 @@ jv89
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84149) {
-jcN84200 = (if JR.truth({
+if JR.truth(jcN84211) {
+jcN84262 = (if JR.truth({
 ja91_0 = {
 (jh90, jv90) = JR.get_field($h, this, "progressTimeDelayHelper")
 $h = jh90
@@ -731,7 +731,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84200) {
+if JR.truth(jcN84262) {
 _ = {
 ja96_0 = {
 (jh94, jv94) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "associatedAdvancedRTSGameLayer")
@@ -751,7 +751,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN84308 = {
+jcN84370 = {
 ja98_0 = {
 (jh97, jv97) = JR.call_inherited($h, this, "UnitWaypointBehavior2", "getCompleteTimeDelayHelper_0", [])
 $h = jh97
@@ -764,7 +764,7 @@ jv98
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84308) {
+if JR.truth(jcN84370) {
 var $l_geographicMapCellPosition = {
 ja103_0 = {
 ja100_0 = {
@@ -926,7 +926,7 @@ jv123
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84799 = (if JR.truth(JR.not({
+jcN84861 = (if JR.truth(JR.not({
 (jh124, jv124) = JR.call($h, this, "isCloseRange_2", [$l_layerInterface, $l_anotherTargetDistance])
 $h = jh124
 jv124
@@ -947,7 +947,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84799) {
+if JR.truth(jcN84861) {
 var $l_geographicMapCellPosition = {
 ja128_0 = {
 (jh127, jv127) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "associatedAdvancedRTSGameLayer")
@@ -998,7 +998,7 @@ jv133
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN85143 = JR.eq({
+jcN85205 = JR.eq({
 (jh134, jv134) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "waypointPathsListP")
 $h = jh134
 jv134
@@ -1006,7 +1006,7 @@ jv134
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85143) {
+if JR.truth(jcN85205) {
 _ = {
 ja136_2 = {
 (jh135, jv135) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentTargetLayerInterfaceP")
@@ -1021,7 +1021,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN85165 = JR.ne({
+jcN85227 = JR.ne({
 ja138_0 = {
 (jh137, jv137) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "waypointPathsListP")
 $h = jh137
@@ -1034,7 +1034,7 @@ jv138
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85165) {
+if JR.truth(jcN85227) {
 _ = {
 (jh139, jv139) = JR.call($h, this, "setTargetPath_0", [])
 $h = jh139
@@ -1052,7 +1052,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior2_setTargetPath_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior2_setTargetPath_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN85344 = JR.ne({
+jcN85406 = JR.ne({
 (jh140, jv140) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentTargetLayerInterfaceP")
 $h = jh140
 jv140
@@ -1064,8 +1064,8 @@ jv141
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85344) {
-jcN85384 = {
+if JR.truth(jcN85406) {
+jcN85446 = {
 ja143_0 = {
 (jh142, jv142) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentTargetLayerInterfaceP")
 $h = jh142
@@ -1078,7 +1078,7 @@ jv143
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85384) {
+if JR.truth(jcN85446) {
 _ = {
 ja147_0 = {
 ja145_0 = {
@@ -1149,7 +1149,7 @@ return ($h, JNull)
 }
 return ($h, JNull)
 }
-jcN85549 = JR.eq({
+jcN85611 = JR.eq({
 (jh156, jv156) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentTargetLayerInterfaceP")
 $h = jh156
 jv156
@@ -1166,7 +1166,7 @@ jv158
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85549) {
+if JR.truth(jcN85611) {
 _ = {
 ja162_0 = {
 ja160_0 = {
@@ -1315,7 +1315,7 @@ jv179
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86128 = {
+jcN86190 = {
 (jh180, jv180) = JR.call($h, $l_targetLayer, "isDestroyed_0", [])
 $h = jh180
 jv180
@@ -1323,7 +1323,7 @@ jv180
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86128) {
+if JR.truth(jcN86190) {
 _ = {
 ja187_0 = {
 ja182_0 = {
@@ -1393,7 +1393,7 @@ jv192
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86209 = {
+jcN86271 = {
 (jh193, jv193) = JR.call_inherited($h, this, "UnitWaypointBehavior2", "isTrackingWaypoint_0", [])
 $h = jh193
 jv193
@@ -1401,7 +1401,7 @@ jv193
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86209) {
+if JR.truth(jcN86271) {
 _ = {
 ja197_0 = {
 ja195_0 = {
@@ -1425,7 +1425,7 @@ jv197
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86618 = {
+jcN86680 = {
 (jh198, jv198) = JR.call($h, this, "visitIfAtMidPoint_1", [$l_geographicMapCellPosition])
 $h = jh198
 jv198
@@ -1433,7 +1433,7 @@ jv198
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86618) {
+if JR.truth(jcN86680) {
 _ = {
 ja202_0 = {
 ja200_0 = {
@@ -1458,7 +1458,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN86704 = (if JR.truth({
+jcN86766 = (if JR.truth({
 ja204_0 = {
 (jh203, jv203) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentGeographicMapCellHistoryP")
 $h = jh203
@@ -1483,7 +1483,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86704) {
+if JR.truth(jcN86766) {
 var $l_oldWaypointLayer = {
 (jh207, jv207) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentTargetLayerInterfaceP")
 $h = jh207
@@ -1576,7 +1576,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN86223 = (if JR.truth(JR.eq({
+jcN86285 = (if JR.truth(JR.eq({
 (jh223, jv223) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentTargetLayerInterfaceP")
 $h = jh223
 jv223
@@ -1592,7 +1592,7 @@ jv224
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86223) {
+if JR.truth(jcN86285) {
 var $l_list = {
 ja227_0 = {
 ja226_0 = {
@@ -1619,7 +1619,7 @@ jv228
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86373 = JR.eq({
+jcN86435 = JR.eq({
 (jh229, jv229) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "waypointPathsListP")
 $h = jh229
 jv229
@@ -1627,7 +1627,7 @@ jv229
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86373) {
+if JR.truth(jcN86435) {
 _ = {
 (jh230, jv230) = JR.set_field($h, this, "waitingOnWaypointPath", JZ(Bool.True))
 $h = jh230
@@ -1701,7 +1701,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior2_wander_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior2_wander_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN87187 = {
+jcN87249 = {
 ja241_0 = {
 (jh240, jv240) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentGeographicMapCellHistoryP")
 $h = jh240
@@ -1714,7 +1714,7 @@ jv241
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87187) {
+if JR.truth(jcN87249) {
 _ = {
 ja245_0 = {
 ja243_0 = {
@@ -1884,7 +1884,7 @@ jv268
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN87601 = (if JR.truth(JR.ne($l_geographicMapCellPosition, {
+jcN87663 = (if JR.truth(JR.ne($l_geographicMapCellPosition, {
 (jh269, jv269) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh269
 jv269
@@ -1900,7 +1900,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87601) {
+if JR.truth(jcN87663) {
 var $l_point = {
 (jh271, jv271) = JR.call($h, $l_geographicMapCellPosition, "getMidPoint_0", [])
 $h = jh271
@@ -1923,7 +1923,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 var $l_beyondMidPoint = JZ(Bool.True)
-jcN87797 = JR.eq({
+jcN87859 = JR.eq({
 (jh274, jv274) = JR.call($h, $l_geographicMapCellPosition, "getColumn_0", [])
 $h = jh274
 jv274
@@ -1940,9 +1940,9 @@ jv276
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87797) {
+if JR.truth(jcN87859) {
 } else {
-jcN87840 = JR.lt({
+jcN87902 = JR.lt({
 (jh277, jv277) = JR.call($h, $l_point, "getX_0", [])
 $h = jh277
 jv277
@@ -1954,8 +1954,8 @@ jv278
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87840) {
-jcN87982 = JR.lt(JR.add({
+if JR.truth(jcN87902) {
+jcN88044 = JR.lt(JR.add({
 (jh279, jv279) = JR.call($h, $l_unitLayer, "getXP_0", [])
 $h = jh279
 jv279
@@ -1971,11 +1971,11 @@ jv281
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87982) {
+if JR.truth(jcN88044) {
 $l_beyondMidPoint = JZ(Bool.False)
 }
 } else {
-jcN87885 = JR.gt(JR.add({
+jcN87947 = JR.gt(JR.add({
 (jh282, jv282) = JR.call($h, $l_unitLayer, "getXP_0", [])
 $h = jh282
 jv282
@@ -1991,12 +1991,12 @@ jv284
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87885) {
+if JR.truth(jcN87947) {
 $l_beyondMidPoint = JZ(Bool.False)
 }
 }
 }
-jcN88079 = JR.eq({
+jcN88141 = JR.eq({
 (jh285, jv285) = JR.call($h, $l_geographicMapCellPosition, "getRow_0", [])
 $h = jh285
 jv285
@@ -2013,9 +2013,9 @@ jv287
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88079) {
+if JR.truth(jcN88141) {
 } else {
-jcN88122 = JR.lt({
+jcN88184 = JR.lt({
 (jh288, jv288) = JR.call($h, $l_point, "getY_0", [])
 $h = jh288
 jv288
@@ -2027,8 +2027,8 @@ jv289
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88122) {
-jcN88264 = JR.lt(JR.add({
+if JR.truth(jcN88184) {
+jcN88326 = JR.lt(JR.add({
 (jh290, jv290) = JR.call($h, $l_unitLayer, "getYP_0", [])
 $h = jh290
 jv290
@@ -2044,11 +2044,11 @@ jv292
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88264) {
+if JR.truth(jcN88326) {
 $l_beyondMidPoint = JZ(Bool.False)
 }
 } else {
-jcN88167 = JR.gt(JR.add({
+jcN88229 = JR.gt(JR.add({
 (jh293, jv293) = JR.call($h, $l_unitLayer, "getYP_0", [])
 $h = jh293
 jv293
@@ -2064,13 +2064,13 @@ jv295
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88167) {
+if JR.truth(jcN88229) {
 $l_beyondMidPoint = JZ(Bool.False)
 }
 }
 }
 if JR.truth($l_beyondMidPoint) {
-jrN88377 = {
+jrN88439 = {
 ja297_0 = {
 (jh296, jv296) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentGeographicMapCellHistoryP")
 $h = jh296
@@ -2083,7 +2083,7 @@ jv297
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88377)
+return ($h, jrN88439)
 }
 }
 return ($h, JZ(Bool.False))
@@ -2137,7 +2137,7 @@ jv303
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN88598 = {
+jcN88660 = {
 (jh304, jv304) = JR.call($h, $l_layerInterface, "isDestroyed_0", [])
 $h = jh304
 jv304
@@ -2145,7 +2145,7 @@ jv304
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88598) {
+if JR.truth(jcN88660) {
 _ = {
 ja306_0 = {
 (jh305, jv305) = JR.call_inherited($h, this, "UnitWaypointBehavior2", "getPossibleTargetList_0", [])
@@ -2171,12 +2171,12 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 9324 {
+if $jj == 9330 {
 $jj = 0
 }
 {}
 }
-jcN88782 = JR.ne({
+jcN88844 = JR.ne({
 (jh308, jv308) = JR.get_field($h, this, "targetWithoutCachedPathLayerInterface")
 $h = jh308
 jv308
@@ -2188,7 +2188,7 @@ jv309
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88782) {
+if JR.truth(jcN88844) {
 _ = {
 (jh310, jv310) = JR.set_field($h, this, "waitingOnTargetPath", JZ(Bool.True))
 $h = jh310
@@ -2267,7 +2267,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior2_processTargeting_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior2_processTargeting_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN89029 = (if JR.truth(JR.ne({
+jcN89091 = (if JR.truth(JR.ne({
 (jh322, jv322) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentTargetLayerInterfaceP")
 $h = jh322
 jv322
@@ -2304,8 +2304,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN89029) {
-jcN89326 = {
+if JR.truth(jcN89091) {
+jcN89388 = {
 ja329_0 = {
 (jh328, jv328) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentTargetLayerInterfaceP")
 $h = jh328
@@ -2318,7 +2318,7 @@ jv329
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN89326) {
+if JR.truth(jcN89388) {
 _ = {
 ja333_0 = {
 ja331_0 = {
@@ -2391,7 +2391,7 @@ return ($h, JNull)
 }
 var $l_dx = JR.as_i(JI(0))
 var $l_dy = JR.as_i(JI(0))
-jcN89553 = {
+jcN89615 = {
 (jh342, jv342) = JR.call_inherited($h, this, "UnitWaypointBehavior2", "isTrackingWaypoint_0", [])
 $h = jh342
 jv342
@@ -2399,7 +2399,7 @@ jv342
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN89553) {
+if JR.truth(jcN89615) {
 _ = {
 (jh343, jv343) = JR.call($h, this, "updateCurrentPathGeographicMapCellPosition_0", [])
 $h = jh343
@@ -2615,7 +2615,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN89130 = {
+jcN89192 = {
 ja384_0 = {
 ja383_0 = {
 (jh382, jv382) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "associatedAdvancedRTSGameLayer")
@@ -2633,7 +2633,7 @@ jv384
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN89130) {
+if JR.truth(jcN89192) {
 _ = {
 (jh385, jv385) = JR.call($h, this, "wander_0", [])
 $h = jh385
@@ -2643,7 +2643,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN89165 = {
+jcN89227 = {
 ja387_0 = {
 (jh386, jv386) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "associatedAdvancedRTSGameLayer")
 $h = jh386
@@ -2656,7 +2656,7 @@ jv387
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN89165) {
+if JR.truth(jcN89227) {
 _ = {
 ja394_0 = {
 ja389_0 = {
@@ -2783,7 +2783,7 @@ jv407
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN90397 = JR.ne({
+jcN90459 = JR.ne({
 (jh408, jv408) = JR.call_inherited($h, this, "UnitWaypointBehavior2", "getCurrentPathGeographicMapCellPosition_0", [])
 $h = jh408
 jv408
@@ -2795,7 +2795,7 @@ jv409
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90397) {
+if JR.truth(jcN90459) {
 _ = {
 ja411_0 = {
 (jh410, jv410) = JR.get_field($h, this, "progressTimeDelayHelper")
@@ -2817,7 +2817,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior2_setWaypointPath_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_waypointLayer = JR.arg(jargs, 0)
-jcN90483 = JR.ne({
+jcN90545 = JR.ne({
 ja413_0 = {
 (jh412, jv412) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "waypointPathsListP")
 $h = jh412
@@ -2830,7 +2830,7 @@ jv413
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90483) {
+if JR.truth(jcN90545) {
 _ = {
 (jh414, jv414) = JR.call_inherited($h, this, "UnitWaypointBehavior2", "setCurrentTargetLayerInterface_1", [$l_waypointLayer])
 $h = jh414
@@ -2968,7 +2968,7 @@ jv434
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN90974 = {
+jcN91036 = {
 ja436_0 = {
 (jh435, jv435) = JR.get_field($h, this, "waypointPathRunnable")
 $h = jh435
@@ -2981,13 +2981,13 @@ jv436
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90974) {
-jtN91001 = {
+if JR.truth(jcN91036) {
+jtN91063 = {
 (jh437, jv437) = JR.new($h, "Exception", [JR.s("Should never be running here")])
 $h = jh437
 jv437
 }
-$h = JR.throw($h, jtN91001)
+$h = JR.throw($h, jtN91063)
 return ($h, JNull)
 }
 _ = {
@@ -3123,7 +3123,7 @@ jv458
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN91385 = JR.eq({
+jcN91447 = JR.eq({
 (jh459, jv459) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentTargetLayerInterfaceP")
 $h = jh459
 jv459
@@ -3131,7 +3131,7 @@ jv459
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN91385) {
+if JR.truth(jcN91447) {
 _ = {
 ja463_0 = {
 ja461_0 = {
@@ -3268,7 +3268,7 @@ jv478
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN91886 = JR.eq({
+jcN91948 = JR.eq({
 (jh479, jv479) = JR.call($h, $l_list, "size_0", [])
 $h = jh479
 jv479
@@ -3276,7 +3276,7 @@ jv479
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN91886) {
+if JR.truth(jcN91948) {
 return ($h, JZ(Bool.True))
 }
 _ = {
@@ -3300,7 +3300,7 @@ jv481
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN92015 = {
+jcN92077 = {
 (jh482, jv482) = JR.call($h, $l_layerInterface, "isWaypointListEmptyOrOnlyTargets_0", [])
 $h = jh482
 jv482
@@ -3308,12 +3308,12 @@ jv482
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN92015) {
+if JR.truth(jcN92077) {
 return ($h, JZ(Bool.False))
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 11122 {
+if $jj == 11128 {
 $jj = 0
 }
 {}
@@ -3326,7 +3326,7 @@ return ($h, JZ(Bool.True))
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
 var $l_targetDistance = JR.as_i(JR.arg(jargs, 1))
-jrN92186 = JR.lt($l_targetDistance, JR.add({
+jrN92248 = JR.lt($l_targetDistance, JR.add({
 (jh483, jv483) = JR.get_field($h, this, "closeRange")
 $h = jh483
 jv483
@@ -3338,7 +3338,7 @@ jv484
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92186)
+return ($h, jrN92248)
     }
 
     jm_UnitWaypointBehavior2_isInSensorRange_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3346,7 +3346,7 @@ return ($h, jrN92186)
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
 var $l_targetDistance = JR.as_i(JR.arg(jargs, 1))
-jrN92308 = JR.lt($l_targetDistance, JR.add({
+jrN92370 = JR.lt($l_targetDistance, JR.add({
 (jh485, jv485) = JR.get_field($h, this, "sensorRange")
 $h = jh485
 jv485
@@ -3358,7 +3358,7 @@ jv486
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92308)
+return ($h, jrN92370)
     }
 
     jm_UnitWaypointBehavior2_getCurrentTargetingStateString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3372,7 +3372,7 @@ jv487
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN92571 = JR.ne({
+jcN92633 = JR.ne({
 (jh488, jv488) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "currentTargetLayerInterfaceP")
 $h = jh488
 jv488
@@ -3384,7 +3384,7 @@ jv489
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN92571) {
+if JR.truth(jcN92633) {
 _ = {
 ja491_0 = $l_stringBuffer
 ja491_2 = [{
@@ -3493,7 +3493,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN92879 = {
+jrN92941 = {
 (jh506, jv506) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh506
 jv506
@@ -3501,14 +3501,14 @@ jv506
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92879)
+return ($h, jrN92941)
     }
 
     jm_UnitWaypointBehavior2_addWaypointFromUser_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior2_addWaypointFromUser_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_advancedRTSGameLayer = JR.arg(jargs, 0)
-jcN92940 = {
+jcN93002 = {
 (jh507, jv507) = JR.call($h, $l_advancedRTSGameLayer, "isDestroyed_0", [])
 $h = jh507
 jv507
@@ -3516,8 +3516,8 @@ jv507
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN92940) {
-jtN92964 = {
+if JR.truth(jcN93002) {
+jtN93026 = {
 ja509_1 = [{
 (jh508, jv508) = JR.concat($h, JR.s("Trying to add a dead: "), $l_advancedRTSGameLayer)
 $h = jh508
@@ -3527,7 +3527,7 @@ jv508
 $h = jh509
 jv509
 }
-$h = JR.throw($h, jtN92964)
+$h = JR.throw($h, jtN93026)
 return ($h, JNull)
 }
 _ = {
@@ -3595,7 +3595,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_allbinaryLayer = JR.arg(jargs, 0)
 var $l_cellPosition = JR.arg(jargs, 1)
-jcN94063 = JR.not({
+jcN94125 = JR.not({
 ja521_0 = {
 ja520_0 = {
 (jh519, jv519) = JR.get_field($h, this, "buildingSteeringVisitor")
@@ -3613,7 +3613,7 @@ jv521
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN94063) {
+if JR.truth(jcN94125) {
 _ = {
 ja524_0 = {
 ja523_0 = {
@@ -3651,7 +3651,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN94205 = JR.not({
+jcN94267 = JR.not({
 ja530_0 = {
 (jh528, jv528) = JR.call_inherited($h, this, "UnitWaypointBehavior2", "getSteeringVisitorList_0", [])
 $h = jh528
@@ -3669,7 +3669,7 @@ jv530
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN94205) {
+if JR.truth(jcN94267) {
 _ = {
 ja533_0 = {
 (jh531, jv531) = JR.call_inherited($h, this, "UnitWaypointBehavior2", "getSteeringVisitorList_0", [])
@@ -3697,7 +3697,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_allbinaryLayer = JR.arg(jargs, 0)
 var $l_cellPosition = JR.arg(jargs, 1)
-jrN94389 = {
+jrN94451 = {
 ja535_0 = {
 (jh534, jv534) = JR.get_inherited($h, this, "UnitWaypointBehavior2", "associatedAdvancedRTSGameLayer")
 $h = jh534
@@ -3710,7 +3710,7 @@ jv535
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN94389)
+return ($h, jrN94451)
     }
 
     jinit_UnitWaypointBehavior2_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3837,7 +3837,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN93335 = JR.gt({
+jcN93397 = JR.gt({
 ja551_0 = {
 (jh550, jv550) = JR.call_inherited($h, this, "UnitWaypointBehavior2_BuildingSteeringVisitor", "getList_0", [])
 $h = jh550
@@ -3850,7 +3850,7 @@ jv551
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN93335) {
+if JR.truth(jcN93397) {
 var $l_allbinaryLayer = {
 ja553_0 = {
 (jh552, jv552) = JR.call_inherited($h, this, "UnitWaypointBehavior2_BuildingSteeringVisitor", "getList_0", [])
@@ -3917,7 +3917,7 @@ jv561
 if JR.pend($h) {
 break
 }
-jrN93646 = {
+jrN93708 = {
 ja563_0 = {
 (jh562, jv562) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh562
@@ -3930,9 +3930,9 @@ jv563
 if JR.pend($h) {
 break
 }
-return ($h, jrN93646)
+return ($h, jrN93708)
 }
-jrN93677 = {
+jrN93739 = {
 ja565_0 = {
 (jh564, jv564) = JR.call_static($h, "BooleanFactory", "getInstance_0", [])
 $h = jh564
@@ -3945,9 +3945,9 @@ jv565
 if JR.pend($h) {
 break
 }
-return ($h, jrN93677)
+return ($h, jrN93739)
 }
-jrN93708 = {
+jrN93770 = {
 ja567_0 = {
 (jh566, jv566) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh566
@@ -3960,13 +3960,13 @@ jv567
 if JR.pend($h) {
 break
 }
-return ($h, jrN93708)
+return ($h, jrN93770)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN93740, jxN93740) = JR.take_exc($h)
-$h = jhN93740
-var $l_e = jxN93740
+(jhN93802, jxN93802) = JR.take_exc($h)
+$h = jhN93802
+var $l_e = jxN93802
 var $l_commonStrings = {
 (jh568, jv568) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh568
@@ -3989,7 +3989,7 @@ jv570
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN93852 = {
+jrN93914 = {
 ja572_0 = {
 (jh571, jv571) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh571
@@ -4002,7 +4002,7 @@ jv572
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN93852)
+return ($h, jrN93914)
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -4013,7 +4013,7 @@ return ($h, JNull)
     jm_UnitWaypointBehavior2_BuildingSteeringVisitor_getPositionList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitWaypointBehavior2_BuildingSteeringVisitor_getPositionList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN93963 = {
+jrN94025 = {
 (jh573, jv573) = JR.get_field($h, this, "positionList")
 $h = jh573
 jv573
@@ -4021,7 +4021,7 @@ jv573
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN93963)
+return ($h, jrN94025)
     }
 
     jinit_UnitWaypointBehavior2_BuildingSteeringVisitor_0 : Heap, JV, List(JV) -> (Heap, JV)

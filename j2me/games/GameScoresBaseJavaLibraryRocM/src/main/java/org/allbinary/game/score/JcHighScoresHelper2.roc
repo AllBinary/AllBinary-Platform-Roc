@@ -62,7 +62,7 @@ return ($h, JNull)
     jm_HighScoresHelper2_getSelectedHighScores_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScoresHelper2_getSelectedHighScores_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66752 = {
+jrN66753 = {
 (jh6, jv6) = JR.get_field($h, this, "selectedHighScores")
 $h = jh6
 jv6
@@ -70,7 +70,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66752)
+return ($h, jrN66753)
     }
 
     jm_HighScoresHelper2_setHighScoresArray_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -123,7 +123,7 @@ return ($h, JNull)
     jm_HighScoresHelper2_selectHighScores_0 = |jh0, this, jargs| {
 var $h = jh0
 var $jj = 0
-jcN66962 = JR.eq({
+jcN66963 = JR.eq({
 ja14_0 = {
 (jh13, jv13) = JR.get_inherited($h, this, "HighScoresHelper2", "highScoresArrayP")
 $h = jh13
@@ -136,7 +136,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66962) {
+if JR.truth(jcN66963) {
 _ = {
 ja16_2 = [{
 (jh15, jv15) = JR.call_static($h, "NullHighScoresSingletonFactory", "getInstance_0", [])
@@ -190,7 +190,7 @@ return ($h, JNull)
 }
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN67227 = (if JR.truth(JR.lt({
+jcN67228 = (if JR.truth(JR.lt({
 (jh23, jv23) = JR.call($h, $l_highScores, "getTotal_0", [])
 $h = jh23
 jv23
@@ -211,7 +211,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN67227) {
+if !JR.truth(jcN67228) {
 break
 }
 $l_highScores = {

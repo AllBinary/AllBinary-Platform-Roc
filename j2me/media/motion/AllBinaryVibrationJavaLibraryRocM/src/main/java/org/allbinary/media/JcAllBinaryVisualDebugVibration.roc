@@ -156,7 +156,7 @@ return ($h, JNull)
     jm_AllBinaryVisualDebugVibration_paint_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_graphics = JR.arg(jargs, 0)
-jcN70007 = {
+jcN70012 = {
 ja20_0 = {
 (jh19, jv19) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh19
@@ -169,7 +169,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70007) {
+if JR.truth(jcN70012) {
 _ = {
 ja23_0 = {
 (jh21, jv21) = JR.get_field($h, this, "timeDelayHelper")

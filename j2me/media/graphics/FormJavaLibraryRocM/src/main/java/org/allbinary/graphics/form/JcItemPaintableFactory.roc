@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ItemPaintableFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ItemPaintableFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69865 = {
+jrN69874 = {
 (jh3, jv3) = JR.get_static($h, "ItemPaintableFactory", "instance")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69865)
+return ($h, jrN69874)
     }
 
     jm_ItemPaintableFactory_getInstanceItemPaintable_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ItemPaintableFactory_getInstanceItemPaintable_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_paintableForm = JR.arg(jargs, 0)
-jrN69919 = {
+jrN69928 = {
 (jh4, jv4) = JR.get_static($h, "ItemPaintableFactory", "instance")
 $h = jh4
 jv4
@@ -57,7 +57,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69919)
+return ($h, jrN69928)
     }
 
     jinit_ItemPaintableFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

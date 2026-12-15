@@ -52,12 +52,12 @@ var $l_specialMessage = JR.arg(jargs, 0)
 var $l_anyType = JR.arg(jargs, 1)
 var $l_functionName = JR.arg(jargs, 2)
 var $l_exception = JR.arg(jargs, 3)
-jtN66405 = {
+jtN66407 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN66405)
+$h = JR.throw($h, jtN66407)
 return ($h, JNull)
     }
 
@@ -68,12 +68,12 @@ var $l_specialMessage = JR.arg(jargs, 0)
 var $l_className = JR.arg(jargs, 1)
 var $l_functionName = JR.arg(jargs, 2)
 var $l_exception = JR.arg(jargs, 3)
-jtN66549 = {
+jtN66551 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN66549)
+$h = JR.throw($h, jtN66551)
 return ($h, JNull)
     }
 

@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_LockableFeatureFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LockableFeatureFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66356 = {
+jrN66358 = {
 (jh5, jv5) = JR.get_static($h, "LockableFeatureFactory", "instance")
 $h = jh5
 jv5
@@ -55,13 +55,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66356)
+return ($h, jrN66358)
     }
 
     jm_LockableFeatureFactory_getList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LockableFeatureFactory_getList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66460 = {
+jrN66462 = {
 (jh6, jv6) = JR.get_field($h, this, "list")
 $h = jh6
 jv6
@@ -69,7 +69,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66460)
+return ($h, jrN66462)
     }
 
     jinit_LockableFeatureFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

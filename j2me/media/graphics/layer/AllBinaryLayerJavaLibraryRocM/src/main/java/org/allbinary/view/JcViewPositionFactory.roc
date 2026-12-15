@@ -21,7 +21,7 @@ var $h = jh0
     jm_ViewPositionFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPositionFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66709 = {
+jrN66712 = {
 (jh1, jv1) = JR.call_static($h, "ViewPosition", "getInstanceD_0", [])
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66709)
+return ($h, jrN66712)
     }
 
     jinit_ViewPositionFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

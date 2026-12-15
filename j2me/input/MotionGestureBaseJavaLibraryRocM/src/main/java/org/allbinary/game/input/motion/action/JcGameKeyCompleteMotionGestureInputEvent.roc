@@ -78,7 +78,7 @@ var $h = jh0
     jm_GameKeyCompleteMotionGestureInputEvent_getSourceId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyCompleteMotionGestureInputEvent_getSourceId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68425 = JR.as_i({
+jrN68434 = JR.as_i({
 (jh10, jv10) = JR.get_field($h, this, "SOURCE_ID")
 $h = jh10
 jv10
@@ -86,7 +86,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68425)
+return ($h, jrN68434)
     }
 
     jm_GameKeyCompleteMotionGestureInputEvent_update_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -148,9 +148,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68602, jxN68602) = JR.take_exc($h)
-$h = jhN68602
-var $l_e = jxN68602
+(jhN68611, jxN68611) = JR.take_exc($h)
+$h = jhN68611
+var $l_e = jxN68611
 var $l_commonStrings = {
 (jh20, jv20) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh20
@@ -206,7 +206,7 @@ return ($h, JNull)
     jm_GameKeyCompleteMotionGestureInputEvent_getGameKeyEvent_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyCompleteMotionGestureInputEvent_getGameKeyEvent_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68849 = {
+jrN68858 = {
 (jh26, jv26) = JR.get_field($h, this, "gameKeyEvent")
 $h = jh26
 jv26
@@ -214,7 +214,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68849)
+return ($h, jrN68858)
     }
 
     jm_GameKeyCompleteMotionGestureInputEvent_setGameKey_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -235,7 +235,7 @@ return ($h, JNull)
     jm_GameKeyCompleteMotionGestureInputEvent_getGameKey_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyCompleteMotionGestureInputEvent_getGameKey_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68967 = {
+jrN68976 = {
 (jh28, jv28) = JR.get_field($h, this, "gameKey")
 $h = jh28
 jv28
@@ -243,7 +243,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68967)
+return ($h, jrN68976)
     }
 
     jinit_GameKeyCompleteMotionGestureInputEvent_3 : Heap, JV, List(JV) -> (Heap, JV)

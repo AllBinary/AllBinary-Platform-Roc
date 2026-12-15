@@ -52,7 +52,7 @@ var $l_sequenceArray = JR.arg(jargs, 1)
 var $l_width = JR.as_i(JR.arg(jargs, 2))
 var $l_height = JR.as_i(JR.arg(jargs, 3))
 var $l_animationBehaviorFactory = JR.arg(jargs, 4)
-jrN71555 = {
+jrN71561 = {
 (jh5, jv5) = JR.new($h, "BaseImageAnimationFactory", [$l_image, $l_sequenceArray, $l_width, $l_height, JI(0), JI(0), $l_animationBehaviorFactory])
 $h = jh5
 jv5
@@ -60,14 +60,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71555)
+return ($h, jrN71561)
     }
 
     jm_BaseImageAnimationFactory_getInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseImageAnimationFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_instanceId = JR.as_i(JR.arg(jargs, 0))
-jrN72469 = {
+jrN72475 = {
 ja7_0 = {
 (jh6, jv6) = JR.call_static($h, "NullAnimationFactory", "getFactoryInstance_0", [])
 $h = jh6
@@ -80,13 +80,13 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72469)
+return ($h, jrN72475)
     }
 
     jm_BaseImageAnimationFactory_getImage_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseImageAnimationFactory_getImage_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72583 = {
+jrN72589 = {
 (jh8, jv8) = JR.get_field($h, this, "image")
 $h = jh8
 jv8
@@ -94,13 +94,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72583)
+return ($h, jrN72589)
     }
 
     jm_BaseImageAnimationFactory_getSequenceArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseImageAnimationFactory_getSequenceArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72632 = {
+jrN72638 = {
 (jh9, jv9) = JR.get_field($h, this, "sequenceArray")
 $h = jh9
 jv9
@@ -108,7 +108,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72632)
+return ($h, jrN72638)
     }
 
     jm_BaseImageAnimationFactory_setInitialScale_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -123,7 +123,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72710 = {
+jcN72716 = {
 ja12_0 = {
 (jh11, jv11) = JR.get_field($h, this, "scaleProperties")
 $h = jh11
@@ -136,7 +136,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72710) {
+if JR.truth(jcN72716) {
 _ = {
 ja18_0 = {
 (jh13, jv13) = JR.get_field($h, this, "scaleProperties")
@@ -209,7 +209,7 @@ return ($h, JNull)
     jm_BaseImageAnimationFactory_getAnimationFactoryInitializationVisitorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseImageAnimationFactory_getAnimationFactoryInitializationVisitorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72976 = {
+jrN72982 = {
 (jh25, jv25) = JR.get_field($h, this, "animationFactoryInitializationVisitor")
 $h = jh25
 jv25
@@ -217,13 +217,13 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72976)
+return ($h, jrN72982)
     }
 
     jm_BaseImageAnimationFactory_getScalePropertiesP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseImageAnimationFactory_getScalePropertiesP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73025 = {
+jrN73031 = {
 (jh26, jv26) = JR.get_field($h, this, "scaleProperties")
 $h = jh26
 jv26
@@ -231,7 +231,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73025)
+return ($h, jrN73031)
     }
 
     jm_BaseImageAnimationFactory_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -341,7 +341,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN73416 = {
+jrN73422 = {
 (jh42, jv42) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh42
 jv42
@@ -349,7 +349,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73416)
+return ($h, jrN73422)
     }
 
     jinit_BaseImageAnimationFactory_7 : Heap, JV, List(JV) -> (Heap, JV)

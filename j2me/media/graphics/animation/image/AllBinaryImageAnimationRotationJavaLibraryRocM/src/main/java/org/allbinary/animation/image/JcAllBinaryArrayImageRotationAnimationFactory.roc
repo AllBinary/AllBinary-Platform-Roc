@@ -333,7 +333,7 @@ $jj = 0
 }
 {}
 }
-jcN74621 = (if JR.truth(JR.ne({
+jcN74634 = (if JR.truth(JR.ne({
 ja48_0 = {
 (jh47, jv47) = JR.get_inherited($h, this, "AllBinaryArrayImageRotationAnimationFactory", "animationFactoryInitializationVisitor")
 $h = jh47
@@ -359,7 +359,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74621) {
+if JR.truth(jcN74634) {
 _ = {
 ja52_0 = {
 (jh51, jv51) = JR.get_inherited($h, this, "AllBinaryArrayImageRotationAnimationFactory", "animationFactoryImageScaleUtil")
@@ -373,7 +373,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN74846 = {
+jrN74859 = {
 ja63_1 = [$l_scaledImageArray, {
 ja54_2 = [JR.to_s({
 (jh53, jv53) = JR.call($h, this, "getAngleIncrement_0", [])
@@ -427,9 +427,9 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74846)
+return ($h, jrN74859)
 } else {
-jrN74690 = {
+jrN74703 = {
 ja70_1 = [$l_scaledImageArray, {
 ja65_2 = [JR.to_s({
 (jh64, jv64) = JR.call($h, this, "getAngleIncrement_0", [])
@@ -465,7 +465,7 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74690)
+return ($h, jrN74703)
 }
 ($h, JNull)
     }
@@ -488,7 +488,7 @@ return ($h, JNull)
     jm_AllBinaryArrayImageRotationAnimationFactory_getAngleIncrement_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryArrayImageRotationAnimationFactory_getAngleIncrement_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN75163 = JR.as_i({
+jrN75176 = JR.as_i({
 (jh72, jv72) = JR.get_field($h, this, "angleIncrement")
 $h = jh72
 jv72
@@ -496,7 +496,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75163)
+return ($h, jrN75176)
     }
 
     jinit_AllBinaryArrayImageRotationAnimationFactory_5 : Heap, JV, List(JV) -> (Heap, JV)

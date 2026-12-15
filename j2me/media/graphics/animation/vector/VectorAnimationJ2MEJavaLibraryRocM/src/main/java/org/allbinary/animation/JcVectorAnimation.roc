@@ -148,7 +148,7 @@ $jj = 0
 }
 {}
 }
-jrN69371 = {
+jrN69376 = {
 (jh19, jv19) = JR.new($h, "VectorAnimation", [$l_currentPoints, $l_basicColor, $l_animationBehavior])
 $h = jh19
 jv19
@@ -156,7 +156,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69371)
+return ($h, jrN69376)
     }
 
     jm_VectorAnimation_setBasicColorP_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -164,7 +164,7 @@ return ($h, jrN69371)
 var $h = jh0
 var $l_basicColor = JR.arg(jargs, 0)
 var $l_changed = JZ(Bool.False)
-jcN69850 = (if JR.truth(JR.eq({
+jcN69855 = (if JR.truth(JR.eq({
 (jh20, jv20) = JR.call($h, this, "getBasicColorP_0", [])
 $h = jh20
 jv20
@@ -189,7 +189,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69850) {
+if JR.truth(jcN69855) {
 $l_changed = JZ(Bool.True)
 }
 _ = {
@@ -218,7 +218,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_basicColor = JR.arg(jargs, 0)
 var $l_changed = JZ(Bool.False)
-jcN70100 = (if JR.truth(JR.eq({
+jcN70105 = (if JR.truth(JR.eq({
 (jh26, jv26) = JR.call_inherited($h, this, "VectorAnimation", "getChangeBasicColor_0", [])
 $h = jh26
 jv26
@@ -243,7 +243,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70100) {
+if JR.truth(jcN70105) {
 $l_changed = JZ(Bool.True)
 }
 _ = {
@@ -272,7 +272,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_alpha = JR.as_i(JR.arg(jargs, 0))
 var $l_changed = JZ(Bool.False)
-jcN70354 = JR.ne({
+jcN70359 = JR.ne({
 (jh32, jv32) = JR.get_inherited($h, this, "VectorAnimation", "alphaP")
 $h = jh32
 jv32
@@ -280,7 +280,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70354) {
+if JR.truth(jcN70359) {
 $l_changed = JZ(Bool.True)
 }
 _ = {
@@ -329,7 +329,7 @@ var $h = jh0
     jm_VectorAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorAnimation_getAnimationSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70704 = JR.as_i({
+jrN70709 = JR.as_i({
 (jh35, jv35) = JR.call($h, this, "getSize_0", [])
 $h = jh35
 jv35
@@ -337,13 +337,13 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70704)
+return ($h, jrN70709)
     }
 
     jm_VectorAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorAnimation_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70767 = JR.as_i({
+jrN70772 = JR.as_i({
 ja37_0 = {
 (jh36, jv36) = JR.get_field($h, this, "currentPoints")
 $h = jh36
@@ -356,7 +356,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70767)
+return ($h, jrN70772)
     }
 
     jm_VectorAnimation_setSequence_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -369,7 +369,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_VectorAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70887 = {
+jrN70892 = {
 (jh38, jv38) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh38
 jv38
@@ -377,7 +377,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70887)
+return ($h, jrN70892)
     }
 
     jm_VectorAnimation_nextFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -536,9 +536,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71714, jxN71714) = JR.take_exc($h)
-$h = jhN71714
-var $l_e = jxN71714
+(jhN71719, jxN71719) = JR.take_exc($h)
+$h = jhN71719
+var $l_e = jxN71719
 _ = {
 ja58_0 = {
 (jh55, jv55) = JR.get_inherited($h, this, "VectorAnimation", "logUtil")
@@ -607,7 +607,7 @@ return ($h, JNull)
     jm_VectorAnimation_getFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorAnimation_getFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72065 = JR.as_i({
+jrN72070 = JR.as_i({
 ja64_0 = {
 (jh63, jv63) = JR.get_field($h, this, "circularIndexUtil")
 $h = jh63
@@ -620,7 +620,7 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72065)
+return ($h, jrN72070)
     }
 
     jm_VectorAnimation_setFrame_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -647,7 +647,7 @@ return ($h, JNull)
     jm_VectorAnimation_getPoints_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_frame = JR.as_i(JR.arg(jargs, 0))
-jrN72211 = {
+jrN72216 = {
 ja68_0 = {
 (jh67, jv67) = JR.get_field($h, this, "currentPoints")
 $h = jh67
@@ -660,7 +660,7 @@ jv68
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72211)
+return ($h, jrN72216)
     }
 
     jm_VectorAnimation_setPoints_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -699,7 +699,7 @@ return ($h, JNull)
     jm_VectorAnimation_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorAnimation_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72440 = {
+jrN72445 = {
 (jh73, jv73) = JR.call_super($h, "IndexedAnimation", this, "getBasicColorP_0", [])
 $h = jh73
 jv73
@@ -707,7 +707,7 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72440)
+return ($h, jrN72445)
     }
 
     jinit_VectorAnimation_3 : Heap, JV, List(JV) -> (Heap, JV)

@@ -21,7 +21,7 @@ var $h = jh0
     jm_DestroyEventFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DestroyEventFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN81563 = {
+jrN81595 = {
 ja2_1 = [{
 (jh1, jv1) = JR.get_field($h, this, "combatGameCanvas")
 $h = jh1
@@ -34,7 +34,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81563)
+return ($h, jrN81595)
     }
 
     jinit_DestroyEventFactory_1 : Heap, JV, List(JV) -> (Heap, JV)

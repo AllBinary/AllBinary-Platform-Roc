@@ -138,7 +138,7 @@ return ($h, JZ(Bool.False))
     jm_Animation_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Animation_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68190 = {
+jrN68192 = {
 (jh14, jv14) = JR.get_field($h, this, "basicColor")
 $h = jh14
 jv14
@@ -146,7 +146,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68190)
+return ($h, jrN68192)
     }
 
     jm_Animation_setBasicColorP_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -192,7 +192,7 @@ var $l_basicColor = JR.arg(jargs, 0)
     jm_Animation_getChangeBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Animation_getChangeBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68406 = {
+jrN68408 = {
 (jh19, jv19) = JR.get_field($h, this, "changeBasicColorP")
 $h = jh19
 jv19
@@ -200,7 +200,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68406)
+return ($h, jrN68408)
     }
 
     jm_Animation_changeBasicColor_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -239,7 +239,7 @@ return ($h, JNull)
     jm_Animation_getChangeColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Animation_getChangeColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68574 = JR.as_i({
+jrN68576 = JR.as_i({
 (jh24, jv24) = JR.get_field($h, this, "changeColorP")
 $h = jh24
 jv24
@@ -247,13 +247,13 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68574)
+return ($h, jrN68576)
     }
 
     jm_Animation_getColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Animation_getColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68615 = JR.as_i({
+jrN68617 = JR.as_i({
 (jh25, jv25) = JR.get_field($h, this, "colorP")
 $h = jh25
 jv25
@@ -261,7 +261,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68615)
+return ($h, jrN68617)
     }
 
     jm_Animation_setScale_2 : Heap, JV, List(JV) -> (Heap, JV)

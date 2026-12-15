@@ -242,9 +242,9 @@ return ($h, $l_list)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN70039, jxN70039) = JR.take_exc($h)
-$h = jhN70039
-var $l_e = jxN70039
+(jhN70077, jxN70077) = JR.take_exc($h)
+$h = jhN70077
+var $l_e = jxN70077
 _ = {
 ja45_0 = {
 (jh40, jv40) = JR.get_field($h, this, "logUtil")
@@ -277,7 +277,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN70122 = {
+jrN70160 = {
 ja47_0 = {
 (jh46, jv46) = JR.call_static($h, "BasicArrayListUtil", "getInstance_0", [])
 $h = jh46
@@ -290,7 +290,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70122)
+return ($h, jrN70160)
 }
 if JR.pend($h) {
 return ($h, JNull)

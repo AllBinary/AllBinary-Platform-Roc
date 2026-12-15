@@ -197,7 +197,7 @@ return ($h, JNull)
     jm_VelocityWidget_get_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VelocityWidget_get_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70729 = JR.as_i({
+jrN70733 = JR.as_i({
 (jh29, jv29) = JR.get_field($h, this, "velocity")
 $h = jh29
 jv29
@@ -205,7 +205,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70729)
+return ($h, jrN70733)
     }
 
     jm_VelocityWidget_add_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -248,7 +248,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70915 = JR.gt({
+jcN70919 = JR.gt({
 (jh34, jv34) = JR.get_field($h, this, "velocity")
 $h = jh34
 jv34
@@ -260,7 +260,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70915) {
+if JR.truth(jcN70919) {
 _ = {
 (jh36, jv36) = JR.set_field($h, this, "velocity", JR.as_i(JI(0)))
 $h = jh36
@@ -270,7 +270,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN70977 = JR.ne($l_lastVelocity, {
+jcN70981 = JR.ne($l_lastVelocity, {
 (jh37, jv37) = JR.get_field($h, this, "velocity")
 $h = jh37
 jv37
@@ -278,7 +278,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70977) {
+if JR.truth(jcN70981) {
 _ = {
 ja41_2 = {
 ja40_0 = {
@@ -302,7 +302,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71075 = {
+jcN71079 = {
 ja43_0 = {
 (jh42, jv42) = JR.call_static($h, "OpenGLFeatureUtil", "getInstance_0", [])
 $h = jh42
@@ -315,7 +315,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71075) {
+if JR.truth(jcN71079) {
 _ = {
 ja46_2 = JR.as_i(JR.add({
 ja45_0 = {

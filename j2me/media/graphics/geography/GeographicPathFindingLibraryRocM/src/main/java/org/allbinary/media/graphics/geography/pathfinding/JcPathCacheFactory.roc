@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_PathCacheFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PathCacheFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68192 = {
+jrN68242 = {
 (jh8, jv8) = JR.get_static($h, "PathCacheFactory", "pathFactory")
 $h = jh8
 jv8
@@ -73,13 +73,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68192)
+return ($h, jrN68242)
     }
 
     jm_PathCacheFactory_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PathCacheFactory_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68246 = JR.as_i({
+jrN68296 = JR.as_i({
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "hashtable")
 $h = jh9
@@ -92,7 +92,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68246)
+return ($h, jrN68296)
     }
 
     jm_PathCacheFactory_add_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -152,7 +152,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68522 = JR.gt({
+jcN68572 = JR.gt({
 ja18_0 = {
 (jh17, jv17) = JR.get_field($h, this, "hashtable")
 $h = jh17
@@ -165,13 +165,13 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68522) {
-jtN68558 = {
+if JR.truth(jcN68572) {
+jtN68608 = {
 (jh19, jv19) = JR.new($h, "Exception", [JR.s("Did not clear")])
 $h = jh19
 jv19
 }
-$h = JR.throw($h, jtN68558)
+$h = JR.throw($h, jtN68608)
 return ($h, JNull)
 }
 ($h, JNull)

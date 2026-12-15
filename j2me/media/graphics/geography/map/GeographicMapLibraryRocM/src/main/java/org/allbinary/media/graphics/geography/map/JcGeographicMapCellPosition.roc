@@ -21,7 +21,7 @@ var $h = jh0
     jm_GeographicMapCellPosition_getPoint_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPosition_getPoint_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66769 = {
+jrN66771 = {
 (jh1, jv1) = JR.get_field($h, this, "point")
 $h = jh1
 jv1
@@ -29,13 +29,13 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66769)
+return ($h, jrN66771)
     }
 
     jm_GeographicMapCellPosition_getMidPoint_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPosition_getMidPoint_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66814 = {
+jrN66816 = {
 (jh2, jv2) = JR.get_field($h, this, "midPoint")
 $h = jh2
 jv2
@@ -43,7 +43,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66814)
+return ($h, jrN66816)
     }
 
     jm_GeographicMapCellPosition_setMidPoint_1 : Heap, JV, List(JV) -> (Heap, JV)

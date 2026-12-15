@@ -21,7 +21,7 @@ var $h = jh0
     jm_VehicleFrictionProperties_getTireFrictionNominator_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VehicleFrictionProperties_getTireFrictionNominator_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66155 = JR.as_i({
+jrN66156 = JR.as_i({
 (jh1, jv1) = JR.get_field($h, this, "TIRE_FRICTION_NOMINATOR")
 $h = jh1
 jv1
@@ -29,13 +29,13 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66155)
+return ($h, jrN66156)
     }
 
     jm_VehicleFrictionProperties_getBrakeFrictionNominator_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VehicleFrictionProperties_getBrakeFrictionNominator_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66196 = JR.as_i({
+jrN66197 = JR.as_i({
 (jh2, jv2) = JR.get_field($h, this, "BRAKE_FRICTION_NOMINATOR")
 $h = jh2
 jv2
@@ -43,13 +43,13 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66196)
+return ($h, jrN66197)
     }
 
     jm_VehicleFrictionProperties_getAirFrictionNominator_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VehicleFrictionProperties_getAirFrictionNominator_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66237 = JR.as_i({
+jrN66238 = JR.as_i({
 (jh3, jv3) = JR.get_field($h, this, "AIR_FRICTION_NOMINATOR")
 $h = jh3
 jv3
@@ -57,13 +57,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66237)
+return ($h, jrN66238)
     }
 
     jm_VehicleFrictionProperties_getCrashFrictionNominator_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VehicleFrictionProperties_getCrashFrictionNominator_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66278 = JR.as_i({
+jrN66279 = JR.as_i({
 (jh4, jv4) = JR.get_field($h, this, "CRASH_FRICTION_NOMINATOR")
 $h = jh4
 jv4
@@ -71,7 +71,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66278)
+return ($h, jrN66279)
     }
 
     jinit_VehicleFrictionProperties_4 : Heap, JV, List(JV) -> (Heap, JV)

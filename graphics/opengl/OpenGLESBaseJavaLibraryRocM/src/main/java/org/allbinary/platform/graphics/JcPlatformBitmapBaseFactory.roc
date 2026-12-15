@@ -35,7 +35,7 @@ return ($h, JNull)
     jm_PlatformBitmapBaseFactory_createBitmap_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_image = JR.arg(jargs, 0)
-jrN70156 = {
+jrN70161 = {
 (jh3, jv3) = JR.get_static($h, "PlatformBitmapBase", "NULL_PLATFORM_BITMAP_BASE")
 $h = jh3
 jv3
@@ -43,7 +43,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70156)
+return ($h, jrN70161)
     }
 
     jinit_PlatformBitmapBaseFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -110,7 +110,7 @@ jv14
 if JR.pend($h) {
 break
 }
-jcN68134 = (if JR.truth(JR.gt($l_scale, JI(1))) {
+jcN68135 = (if JR.truth(JR.gt($l_scale, JI(1))) {
 JR.lt(JR.sub($l_scale, JI(1)), {
 (jh15, jv15) = JR.alen($h, $l_SIZE)
 $h = jh15
@@ -122,7 +122,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN68134) {
+if JR.truth(jcN68135) {
 _ = {
 ja17_2 = [$l_ROOT, {
 (jh16, jv16) = JR.aget($h, $l_SIZE, JR.sub($l_scale, JI(1)))
@@ -137,7 +137,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jtN68202 = {
+jtN68203 = {
 ja22_1 = [{
 ja21_0 = {
 ja20_0 = {
@@ -162,15 +162,15 @@ jv21
 $h = jh22
 jv22
 }
-$h = JR.throw($h, jtN68202)
+$h = JR.throw($h, jtN68203)
 break
 }
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68344, jxN68344) = JR.take_exc($h)
-$h = jhN68344
-var $l_e = jxN68344
+(jhN68345, jxN68345) = JR.take_exc($h)
+$h = jhN68345
+var $l_e = jxN68345
 var $l_commonStrings = {
 (jh23, jv23) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh23
@@ -401,7 +401,7 @@ return ($h, JNull)
     jm_BasicGameResources_getString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGameResources_getString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69195 = {
+jrN69196 = {
 ja58_0 = {
 (jh57, jv57) = JR.call_static($h, "GameGraphicsResourceUtil", "getInstance_0", [])
 $h = jh57
@@ -414,7 +414,7 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69195)
+return ($h, jrN69196)
     }
 
     jinit_BasicGameResources_0 : Heap, JV, List(JV) -> (Heap, JV)

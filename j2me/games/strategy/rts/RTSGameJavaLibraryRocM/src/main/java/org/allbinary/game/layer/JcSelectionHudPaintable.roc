@@ -314,7 +314,7 @@ var $h = jh0
     jm_SelectionHudPaintable_getPrimitiveLongUtil_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectionHudPaintable_getPrimitiveLongUtil_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72200 = {
+jrN72234 = {
 (jh44, jv44) = JR.get_field($h, this, "primitiveLongUtil")
 $h = jh44
 jv44
@@ -322,7 +322,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72200)
+return ($h, jrN72234)
     }
 
     jm_SelectionHudPaintable_setAnimationInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -343,7 +343,7 @@ return ($h, JNull)
     jm_SelectionHudPaintable_getAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectionHudPaintable_getAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72318 = {
+jrN72352 = {
 (jh46, jv46) = JR.get_field($h, this, "animationInterface")
 $h = jh46
 jv46
@@ -351,7 +351,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72318)
+return ($h, jrN72352)
     }
 
     jm_SelectionHudPaintable_setName_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -372,7 +372,7 @@ return ($h, JNull)
     jm_SelectionHudPaintable_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectionHudPaintable_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72436 = {
+jrN72470 = {
 (jh48, jv48) = JR.get_field($h, this, "name")
 $h = jh48
 jv48
@@ -380,7 +380,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72436)
+return ($h, jrN72470)
     }
 
     jm_SelectionHudPaintable_setBasicColorP_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -414,7 +414,7 @@ return ($h, JNull)
     jm_SelectionHudPaintable_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectionHudPaintable_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72599 = {
+jrN72633 = {
 (jh52, jv52) = JR.get_field($h, this, "basicColor")
 $h = jh52
 jv52
@@ -422,7 +422,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72599)
+return ($h, jrN72633)
     }
 
     jm_SelectionHudPaintable_setColor_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -443,7 +443,7 @@ return ($h, JNull)
     jm_SelectionHudPaintable_getColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectionHudPaintable_getColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72713 = JR.as_i({
+jrN72747 = JR.as_i({
 (jh54, jv54) = JR.get_field($h, this, "color")
 $h = jh54
 jv54
@@ -451,13 +451,13 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72713)
+return ($h, jrN72747)
     }
 
     jm_SelectionHudPaintable_getWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectionHudPaintable_getWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72754 = JR.as_i({
+jrN72788 = JR.as_i({
 (jh55, jv55) = JR.get_field($h, this, "width")
 $h = jh55
 jv55
@@ -465,7 +465,7 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72754)
+return ($h, jrN72788)
     }
 
     jm_SelectionHudPaintable_setHeight_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -486,7 +486,7 @@ return ($h, JNull)
     jm_SelectionHudPaintable_getHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectionHudPaintable_getHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72864 = JR.as_i({
+jrN72898 = JR.as_i({
 (jh57, jv57) = JR.get_field($h, this, "height")
 $h = jh57
 jv57
@@ -494,13 +494,13 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72864)
+return ($h, jrN72898)
     }
 
     jm_SelectionHudPaintable_getX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectionHudPaintable_getX_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72905 = JR.as_i({
+jrN72939 = JR.as_i({
 (jh58, jv58) = JR.get_field($h, this, "x")
 $h = jh58
 jv58
@@ -508,7 +508,7 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72905)
+return ($h, jrN72939)
     }
 
     jm_SelectionHudPaintable_paint_1 : Heap, JV, List(JV) -> (Heap, JV)

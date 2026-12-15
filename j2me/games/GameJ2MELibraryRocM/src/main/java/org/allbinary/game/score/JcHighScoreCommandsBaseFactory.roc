@@ -54,7 +54,7 @@ while Bool.True {
 if !JR.truth(JR.ge($l_index, JI(0))) {
 break
 }
-jcN69186 = JR.eq($l_command, {
+jcN69188 = JR.eq($l_command, {
 ja6_0 = {
 (jh5, jv5) = JR.get_field($h, this, "HIGH_SCORE_COMMANDS")
 $h = jh5
@@ -67,7 +67,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69186) {
+if JR.truth(jcN69188) {
 return ($h, JZ(Bool.True))
 }
 $l_index = JR.dec($l_index)
@@ -103,7 +103,7 @@ while Bool.True {
 if !JR.truth(JR.ge($l_index, JI(0))) {
 break
 }
-jcN69389 = JR.eq($l_command, {
+jcN69391 = JR.eq($l_command, {
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "HIGH_SCORE_COMMANDS")
 $h = jh9
@@ -116,7 +116,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69389) {
+if JR.truth(jcN69391) {
 return ($h, JR.as_i($l_index))
 }
 $l_index = JR.dec($l_index)
@@ -126,12 +126,12 @@ $jj = 0
 }
 {}
 }
-jtN69534 = {
+jtN69536 = {
 (jh11, jv11) = JR.new($h, "Exception", [JR.s("No Such Command")])
 $h = jh11
 jv11
 }
-$h = JR.throw($h, jtN69534)
+$h = JR.throw($h, jtN69536)
 return ($h, JNull)
     }
 

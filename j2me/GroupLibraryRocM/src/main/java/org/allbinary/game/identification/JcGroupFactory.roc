@@ -81,7 +81,7 @@ return ($h, JNull)
     jm_GroupFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GroupFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69605 = {
+jrN69612 = {
 (jh10, jv10) = JR.get_static($h, "GroupFactory", "instance")
 $h = jh10
 jv10
@@ -89,7 +89,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69605)
+return ($h, jrN69612)
     }
 
     jm_GroupFactory_getNextGroup_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -227,7 +227,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70387 = JR.lt($l_size, {
+jcN70394 = JR.lt($l_size, {
 (jh27, jv27) = JR.alen($h, $l_nameArray)
 $h = jh27
 jv27
@@ -235,7 +235,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70387) {
+if JR.truth(jcN70394) {
 $l_name = {
 (jh28, jv28) = JR.aget($h, $l_nameArray, $l_size)
 $h = jh28

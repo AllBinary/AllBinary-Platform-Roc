@@ -53,7 +53,7 @@ return ($h, JNull)
     jm_ABStringComponent_getBackgroundBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABStringComponent_getBackgroundBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67039 = {
+jrN67041 = {
 ja8_0 = {
 (jh7, jv7) = JR.call_static($h, "BasicColorFactory", "getInstance_0", [])
 $h = jh7
@@ -66,13 +66,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67039)
+return ($h, jrN67041)
     }
 
     jm_ABStringComponent_getForegroundBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABStringComponent_getForegroundBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67166 = {
+jrN67168 = {
 ja10_0 = {
 (jh9, jv9) = JR.call_static($h, "BasicColorFactory", "getInstance_0", [])
 $h = jh9
@@ -85,7 +85,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67166)
+return ($h, jrN67168)
     }
 
     jm_ABStringComponent_setForegroundBasicColor_1 : Heap, JV, List(JV) -> (Heap, JV)

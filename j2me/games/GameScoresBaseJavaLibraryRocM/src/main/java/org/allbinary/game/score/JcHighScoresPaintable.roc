@@ -481,7 +481,7 @@ return ($h, JNull)
     jm_HighScoresPaintable_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScoresPaintable_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72668 = {
+jrN72674 = {
 (jh62, jv62) = JR.get_field($h, this, "basicColor")
 $h = jh62
 jv62
@@ -489,7 +489,7 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72668)
+return ($h, jrN72674)
     }
 
     jm_HighScoresPaintable_setHighScores_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -162,7 +162,7 @@ return ($h, $l_highScoresCanBeNull)
     jm_RecordStoreHighScores_getRecordId_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_abeClientInformation = JR.arg(jargs, 0)
-jrN74016 = {
+jrN74035 = {
 ja30_0 = {
 (jh20, jv20) = JR.get_field($h, this, "platformRecordIdUtil")
 $h = jh20
@@ -220,7 +220,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74016)
+return ($h, jrN74035)
     }
 
     jm_RecordStoreHighScores_addHighScore_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -284,7 +284,7 @@ jv40
 if JR.pend($h) {
 break
 }
-jcN74587 = {
+jcN74606 = {
 (jh41, jv41) = JR.call($h, this, "isTooManyHighScores_0", [])
 $h = jh41
 jv41
@@ -292,7 +292,7 @@ jv41
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN74587) {
+if JR.truth(jcN74606) {
 _ = {
 ja45_0 = {
 (jh42, jv42) = JR.get_field($h, this, "logUtil")
@@ -376,9 +376,9 @@ break
 break
 }
 if JR.catches($h, ["RecordStoreException"]) {
-(jhN74896, jxN74896) = JR.take_exc($h)
-$h = jhN74896
-var $l_e = jxN74896
+(jhN74915, jxN74915) = JR.take_exc($h)
+$h = jhN74915
+var $l_e = jxN74915
 _ = {
 ja59_0 = {
 (jh54, jv54) = JR.get_field($h, this, "logUtil")
@@ -412,9 +412,9 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else if JR.catches($h, ["IOException"]) {
-(jhN74999, jxN74999) = JR.take_exc($h)
-$h = jhN74999
-var $l_e = jxN74999
+(jhN75018, jxN75018) = JR.take_exc($h)
+$h = jhN75018
+var $l_e = jxN75018
 _ = {
 ja65_0 = {
 (jh60, jv60) = JR.get_field($h, this, "logUtil")
@@ -448,9 +448,9 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else if JR.catches($h, ["Exception"]) {
-(jhN75102, jxN75102) = JR.take_exc($h)
-$h = jhN75102
-var $l_e = jxN75102
+(jhN75121, jxN75121) = JR.take_exc($h)
+$h = jhN75121
+var $l_e = jxN75121
 _ = {
 ja71_0 = {
 (jh66, jv66) = JR.get_field($h, this, "logUtil")
@@ -484,8 +484,8 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-(jhN74249, jvN74249) = JR.take_exc($h)
-$h = jhN74249
+(jhN74268, jvN74268) = JR.take_exc($h)
+$h = jhN74268
 _ = {
 while Bool.True {
 if JR.truth(JR.ne($l_recordStore, JNull)) {
@@ -519,9 +519,9 @@ break
 break
 }
 if JR.catches($h, ["RecordStoreException"]) {
-(jhN74365, jxN74365) = JR.take_exc($h)
-$h = jhN74365
-var $l_e = jxN74365
+(jhN74384, jxN74384) = JR.take_exc($h)
+$h = jhN74384
+var $l_e = jxN74384
 _ = {
 ja81_0 = {
 (jh76, jv76) = JR.get_field($h, this, "logUtil")
@@ -560,7 +560,7 @@ return ($h, JNull)
 }
 {}
 }
-$h = JR.restore_exc($h, jvN74249)
+$h = JR.restore_exc($h, jvN74268)
 if JR.pend($h) {
 return ($h, JNull)
 }
@@ -645,7 +645,7 @@ var $l_recordAsBytes = JNull
 var $l_byteArrayInputStream = JNull
 var $l_inputStream = JNull
 while Bool.True {
-jcN76427 = {
+jcN76446 = {
 (jh93, jv93) = JR.call($h, $l_recordEnum, "hasNextElement_0", [])
 $h = jh93
 jv93
@@ -653,7 +653,7 @@ jv93
 if JR.pend($h) {
 break
 }
-if !JR.truth(jcN76427) {
+if !JR.truth(jcN76446) {
 break
 }
 var $l_id = JR.as_i({
@@ -723,7 +723,7 @@ jv102
 if JR.pend($h) {
 break
 }
-jcN76311 = JR.eq({
+jcN76330 = JR.eq({
 ja106_0 = {
 (jh103, jv103) = JR.get_field($h, this, "recordComparatorInterface")
 $h = jh103
@@ -749,7 +749,7 @@ jv107
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN76311) {
+if JR.truth(jcN76330) {
 $l_bestHighScore = $l_nextCurrentHighScore
 }
 }
@@ -763,7 +763,7 @@ break
 if JR.pend($h) {
 break
 }
-jcN76444 = JR.ne({
+jcN76463 = JR.ne({
 (jh108, jv108) = JR.call($h, $l_bestHighScore, "getId_0", [])
 $h = jh108
 jv108
@@ -771,7 +771,7 @@ jv108
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN76444) {
+if JR.truth(jcN76463) {
 _ = {
 ja117_0 = {
 (jh109, jv109) = JR.get_field($h, this, "logUtil")
@@ -837,9 +837,9 @@ break
 break
 }
 if JR.catches($h, ["RecordStoreException"]) {
-(jhN76638, jxN76638) = JR.take_exc($h)
-$h = jhN76638
-var $l_e = jxN76638
+(jhN76657, jxN76657) = JR.take_exc($h)
+$h = jhN76657
+var $l_e = jxN76657
 _ = {
 ja123_0 = {
 (jh120, jv120) = JR.get_field($h, this, "logUtil")
@@ -864,9 +864,9 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else if JR.catches($h, ["Exception"]) {
-(jhN76726, jxN76726) = JR.take_exc($h)
-$h = jhN76726
-var $l_e = jxN76726
+(jhN76745, jxN76745) = JR.take_exc($h)
+$h = jhN76745
+var $l_e = jxN76745
 _ = {
 ja127_0 = {
 (jh124, jv124) = JR.get_field($h, this, "logUtil")
@@ -891,8 +891,8 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-(jhN75331, jvN75331) = JR.take_exc($h)
-$h = jhN75331
+(jhN75350, jvN75350) = JR.take_exc($h)
+$h = jhN75350
 _ = {
 while Bool.True {
 if JR.truth(JR.ne($l_recordStore, JNull)) {
@@ -916,9 +916,9 @@ break
 break
 }
 if JR.catches($h, ["RecordStoreException"]) {
-(jhN75432, jxN75432) = JR.take_exc($h)
-$h = jhN75432
-var $l_e = jxN75432
+(jhN75451, jxN75451) = JR.take_exc($h)
+$h = jhN75451
+var $l_e = jxN75451
 _ = {
 ja133_0 = {
 (jh130, jv130) = JR.get_field($h, this, "logUtil")
@@ -948,7 +948,7 @@ return ($h, JNull)
 }
 {}
 }
-$h = JR.restore_exc($h, jvN75331)
+$h = JR.restore_exc($h, jvN75350)
 if JR.pend($h) {
 return ($h, JNull)
 }
@@ -1021,7 +1021,7 @@ var $l_recordAsBytes = JNull
 var $l_byteArrayInputStream = JNull
 var $l_inputStream = JNull
 while Bool.True {
-jcN78349 = {
+jcN78368 = {
 (jh143, jv143) = JR.call($h, $l_recordEnum, "hasNextElement_0", [])
 $h = jh143
 jv143
@@ -1029,7 +1029,7 @@ jv143
 if JR.pend($h) {
 break
 }
-if !JR.truth(jcN78349) {
+if !JR.truth(jcN78368) {
 break
 }
 var $l_id = JR.as_i({
@@ -1136,7 +1136,7 @@ jv156
 if JR.pend($h) {
 break
 }
-jcN78007 = JR.eq({
+jcN78026 = JR.eq({
 ja160_0 = {
 (jh157, jv157) = JR.get_field($h, this, "recordComparatorInterface")
 $h = jh157
@@ -1162,7 +1162,7 @@ jv161
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN78007) {
+if JR.truth(jcN78026) {
 $l_lastIndex = JR.as_i($l_index)
 break
 }
@@ -1190,9 +1190,9 @@ break
 break
 }
 if JR.catches($h, ["EOFException"]) {
-(jhN78238, jxN78238) = JR.take_exc($h)
-$h = jhN78238
-var $l_e = jxN78238
+(jhN78257, jxN78257) = JR.take_exc($h)
+$h = jhN78257
+var $l_e = jxN78257
 _ = {
 ja166_0 = {
 (jh163, jv163) = JR.get_field($h, this, "logUtil")
@@ -1216,8 +1216,8 @@ jv166
 if JR.pend($h) {
 break
 }
-jtN78306 = $l_e
-$h = JR.throw($h, jtN78306)
+jtN78325 = $l_e
+$h = JR.throw($h, jtN78325)
 break
 }
 if JR.pend($h) {
@@ -1240,9 +1240,9 @@ break
 break
 }
 if JR.catches($h, ["RecordStoreNotFoundException"]) {
-(jhN78370, jxN78370) = JR.take_exc($h)
-$h = jhN78370
-var $l_e = jxN78370
+(jhN78389, jxN78389) = JR.take_exc($h)
+$h = jhN78389
+var $l_e = jxN78389
 _ = {
 ja170_0 = {
 (jh167, jv167) = JR.get_field($h, this, "logUtil")
@@ -1267,9 +1267,9 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else if JR.catches($h, ["RecordStoreException"]) {
-(jhN78458, jxN78458) = JR.take_exc($h)
-$h = jhN78458
-var $l_e = jxN78458
+(jhN78477, jxN78477) = JR.take_exc($h)
+$h = jhN78477
+var $l_e = jxN78477
 _ = {
 ja176_0 = {
 (jh171, jv171) = JR.get_field($h, this, "logUtil")
@@ -1303,9 +1303,9 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else if JR.catches($h, ["IOException"]) {
-(jhN78561, jxN78561) = JR.take_exc($h)
-$h = jhN78561
-var $l_e = jxN78561
+(jhN78580, jxN78580) = JR.take_exc($h)
+$h = jhN78580
+var $l_e = jxN78580
 _ = {
 ja182_0 = {
 (jh177, jv177) = JR.get_field($h, this, "logUtil")
@@ -1339,9 +1339,9 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else if JR.catches($h, ["Exception"]) {
-(jhN78664, jxN78664) = JR.take_exc($h)
-$h = jhN78664
-var $l_e = jxN78664
+(jhN78683, jxN78683) = JR.take_exc($h)
+$h = jhN78683
+var $l_e = jxN78683
 _ = {
 ja188_0 = {
 (jh183, jv183) = JR.get_field($h, this, "logUtil")
@@ -1375,8 +1375,8 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-(jhN76894, jvN76894) = JR.take_exc($h)
-$h = jhN76894
+(jhN76913, jvN76913) = JR.take_exc($h)
+$h = jhN76913
 _ = {
 while Bool.True {
 if JR.truth(JR.ne($l_recordStore, JNull)) {
@@ -1410,9 +1410,9 @@ break
 break
 }
 if JR.catches($h, ["RecordStoreException"]) {
-(jhN77010, jxN77010) = JR.take_exc($h)
-$h = jhN77010
-var $l_e = jxN77010
+(jhN77029, jxN77029) = JR.take_exc($h)
+$h = jhN77029
+var $l_e = jxN77029
 _ = {
 ja198_0 = {
 (jh193, jv193) = JR.get_field($h, this, "logUtil")
@@ -1451,7 +1451,7 @@ return ($h, JNull)
 }
 {}
 }
-$h = JR.restore_exc($h, jvN76894)
+$h = JR.restore_exc($h, jvN76913)
 if JR.pend($h) {
 return ($h, JNull)
 }
@@ -1461,7 +1461,7 @@ return ($h, JNull)
     jm_RecordStoreHighScores_isTooManyHighScores_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RecordStoreHighScores_isTooManyHighScores_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN78808 = (if JR.truth(JR.ne({
+jcN78827 = (if JR.truth(JR.ne({
 (jh199, jv199) = JR.call_inherited($h, this, "RecordStoreHighScores", "getList_0", [])
 $h = jh199
 jv199
@@ -1486,7 +1486,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78808) {
+if JR.truth(jcN78827) {
 return ($h, JZ(Bool.False))
 } else {
 _ = {
@@ -1538,7 +1538,7 @@ var $h = jh0
 var $jj = 0
 var $l_newHighScore = JR.arg(jargs, 0)
 while Bool.True {
-jcN79029 = JR.not({
+jcN79048 = JR.not({
 (jh210, jv210) = JR.call($h, this, "isTooManyHighScores_0", [])
 $h = jh210
 jv210
@@ -1546,7 +1546,7 @@ jv210
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN79029) {
+if JR.truth(jcN79048) {
 _ = {
 ja212_0 = {
 (jh211, jv211) = JR.get_field($h, this, "logUtil")
@@ -1597,7 +1597,7 @@ jv216
 if JR.pend($h) {
 break
 }
-jcN79230 = JR.eq({
+jcN79249 = JR.eq({
 ja220_0 = {
 (jh217, jv217) = JR.get_field($h, this, "recordComparatorInterface")
 $h = jh217
@@ -1623,7 +1623,7 @@ jv221
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN79230) {
+if JR.truth(jcN79249) {
 _ = {
 ja223_0 = {
 (jh222, jv222) = JR.get_field($h, this, "logUtil")
@@ -1670,9 +1670,9 @@ return ($h, JZ(Bool.False))
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN79539, jxN79539) = JR.take_exc($h)
-$h = jhN79539
-var $l_e = jxN79539
+(jhN79558, jxN79558) = JR.take_exc($h)
+$h = jhN79558
+var $l_e = jxN79558
 _ = {
 ja231_0 = {
 (jh226, jv226) = JR.get_field($h, this, "logUtil")
@@ -1705,8 +1705,8 @@ jv231
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN79622 = $l_e
-$h = JR.throw($h, jtN79622)
+jtN79641 = $l_e
+$h = JR.throw($h, jtN79641)
 return ($h, JNull)
 }
 if JR.pend($h) {
@@ -1816,7 +1816,7 @@ $jj = 0
 }
 {}
 }
-jrN80133 = {
+jrN80152 = {
 (jh244, jv244) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh244
 jv244
@@ -1824,7 +1824,7 @@ jv244
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80133)
+return ($h, jrN80152)
     }
 
     jinit_RecordStoreHighScores_6 : Heap, JV, List(JV) -> (Heap, JV)

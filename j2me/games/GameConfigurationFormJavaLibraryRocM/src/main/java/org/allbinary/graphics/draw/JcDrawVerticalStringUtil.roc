@@ -83,7 +83,7 @@ return ($h, JNull)
     jm_DrawVerticalStringUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DrawVerticalStringUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68446 = {
+jrN68449 = {
 (jh11, jv11) = JR.get_static($h, "DrawVerticalStringUtil", "instance")
 $h = jh11
 jv11
@@ -91,7 +91,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68446)
+return ($h, jrN68449)
     }
 
     jm_DrawVerticalStringUtil_updateMeasurement_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -137,7 +137,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68867 = {
+jcN68870 = {
 (jh17, jv17) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
 $h = jh17
 jv17
@@ -145,7 +145,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68867) {
+if JR.truth(jcN68870) {
 _ = {
 ja20_2 = JR.cast_like({
 (jh18, jv18) = JR.get_field($h, this, "charHeight")
@@ -164,7 +164,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN68886 = {
+jcN68889 = {
 (jh21, jv21) = JR.call($h, $l_openGLFeatureUtil, "isAnyThreed_0", [])
 $h = jh21
 jv21
@@ -172,7 +172,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68886) {
+if JR.truth(jcN68889) {
 _ = {
 ja24_2 = JR.cast_like({
 (jh22, jv22) = JR.get_field($h, this, "charHeight")
@@ -190,7 +190,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68934 = {
+jcN68937 = {
 (jh25, jv25) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh25
 jv25
@@ -198,7 +198,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68934) {
+if JR.truth(jcN68937) {
 } else {
 _ = {
 ja28_2 = JR.as_i(JR.add(JI(2), ({
@@ -252,7 +252,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69233 = {
+jcN69236 = {
 (jh32, jv32) = JR.call($h, $l_openGLFeatureUtil, "isAnyThreed_0", [])
 $h = jh32
 jv32
@@ -260,7 +260,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69233) {
+if JR.truth(jcN69236) {
 _ = {
 ja35_0 = $l_offsetXArray
 ja35_1 = $l_index
@@ -410,9 +410,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN70165, jxN70165) = JR.take_exc($h)
-$h = jhN70165
-var $l_e = jxN70165
+(jhN70168, jxN70168) = JR.take_exc($h)
+$h = jhN70168
+var $l_e = jxN70168
 _ = {
 ja57_2 = [{
 ja56_0 = {
@@ -486,7 +486,7 @@ var $l_extraLines = JR.as_i(JI(0))
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN71467 = JR.lt($l_index, {
+jcN71470 = JR.lt($l_index, {
 (jh58, jv58) = JR.alen($h, $l_stringArray)
 $h = jh58
 jv58
@@ -494,7 +494,7 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71467) {
+if !JR.truth(jcN71470) {
 break
 }
 var $l_string = {
@@ -505,7 +505,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70572 = JR.ne($l_string, {
+jcN70575 = JR.ne($l_string, {
 (jh60, jv60) = JR.get_field($h, this, "EMPTY_STRING")
 $h = jh60
 jv60
@@ -513,7 +513,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70572) {
+if JR.truth(jcN70575) {
 var $l_width = JR.as_i({
 ja62_0 = {
 (jh61, jv61) = JR.call($h, $l_graphics, "getFont_0", [])
@@ -570,7 +570,7 @@ $l_currentLength = JR.as_i(JR.sub($l_size, $l_offset))
 }
 if JR.truth(JR.ne(JR.add($l_offset, $l_currentLength), $l_size)) {
 while Bool.True {
-jcN71089 = (if JR.truth(JR.gt($l_currentLength, JI(0))) {
+jcN71092 = (if JR.truth(JR.gt($l_currentLength, JI(0))) {
 JR.ne({
 ja68_0 = {
 (jh67, jv67) = JR.aget($h, $l_stringArray, $l_index)
@@ -587,7 +587,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71089) {
+if !JR.truth(jcN71092) {
 break
 }
 $l_currentLength = JR.dec($l_currentLength)
@@ -604,9 +604,9 @@ $l_currentLength = JR.as_i($l_linePortion)
 }
 _ = {
 ja70_2 = [$l_graphics, $l_string, $l_offset, $l_currentLength, $l_x, JR.add($l_y, (JR.mul((JR.add($l_index, {
-jtN71322 = $l_extraLines
-$l_extraLines = JR.inc(jtN71322)
-jtN71322
+jtN71325 = $l_extraLines
+$l_extraLines = JR.inc(jtN71325)
+jtN71325
 })), {
 (jh69, jv69) = JR.get_field($h, this, "charHeight")
 $h = jh69

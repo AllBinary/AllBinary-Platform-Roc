@@ -27,7 +27,7 @@ var $h = jh0
     jm_BaseSoundsFactory_getSoundInterfaceArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseSoundsFactory_getSoundInterfaceArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66357 = {
+jrN66358 = {
 (jh1, jv1) = JR.new_array($h, "L", 1, [JI(0)])
 $h = jh1
 jv1
@@ -35,7 +35,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66357)
+return ($h, jrN66358)
     }
 
     jm_BaseSoundsFactory_setInitialized_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -56,7 +56,7 @@ return ($h, JNull)
     jm_BaseSoundsFactory_isInitialized_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseSoundsFactory_isInitialized_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66521 = {
+jrN66522 = {
 (jh3, jv3) = JR.get_field($h, this, "initialized")
 $h = jh3
 jv3
@@ -64,7 +64,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66521)
+return ($h, jrN66522)
     }
 
     jinit_BaseSoundsFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

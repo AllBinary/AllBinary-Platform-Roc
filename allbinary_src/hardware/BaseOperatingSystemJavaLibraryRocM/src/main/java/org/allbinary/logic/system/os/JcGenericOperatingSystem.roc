@@ -42,7 +42,7 @@ var $h = jh0
     jm_GenericOperatingSystem_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GenericOperatingSystem_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67782 = {
+jrN67783 = {
 (jh4, jv4) = JR.get_field($h, this, "osName")
 $h = jh4
 jv4
@@ -50,13 +50,13 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67782)
+return ($h, jrN67783)
     }
 
     jm_GenericOperatingSystem_getVersion_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GenericOperatingSystem_getVersion_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67838 = {
+jrN67839 = {
 (jh5, jv5) = JR.get_field($h, this, "osVersion")
 $h = jh5
 jv5
@@ -64,13 +64,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67838)
+return ($h, jrN67839)
     }
 
     jm_GenericOperatingSystem_getArch_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GenericOperatingSystem_getArch_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67894 = {
+jrN67895 = {
 (jh6, jv6) = JR.get_field($h, this, "osArch")
 $h = jh6
 jv6
@@ -78,13 +78,13 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67894)
+return ($h, jrN67895)
     }
 
     jm_GenericOperatingSystem_getCharacterSet_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GenericOperatingSystem_getCharacterSet_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67950 = {
+jrN67951 = {
 (jh7, jv7) = JR.get_field($h, this, "characterSet")
 $h = jh7
 jv7
@@ -92,7 +92,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67950)
+return ($h, jrN67951)
     }
 
     jm_GenericOperatingSystem_isOverScan_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -116,7 +116,7 @@ return ($h, JR.as_i(JI(100)))
     jm_GenericOperatingSystem_isScalable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GenericOperatingSystem_isScalable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68141 = {
+jrN68142 = {
 (jh8, jv8) = JR.get_field($h, this, "scalable")
 $h = jh8
 jv8
@@ -124,7 +124,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68141)
+return ($h, jrN68142)
     }
 
     jm_GenericOperatingSystem_isAutoHide_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -263,7 +263,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68656 = {
+jrN68657 = {
 (jh27, jv27) = JR.call($h, $l_osBuffer, "toString_0", [])
 $h = jh27
 jv27
@@ -271,7 +271,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68656)
+return ($h, jrN68657)
     }
 
     jinit_GenericOperatingSystem_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -322,7 +322,7 @@ jv33
 if JR.pend($h) {
 return ($h, this)
 }
-jcN67409 = {
+jcN67410 = {
 ja35_0 = $l_stringValidationUtil
 ja35_2 = [{
 (jh34, jv34) = JR.call($h, $l_systemProperties, "getName_0", [])
@@ -336,7 +336,7 @@ jv35
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN67409) {
+if JR.truth(jcN67410) {
 _ = {
 (jh36, jv36) = JR.set_field($h, this, "osName", $l_EMPTY_STRING)
 $h = jh36
@@ -360,7 +360,7 @@ if JR.pend($h) {
 return ($h, this)
 }
 }
-jcN67526 = {
+jcN67527 = {
 ja40_0 = $l_stringValidationUtil
 ja40_2 = [{
 (jh39, jv39) = JR.call($h, $l_systemProperties, "getArch_0", [])
@@ -374,7 +374,7 @@ jv40
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN67526) {
+if JR.truth(jcN67527) {
 _ = {
 (jh41, jv41) = JR.set_field($h, this, "osArch", $l_EMPTY_STRING)
 $h = jh41
@@ -398,7 +398,7 @@ if JR.pend($h) {
 return ($h, this)
 }
 }
-jcN67643 = {
+jcN67644 = {
 ja45_0 = $l_stringValidationUtil
 ja45_2 = [{
 (jh44, jv44) = JR.call($h, $l_systemProperties, "getVersion_0", [])
@@ -412,7 +412,7 @@ jv45
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN67643) {
+if JR.truth(jcN67644) {
 _ = {
 (jh46, jv46) = JR.set_field($h, this, "osVersion", $l_EMPTY_STRING)
 $h = jh46

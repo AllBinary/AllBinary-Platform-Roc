@@ -22,7 +22,7 @@ var $h = jh0
     jm_ABCharacter_toString_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_ch = JR.as_c(JR.arg(jargs, 0))
-jrN66089 = {
+jrN66090 = {
 (jh1, jv1) = JR.call_static($h, "Character", "toString_1", [$l_ch])
 $h = jh1
 jv1
@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66089)
+return ($h, jrN66090)
     }
 
     jinit_ABCharacter_0 : Heap, JV, List(JV) -> (Heap, JV)

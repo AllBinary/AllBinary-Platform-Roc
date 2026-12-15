@@ -237,9 +237,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN84663, jxN84663) = JR.take_exc($h)
-$h = jhN84663
-var $l_e = jxN84663
+(jhN84698, jxN84698) = JR.take_exc($h)
+$h = jhN84698
+var $l_e = jxN84698
 _ = {
 ja42_0 = {
 (jh37, jv37) = JR.get_field($h, this, "logUtil")

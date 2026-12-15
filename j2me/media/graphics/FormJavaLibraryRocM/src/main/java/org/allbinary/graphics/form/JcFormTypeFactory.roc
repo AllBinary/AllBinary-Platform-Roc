@@ -104,7 +104,7 @@ return ($h, JNull)
     jm_FormTypeFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FormTypeFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67448 = {
+jrN67449 = {
 (jh14, jv14) = JR.get_static($h, "FormTypeFactory", "instance")
 $h = jh14
 jv14
@@ -112,7 +112,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67448)
+return ($h, jrN67449)
     }
 
     jm_FormTypeFactory_getFormType_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -127,7 +127,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 var $l_formType = JNull
-jcN67842 = {
+jcN67843 = {
 (jh16, jv16) = JR.call($h, $l_displayInfo, "isPortrait_0", [])
 $h = jh16
 jv16
@@ -135,7 +135,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67842) {
+if JR.truth(jcN67843) {
 $l_formType = {
 (jh17, jv17) = JR.get_field($h, this, "VERTICAL_CENTER_FORM")
 $h = jh17

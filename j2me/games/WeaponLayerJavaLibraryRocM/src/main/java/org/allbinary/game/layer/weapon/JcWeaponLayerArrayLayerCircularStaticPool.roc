@@ -114,7 +114,7 @@ return ($h, JNull)
     jm_WeaponLayerArrayLayerCircularStaticPool_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponLayerArrayLayerCircularStaticPool_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71756 = {
+jrN71773 = {
 (jh16, jv16) = JR.get_static($h, "WeaponLayerArrayLayerCircularStaticPool", "instance")
 $h = jh16
 jv16
@@ -122,7 +122,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71756)
+return ($h, jrN71773)
     }
 
     jm_WeaponLayerArrayLayerCircularStaticPool_init_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -132,7 +132,7 @@ var $jj = 0
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN72307 = JR.lt($l_index, {
+jcN72324 = JR.lt($l_index, {
 (jh17, jv17) = JR.get_field($h, this, "MAX")
 $h = jh17
 jv17
@@ -140,7 +140,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN72307) {
+if !JR.truth(jcN72324) {
 break
 }
 _ = {
@@ -254,7 +254,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_size = JR.as_i(JR.arg(jargs, 0))
 if JR.truth(JR.eq($l_size, JI(1))) {
-jrN72594 = {
+jrN72611 = {
 (jh33, jv33) = JR.get_field($h, this, "WEAPONLAYER_ARRAY")
 $h = jh33
 jv33
@@ -262,10 +262,10 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72594)
+return ($h, jrN72611)
 } else {
 if JR.truth(JR.eq($l_size, JI(2))) {
-jrN72571 = {
+jrN72588 = {
 (jh34, jv34) = JR.get_field($h, this, "TWO_WEAPONLAYER_ARRAY")
 $h = jh34
 jv34
@@ -273,10 +273,10 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72571)
+return ($h, jrN72588)
 } else {
 if JR.truth(JR.eq($l_size, JI(3))) {
-jrN72548 = {
+jrN72565 = {
 (jh35, jv35) = JR.get_field($h, this, "THREE_WEAPONLAYER_ARRAY")
 $h = jh35
 jv35
@@ -284,16 +284,16 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72548)
+return ($h, jrN72565)
 }
 }
 }
-jtN72612 = {
+jtN72629 = {
 (jh36, jv36) = JR.new($h, "RuntimeException", [])
 $h = jh36
 jv36
 }
-$h = JR.throw($h, jtN72612)
+$h = JR.throw($h, jtN72629)
 return ($h, JNull)
     }
 

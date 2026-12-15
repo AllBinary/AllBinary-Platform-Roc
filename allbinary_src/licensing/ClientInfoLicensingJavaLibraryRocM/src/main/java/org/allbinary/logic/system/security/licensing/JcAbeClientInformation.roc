@@ -101,7 +101,7 @@ jv12
 if JR.pend($h) {
 break
 }
-jcN69261 = {
+jcN69265 = {
 ja14_0 = $l_stringValidationUtil
 ja14_2 = [{
 (jh13, jv13) = JR.call_inherited($h, this, "AbeClientInformation", "getLicenseId_0", [])
@@ -115,7 +115,7 @@ jv14
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN69261) {
+if JR.truth(jcN69265) {
 var $l_NONE = JR.s("No License Id")
 _ = {
 (jh15, jv15) = JR.call_inherited($h, this, "AbeClientInformation", "setLicenseId_1", [$l_NONE])
@@ -174,9 +174,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69519, jxN69519) = JR.take_exc($h)
-$h = jhN69519
-var $l_e = jxN69519
+(jhN69523, jxN69523) = JR.take_exc($h)
+$h = jhN69523
+var $l_e = jxN69523
 var $l_logUtil = {
 (jh24, jv24) = JR.call_static($h, "LogUtil", "getInstance_0", [])
 $h = jh24

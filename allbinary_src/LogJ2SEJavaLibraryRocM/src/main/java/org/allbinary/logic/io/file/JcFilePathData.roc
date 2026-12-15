@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_FilePathData_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FilePathData_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66502 = {
+jrN66503 = {
 (jh7, jv7) = JR.get_static($h, "FilePathData", "instance")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66502)
+return ($h, jrN66503)
     }
 
     jinit_FilePathData_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -90,7 +90,7 @@ jv9
 if JR.pend($h) {
 return ($h, this)
 }
-jcN66656 = JR.eq({
+jcN66657 = JR.eq({
 (jh10, jv10) = JR.get_static($h, "File", "separatorChar")
 $h = jh10
 jv10
@@ -98,7 +98,7 @@ jv10
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN66656) {
+if JR.truth(jcN66657) {
 _ = {
 ja14_2 = {
 ja13_0 = {

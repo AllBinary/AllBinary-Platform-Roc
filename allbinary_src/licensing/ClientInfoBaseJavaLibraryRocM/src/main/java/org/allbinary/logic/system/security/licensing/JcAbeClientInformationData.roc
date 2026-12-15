@@ -162,7 +162,7 @@ return ($h, JNull)
     jm_AbeClientInformationData_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AbeClientInformationData_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN83994 = {
+jrN83996 = {
 (jh19, jv19) = JR.get_static($h, "AbeClientInformationData", "instance")
 $h = jh19
 jv19
@@ -170,7 +170,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN83994)
+return ($h, jrN83996)
     }
 
     jinit_AbeClientInformationData_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -60,7 +60,7 @@ var $h = jh0
     jm_ImageArrayBaseRotationAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayBaseRotationAnimation_getAnimationSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73502 = JR.as_i({
+jrN73512 = JR.as_i({
 (jh7, jv7) = JR.call_inherited($h, this, "ImageArrayBaseRotationAnimation", "getSize_0", [])
 $h = jh7
 jv7
@@ -68,14 +68,14 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73502)
+return ($h, jrN73512)
     }
 
     jm_ImageArrayBaseRotationAnimation_setAlpha_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayBaseRotationAnimation_setAlpha_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_alpha = JR.as_i(JR.arg(jargs, 0))
-jcN73565 = JR.ne({
+jcN73575 = JR.ne({
 (jh8, jv8) = JR.get_inherited($h, this, "ImageArrayBaseRotationAnimation", "alphaP")
 $h = jh8
 jv8
@@ -83,7 +83,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73565) {
+if JR.truth(jcN73575) {
 _ = {
 (jh9, jv9) = JR.call_super($h, "RotationAnimation", this, "setAlpha_1", [$l_alpha])
 $h = jh9
@@ -412,7 +412,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_ImageArrayBaseRotationAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayBaseRotationAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74644 = {
+jrN74654 = {
 (jh60, jv60) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh60
 jv60
@@ -420,7 +420,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74644)
+return ($h, jrN74654)
     }
 
     jm_ImageArrayBaseRotationAnimation_setImageArray_1 : Heap, JV, List(JV) -> (Heap, JV)

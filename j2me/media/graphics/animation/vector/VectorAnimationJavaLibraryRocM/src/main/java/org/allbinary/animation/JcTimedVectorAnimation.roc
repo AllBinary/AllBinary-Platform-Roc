@@ -34,7 +34,7 @@ var $h = jh0
     jm_TimedVectorAnimation_nextFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TimedVectorAnimation_nextFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67709 = {
+jcN67712 = {
 ja6_0 = {
 (jh3, jv3) = JR.get_field($h, this, "timeElapsedHelper")
 $h = jh3
@@ -57,7 +57,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67709) {
+if JR.truth(jcN67712) {
 _ = {
 (jh7, jv7) = JR.call_super($h, "VectorAnimation", this, "nextFrame_0", [])
 $h = jh7

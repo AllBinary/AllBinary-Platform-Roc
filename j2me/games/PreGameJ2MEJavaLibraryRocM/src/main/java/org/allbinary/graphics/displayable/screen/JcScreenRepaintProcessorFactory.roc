@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ScreenRepaintProcessorFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScreenRepaintProcessorFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70693 = {
+jrN70699 = {
 (jh3, jv3) = JR.get_static($h, "ScreenRepaintProcessorFactory", "instance")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70693)
+return ($h, jrN70699)
     }
 
     jm_ScreenRepaintProcessorFactory_create_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScreenRepaintProcessorFactory_create_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_displayable = JR.arg(jargs, 0)
-jcN70769 = JR.not({
+jcN70775 = JR.not({
 (jh4, jv4) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh4
 jv4
@@ -57,8 +57,8 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70769) {
-jrN70825 = {
+if JR.truth(jcN70775) {
+jrN70831 = {
 (jh5, jv5) = JR.new($h, "ScreenRepaintProcessor", [$l_displayable])
 $h = jh5
 jv5
@@ -66,9 +66,9 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70825)
+return ($h, jrN70831)
 } else {
-jrN70798 = {
+jrN70804 = {
 (jh6, jv6) = JR.call_static($h, "Processor", "getInstance_0", [])
 $h = jh6
 jv6
@@ -76,7 +76,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70798)
+return ($h, jrN70804)
 }
 ($h, JNull)
     }

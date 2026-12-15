@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_SWTProcessor_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SWTProcessor_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65784 = {
+jrN67695 = {
 (jh5, jv5) = JR.get_static($h, "SWTProcessor", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65784)
+return ($h, jrN67695)
     }
 
     jm_SWTProcessor_process_1 : Heap, JV, List(JV) -> (Heap, JV)

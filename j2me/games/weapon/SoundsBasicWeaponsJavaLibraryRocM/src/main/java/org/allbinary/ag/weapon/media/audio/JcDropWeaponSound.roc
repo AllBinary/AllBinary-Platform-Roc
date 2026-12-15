@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_DropWeaponSound_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DropWeaponSound_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66370 = {
+jrN66372 = {
 (jh3, jv3) = JR.get_static($h, "DropWeaponSound", "soundInterface")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66370)
+return ($h, jrN66372)
     }
 
     jinit_DropWeaponSound_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -61,7 +61,7 @@ var $h = jh0
     jm_Advertisements_addPage_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_advertisementProcessorInterface = JR.arg(jargs, 0)
-jcN66835 = JR.not({
+jcN66837 = JR.not({
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, this, "pageList")
 $h = jh7
@@ -74,7 +74,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66835) {
+if JR.truth(jcN66837) {
 _ = {
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "pageList")
@@ -155,7 +155,7 @@ return ($h, JNull)
     jm_Advertisements_processRandomPage_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Advertisements_processRandomPage_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67248 = {
+jcN67250 = {
 ja20_0 = {
 (jh19, jv19) = JR.call_static($h, "LockedUtil", "getInstance_0", [])
 $h = jh19
@@ -168,7 +168,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67248) {
+if JR.truth(jcN67250) {
 var $l_size = JR.as_i({
 ja22_0 = {
 (jh21, jv21) = JR.get_field($h, this, "pageList")
@@ -291,7 +291,7 @@ $jj = 0
     jm_Advertisements_addBanner_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_advertisementProcessorInterface = JR.arg(jargs, 0)
-jcN67710 = JR.not({
+jcN67712 = JR.not({
 ja36_0 = {
 (jh35, jv35) = JR.get_field($h, this, "bannerList")
 $h = jh35
@@ -304,7 +304,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67710) {
+if JR.truth(jcN67712) {
 _ = {
 ja38_0 = {
 (jh37, jv37) = JR.get_field($h, this, "bannerList")

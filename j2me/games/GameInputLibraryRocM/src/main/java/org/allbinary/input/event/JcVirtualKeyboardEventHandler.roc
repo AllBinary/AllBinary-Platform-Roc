@@ -80,7 +80,7 @@ return ($h, JNull)
     jm_VirtualKeyboardEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VirtualKeyboardEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68943 = {
+jrN68948 = {
 (jh11, jv11) = JR.get_static($h, "VirtualKeyboardEventHandler", "gameKeyEventHandler")
 $h = jh11
 jv11
@@ -88,7 +88,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68943)
+return ($h, jrN68948)
     }
 
     jm_VirtualKeyboardEventHandler_process_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -137,9 +137,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69264, jxN69264) = JR.take_exc($h)
-$h = jhN69264
-var $l_e = jxN69264
+(jhN69269, jxN69269) = JR.take_exc($h)
+$h = jhN69269
+var $l_e = jxN69269
 _ = {
 ja19_0 = {
 (jh16, jv16) = JR.get_inherited($h, this, "VirtualKeyboardEventHandler", "logUtil")
@@ -199,9 +199,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69447, jxN69447) = JR.take_exc($h)
-$h = jhN69447
-var $l_e = jxN69447
+(jhN69452, jxN69452) = JR.take_exc($h)
+$h = jhN69452
+var $l_e = jxN69452
 _ = {
 ja28_0 = {
 (jh23, jv23) = JR.get_inherited($h, this, "VirtualKeyboardEventHandler", "logUtil")

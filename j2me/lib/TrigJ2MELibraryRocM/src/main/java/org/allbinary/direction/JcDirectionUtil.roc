@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_DirectionUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DirectionUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66451 = {
+jrN66452 = {
 (jh7, jv7) = JR.get_static($h, "DirectionUtil", "instance")
 $h = jh7
 jv7
@@ -68,14 +68,14 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66451)
+return ($h, jrN66452)
     }
 
     jm_DirectionUtil_getAngle_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DirectionUtil_getAngle_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_direction = JR.arg(jargs, 0)
-jrN67241 = {
+jrN67242 = {
 ja10_0 = {
 (jh8, jv8) = JR.get_field($h, this, "directionArray2")
 $h = jh8
@@ -93,14 +93,14 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67241)
+return ($h, jrN67242)
     }
 
     jm_DirectionUtil_getFrameAngle_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DirectionUtil_getFrameAngle_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_direction = JR.arg(jargs, 0)
-jrN67326 = {
+jrN67327 = {
 ja13_0 = {
 (jh11, jv11) = JR.get_field($h, this, "directionArray")
 $h = jh11
@@ -118,7 +118,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67326)
+return ($h, jrN67327)
     }
 
     jinit_DirectionUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

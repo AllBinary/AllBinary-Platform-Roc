@@ -177,7 +177,7 @@ return ($h, JNull)
     jm_AdminRoleFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdminRoleFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66671 = {
+jrN66673 = {
 (jh25, jv25) = JR.get_static($h, "AdminRoleFactory", "instance")
 $h = jh25
 jv25
@@ -185,13 +185,13 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66671)
+return ($h, jrN66673)
     }
 
     jm_AdminRoleFactory_getProductManagementRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdminRoleFactory_getProductManagementRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68785 = {
+jrN68787 = {
 (jh26, jv26) = JR.get_field($h, this, "productManagementRoles")
 $h = jh26
 jv26
@@ -199,13 +199,13 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68785)
+return ($h, jrN68787)
     }
 
     jm_AdminRoleFactory_getAdminRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdminRoleFactory_getAdminRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68834 = {
+jrN68836 = {
 (jh27, jv27) = JR.get_field($h, this, "adminRoles")
 $h = jh27
 jv27
@@ -213,13 +213,13 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68834)
+return ($h, jrN68836)
     }
 
     jm_AdminRoleFactory_getStoreAdminRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdminRoleFactory_getStoreAdminRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68883 = {
+jrN68885 = {
 (jh28, jv28) = JR.get_field($h, this, "storeAdminRoles")
 $h = jh28
 jv28
@@ -227,13 +227,13 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68883)
+return ($h, jrN68885)
     }
 
     jm_AdminRoleFactory_getStoreManagementRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdminRoleFactory_getStoreManagementRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68932 = {
+jrN68934 = {
 (jh29, jv29) = JR.get_field($h, this, "storeManagementRoles")
 $h = jh29
 jv29
@@ -241,13 +241,13 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68932)
+return ($h, jrN68934)
     }
 
     jm_AdminRoleFactory_getReviewManagementRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdminRoleFactory_getReviewManagementRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68981 = {
+jrN68983 = {
 (jh30, jv30) = JR.get_field($h, this, "reviewManagementRoles")
 $h = jh30
 jv30
@@ -255,13 +255,13 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68981)
+return ($h, jrN68983)
     }
 
     jm_AdminRoleFactory_getCustomerManagementRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdminRoleFactory_getCustomerManagementRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69030 = {
+jrN69032 = {
 (jh31, jv31) = JR.get_field($h, this, "customerManagementRoles")
 $h = jh31
 jv31
@@ -269,13 +269,13 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69030)
+return ($h, jrN69032)
     }
 
     jm_AdminRoleFactory_getWorkflowManagementRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdminRoleFactory_getWorkflowManagementRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69079 = {
+jrN69081 = {
 (jh32, jv32) = JR.get_field($h, this, "workflowManagementRoles")
 $h = jh32
 jv32
@@ -283,13 +283,13 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69079)
+return ($h, jrN69081)
     }
 
     jm_AdminRoleFactory_getWebManagementRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdminRoleFactory_getWebManagementRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69128 = {
+jrN69130 = {
 (jh33, jv33) = JR.get_field($h, this, "webManagementRoles")
 $h = jh33
 jv33
@@ -297,13 +297,13 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69128)
+return ($h, jrN69130)
     }
 
     jm_AdminRoleFactory_getShippingManagementRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdminRoleFactory_getShippingManagementRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69177 = {
+jrN69179 = {
 (jh34, jv34) = JR.get_field($h, this, "shippingManagementRoles")
 $h = jh34
 jv34
@@ -311,13 +311,13 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69177)
+return ($h, jrN69179)
     }
 
     jm_AdminRoleFactory_getAdjusterManagementRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdminRoleFactory_getAdjusterManagementRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69226 = {
+jrN69228 = {
 (jh35, jv35) = JR.get_field($h, this, "adjusterManagementRoles")
 $h = jh35
 jv35
@@ -325,13 +325,13 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69226)
+return ($h, jrN69228)
     }
 
     jm_AdminRoleFactory_getOrderManagementRoles_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdminRoleFactory_getOrderManagementRoles_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69275 = {
+jrN69277 = {
 (jh36, jv36) = JR.get_field($h, this, "orderManagementRoles")
 $h = jh36
 jv36
@@ -339,7 +339,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69275)
+return ($h, jrN69277)
     }
 
     jinit_AdminRoleFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

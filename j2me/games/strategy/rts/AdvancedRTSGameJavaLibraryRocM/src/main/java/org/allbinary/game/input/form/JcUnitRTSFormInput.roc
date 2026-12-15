@@ -174,7 +174,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN87024 = JR.eq({
+jcN87847 = JR.eq({
 ja24_0 = {
 (jh23, jv23) = JR.get_inherited($h, this, "UnitRTSFormInput", "newUnconstructedRTSLayerInterfaceArray")
 $h = jh23
@@ -191,7 +191,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87024) {
+if JR.truth(jcN87847) {
 _ = {
 ja28_0 = {
 (jh26, jv26) = JR.get_inherited($h, this, "UnitRTSFormInput", "newUnconstructedRTSLayerInterfaceArray")
@@ -462,7 +462,7 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN88359 = JR.le($l_cost, {
+jcN89182 = JR.le($l_cost, {
 (jh65, jv65) = JR.call($h, $l_capital, "getTotalMoney_0", [])
 $h = jh65
 jv65
@@ -470,7 +470,7 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88359) {
+if JR.truth(jcN89182) {
 _ = {
 (jh66, jv66) = JR.call($h, $l_layerInterface, "construct_1", [$l_rtsPlayerLayerInterface])
 $h = jh66
@@ -564,7 +564,7 @@ jv78
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN88930 = JR.not({
+jcN89753 = JR.not({
 (jh79, jv79) = JR.call($h, $l_rtsPlayerLayerInterface, "implmentsArtificialIntelligenceCompositeInterface_0", [])
 $h = jh79
 jv79
@@ -572,7 +572,7 @@ jv79
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88930) {
+if JR.truth(jcN89753) {
 _ = {
 ja82_0 = {
 (jh80, jv80) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
@@ -607,7 +607,7 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN88439 = JR.not({
+jcN89262 = JR.not({
 (jh85, jv85) = JR.call($h, $l_rtsPlayerLayerInterface, "implmentsArtificialIntelligenceCompositeInterface_0", [])
 $h = jh85
 jv85
@@ -615,7 +615,7 @@ jv85
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88439) {
+if JR.truth(jcN89262) {
 _ = {
 ja88_0 = {
 (jh86, jv86) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])

@@ -63,7 +63,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69335 = {
+jrN69342 = {
 ja8_1 = [$l_i_column, $l_i_row, $l_columns, $l_rows, $l_width, $l_height, {
 (jh7, jv7) = JR.new($h, "GeologicalResource", [$l_resources])
 $h = jh7
@@ -76,7 +76,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69335)
+return ($h, jrN69342)
     }
 
     jinit_GeologicalGeographicMapCellPositionFactory_1 : Heap, JV, List(JV) -> (Heap, JV)

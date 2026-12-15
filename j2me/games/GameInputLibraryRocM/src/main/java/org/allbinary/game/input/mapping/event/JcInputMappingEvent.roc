@@ -49,7 +49,7 @@ return ($h, JNull)
     jm_InputMappingEvent_getInputToGameKeyMapping_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InputMappingEvent_getInputToGameKeyMapping_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67655 = {
+jrN67660 = {
 (jh4, jv4) = JR.get_field($h, this, "inputToGameKeyMapping")
 $h = jh4
 jv4
@@ -57,7 +57,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67655)
+return ($h, jrN67660)
     }
 
     jinit_InputMappingEvent_1 : Heap, JV, List(JV) -> (Heap, JV)

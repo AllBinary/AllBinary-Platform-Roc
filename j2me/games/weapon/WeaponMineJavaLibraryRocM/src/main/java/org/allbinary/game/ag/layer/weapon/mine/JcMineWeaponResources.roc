@@ -63,7 +63,7 @@ return ($h, JNull)
     jm_MineWeaponResources_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MineWeaponResources_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN66533 = JR.eq({
+jcN66534 = JR.eq({
 (jh7, jv7) = JR.get_static($h, "MineWeaponResources", "instance")
 $h = jh7
 jv7
@@ -80,7 +80,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66533) {
+if JR.truth(jcN66534) {
 _ = {
 ja11_2 = {
 (jh10, jv10) = JR.new($h, "MineWeaponResources", [])
@@ -95,7 +95,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN66626 = {
+jrN66627 = {
 (jh12, jv12) = JR.get_static($h, "MineWeaponResources", "instance")
 $h = jh12
 jv12
@@ -103,7 +103,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66626)
+return ($h, jrN66627)
     }
 
     jinit_MineWeaponResources_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -192,7 +192,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN79724 = JR.gt({
+jcN79743 = JR.gt({
 (jh20, jv20) = JR.call($h, $l_list, "size_0", [])
 $h = jh20
 jv20
@@ -200,7 +200,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79724) {
+if JR.truth(jcN79743) {
 _ = {
 (jh21, jv21) = JR.call($h, $l_choiceGroup, "setSelectedIndex_2", [JI(0), JZ(Bool.True)])
 $h = jh21
@@ -385,7 +385,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN80779 = JR.as_i({
+jrN80798 = JR.as_i({
 (jh44, jv44) = JR.call($h, $l_choiceGroup, "getSelectedIndex_0", [])
 $h = jh44
 jv44
@@ -393,7 +393,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80779)
+return ($h, jrN80798)
     }
 
     jm_GameDifficultyOptions_getSelectedText_0 : Heap, JV, List(JV) -> (Heap, JV)

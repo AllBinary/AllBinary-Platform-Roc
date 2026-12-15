@@ -88,7 +88,7 @@ var $h = jh0
     jm_MotionGestureEvent_getMotionGesture_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureEvent_getMotionGesture_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67538 = {
+jrN67540 = {
 (jh12, jv12) = JR.get_field($h, this, "motionGesture")
 $h = jh12
 jv12
@@ -96,7 +96,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67538)
+return ($h, jrN67540)
     }
 
     jm_MotionGestureEvent_setMotionGesture_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -117,7 +117,7 @@ return ($h, JNull)
     jm_MotionGestureEvent_getPreviousPoint_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureEvent_getPreviousPoint_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67656 = {
+jrN67658 = {
 (jh14, jv14) = JR.get_field($h, this, "previousPoint")
 $h = jh14
 jv14
@@ -125,7 +125,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67656)
+return ($h, jrN67658)
     }
 
     jm_MotionGestureEvent_setPreviousPoint_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -146,7 +146,7 @@ return ($h, JNull)
     jm_MotionGestureEvent_getCurrentPoint_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureEvent_getCurrentPoint_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67782 = {
+jrN67784 = {
 (jh16, jv16) = JR.get_field($h, this, "currentPoint")
 $h = jh16
 jv16
@@ -154,7 +154,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67782)
+return ($h, jrN67784)
     }
 
     jm_MotionGestureEvent_setCurrentPoint_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -317,7 +317,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68470 = {
+jrN68472 = {
 (jh39, jv39) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh39
 jv39
@@ -325,13 +325,13 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68470)
+return ($h, jrN68472)
     }
 
     jm_MotionGestureEvent_getId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureEvent_getId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68520 = JR.as_i({
+jrN68522 = JR.as_i({
 (jh40, jv40) = JR.get_field($h, this, "id")
 $h = jh40
 jv40
@@ -339,7 +339,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68520)
+return ($h, jrN68522)
     }
 
     jinit_MotionGestureEvent_3 : Heap, JV, List(JV) -> (Heap, JV)

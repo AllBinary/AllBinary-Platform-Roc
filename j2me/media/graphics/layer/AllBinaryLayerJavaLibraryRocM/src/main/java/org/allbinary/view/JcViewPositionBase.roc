@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ViewPositionBase_getX2_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPositionBase_getX2_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66305 = JR.as_i({
+jrN66306 = JR.as_i({
 (jh3, jv3) = JR.call_inherited($h, this, "ViewPositionBase", "getX_0", [])
 $h = jh3
 jv3
@@ -42,13 +42,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66305)
+return ($h, jrN66306)
     }
 
     jm_ViewPositionBase_getY2_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPositionBase_getY2_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66346 = JR.as_i({
+jrN66347 = JR.as_i({
 (jh4, jv4) = JR.call_inherited($h, this, "ViewPositionBase", "getY_0", [])
 $h = jh4
 jv4
@@ -56,13 +56,13 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66346)
+return ($h, jrN66347)
     }
 
     jm_ViewPositionBase_getZ2_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPositionBase_getZ2_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66387 = JR.as_i({
+jrN66388 = JR.as_i({
 (jh5, jv5) = JR.call_inherited($h, this, "ViewPositionBase", "getZ_0", [])
 $h = jh5
 jv5
@@ -70,7 +70,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66387)
+return ($h, jrN66388)
     }
 
     jm_ViewPositionBase_setAllbinaryLayer_1 : Heap, JV, List(JV) -> (Heap, JV)

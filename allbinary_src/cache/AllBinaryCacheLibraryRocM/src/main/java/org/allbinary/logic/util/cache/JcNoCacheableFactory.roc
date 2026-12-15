@@ -22,12 +22,12 @@ var $h = jh0
     jm_NoCacheableFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_key = JR.arg(jargs, 0)
-jtN66116 = {
+jtN66117 = {
 (jh1, jv1) = JR.new($h, "Exception", [JR.s("This Factory Does Not")])
 $h = jh1
 jv1
 }
-$h = JR.throw($h, jtN66116)
+$h = JR.throw($h, jtN66117)
 return ($h, JNull)
     }
 

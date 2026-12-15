@@ -44,7 +44,7 @@ var $h = jh0
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
 var $l_element = JR.arg(jargs, 1)
-jcN67551 = (if JR.truth(JR.gt($l_index, {
+jcN67557 = (if JR.truth(JR.gt($l_index, {
 (jh4, jv4) = JR.get_field($h, this, "currentIndex")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ JR.lt($l_index, JI(0))
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67551) {
+if JR.truth(jcN67557) {
 var $l_stringBuffer = {
 (jh5, jv5) = JR.new($h, "StringMaker", [])
 $h = jh5
@@ -120,7 +120,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN67802 = {
+jtN67808 = {
 ja15_1 = [{
 (jh14, jv14) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh14
@@ -130,7 +130,7 @@ jv14
 $h = jh15
 jv15
 }
-$h = JR.throw($h, jtN67802)
+$h = JR.throw($h, jtN67808)
 return ($h, JNull)
 }
 _ = {
@@ -220,17 +220,17 @@ $h = jh28
 jv28
 }
 ja31_1 = {
-jtN68167 = {
+jtN68173 = {
 (jh29, jv29) = JR.get_field($h, this, "currentIndex")
 $h = jh29
 jv29
 }
 _ = {
-(jh30, jv30) = JR.set_field($h, this, "currentIndex", JR.inc(jtN68167))
+(jh30, jv30) = JR.set_field($h, this, "currentIndex", JR.inc(jtN68173))
 $h = jh30
 jv30
 }
-jtN68167
+jtN68173
 }
 (jh31, jv31) = JR.aset($h, ja31_0, ja31_1, $l_anyType)
 $h = jh31
@@ -246,7 +246,7 @@ return ($h, JZ(Bool.True))
     jm_BasicArrayList_removeAt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jcN68277 = JR.ge($l_index, {
+jcN68283 = JR.ge($l_index, {
 (jh32, jv32) = JR.get_field($h, this, "currentIndex")
 $h = jh32
 jv32
@@ -254,7 +254,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68277) {
+if JR.truth(jcN68283) {
 var $l_stringBuffer = {
 (jh33, jv33) = JR.new($h, "StringMaker", [])
 $h = jh33
@@ -318,7 +318,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN68506 = {
+jtN68512 = {
 ja43_1 = [{
 (jh42, jv42) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh42
@@ -328,7 +328,7 @@ jv42
 $h = jh43
 jv43
 }
-$h = JR.throw($h, jtN68506)
+$h = JR.throw($h, jtN68512)
 return ($h, JNull)
 }
 var $l_oldValue = {
@@ -406,7 +406,7 @@ if JR.truth(JR.eq($l_anyType, JNull)) {
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN69580 = JR.lt($l_index, {
+jcN69586 = JR.lt($l_index, {
 (jh54, jv54) = JR.get_field($h, this, "currentIndex")
 $h = jh54
 jv54
@@ -414,10 +414,10 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN69580) {
+if !JR.truth(jcN69586) {
 break
 }
-jcN69316 = JR.eq({
+jcN69322 = JR.eq({
 ja56_0 = {
 (jh55, jv55) = JR.get_field($h, this, "objectArray")
 $h = jh55
@@ -430,7 +430,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69316) {
+if JR.truth(jcN69322) {
 var $l_numMoved = JR.as_i(JR.sub(JR.sub({
 (jh57, jv57) = JR.get_field($h, this, "currentIndex")
 $h = jh57
@@ -494,7 +494,7 @@ $jj = 0
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN69234 = JR.lt($l_index, {
+jcN69240 = JR.lt($l_index, {
 (jh65, jv65) = JR.get_field($h, this, "currentIndex")
 $h = jh65
 jv65
@@ -502,10 +502,10 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN69234) {
+if !JR.truth(jcN69240) {
 break
 }
-jcN68914 = (if JR.truth(JR.eq($l_anyType, {
+jcN68920 = (if JR.truth(JR.eq($l_anyType, {
 ja67_0 = {
 (jh66, jv66) = JR.get_field($h, this, "objectArray")
 $h = jh66
@@ -537,7 +537,7 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68914) {
+if JR.truth(jcN68920) {
 var $l_numMoved = JR.as_i(JR.sub(JR.sub({
 (jh71, jv71) = JR.get_field($h, this, "currentIndex")
 $h = jh71
@@ -621,7 +621,7 @@ while Bool.True {
 if !JR.truth(JR.lt($l_index, $l_size)) {
 break
 }
-jcN69803 = {
+jcN69809 = {
 ja81_2 = [{
 (jh80, jv80) = JR.call($h, $l_list, "get_1", [$l_index])
 $h = jh80
@@ -634,7 +634,7 @@ jv81
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69803) {
+if JR.truth(jcN69809) {
 } else {
 $l_result = JZ(Bool.False)
 }
@@ -691,17 +691,17 @@ $h = jh86
 jv86
 }
 ja91_1 = {
-jtN70128 = {
+jtN70134 = {
 (jh87, jv87) = JR.get_field($h, this, "currentIndex")
 $h = jh87
 jv87
 }
 _ = {
-(jh88, jv88) = JR.set_field($h, this, "currentIndex", JR.inc(jtN70128))
+(jh88, jv88) = JR.set_field($h, this, "currentIndex", JR.inc(jtN70134))
 $h = jh88
 jv88
 }
-jtN70128
+jtN70134
 }
 ja91_2 = {
 ja90_0 = {
@@ -742,7 +742,7 @@ jv92
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN70379 = {
+jrN70385 = {
 (jh93, jv93) = JR.call($h, this, "addAll_1", [$l_newObjectArray])
 $h = jh93
 jv93
@@ -750,7 +750,7 @@ jv93
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70379)
+return ($h, jrN70385)
     }
 
     jm_BasicArrayList_addAll_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -880,7 +880,7 @@ jv110
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71113 = JR.lt({
+jcN71119 = JR.lt({
 (jh111, jv111) = JR.get_field($h, this, "currentIndex")
 $h = jh111
 jv111
@@ -888,7 +888,7 @@ jv111
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71113) {
+if JR.truth(jcN71119) {
 _ = {
 ja116_2 = {
 ja115_0 = {
@@ -929,7 +929,7 @@ if JR.truth(JR.eq($l_anyType, JNull)) {
 _ = {
 var $l_i = JR.as_i(JI(0))
 while Bool.True {
-jcN71485 = JR.lt($l_i, {
+jcN71491 = JR.lt($l_i, {
 (jh117, jv117) = JR.get_field($h, this, "currentIndex")
 $h = jh117
 jv117
@@ -937,10 +937,10 @@ jv117
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71485) {
+if !JR.truth(jcN71491) {
 break
 }
-jcN71429 = JR.eq({
+jcN71435 = JR.eq({
 ja119_0 = {
 (jh118, jv118) = JR.get_field($h, this, "objectArray")
 $h = jh118
@@ -953,7 +953,7 @@ jv119
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71429) {
+if JR.truth(jcN71435) {
 return ($h, JR.as_i($l_i))
 }
 $l_i = JR.inc($l_i)
@@ -967,7 +967,7 @@ $jj = 0
 _ = {
 var $l_i = JR.as_i(JI(0))
 while Bool.True {
-jcN71347 = JR.lt($l_i, {
+jcN71353 = JR.lt($l_i, {
 (jh120, jv120) = JR.get_field($h, this, "currentIndex")
 $h = jh120
 jv120
@@ -975,10 +975,10 @@ jv120
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71347) {
+if !JR.truth(jcN71353) {
 break
 }
-jcN71280 = {
+jcN71286 = {
 ja123_0 = $l_anyType
 ja123_2 = [{
 ja122_0 = {
@@ -997,7 +997,7 @@ jv123
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71280) {
+if JR.truth(jcN71286) {
 return ($h, JR.as_i($l_i))
 }
 $l_i = JR.inc($l_i)
@@ -1030,7 +1030,7 @@ while Bool.True {
 if !JR.truth(JR.ge($l_i, JI(0))) {
 break
 }
-jcN71822 = JR.eq({
+jcN71828 = JR.eq({
 ja126_0 = {
 (jh125, jv125) = JR.get_field($h, this, "objectArray")
 $h = jh125
@@ -1043,7 +1043,7 @@ jv126
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71822) {
+if JR.truth(jcN71828) {
 return ($h, JR.as_i($l_i))
 }
 $l_i = JR.dec($l_i)
@@ -1067,7 +1067,7 @@ while Bool.True {
 if !JR.truth(JR.ge($l_i, JI(0))) {
 break
 }
-jcN71664 = {
+jcN71670 = {
 ja130_0 = $l_anyType
 ja130_2 = [{
 ja129_0 = {
@@ -1086,7 +1086,7 @@ jv130
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71664) {
+if JR.truth(jcN71670) {
 return ($h, JR.as_i($l_i))
 }
 $l_i = JR.dec($l_i)
@@ -1104,7 +1104,7 @@ return ($h, JR.as_i(JI(-1)))
     jm_BasicArrayList_get_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jcN72034 = JR.ge($l_index, {
+jcN72040 = JR.ge($l_index, {
 (jh131, jv131) = JR.get_field($h, this, "currentIndex")
 $h = jh131
 jv131
@@ -1112,7 +1112,7 @@ jv131
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72034) {
+if JR.truth(jcN72040) {
 var $l_stringBuffer = {
 (jh132, jv132) = JR.new($h, "StringMaker", [])
 $h = jh132
@@ -1176,7 +1176,7 @@ jv140
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN72263 = {
+jtN72269 = {
 ja142_1 = [{
 (jh141, jv141) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh141
@@ -1186,10 +1186,10 @@ jv141
 $h = jh142
 jv142
 }
-$h = JR.throw($h, jtN72263)
+$h = JR.throw($h, jtN72269)
 return ($h, JNull)
 }
-jrN72301 = {
+jrN72307 = {
 ja144_0 = {
 (jh143, jv143) = JR.get_field($h, this, "objectArray")
 $h = jh143
@@ -1202,7 +1202,7 @@ jv144
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72301)
+return ($h, jrN72307)
     }
 
     jm_BasicArrayList_set_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1210,7 +1210,7 @@ return ($h, jrN72301)
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
 var $l_element = JR.arg(jargs, 1)
-jcN72392 = JR.ge($l_index, {
+jcN72398 = JR.ge($l_index, {
 (jh145, jv145) = JR.get_field($h, this, "currentIndex")
 $h = jh145
 jv145
@@ -1218,7 +1218,7 @@ jv145
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72392) {
+if JR.truth(jcN72398) {
 var $l_stringBuffer = {
 (jh146, jv146) = JR.new($h, "StringMaker", [])
 $h = jh146
@@ -1282,7 +1282,7 @@ jv154
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN72621 = {
+jtN72627 = {
 ja156_1 = [{
 (jh155, jv155) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh155
@@ -1292,7 +1292,7 @@ jv155
 $h = jh156
 jv156
 }
-$h = JR.throw($h, jtN72621)
+$h = JR.throw($h, jtN72627)
 return ($h, JNull)
 }
 var $l_oldValue = {
@@ -1331,7 +1331,7 @@ var $jj = 0
 _ = {
 var $l_i = JR.as_i(JI(0))
 while Bool.True {
-jcN72901 = JR.lt($l_i, {
+jcN72907 = JR.lt($l_i, {
 (jh161, jv161) = JR.get_field($h, this, "currentIndex")
 $h = jh161
 jv161
@@ -1339,7 +1339,7 @@ jv161
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN72901) {
+if !JR.truth(jcN72907) {
 break
 }
 _ = {
@@ -1376,7 +1376,7 @@ return ($h, JNull)
     jm_BasicArrayList_size_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicArrayList_size_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73028 = JR.as_i({
+jrN73034 = JR.as_i({
 (jh165, jv165) = JR.get_field($h, this, "currentIndex")
 $h = jh165
 jv165
@@ -1384,13 +1384,13 @@ jv165
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73028)
+return ($h, jrN73034)
     }
 
     jm_BasicArrayList_isEmpty_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicArrayList_isEmpty_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73080 = JR.eq({
+jrN73086 = JR.eq({
 (jh166, jv166) = JR.get_field($h, this, "currentIndex")
 $h = jh166
 jv166
@@ -1398,14 +1398,14 @@ jv166
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73080)
+return ($h, jrN73086)
     }
 
     jm_BasicArrayList_contains_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicArrayList_contains_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_anyType = JR.arg(jargs, 0)
-jrN73141 = JR.ge({
+jrN73147 = JR.ge({
 (jh167, jv167) = JR.call($h, this, "indexOf_1", [$l_anyType])
 $h = jh167
 jv167
@@ -1413,13 +1413,13 @@ jv167
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73141)
+return ($h, jrN73147)
     }
 
     jm_BasicArrayList_toArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicArrayList_toArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73240 = {
+jrN73246 = {
 ja171_0 = {
 (jh168, jv168) = JR.get_field($h, this, "arrayUtil")
 $h = jh168
@@ -1441,14 +1441,14 @@ jv171
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73240)
+return ($h, jrN73246)
     }
 
     jm_BasicArrayList_toArrayType_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicArrayList_toArrayType_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_objectArray = JR.arg(jargs, 0)
-jcN73334 = JR.lt({
+jcN73340 = JR.lt({
 (jh172, jv172) = JR.alen($h, $l_objectArray)
 $h = jh172
 jv172
@@ -1460,8 +1460,8 @@ jv173
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73334) {
-jrN73374 = {
+if JR.truth(jcN73340) {
+jrN73380 = {
 ja178_0 = {
 (jh174, jv174) = JR.get_field($h, this, "arrayUtil")
 $h = jh174
@@ -1487,7 +1487,7 @@ jv178
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73374)
+return ($h, jrN73380)
 }
 _ = {
 ja181_2 = [{
@@ -1506,7 +1506,7 @@ jv181
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73502 = JR.gt({
+jcN73508 = JR.gt({
 (jh182, jv182) = JR.alen($h, $l_objectArray)
 $h = jh182
 jv182
@@ -1518,7 +1518,7 @@ jv183
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73502) {
+if JR.truth(jcN73508) {
 _ = {
 ja185_0 = $l_objectArray
 ja185_1 = {
@@ -1623,7 +1623,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN74192 = JR.lt($l_index, {
+jcN74198 = JR.lt($l_index, {
 (jh194, jv194) = JR.get_field($h, this, "currentIndex")
 $h = jh194
 jv194
@@ -1631,7 +1631,7 @@ jv194
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN74192) {
+if !JR.truth(jcN74198) {
 break
 }
 _ = {
@@ -1673,7 +1673,7 @@ $jj = 0
 }
 {}
 }
-jrN74259 = {
+jrN74265 = {
 (jh200, jv200) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh200
 jv200
@@ -1681,7 +1681,7 @@ jv200
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74259)
+return ($h, jrN74265)
     }
 
     jinit_BasicArrayList_1 : Heap, JV, List(JV) -> (Heap, JV)

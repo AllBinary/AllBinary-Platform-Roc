@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_OpenGLFeatureUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLFeatureUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67141 = {
+jrN67142 = {
 (jh3, jv3) = JR.get_static($h, "OpenGLFeatureUtil", "instance")
 $h = jh3
 jv3
@@ -42,13 +42,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67141)
+return ($h, jrN67142)
     }
 
     jm_OpenGLFeatureUtil_isAnyThreed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLFeatureUtil_isAnyThreed_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67517 = {
+jrN67518 = {
 (jh4, jv4) = JR.get_field($h, this, "anyThreed")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67517)
+return ($h, jrN67518)
     }
 
     jinit_OpenGLFeatureUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

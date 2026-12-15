@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70152 = JR.lt({
+jcN70162 = JR.lt({
 (jh2, jv2) = JR.get_field($h, this, "oscillate")
 $h = jh2
 jv2
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70152) {
+if JR.truth(jcN70162) {
 _ = {
 (jh4, jv4) = JR.set_field($h, this, "oscillatePositive", JZ(Bool.True))
 $h = jh4
@@ -70,7 +70,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN70182 = JR.gt({
+jcN70192 = JR.gt({
 (jh8, jv8) = JR.get_field($h, this, "oscillate")
 $h = jh8
 jv8
@@ -82,7 +82,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70182) {
+if JR.truth(jcN70192) {
 _ = {
 (jh10, jv10) = JR.set_field($h, this, "oscillatePositive", JZ(Bool.False))
 $h = jh10
@@ -111,7 +111,7 @@ return ($h, JNull)
 }
 }
 }
-jcN70352 = {
+jcN70362 = {
 (jh14, jv14) = JR.get_field($h, this, "oscillatePositive")
 $h = jh14
 jv14
@@ -119,7 +119,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70352) {
+if JR.truth(jcN70362) {
 _ = {
 ja16_2 = JR.inc({
 (jh15, jv15) = JR.get_field($h, this, "oscillate")

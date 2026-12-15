@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_GeographicMapEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69528 = {
+jrN69553 = {
 (jh5, jv5) = JR.get_static($h, "GeographicMapEventHandler", "instance")
 $h = jh5
 jv5
@@ -55,14 +55,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69528)
+return ($h, jrN69553)
     }
 
     jm_GeographicMapEventHandler_addListener_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapEventHandler_addListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameLayer = JR.arg(jargs, 0)
-jcN69646 = JR.not({
+jcN69671 = JR.not({
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "list")
 $h = jh6
@@ -75,7 +75,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69646) {
+if JR.truth(jcN69671) {
 _ = {
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "list")
@@ -198,9 +198,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN70070, jxN70070) = JR.take_exc($h)
-$h = jhN70070
-var $l_e = jxN70070
+(jhN70095, jxN70095) = JR.take_exc($h)
+$h = jhN70095
+var $l_e = jxN70095
 _ = {
 ja26_0 = {
 (jh21, jv21) = JR.get_inherited($h, this, "GeographicMapEventHandler", "logUtil")
@@ -241,7 +241,7 @@ if $jj != 0 {
 break
 }
 }
-if $jj == 1686 {
+if $jj == 1692 {
 $jj = 0
 }
 {}

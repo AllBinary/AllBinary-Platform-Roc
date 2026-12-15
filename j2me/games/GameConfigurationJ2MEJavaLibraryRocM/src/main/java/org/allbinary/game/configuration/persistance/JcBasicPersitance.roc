@@ -280,15 +280,15 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN70160, jxN70160) = JR.take_exc($h)
-$h = jhN70160
-var $l_e = jxN70160
-jtN70168 = $l_e
-$h = JR.throw($h, jtN70168)
+(jhN70166, jxN70166) = JR.take_exc($h)
+$h = jhN70166
+var $l_e = jxN70166
+jtN70174 = $l_e
+$h = JR.throw($h, jtN70174)
 return ($h, JNull)
 }
-(jhN69820, jvN69820) = JR.take_exc($h)
-$h = jhN69820
+(jhN69826, jvN69826) = JR.take_exc($h)
+$h = jhN69826
 _ = {
 if JR.truth(JR.ne($l_recordStore, JNull)) {
 _ = {
@@ -329,7 +329,7 @@ return ($h, JNull)
 }
 {}
 }
-$h = JR.restore_exc($h, jvN69820)
+$h = JR.restore_exc($h, jvN69826)
 if JR.pend($h) {
 return ($h, JNull)
 }
@@ -340,7 +340,7 @@ return ($h, JNull)
     jm_BasicPersitance_getRecordId_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_abeClientInformation = JR.arg(jargs, 0)
-jrN70285 = {
+jrN70291 = {
 ja45_0 = {
 (jh43, jv43) = JR.get_field($h, this, "platformRecordIdUtil")
 $h = jh43
@@ -358,13 +358,13 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70285)
+return ($h, jrN70291)
     }
 
     jm_BasicPersitance_getList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicPersitance_getList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70387 = {
+jrN70393 = {
 (jh46, jv46) = JR.get_field($h, this, "valueList")
 $h = jh46
 jv46
@@ -372,13 +372,13 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70387)
+return ($h, jrN70393)
     }
 
     jm_BasicPersitance_getIds_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicPersitance_getIds_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70432 = {
+jrN70438 = {
 (jh47, jv47) = JR.get_field($h, this, "idList")
 $h = jh47
 jv47
@@ -386,7 +386,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70432)
+return ($h, jrN70438)
     }
 
     jm_BasicPersitance_clear_0 : Heap, JV, List(JV) -> (Heap, JV)

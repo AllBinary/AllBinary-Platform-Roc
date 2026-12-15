@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_LocalPlayerBuildingEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LocalPlayerBuildingEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67304 = {
+jrN67307 = {
 (jh3, jv3) = JR.get_static($h, "LocalPlayerBuildingEventHandler", "eventHandler")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67304)
+return ($h, jrN67307)
     }
 
     jm_LocalPlayerBuildingEventHandler_process_2 : Heap, JV, List(JV) -> (Heap, JV)

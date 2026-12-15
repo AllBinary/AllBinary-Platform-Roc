@@ -23,7 +23,7 @@ var $h = jh0
 var $h = jh0
 var $l_anyType = JR.arg(jargs, 0)
 var $l_gameKeyEvent = $l_anyType
-jrN66216 = JR.as_i({
+jrN66217 = JR.as_i({
 (jh1, jv1) = JR.call($h, $l_gameKeyEvent, "getKey_0", [])
 $h = jh1
 jv1
@@ -31,7 +31,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66216)
+return ($h, jrN66217)
     }
 
     jinit_GameKeyEventUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

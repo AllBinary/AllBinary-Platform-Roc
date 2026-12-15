@@ -22,7 +22,7 @@ var $h = jh0
     jm_TouchButtonsPaintableFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_basicColor = JR.arg(jargs, 0)
-jrN66226 = {
+jrN66227 = {
 (jh1, jv1) = JR.new($h, "TouchButtonsPaintable", [$l_basicColor])
 $h = jh1
 jv1
@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66226)
+return ($h, jrN66227)
     }
 
     jinit_TouchButtonsPaintableFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_CustomMapGeneratorBaseFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomMapGeneratorBaseFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68497 = {
+jrN68504 = {
 (jh3, jv3) = JR.get_static($h, "CustomMapGeneratorBaseFactory", "instance")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68497)
+return ($h, jrN68504)
     }
 
     jm_CustomMapGeneratorBaseFactory_create_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomMapGeneratorBaseFactory_create_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_raceTrackGeographicMap = JR.arg(jargs, 0)
-jrN68573 = {
+jrN68580 = {
 (jh4, jv4) = JR.new($h, "CustomMapGeneratorBase", [])
 $h = jh4
 jv4
@@ -57,7 +57,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68573)
+return ($h, jrN68580)
     }
 
     jinit_CustomMapGeneratorBaseFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

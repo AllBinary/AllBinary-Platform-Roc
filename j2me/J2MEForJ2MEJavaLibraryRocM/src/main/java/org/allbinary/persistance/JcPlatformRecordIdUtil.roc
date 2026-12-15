@@ -42,7 +42,7 @@ return ($h, JNull)
     jm_PlatformRecordIdUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformRecordIdUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67068 = {
+jrN67070 = {
 (jh4, jv4) = JR.get_static($h, "PlatformRecordIdUtil", "instance")
 $h = jh4
 jv4
@@ -50,7 +50,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67068)
+return ($h, jrN67070)
     }
 
     jm_PlatformRecordIdUtil_getRecordId_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -58,7 +58,7 @@ return ($h, jrN67068)
 var $h = jh0
 var $l_abeClientInformation = JR.arg(jargs, 0)
 var $l_baseRecordId = JR.arg(jargs, 1)
-jrN67164 = {
+jrN67166 = {
 ja14_0 = {
 ja13_0 = {
 ja12_0 = {
@@ -111,7 +111,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67164)
+return ($h, jrN67166)
     }
 
     jinit_PlatformRecordIdUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

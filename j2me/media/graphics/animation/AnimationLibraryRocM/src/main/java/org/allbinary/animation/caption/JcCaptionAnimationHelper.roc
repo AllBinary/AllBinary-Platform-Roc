@@ -79,7 +79,7 @@ var $h = jh0
     jm_CaptionAnimationHelper_isShowing_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CaptionAnimationHelper_isShowing_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN69077 = JR.eq({
+jcN69083 = JR.eq({
 (jh11, jv11) = JR.get_field($h, this, "animation")
 $h = jh11
 jv11
@@ -91,7 +91,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69077) {
+if JR.truth(jcN69083) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -102,7 +102,7 @@ return ($h, JZ(Bool.False))
     jm_CaptionAnimationHelper_tick_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CaptionAnimationHelper_tick_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN69175 = {
+jcN69181 = {
 ja16_0 = {
 (jh13, jv13) = JR.get_field($h, this, "timeHelper")
 $h = jh13
@@ -125,7 +125,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69175) {
+if JR.truth(jcN69181) {
 _ = {
 ja19_2 = {
 ja18_0 = {

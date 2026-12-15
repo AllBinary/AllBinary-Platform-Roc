@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_AnalogInputBuilder_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnalogInputBuilder_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76816 = {
+jrN76847 = {
 (jh3, jv3) = JR.get_static($h, "AnalogInputBuilder", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76816)
+return ($h, jrN76847)
     }
 
     jm_AnalogInputBuilder_disable_2 : Heap, JV, List(JV) -> (Heap, JV)

@@ -41,7 +41,7 @@ return ($h, JNull)
     jm_TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory_isFeature_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory_isFeature_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68396 = {
+jcN68404 = {
 ja6_0 = {
 (jh3, jv3) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh3
@@ -64,7 +64,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68396) {
+if JR.truth(jcN68404) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))

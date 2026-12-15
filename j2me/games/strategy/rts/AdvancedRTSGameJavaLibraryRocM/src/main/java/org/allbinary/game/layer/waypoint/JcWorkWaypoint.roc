@@ -41,7 +41,7 @@ return ($h, JNull)
 var $h = jh0
 var $jj = 0
 var $l_unitLayer = JR.arg(jargs, 0)
-jcN79037 = JR.ne({
+jcN79093 = JR.ne({
 ja5_0 = {
 (jh4, jv4) = JR.call($h, $l_unitLayer, "getGroupInterface_0", [])
 $h = jh4
@@ -68,7 +68,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79037) {
+if JR.truth(jcN79093) {
 return ($h, JNull)
 }
 var $l_size = JR.as_i({
@@ -138,7 +138,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN79428 = JR.ge({
+jcN79484 = JR.ge({
 (jh17, jv17) = JR.call($h, $l_geologicalResource, "getTotal_0", [])
 $h = jh17
 jv17
@@ -146,7 +146,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79428) {
+if JR.truth(jcN79484) {
 $l_outOfResources = JZ(Bool.False)
 var $l_maxResourceLoad = JR.as_i(JR.to_i({
 (jh18, jv18) = JR.call($h, $l_unitLayer, "getMaxResourceLoad_0", [])
@@ -174,7 +174,7 @@ return ($h, JNull)
 }
 }
 }
-if $jj == 4952 {
+if $jj == 4958 {
 $jj = 0
 }
 {}
@@ -192,7 +192,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN79737 = JR.eq({
+jcN79793 = JR.eq({
 (jh23, jv23) = JR.get_inherited($h, this, "WorkWaypoint", "ownerLayer")
 $h = jh23
 jv23
@@ -204,7 +204,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79737) {
+if JR.truth(jcN79793) {
 _ = {
 (jh25, jv25) = JR.call($h, $l_waypointInfoHudPaintable, "updateSelectionInfo_0", [])
 $h = jh25
@@ -225,7 +225,7 @@ return ($h, JNull)
 }
 var $l_rtsLayer = JNull
 while Bool.True {
-jcN80089 = JR.gt({
+jcN80145 = JR.gt({
 ja28_0 = {
 (jh27, jv27) = JR.call_inherited($h, this, "WorkWaypoint", "getConnectedWaypointList_0", [])
 $h = jh27
@@ -238,7 +238,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN80089) {
+if !JR.truth(jcN80145) {
 break
 }
 $l_rtsLayer = {
@@ -254,7 +254,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN79981 = {
+jcN80037 = {
 (jh31, jv31) = JR.call($h, $l_rtsLayer, "isDestroyed_0", [])
 $h = jh31
 jv31
@@ -262,7 +262,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79981) {
+if JR.truth(jcN80037) {
 _ = {
 ja33_0 = {
 (jh32, jv32) = JR.call_inherited($h, this, "WorkWaypoint", "getConnectedWaypointList_0", [])
@@ -288,7 +288,7 @@ return ($h, JNull)
 break
 }
 }
-if $jj == 5252 {
+if $jj == 5258 {
 $jj = 0
 }
 }

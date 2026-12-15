@@ -100,7 +100,7 @@ var $h = jh0
     jm_LayerManager_contains_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jrN71296 = {
+jrN71305 = {
 ja14_0 = {
 (jh13, jv13) = JR.get_field($h, this, "list")
 $h = jh13
@@ -113,7 +113,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71296)
+return ($h, jrN71305)
     }
 
     jm_LayerManager_update_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -168,7 +168,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71595 = JR.gt({
+jcN71604 = JR.gt({
 (jh21, jv21) = JR.call($h, $l_layerInterface, "getZP_0", [])
 $h = jh21
 jv21
@@ -180,7 +180,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71595) {
+if JR.truth(jcN71604) {
 _ = {
 ja24_0 = {
 (jh23, jv23) = JR.get_field($h, this, "list")
@@ -258,7 +258,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71997 = JR.gt({
+jcN72006 = JR.gt({
 (jh31, jv31) = JR.call($h, $l_layerInterface, "getZP_0", [])
 $h = jh31
 jv31
@@ -270,7 +270,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71997) {
+if JR.truth(jcN72006) {
 _ = {
 (jh33, jv33) = JR.call($h, this, "appendAt_2", [$l_layerInterface, $l_index])
 $h = jh33
@@ -427,7 +427,7 @@ return ($h, JNull)
     jm_LayerManager_getLayerAt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jrN72759 = {
+jrN72768 = {
 ja52_0 = {
 ja51_0 = {
 (jh50, jv50) = JR.get_field($h, this, "list")
@@ -445,13 +445,13 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72759)
+return ($h, jrN72768)
     }
 
     jm_LayerManager_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LayerManager_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72859 = JR.as_i({
+jrN72868 = JR.as_i({
 ja54_0 = {
 (jh53, jv53) = JR.get_field($h, this, "list")
 $h = jh53
@@ -464,7 +464,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72859)
+return ($h, jrN72868)
     }
 
     jm_LayerManager_cleanup_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -592,7 +592,7 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73169 = (if JR.truth(JR.ne($l_comp, JNull)) {
+jcN73178 = (if JR.truth(JR.ne($l_comp, JNull)) {
 {
 (jh70, jv70) = JR.call($h, $l_comp, "isVisible_0", [])
 $h = jh70
@@ -604,7 +604,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73169) {
+if JR.truth(jcN73178) {
 _ = {
 (jh71, jv71) = JR.call($h, $l_comp, "paint_1", [$l_g])
 $h = jh71

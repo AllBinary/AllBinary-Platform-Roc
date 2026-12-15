@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NullPaintable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullPaintable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65736 = {
+jrN65737 = {
 (jh3, jv3) = JR.get_static($h, "NullPaintable", "SINGLETON")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65736)
+return ($h, jrN65737)
     }
 
     jinit_NullPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)

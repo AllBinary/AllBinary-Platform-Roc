@@ -86,7 +86,7 @@ var $h = jh0
     jm_GeographicMapCellPathHistoryInfo_getPreviousGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPathHistoryInfo_getPreviousGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66505 = {
+jrN66507 = {
 (jh11, jv11) = JR.get_field($h, this, "previousGeographicMapCellPosition")
 $h = jh11
 jv11
@@ -94,7 +94,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66505)
+return ($h, jrN66507)
     }
 
     jm_GeographicMapCellPathHistoryInfo_setPreviousGeographicMapCellPosition_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -115,7 +115,7 @@ return ($h, JNull)
     jm_GeographicMapCellPathHistoryInfo_getPreviousOnPathGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPathHistoryInfo_getPreviousOnPathGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66623 = {
+jrN66625 = {
 (jh13, jv13) = JR.get_field($h, this, "previousOnPathGeographicMapCellPosition")
 $h = jh13
 jv13
@@ -123,7 +123,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66623)
+return ($h, jrN66625)
     }
 
     jm_GeographicMapCellPathHistoryInfo_setPreviousOnPathGeographicMapCellPosition_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -144,7 +144,7 @@ return ($h, JNull)
     jm_GeographicMapCellPathHistoryInfo_getNextUnvisitedOnPathGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPathHistoryInfo_getNextUnvisitedOnPathGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66741 = {
+jrN66743 = {
 (jh15, jv15) = JR.get_field($h, this, "nextUnvisitedOnPathGeographicMapCellPosition")
 $h = jh15
 jv15
@@ -152,7 +152,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66741)
+return ($h, jrN66743)
     }
 
     jm_GeographicMapCellPathHistoryInfo_setNextUnvisitedOnPathGeographicMapCellPosition_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -173,7 +173,7 @@ return ($h, JNull)
     jm_GeographicMapCellPathHistoryInfo_getNextOnPathGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPathHistoryInfo_getNextOnPathGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66859 = {
+jrN66861 = {
 (jh17, jv17) = JR.get_field($h, this, "nextOnPathGeographicMapCellPosition")
 $h = jh17
 jv17
@@ -181,7 +181,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66859)
+return ($h, jrN66861)
     }
 
     jm_GeographicMapCellPathHistoryInfo_setNextOnPathGeographicMapCellPosition_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -202,7 +202,7 @@ return ($h, JNull)
     jm_GeographicMapCellPathHistoryInfo_getNextChosenOnPathGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPathHistoryInfo_getNextChosenOnPathGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66977 = {
+jrN66979 = {
 (jh19, jv19) = JR.get_field($h, this, "nextChosenOnPathGeographicMapCellPosition")
 $h = jh19
 jv19
@@ -210,7 +210,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66977)
+return ($h, jrN66979)
     }
 
     jm_GeographicMapCellPathHistoryInfo_setNextChosenOnPathGeographicMapCellPosition_1 : Heap, JV, List(JV) -> (Heap, JV)

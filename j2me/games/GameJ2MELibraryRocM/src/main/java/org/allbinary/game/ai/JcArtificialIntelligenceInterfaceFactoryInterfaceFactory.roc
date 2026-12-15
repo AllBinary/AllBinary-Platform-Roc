@@ -71,7 +71,7 @@ return ($h, JNull)
     jm_ArtificialIntelligenceInterfaceFactoryInterfaceFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ArtificialIntelligenceInterfaceFactoryInterfaceFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68936 = {
+jrN68942 = {
 (jh8, jv8) = JR.get_static($h, "ArtificialIntelligenceInterfaceFactoryInterfaceFactory", "SINGLETON")
 $h = jh8
 jv8
@@ -79,7 +79,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68936)
+return ($h, jrN68942)
     }
 
     jm_ArtificialIntelligenceInterfaceFactoryInterfaceFactory_getInstanceFromCollection_1 : Heap, JV, List(JV) -> (Heap, JV)

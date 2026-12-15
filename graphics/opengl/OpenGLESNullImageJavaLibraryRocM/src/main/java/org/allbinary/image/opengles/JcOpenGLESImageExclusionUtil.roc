@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_OpenGLESImageExclusionUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLESImageExclusionUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70374 = {
+jrN70381 = {
 (jh5, jv5) = JR.get_static($h, "OpenGLESImageExclusionUtil", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70374)
+return ($h, jrN70381)
     }
 
     jm_OpenGLESImageExclusionUtil_isCustomScaling_1 : Heap, JV, List(JV) -> (Heap, JV)

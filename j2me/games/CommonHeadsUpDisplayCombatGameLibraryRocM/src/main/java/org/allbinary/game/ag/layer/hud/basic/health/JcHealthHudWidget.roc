@@ -87,7 +87,7 @@ var $h = jh0
     jm_HealthHudWidget_update_0 = |jh0, this, jargs| {
 var $h = jh0
 var $jj = 0
-jcN70156 = JR.ne({
+jcN70160 = JR.ne({
 (jh11, jv11) = JR.get_field($h, this, "xArray")
 $h = jh11
 jv11
@@ -95,11 +95,11 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70156) {
+if JR.truth(jcN70160) {
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN70266 = JR.lt($l_index, {
+jcN70270 = JR.lt($l_index, {
 ja13_0 = {
 (jh12, jv12) = JR.get_field($h, this, "xArray")
 $h = jh12
@@ -112,7 +112,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN70266) {
+if !JR.truth(jcN70270) {
 break
 }
 _ = {
@@ -212,7 +212,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70770 = (if JR.truth(JR.le({
+jcN70774 = (if JR.truth(JR.le({
 (jh26, jv26) = JR.get_field($h, this, "max")
 $h = jh26
 jv26
@@ -233,7 +233,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70770) {
+if JR.truth(jcN70774) {
 _ = {
 (jh29, jv29) = JR.set_field($h, this, "max", JR.as_i(JI(1)))
 $h = jh29
@@ -242,7 +242,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70846 = JR.gt(JR.sub({
+jcN70850 = JR.gt(JR.sub({
 (jh30, jv30) = JR.get_field($h, this, "healthScale")
 $h = jh30
 jv30
@@ -268,7 +268,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70846) {
+if JR.truth(jcN70850) {
 _ = {
 ja36_2 = {
 (jh35, jv35) = JR.get_field($h, this, "slowBeatTimeDelayHelper")
@@ -283,7 +283,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN70922 = JR.gt(JR.sub({
+jcN70926 = JR.gt(JR.sub({
 (jh37, jv37) = JR.get_field($h, this, "healthScale")
 $h = jh37
 jv37
@@ -309,7 +309,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70922) {
+if JR.truth(jcN70926) {
 _ = {
 ja43_2 = {
 (jh42, jv42) = JR.get_field($h, this, "mediumBeatTimeDelayHelper")
@@ -364,7 +364,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN71304 = JR.lt($l_index, {
+jcN71308 = JR.lt($l_index, {
 (jh48, jv48) = JR.get_field($h, this, "max")
 $h = jh48
 jv48
@@ -372,10 +372,10 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71304) {
+if !JR.truth(jcN71308) {
 break
 }
-jcN71182 = {
+jcN71186 = {
 ja52_0 = {
 (jh49, jv49) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh49
@@ -398,7 +398,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71182) {
+if JR.truth(jcN71186) {
 _ = {
 ja57_0 = {
 (jh53, jv53) = JR.get_field($h, this, "animationInterface")

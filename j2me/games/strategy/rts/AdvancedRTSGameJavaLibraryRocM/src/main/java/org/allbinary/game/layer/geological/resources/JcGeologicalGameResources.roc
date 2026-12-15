@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_GeologicalGameResources_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeologicalGameResources_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN66879 = JR.eq({
+jcN66882 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "GeologicalGameResources", "instance")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66879) {
+if JR.truth(jcN66882) {
 _ = {
 ja8_2 = {
 (jh7, jv7) = JR.new($h, "GeologicalGameResources", [])
@@ -71,7 +71,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN66972 = {
+jrN66975 = {
 (jh9, jv9) = JR.get_static($h, "GeologicalGameResources", "instance")
 $h = jh9
 jv9
@@ -79,7 +79,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66972)
+return ($h, jrN66975)
     }
 
     jm_GeologicalGameResources_append_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -101,7 +101,7 @@ return ($h, JNull)
     jm_GeologicalGameResources_getString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeologicalGameResources_getString_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67542 = {
+jcN67545 = {
 (jh11, jv11) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh11
 jv11
@@ -109,8 +109,8 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67542) {
-jrN67588 = {
+if JR.truth(jcN67545) {
+jrN67591 = {
 ja15_0 = {
 (jh12, jv12) = JR.call_static($h, "GameGraphicsResourceUtil", "getInstance_0", [])
 $h = jh12
@@ -133,9 +133,9 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67588)
+return ($h, jrN67591)
 } else {
-jrN67566 = {
+jrN67569 = {
 (jh16, jv16) = JR.call_super($h, "BasicGameResources", this, "getString_0", [])
 $h = jh16
 jv16
@@ -143,7 +143,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67566)
+return ($h, jrN67569)
 }
 ($h, JNull)
     }

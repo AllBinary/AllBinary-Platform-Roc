@@ -226,7 +226,7 @@ return ($h, JNull)
     jm_SVGAsJSONSimpleLoader_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SVGAsJSONSimpleLoader_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69245 = {
+jrN69275 = {
 (jh30, jv30) = JR.get_static($h, "SVGAsJSONSimpleLoader", "instance")
 $h = jh30
 jv30
@@ -234,7 +234,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69245)
+return ($h, jrN69275)
     }
 
     jm_SVGAsJSONSimpleLoader_load_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -243,7 +243,7 @@ var $h = jh0
 var $jj = 0
 var $l_svgAsJson = JR.arg(jargs, 0)
 if JR.truth(JR.eq($l_svgAsJson, JNull)) {
-jrN70139 = {
+jrN70169 = {
 (jh31, jv31) = JR.get_field($h, this, "EMPTY_POINTS")
 $h = jh31
 jv31
@@ -251,11 +251,11 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70139)
+return ($h, jrN70169)
 }
 while Bool.True {
 var $l_root = {
-(jh32, jv32) = JR.new($h, "JSONObject", [$l_svgAsJson])
+(jh32, jv32) = JR.new($h, "JsonMeJSONObject", [$l_svgAsJson])
 $h = jh32
 jv32
 }
@@ -339,7 +339,7 @@ jv41
 if JR.pend($h) {
 break
 }
-jcN70654 = {
+jcN70684 = {
 ja44_0 = {
 ja43_0 = {
 (jh42, jv42) = JR.get_field($h, this, "shapeTypeFactory")
@@ -357,7 +357,7 @@ jv44
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70654) {
+if JR.truth(jcN70684) {
 _ = {
 ja47_2 = [$l_pointVector, $l_value, {
 ja46_0 = {
@@ -377,7 +377,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN70695 = {
+jcN70725 = {
 ja49_0 = {
 (jh48, jv48) = JR.get_field($h, this, "shapeTypeFactory")
 $h = jh48
@@ -390,7 +390,7 @@ jv49
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70695) {
+if JR.truth(jcN70725) {
 _ = {
 ja52_2 = [$l_pointVector, $l_value, {
 ja51_0 = {
@@ -410,7 +410,7 @@ if JR.pend($h) {
 break
 }
 } else {
-jcN70728 = (if JR.truth({
+jcN70758 = (if JR.truth({
 ja55_0 = {
 ja54_0 = {
 (jh53, jv53) = JR.get_field($h, this, "shapeTypeFactory")
@@ -446,7 +446,7 @@ jv58
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN70728) {
+if JR.truth(jcN70758) {
 _ = {
 ja61_2 = [$l_pointVector, $l_value, {
 ja60_0 = {
@@ -470,7 +470,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2018 {
+if $jj == 2024 {
 $jj = 0
 }
 if $jj != 0 {
@@ -481,7 +481,7 @@ break
 }
 {}
 }
-jrN71061 = {
+jrN71091 = {
 (jh62, jv62) = JR.call($h, this, "toPoints_1", [$l_pointVector])
 $h = jh62
 jv62
@@ -489,14 +489,14 @@ jv62
 if JR.pend($h) {
 break
 }
-return ($h, jrN71061)
+return ($h, jrN71091)
 break
 }
-if JR.catches($h, ["JSONException"]) {
-(jhN71091, jxN71091) = JR.take_exc($h)
-$h = jhN71091
-var $l_e = jxN71091
-jtN71099 = {
+if JR.catches($h, ["JsonMeJSONException"]) {
+(jhN71121, jxN71121) = JR.take_exc($h)
+$h = jhN71121
+var $l_e = jxN71121
+jtN71129 = {
 ja64_1 = [{
 (jh63, jv63) = JR.get_field($h, this, "ERROR_PARSE_SVG_JSON")
 $h = jh63
@@ -506,7 +506,7 @@ jv63
 $h = jh64
 jv64
 }
-$h = JR.throw($h, jtN71099)
+$h = JR.throw($h, jtN71129)
 return ($h, JNull)
 }
 if JR.pend($h) {
@@ -522,15 +522,15 @@ var $jj = 0
 var $l_pointVector = JR.arg(jargs, 0)
 var $l_value = JR.arg(jargs, 1)
 var $l_shapeType = JR.arg(jargs, 2)
-jcN71237 = {
-(jh65, jv65) = JR.instance_of($h, $l_value, "JSONArray")
+jcN71267 = {
+(jh65, jv65) = JR.instance_of($h, $l_value, "JsonMeJSONArray")
 $h = jh65
 jv65
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71237) {
+if JR.truth(jcN71267) {
 var $l_array = $l_value
 var $l_size = JR.as_i({
 (jh66, jv66) = JR.call($h, $l_array, "length_0", [])
@@ -561,7 +561,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2486 {
+if $jj == 2492 {
 $jj = 0
 }
 {}
@@ -598,7 +598,7 @@ jv71
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71735 = JR.eq($l_shapeType, {
+jcN71765 = JR.eq($l_shapeType, {
 ja73_0 = {
 (jh72, jv72) = JR.get_field($h, this, "shapeTypeFactory")
 $h = jh72
@@ -611,7 +611,7 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71735) {
+if JR.truth(jcN71765) {
 _ = {
 (jh74, jv74) = JR.call($h, this, "addLine_2", [$l_pointVector, $l_shape])
 $h = jh74
@@ -621,7 +621,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN71770 = JR.eq($l_shapeType, {
+jcN71800 = JR.eq($l_shapeType, {
 ja76_0 = {
 (jh75, jv75) = JR.get_field($h, this, "shapeTypeFactory")
 $h = jh75
@@ -634,7 +634,7 @@ jv76
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71770) {
+if JR.truth(jcN71800) {
 _ = {
 (jh77, jv77) = JR.call($h, this, "addCircle_2", [$l_pointVector, $l_shape])
 $h = jh77
@@ -775,7 +775,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN72871 = JR.le($l_index, {
+jcN72901 = JR.le($l_index, {
 (jh96, jv96) = JR.get_field($h, this, "CIRCLE_SEGMENTS")
 $h = jh96
 jv96
@@ -783,7 +783,7 @@ jv96
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN72871) {
+if !JR.truth(jcN72901) {
 break
 }
 var $l_angle = JR.as_d({
@@ -840,7 +840,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 3060 {
+if $jj == 3066 {
 $jj = 0
 }
 {}
@@ -1051,7 +1051,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_value, JNull)) {
-jtN74052 = {
+jtN74082 = {
 ja133_1 = [{
 ja132_0 = {
 (jh131, jv131) = JR.get_field($h, this, "ERROR_MISSING_KEY_PREFIX")
@@ -1066,10 +1066,10 @@ jv132
 $h = jh133
 jv133
 }
-$h = JR.throw($h, jtN74052)
+$h = JR.throw($h, jtN74082)
 return ($h, JNull)
 }
-jrN74095 = JR.as_i({
+jrN74125 = JR.as_i({
 (jh134, jv134) = JR.call($h, this, "toInt_2", [$l_value, $l_key])
 $h = jh134
 jv134
@@ -1077,7 +1077,7 @@ jv134
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74095)
+return ($h, jrN74125)
     }
 
     jm_SVGAsJSONSimpleLoader_readInt_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1088,7 +1088,7 @@ var $l_anyType = JR.arg(jargs, 0)
 var $l_key = JR.arg(jargs, 1)
 var $l_defaultValue = JR.as_i(JR.arg(jargs, 2))
 while Bool.True {
-jcN74225 = {
+jcN74255 = {
 (jh135, jv135) = JR.call($h, $l_anyType, "has_1", [$l_key])
 $h = jh135
 jv135
@@ -1096,7 +1096,7 @@ jv135
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN74225) {
+if JR.truth(jcN74255) {
 var $l_value = {
 (jh136, jv136) = JR.call($h, $l_anyType, "get_1", [$l_key])
 $h = jh136
@@ -1105,7 +1105,7 @@ jv136
 if JR.pend($h) {
 break
 }
-jrN74321 = JR.as_i({
+jrN74351 = JR.as_i({
 (jh137, jv137) = JR.call($h, this, "toInt_2", [$l_value, $l_key])
 $h = jh137
 jv137
@@ -1113,14 +1113,14 @@ jv137
 if JR.pend($h) {
 break
 }
-return ($h, jrN74321)
+return ($h, jrN74351)
 }
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN74362, jxN74362) = JR.take_exc($h)
-$h = jhN74362
-var $l_e = jxN74362
+(jhN74392, jxN74392) = JR.take_exc($h)
+$h = jhN74392
+var $l_e = jxN74392
 _ = {
 (jh138, jv138) = JR.call($h, $l_e, "printStackTrace_0", [])
 $h = jh138
@@ -1141,7 +1141,7 @@ return ($h, JR.as_i($l_defaultValue))
 var $h = jh0
 var $l_value = JR.arg(jargs, 0)
 var $l_key = JR.arg(jargs, 1)
-jcN74521 = {
+jcN74551 = {
 (jh139, jv139) = JR.instance_of($h, $l_value, "Number")
 $h = jh139
 jv139
@@ -1149,8 +1149,8 @@ jv139
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74521) {
-jrN74549 = JR.as_i(JR.to_i({
+if JR.truth(jcN74551) {
+jrN74579 = JR.as_i(JR.to_i({
 ja141_2 = [{
 (jh140, jv140) = JR.call($h, ($l_value), "doubleValue_0", [])
 $h = jh140
@@ -1163,9 +1163,9 @@ jv141
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74549)
+return ($h, jrN74579)
 }
-jcN74615 = {
+jcN74645 = {
 (jh142, jv142) = JR.instance_of($h, $l_value, "String")
 $h = jh142
 jv142
@@ -1173,8 +1173,8 @@ jv142
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74615) {
-jrN74643 = JR.as_i(JR.to_i({
+if JR.truth(jcN74645) {
+jrN74673 = JR.as_i(JR.to_i({
 ja144_2 = [{
 (jh143, jv143) = JR.call_static($h, "Double", "parseDouble_1", [$l_value])
 $h = jh143
@@ -1187,9 +1187,9 @@ jv144
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74643)
+return ($h, jrN74673)
 }
-jtN74716 = {
+jtN74746 = {
 ja147_1 = [{
 ja146_0 = {
 (jh145, jv145) = JR.get_field($h, this, "ERROR_INVALID_NUMBER_PREFIX")
@@ -1204,7 +1204,7 @@ jv146
 $h = jh147
 jv147
 }
-$h = JR.throw($h, jtN74716)
+$h = JR.throw($h, jtN74746)
 return ($h, JNull)
     }
 
@@ -1213,18 +1213,18 @@ return ($h, JNull)
 var $h = jh0
 var $l_value = JR.arg(jargs, 0)
 var $l_name = JR.arg(jargs, 1)
-jcN74833 = {
-(jh148, jv148) = JR.instance_of($h, $l_value, "JSONObject")
+jcN74863 = {
+(jh148, jv148) = JR.instance_of($h, $l_value, "JsonMeJSONObject")
 $h = jh148
 jv148
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74833) {
+if JR.truth(jcN74863) {
 return ($h, $l_value)
 }
-jtN74888 = {
+jtN74918 = {
 ja151_1 = [{
 ja150_0 = {
 (jh149, jv149) = JR.get_field($h, this, "ERROR_EXPECTED_OBJECT_PREFIX")
@@ -1239,7 +1239,7 @@ jv150
 $h = jh151
 jv151
 }
-$h = JR.throw($h, jtN74888)
+$h = JR.throw($h, jtN74918)
 return ($h, JNull)
     }
 
@@ -1248,7 +1248,7 @@ return ($h, JNull)
 var $h = jh0
 var $jj = 0
 var $l_pointVector = JR.arg(jargs, 0)
-jcN75009 = JR.eq({
+jcN75039 = JR.eq({
 (jh152, jv152) = JR.call($h, $l_pointVector, "size_0", [])
 $h = jh152
 jv152
@@ -1256,8 +1256,8 @@ jv152
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75009) {
-jrN75042 = {
+if JR.truth(jcN75039) {
+jrN75072 = {
 (jh153, jv153) = JR.get_field($h, this, "EMPTY_POINTS")
 $h = jh153
 jv153
@@ -1265,7 +1265,7 @@ jv153
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75042)
+return ($h, jrN75072)
 }
 var $l_points = {
 ja155_2 = [{
@@ -1283,7 +1283,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN75258 = JR.lt($l_index, {
+jcN75288 = JR.lt($l_index, {
 (jh156, jv156) = JR.call($h, $l_pointVector, "size_0", [])
 $h = jh156
 jv156
@@ -1291,7 +1291,7 @@ jv156
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN75258) {
+if !JR.truth(jcN75288) {
 break
 }
 var $l_point = {
@@ -1312,7 +1312,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 4422 {
+if $jj == 4428 {
 $jj = 0
 }
 {}
@@ -1469,7 +1469,7 @@ return ($h, JNull)
 }
 $l_index2 = JR.inc($l_index2)
 }
-if $jj == 4738 {
+if $jj == 4744 {
 $jj = 0
 }
 if $jj != 0 {
@@ -1479,7 +1479,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 4702 {
+if $jj == 4708 {
 $jj = 0
 }
 {}
@@ -1539,13 +1539,13 @@ jv184
                 JR.m("load_1", ["String"], Bool.False, jm_SVGAsJSONSimpleLoader_load_1), 
                 JR.m("addShapes_3", ["BasicArrayList", "Any", "ShapeType"], Bool.False, jm_SVGAsJSONSimpleLoader_addShapes_3), 
                 JR.m("addShape_3", ["BasicArrayList", "Any", "ShapeType"], Bool.False, jm_SVGAsJSONSimpleLoader_addShape_3), 
-                JR.m("addLine_2", ["BasicArrayList", "JSONObject"], Bool.False, jm_SVGAsJSONSimpleLoader_addLine_2), 
-                JR.m("addCircle_2", ["BasicArrayList", "JSONObject"], Bool.False, jm_SVGAsJSONSimpleLoader_addCircle_2), 
-                JR.m("addRectangle_2", ["BasicArrayList", "JSONObject"], Bool.False, jm_SVGAsJSONSimpleLoader_addRectangle_2), 
+                JR.m("addLine_2", ["BasicArrayList", "JsonMeJSONObject"], Bool.False, jm_SVGAsJSONSimpleLoader_addLine_2), 
+                JR.m("addCircle_2", ["BasicArrayList", "JsonMeJSONObject"], Bool.False, jm_SVGAsJSONSimpleLoader_addCircle_2), 
+                JR.m("addRectangle_2", ["BasicArrayList", "JsonMeJSONObject"], Bool.False, jm_SVGAsJSONSimpleLoader_addRectangle_2), 
                 JR.m("addPoint_3", ["BasicArrayList", "int", "int"], Bool.False, jm_SVGAsJSONSimpleLoader_addPoint_3), 
                 JR.m("addSeparator_1", ["BasicArrayList"], Bool.False, jm_SVGAsJSONSimpleLoader_addSeparator_1), 
-                JR.m("readInt_2", ["JSONObject", "String"], Bool.False, jm_SVGAsJSONSimpleLoader_readInt_2), 
-                JR.m("readInt_3", ["JSONObject", "String", "int"], Bool.False, jm_SVGAsJSONSimpleLoader_readInt_3), 
+                JR.m("readInt_2", ["JsonMeJSONObject", "String"], Bool.False, jm_SVGAsJSONSimpleLoader_readInt_2), 
+                JR.m("readInt_3", ["JsonMeJSONObject", "String", "int"], Bool.False, jm_SVGAsJSONSimpleLoader_readInt_3), 
                 JR.m("toInt_2", ["Any", "String"], Bool.False, jm_SVGAsJSONSimpleLoader_toInt_2), 
                 JR.m("asObject_2", ["Any", "String"], Bool.False, jm_SVGAsJSONSimpleLoader_asObject_2), 
                 JR.m("toPoints_1", ["BasicArrayList"], Bool.False, jm_SVGAsJSONSimpleLoader_toPoints_1), 

@@ -147,7 +147,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71402 = {
+jcN71415 = {
 (jh17, jv17) = JR.call_inherited($h, this, "AnyRandomDropCellPositionGenerator", "isDropAllowedAt_1", [$l_geographicMapCellPosition])
 $h = jh17
 jv17
@@ -155,7 +155,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71402) {
+if JR.truth(jcN71415) {
 _ = {
 ja19_0 = {
 (jh18, jv18) = JR.get_field($h, this, "list")

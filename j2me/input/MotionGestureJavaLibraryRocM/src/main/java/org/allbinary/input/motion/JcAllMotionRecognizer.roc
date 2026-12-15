@@ -59,7 +59,7 @@ var $l_x = JR.as_i(JR.arg(jargs, 0))
 var $l_y = JR.as_i(JR.arg(jargs, 1))
 var $l_deviceId = JR.as_i(JR.arg(jargs, 2))
 var $l_modifiers = JR.as_i(JR.arg(jargs, 3))
-jcN68972 = {
+jcN68982 = {
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "touchButtonRecognizer")
 $h = jh6
@@ -72,7 +72,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68972) {
+if JR.truth(jcN68982) {
 _ = {
 (jh8, jv8) = JR.set_field($h, this, "touchButtonProcessing", JZ(Bool.True))
 $h = jh8
@@ -82,7 +82,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN69057 = JR.not({
+jcN69067 = JR.not({
 (jh9, jv9) = JR.get_field($h, this, "touchButtonProcessing")
 $h = jh9
 jv9
@@ -90,7 +90,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69057) {
+if JR.truth(jcN69067) {
 var $l_point = {
 ja11_0 = {
 (jh10, jv10) = JR.get_static($h, "AllMotionRecognizer", "pointCircularPool")
@@ -144,7 +144,7 @@ var $l_x = JR.as_i(JR.arg(jargs, 0))
 var $l_y = JR.as_i(JR.arg(jargs, 1))
 var $l_deviceId = JR.as_i(JR.arg(jargs, 2))
 var $l_modifiers = JR.as_i(JR.arg(jargs, 3))
-jcN69404 = {
+jcN69414 = {
 ja17_0 = {
 (jh16, jv16) = JR.get_field($h, this, "touchButtonRecognizer")
 $h = jh16
@@ -157,9 +157,9 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69404) {
+if JR.truth(jcN69414) {
 }
-jcN69457 = JR.not({
+jcN69467 = JR.not({
 (jh18, jv18) = JR.get_field($h, this, "touchButtonProcessing")
 $h = jh18
 jv18
@@ -167,7 +167,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69457) {
+if JR.truth(jcN69467) {
 var $l_point = {
 ja20_0 = {
 (jh19, jv19) = JR.get_static($h, "AllMotionRecognizer", "pointCircularPool")
@@ -211,7 +211,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN69670 = {
+jcN69680 = {
 (jh25, jv25) = JR.get_field($h, this, "touchButtonProcessing")
 $h = jh25
 jv25
@@ -219,7 +219,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69670) {
+if JR.truth(jcN69680) {
 _ = {
 (jh26, jv26) = JR.set_field($h, this, "touchButtonProcessing", JZ(Bool.False))
 $h = jh26
@@ -239,7 +239,7 @@ var $l_x = JR.as_i(JR.arg(jargs, 0))
 var $l_y = JR.as_i(JR.arg(jargs, 1))
 var $l_deviceId = JR.as_i(JR.arg(jargs, 2))
 var $l_modifiers = JR.as_i(JR.arg(jargs, 3))
-jcN69846 = {
+jcN69856 = {
 (jh27, jv27) = JR.get_field($h, this, "touchButtonProcessing")
 $h = jh27
 jv27
@@ -247,7 +247,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69846) {
+if JR.truth(jcN69856) {
 _ = {
 ja29_0 = {
 (jh28, jv28) = JR.get_field($h, this, "touchButtonRecognizer")
@@ -262,7 +262,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN69922 = JR.not({
+jcN69932 = JR.not({
 (jh30, jv30) = JR.get_field($h, this, "touchButtonProcessing")
 $h = jh30
 jv30
@@ -270,7 +270,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69922) {
+if JR.truth(jcN69932) {
 var $l_point = {
 ja32_0 = {
 (jh31, jv31) = JR.get_static($h, "AllMotionRecognizer", "pointCircularPool")
@@ -324,7 +324,7 @@ var $l_x = JR.as_i(JR.arg(jargs, 0))
 var $l_y = JR.as_i(JR.arg(jargs, 1))
 var $l_deviceId = JR.as_i(JR.arg(jargs, 2))
 var $l_modifiers = JR.as_i(JR.arg(jargs, 3))
-jcN70313 = (if JR.truth(JR.ne($l_x, {
+jcN70323 = (if JR.truth(JR.ne($l_x, {
 (jh37, jv37) = JR.get_field($h, this, "lastX")
 $h = jh37
 jv37
@@ -340,7 +340,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70313) {
+if JR.truth(jcN70323) {
 _ = {
 (jh39, jv39) = JR.set_field($h, this, "lastX", JR.as_i($l_x))
 $h = jh39
@@ -458,7 +458,7 @@ return ($h, JNull)
     jm_AllMotionRecognizer_getMotionGestureRecognizer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllMotionRecognizer_getMotionGestureRecognizer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71039 = {
+jrN71049 = {
 (jh53, jv53) = JR.get_field($h, this, "motionGestureRecognizer")
 $h = jh53
 jv53
@@ -466,7 +466,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71039)
+return ($h, jrN71049)
     }
 
     jinit_AllMotionRecognizer_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -490,17 +490,17 @@ return ($h, this)
 }
 _ = {
 ja58_2 = JR.as_i({
-jtN68849 = {
+jtN68859 = {
 (jh56, jv56) = JR.get_static($h, "AllMotionRecognizer", "index")
 $h = jh56
 jv56
 }
 _ = {
-(jh57, jv57) = JR.set_static($h, "AllMotionRecognizer", "index", JR.inc(jtN68849))
+(jh57, jv57) = JR.set_static($h, "AllMotionRecognizer", "index", JR.inc(jtN68859))
 $h = jh57
 jv57
 }
-jtN68849
+jtN68859
 })
 (jh58, jv58) = JR.set_field($h, this, "id", ja58_2)
 $h = jh58

@@ -70,7 +70,7 @@ return ($h, JNull)
     jm_AllBinaryGameLayerManager_getNullInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryGameLayerManager_getNullInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN69930 = JR.eq({
+jcN69937 = JR.eq({
 (jh9, jv9) = JR.get_static($h, "AllBinaryGameLayerManager", "NULL_ALLBINARY_LAYER_MANAGER")
 $h = jh9
 jv9
@@ -87,7 +87,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69930) {
+if JR.truth(jcN69937) {
 _ = {
 ja18_2 = {
 ja17_1 = [{
@@ -125,7 +125,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN70090 = {
+jrN70097 = {
 (jh19, jv19) = JR.get_static($h, "AllBinaryGameLayerManager", "NULL_ALLBINARY_LAYER_MANAGER")
 $h = jh19
 jv19
@@ -133,7 +133,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70090)
+return ($h, jrN70097)
     }
 
     jm_AllBinaryGameLayerManager_getLayerManager_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -151,7 +151,7 @@ var $h = jh0
     jm_AllBinaryGameLayerManager_getBackgroundBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryGameLayerManager_getBackgroundBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70731 = {
+jrN70738 = {
 (jh20, jv20) = JR.get_field($h, this, "backgroundBasicColor")
 $h = jh20
 jv20
@@ -159,7 +159,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70731)
+return ($h, jrN70738)
     }
 
     jm_AllBinaryGameLayerManager_setBackgroundBasicColor_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -203,7 +203,7 @@ return ($h, JNull)
     jm_AllBinaryGameLayerManager_getForegroundBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryGameLayerManager_getForegroundBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70908 = {
+jrN70915 = {
 (jh26, jv26) = JR.get_field($h, this, "foregroundBasicColor")
 $h = jh26
 jv26
@@ -211,7 +211,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70908)
+return ($h, jrN70915)
     }
 
     jm_AllBinaryGameLayerManager_setForegroundBasicColor_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -255,7 +255,7 @@ return ($h, JNull)
     jm_AllBinaryGameLayerManager_getGameInfo_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryGameLayerManager_getGameInfo_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71085 = {
+jrN71092 = {
 (jh32, jv32) = JR.get_field($h, this, "gameInfo")
 $h = jh32
 jv32
@@ -263,7 +263,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71085)
+return ($h, jrN71092)
     }
 
     jm_AllBinaryGameLayerManager_setGameInfo_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -369,7 +369,7 @@ return ($h, JNull)
     jm_AllBinaryGameLayerManager_getPlayerGameInputCompositeInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryGameLayerManager_getPlayerGameInputCompositeInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71624 = {
+jrN71631 = {
 (jh42, jv42) = JR.get_field($h, this, "playerGameInputCompositeInterface")
 $h = jh42
 jv42
@@ -377,7 +377,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71624)
+return ($h, jrN71631)
     }
 
     jinit_AllBinaryGameLayerManager_3 : Heap, JV, List(JV) -> (Heap, JV)

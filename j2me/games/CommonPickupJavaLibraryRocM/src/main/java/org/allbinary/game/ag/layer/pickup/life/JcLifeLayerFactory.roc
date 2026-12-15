@@ -21,7 +21,7 @@ var $h = jh0
     jm_LifeLayerFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LifeLayerFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68232 = {
+jrN68239 = {
 (jh1, jv1) = JR.new($h, "LifeLayer", [])
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68232)
+return ($h, jrN68239)
     }
 
     jinit_LifeLayerFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

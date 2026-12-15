@@ -82,7 +82,7 @@ $jj = 0
 }
 {}
 }
-jrN67305 = {
+jrN67306 = {
 (jh8, jv8) = JR.call($h, this, "createAnimation_1", [$l_animationInterfaceArray])
 $h = jh8
 jv8
@@ -90,14 +90,14 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67305)
+return ($h, jrN67306)
     }
 
     jm_CompoundAnimationInterfaceFactory_createArray_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompoundAnimationInterfaceFactory_createArray_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_size = JR.as_i(JR.arg(jargs, 0))
-jrN67406 = {
+jrN67407 = {
 ja10_0 = {
 (jh9, jv9) = JR.call_static($h, "NullAnimationFactory", "getFactoryInstance_0", [])
 $h = jh9
@@ -110,14 +110,14 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67406)
+return ($h, jrN67407)
     }
 
     jm_CompoundAnimationInterfaceFactory_createAnimation_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompoundAnimationInterfaceFactory_createAnimation_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_animationInterfaceArray = JR.arg(jargs, 0)
-jrN67492 = {
+jrN67493 = {
 ja12_0 = {
 (jh11, jv11) = JR.call_static($h, "NullAnimationFactory", "getFactoryInstance_0", [])
 $h = jh11
@@ -130,13 +130,13 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67492)
+return ($h, jrN67493)
     }
 
     jm_CompoundAnimationInterfaceFactory_getBasicAnimationInterfaceFactoryInterfaceArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CompoundAnimationInterfaceFactory_getBasicAnimationInterfaceFactoryInterfaceArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67589 = {
+jrN67590 = {
 (jh13, jv13) = JR.get_field($h, this, "basicAnimationInterfaceFactoryInterfaceArrayP")
 $h = jh13
 jv13
@@ -144,7 +144,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67589)
+return ($h, jrN67590)
     }
 
     jm_CompoundAnimationInterfaceFactory_setInitialScale_1 : Heap, JV, List(JV) -> (Heap, JV)

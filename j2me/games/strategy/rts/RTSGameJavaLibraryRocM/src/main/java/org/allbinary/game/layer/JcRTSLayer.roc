@@ -278,7 +278,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN85092 = {
+jrN86390 = {
 ja51_1 = [{
 (jh39, jv39) = JR.get_static($h, "RemoteInfo", "REMOTE_INFO")
 $h = jh39
@@ -338,7 +338,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85092)
+return ($h, jrN86390)
     }
 
     jm_RTSLayer_setAllBinaryGameLayerManager_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -571,7 +571,7 @@ return ($h, JNull)
     jm_RTSLayer_isSelected_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_isSelected_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89017 = {
+jrN90315 = {
 (jh78, jv78) = JR.get_field($h, this, "selected")
 $h = jh78
 jv78
@@ -579,13 +579,13 @@ jv78
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89017)
+return ($h, jrN90315)
     }
 
     jm_RTSLayer_getPercentComplete_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getPercentComplete_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89069 = JR.as_i({
+jrN90367 = JR.as_i({
 (jh79, jv79) = JR.get_field($h, this, "percentCompleteP")
 $h = jh79
 jv79
@@ -593,13 +593,13 @@ jv79
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89069)
+return ($h, jrN90367)
     }
 
     jm_RTSLayer_getScrollSelectionForm_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getScrollSelectionForm_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89121 = {
+jrN90419 = {
 (jh80, jv80) = JR.call_static($h, "ScrollSelectionForm", "getNullScrollSelectionForm_0", [])
 $h = jh80
 jv80
@@ -607,7 +607,7 @@ jv80
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89121)
+return ($h, jrN90419)
     }
 
     jm_RTSLayer_initInputProcessors_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -655,7 +655,7 @@ var $h = jh0
 var $jj = 0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
 while Bool.True {
-jcN89343 = {
+jcN90641 = {
 (jh85, jv85) = JR.call($h, this, "isCompleted_0", [])
 $h = jh85
 jv85
@@ -663,7 +663,7 @@ jv85
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN89343) {
+if JR.truth(jcN90641) {
 _ = {
 (jh86, jv86) = JR.call($h, this, "processBuiltTick_1", [$l_allBinaryLayerManager])
 $h = jh86
@@ -685,9 +685,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN89417, jxN89417) = JR.take_exc($h)
-$h = jhN89417
-var $l_e = jxN89417
+(jhN90715, jxN90715) = JR.take_exc($h)
+$h = jhN90715
+var $l_e = jxN90715
 _ = {
 ja91_0 = {
 (jh88, jv88) = JR.get_inherited($h, this, "RTSLayer", "logUtil")
@@ -808,7 +808,7 @@ var $l_damageType = JR.as_i(JR.arg(jargs, 1))
     jm_RTSLayer_getSourceId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getSourceId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN90130 = JR.as_i({
+jrN91428 = JR.as_i({
 (jh98, jv98) = JR.get_static($h, "RTSLayer", "id")
 $h = jh98
 jv98
@@ -816,7 +816,7 @@ jv98
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN90130)
+return ($h, jrN91428)
     }
 
     jm_RTSLayer_downgrade_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -860,7 +860,7 @@ return ($h, JNull)
     jm_RTSLayer_isCompleted_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_isCompleted_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN90367 = JR.lt({
+jcN91665 = JR.lt({
 (jh103, jv103) = JR.get_field($h, this, "hackVerticleBuild")
 $h = jh103
 jv103
@@ -872,7 +872,7 @@ jv104
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90367) {
+if JR.truth(jcN91665) {
 return ($h, JZ(Bool.False))
 } else {
 return ($h, JZ(Bool.True))
@@ -883,7 +883,7 @@ return ($h, JZ(Bool.True))
     jm_RTSLayer_build_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_build_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN90465 = {
+jcN91763 = {
 ja106_0 = {
 (jh105, jv105) = JR.get_field($h, this, "buildFrameTimeHelper")
 $h = jh105
@@ -896,7 +896,7 @@ jv106
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90465) {
+if JR.truth(jcN91763) {
 _ = {
 ja108_2 = {
 (jh107, jv107) = JR.get_field($h, this, "buildAnimationInterface")
@@ -985,7 +985,7 @@ return ($h, JZ(Bool.True))
     jm_RTSLayer_getCost_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getCost_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN90733 = JR.as_i({
+jrN92031 = JR.as_i({
 ja120_0 = {
 (jh119, jv119) = JR.get_field($h, this, "rtsLayerUtil")
 $h = jh119
@@ -998,13 +998,13 @@ jv120
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN90733)
+return ($h, jrN92031)
     }
 
     jm_RTSLayer_getDowngradeCost_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getDowngradeCost_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN90799 = JR.as_i({
+jrN92097 = JR.as_i({
 ja122_0 = {
 (jh121, jv121) = JR.get_field($h, this, "rtsLayerUtil")
 $h = jh121
@@ -1017,13 +1017,13 @@ jv122
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN90799)
+return ($h, jrN92097)
     }
 
     jm_RTSLayer_getUpgradeCost_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getUpgradeCost_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN90865 = JR.as_i({
+jrN92163 = JR.as_i({
 ja124_0 = {
 (jh123, jv123) = JR.get_field($h, this, "rtsLayerUtil")
 $h = jh123
@@ -1036,13 +1036,13 @@ jv124
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN90865)
+return ($h, jrN92163)
     }
 
     jm_RTSLayer_isUpgradeable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_isUpgradeable_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN90931 = JR.lt({
+jcN92229 = JR.lt({
 (jh125, jv125) = JR.call($h, this, "getLevel_0", [])
 $h = jh125
 jv125
@@ -1054,7 +1054,7 @@ jv126
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90931) {
+if JR.truth(jcN92229) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -1065,7 +1065,7 @@ return ($h, JZ(Bool.False))
     jm_RTSLayer_isDowngradeable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_isDowngradeable_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN91029 = JR.gt({
+jcN92327 = JR.gt({
 (jh127, jv127) = JR.call($h, this, "getLevel_0", [])
 $h = jh127
 jv127
@@ -1073,7 +1073,7 @@ jv127
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN91029) {
+if JR.truth(jcN92327) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -1084,7 +1084,7 @@ return ($h, JZ(Bool.False))
     jm_RTSLayer_getLevel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getLevel_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN91120 = JR.as_i({
+jrN92418 = JR.as_i({
 (jh128, jv128) = JR.get_field($h, this, "level")
 $h = jh128
 jv128
@@ -1092,7 +1092,7 @@ jv128
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN91120)
+return ($h, jrN92418)
     }
 
     jm_RTSLayer_setLevel_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1113,7 +1113,7 @@ return ($h, JNull)
     jm_RTSLayer_getVerticleBuildAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getVerticleBuildAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN91249 = {
+jrN92547 = {
 (jh130, jv130) = JR.get_field($h, this, "verticleBuildAnimationInterface")
 $h = jh130
 jv130
@@ -1121,13 +1121,13 @@ jv130
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN91249)
+return ($h, jrN92547)
     }
 
     jm_RTSLayer_getAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN91298 = {
+jrN92596 = {
 (jh131, jv131) = JR.get_field($h, this, "animationInterface")
 $h = jh131
 jv131
@@ -1135,7 +1135,7 @@ jv131
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN91298)
+return ($h, jrN92596)
     }
 
     jm_RTSLayer_setAnimationInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1192,31 +1192,31 @@ return ($h, JNull)
     jm_RTSLayer_createHudPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_createHudPaintable_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN91738 = {
+jtN93036 = {
 (jh137, jv137) = JR.new($h, "RuntimeException", [])
 $h = jh137
 jv137
 }
-$h = JR.throw($h, jtN91738)
+$h = JR.throw($h, jtN93036)
 return ($h, JNull)
     }
 
     jm_RTSLayer_getHudPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getHudPaintable_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN91784 = {
+jtN93082 = {
 (jh138, jv138) = JR.new($h, "RuntimeException", [])
 $h = jh138
 jv138
 }
-$h = JR.throw($h, jtN91784)
+$h = JR.throw($h, jtN93082)
 return ($h, JNull)
     }
 
     jm_RTSLayer_getMaxLevel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getMaxLevel_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN91841 = JR.as_i({
+jrN93139 = JR.as_i({
 (jh139, jv139) = JR.get_field($h, this, "maxLevel")
 $h = jh139
 jv139
@@ -1224,7 +1224,7 @@ jv139
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN91841)
+return ($h, jrN93139)
     }
 
     jm_RTSLayer_setMaxLevel_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1245,7 +1245,7 @@ return ($h, JNull)
     jm_RTSLayer_getHealthInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getHealthInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN91977 = {
+jrN93275 = {
 (jh141, jv141) = JR.get_field($h, this, "healthInterface")
 $h = jh141
 jv141
@@ -1253,7 +1253,7 @@ jv141
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN91977)
+return ($h, jrN93275)
     }
 
     jm_RTSLayer_setHealthInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1274,7 +1274,7 @@ return ($h, JNull)
     jm_RTSLayer_getRTSFormInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getRTSFormInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN92110 = {
+jrN93408 = {
 (jh143, jv143) = JR.get_field($h, this, "rtsFormInput")
 $h = jh143
 jv143
@@ -1282,13 +1282,13 @@ jv143
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92110)
+return ($h, jrN93408)
     }
 
     jm_RTSLayer_isDestroyed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_isDestroyed_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN92159 = {
+jrN93457 = {
 (jh144, jv144) = JR.get_field($h, this, "destroyed")
 $h = jh144
 jv144
@@ -1296,7 +1296,7 @@ jv144
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92159)
+return ($h, jrN93457)
     }
 
     jm_RTSLayer_setDestroyed_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1311,7 +1311,7 @@ jv145
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN92250 = {
+jcN93548 = {
 (jh146, jv146) = JR.call($h, this, "isDestroyed_0", [])
 $h = jh146
 jv146
@@ -1319,7 +1319,7 @@ jv146
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN92250) {
+if JR.truth(jcN93548) {
 _ = {
 ja148_0 = {
 (jh147, jv147) = JR.call_static($h, "DestroyedLayerProcessor", "getInstance_0", [])
@@ -1353,7 +1353,7 @@ return ($h, JNull)
     jm_RTSLayer_getEndGeographicMapCellPositionList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getEndGeographicMapCellPositionList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN92403 = {
+jrN93701 = {
 ja152_0 = {
 (jh151, jv151) = JR.get_field($h, this, "geographicMapCellPositionAreaBase")
 $h = jh151
@@ -1366,13 +1366,13 @@ jv152
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92403)
+return ($h, jrN93701)
     }
 
     jm_RTSLayer_getGeographicMapCellPositionArea_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getGeographicMapCellPositionArea_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN92467 = {
+jrN93765 = {
 (jh153, jv153) = JR.get_field($h, this, "geographicMapCellPositionAreaBase")
 $h = jh153
 jv153
@@ -1380,7 +1380,7 @@ jv153
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92467)
+return ($h, jrN93765)
     }
 
     jm_RTSLayer_shouldHandleStartSameAsEnd_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1399,31 +1399,31 @@ var $l_ownerLayer = JR.arg(jargs, 0)
     jm_RTSLayer_getWaypointBehavior_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getWaypointBehavior_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN92631 = {
+jtN93929 = {
 (jh154, jv154) = JR.new($h, "RuntimeException", [])
 $h = jh154
 jv154
 }
-$h = JR.throw($h, jtN92631)
+$h = JR.throw($h, jtN93929)
 return ($h, JNull)
     }
 
     jm_RTSLayer_getParentLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getParentLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN92688 = {
+jtN93986 = {
 (jh155, jv155) = JR.new($h, "RuntimeException", [])
 $h = jh155
 jv155
 }
-$h = JR.throw($h, jtN92688)
+$h = JR.throw($h, jtN93986)
 return ($h, JNull)
     }
 
     jm_RTSLayer_getRTSLayer2LogHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getRTSLayer2LogHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN92745 = {
+jrN94043 = {
 (jh156, jv156) = JR.get_field($h, this, "rtsLayer2LogHelper")
 $h = jh156
 jv156
@@ -1431,13 +1431,13 @@ jv156
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92745)
+return ($h, jrN94043)
     }
 
     jm_RTSLayer_getWaypointLogHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getWaypointLogHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN92801 = {
+jrN94099 = {
 (jh157, jv157) = JR.get_field($h, this, "waypointLogHelperP")
 $h = jh157
 jv157
@@ -1445,13 +1445,13 @@ jv157
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92801)
+return ($h, jrN94099)
     }
 
     jm_RTSLayer_getWaypoint2LogHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getWaypoint2LogHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN92857 = {
+jrN94155 = {
 (jh158, jv158) = JR.get_field($h, this, "waypoint2LogHelperP")
 $h = jh158
 jv158
@@ -1459,13 +1459,13 @@ jv158
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92857)
+return ($h, jrN94155)
     }
 
     jm_RTSLayer_getWaypointRunnableLogHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getWaypointRunnableLogHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN92913 = {
+jrN94211 = {
 (jh159, jv159) = JR.get_field($h, this, "waypointRunnableLogHelperP")
 $h = jh159
 jv159
@@ -1473,7 +1473,7 @@ jv159
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92913)
+return ($h, jrN94211)
     }
 
     jm_RTSLayer_shouldAddWaypointFromBuilding_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1485,19 +1485,19 @@ return ($h, JZ(Bool.False))
     jm_RTSLayer_getCaptionAnimationHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getCaptionAnimationHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN93014 = {
+jtN94312 = {
 (jh160, jv160) = JR.new($h, "RuntimeException", [])
 $h = jh160
 jv160
 }
-$h = JR.throw($h, jtN93014)
+$h = JR.throw($h, jtN94312)
 return ($h, JNull)
     }
 
     jm_RTSLayer_isShowMoreCaptionStates_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_isShowMoreCaptionStates_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN93071 = {
+jrN94369 = {
 (jh161, jv161) = JR.get_field($h, this, "showMoreCaptionStates")
 $h = jh161
 jv161
@@ -1505,7 +1505,7 @@ jv161
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN93071)
+return ($h, jrN94369)
     }
 
     jm_RTSLayer_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1519,24 +1519,24 @@ var $l_geographicMapCellPositionBasicArrayList = JR.arg(jargs, 1)
     jm_RTSLayer_getCurrentGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getCurrentGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN93217 = {
+jtN94515 = {
 (jh162, jv162) = JR.new($h, "RuntimeException", [])
 $h = jh162
 jv162
 }
-$h = JR.throw($h, jtN93217)
+$h = JR.throw($h, jtN94515)
 return ($h, JNull)
     }
 
     jm_RTSLayer_getTopLeftGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getTopLeftGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN93285 = {
+jtN94583 = {
 (jh163, jv163) = JR.new($h, "RuntimeException", [])
 $h = jh163
 jv163
 }
-$h = JR.throw($h, jtN93285)
+$h = JR.throw($h, jtN94583)
 return ($h, JNull)
     }
 
@@ -1544,12 +1544,12 @@ return ($h, JNull)
     jm_RTSLayer_getMoveOutOfBuildAreaPath_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_geographicMapCellPosition = JR.arg(jargs, 0)
-jtN93353 = {
+jtN94651 = {
 (jh164, jv164) = JR.new($h, "RuntimeException", [])
 $h = jh164
 jv164
 }
-$h = JR.throw($h, jtN93353)
+$h = JR.throw($h, jtN94651)
 return ($h, JNull)
     }
 
@@ -1577,12 +1577,12 @@ var $l_resource = JR.as_i(JR.arg(jargs, 0))
     jm_RTSLayer_getSurroundingGeographicMapCellPositionList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getSurroundingGeographicMapCellPositionList_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN93625 = {
+jtN94923 = {
 (jh165, jv165) = JR.new($h, "RuntimeException", [])
 $h = jh165
 jv165
 }
-$h = JR.throw($h, jtN93625)
+$h = JR.throw($h, jtN94923)
 return ($h, JNull)
     }
 
@@ -1610,12 +1610,12 @@ return ($h, JZ(Bool.False))
     jm_RTSLayer_getTrackingEvent_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getTrackingEvent_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN93894 = {
+jtN95192 = {
 (jh166, jv166) = JR.new($h, "RuntimeException", [])
 $h = jh166
 jv166
 }
-$h = JR.throw($h, jtN93894)
+$h = JR.throw($h, jtN95192)
 return ($h, JNull)
     }
 
@@ -1649,7 +1649,7 @@ return ($h, JR.as_i(JI(4)))
     jm_RTSLayer_isRTSLayer_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jcN94166 = (if JR.truth(JR.ge({
+jcN95464 = (if JR.truth(JR.ge({
 (jh167, jv167) = JR.call($h, $l_layerInterface, "getType_0", [])
 $h = jh167
 jv167
@@ -1673,7 +1673,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN94166) {
+if JR.truth(jcN95464) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -1694,7 +1694,7 @@ return ($h, JZ(Bool.True))
     jm_RTSLayer_getRootName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getRootName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN94419 = {
+jrN95717 = {
 (jh171, jv171) = JR.get_field($h, this, "rootName")
 $h = jh171
 jv171
@@ -1702,13 +1702,13 @@ jv171
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN94419)
+return ($h, jrN95717)
     }
 
     jm_RTSLayer_getRotationAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSLayer_getRotationAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN94464 = {
+jrN95762 = {
 (jh172, jv172) = JR.get_field($h, this, "indexedButShouldBeRotationAnimationInterface")
 $h = jh172
 jv172
@@ -1716,7 +1716,7 @@ jv172
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN94464)
+return ($h, jrN95762)
     }
 
     jm_RTSLayer_setFrame_1 : Heap, JV, List(JV) -> (Heap, JV)

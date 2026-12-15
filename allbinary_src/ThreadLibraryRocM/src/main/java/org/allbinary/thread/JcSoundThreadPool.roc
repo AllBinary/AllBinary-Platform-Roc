@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_SoundThreadPool_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SoundThreadPool_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66833 = {
+jrN66834 = {
 (jh4, jv4) = JR.get_static($h, "SoundThreadPool", "instance")
 $h = jh4
 jv4
@@ -47,7 +47,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66833)
+return ($h, jrN66834)
     }
 
     jinit_SoundThreadPool_0 : Heap, JV, List(JV) -> (Heap, JV)

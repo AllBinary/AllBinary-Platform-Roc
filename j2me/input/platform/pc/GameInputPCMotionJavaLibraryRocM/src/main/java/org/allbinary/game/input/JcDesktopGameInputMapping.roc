@@ -21,7 +21,7 @@ var $h = jh0
     jm_DesktopGameInputMapping_getDefault_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DesktopGameInputMapping_getDefault_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67500 = {
+jrN67509 = {
 ja2_0 = {
 (jh1, jv1) = JR.new($h, "DesktopDefaultGameInputMapping", [])
 $h = jh1
@@ -34,7 +34,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67500)
+return ($h, jrN67509)
     }
 
     jinit_DesktopGameInputMapping_0 : Heap, JV, List(JV) -> (Heap, JV)

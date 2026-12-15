@@ -804,7 +804,7 @@ return ($h, JNull)
     jm_GameCommandsFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameCommandsFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN69066 = JR.eq({
+jcN69067 = JR.eq({
 (jh147, jv147) = JR.get_static($h, "GameCommandsFactory", "instance")
 $h = jh147
 jv147
@@ -821,7 +821,7 @@ jv149
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69066) {
+if JR.truth(jcN69067) {
 _ = {
 ja151_2 = {
 (jh150, jv150) = JR.new($h, "GameCommandsFactory", [])
@@ -836,7 +836,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN69159 = {
+jrN69160 = {
 (jh152, jv152) = JR.get_static($h, "GameCommandsFactory", "instance")
 $h = jh152
 jv152
@@ -844,7 +844,7 @@ jv152
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69159)
+return ($h, jrN69160)
     }
 
     jinit_GameCommandsFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

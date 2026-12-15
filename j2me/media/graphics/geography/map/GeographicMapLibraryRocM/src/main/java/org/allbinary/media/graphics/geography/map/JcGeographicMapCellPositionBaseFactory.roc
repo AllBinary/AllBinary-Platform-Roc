@@ -22,7 +22,7 @@ var $h = jh0
     jm_GeographicMapCellPositionBaseFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_geographicMapInterface = JR.arg(jargs, 0)
-jrN67890 = {
+jrN67895 = {
 (jh1, jv1) = JR.new($h, "BasicGeographicMapCellPositionFactory", [$l_geographicMapInterface])
 $h = jh1
 jv1
@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67890)
+return ($h, jrN67895)
     }
 
     jinit_GeographicMapCellPositionBaseFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

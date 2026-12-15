@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_BasicColorSetUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicColorSetUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66769 = {
+jrN66770 = {
 (jh3, jv3) = JR.get_static($h, "BasicColorSetUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66769)
+return ($h, jrN66770)
     }
 
     jm_BasicColorSetUtil_setBasicColorP_2 : Heap, JV, List(JV) -> (Heap, JV)

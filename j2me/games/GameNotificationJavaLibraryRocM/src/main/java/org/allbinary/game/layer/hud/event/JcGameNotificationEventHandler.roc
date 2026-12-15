@@ -58,7 +58,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67669 = JR.gt({
+jcN67672 = JR.gt({
 (jh6, jv6) = JR.call($h, $l_list, "size_0", [])
 $h = jh6
 jv6
@@ -66,7 +66,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67669) {
+if JR.truth(jcN67672) {
 $l_eventListenerInterface = {
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, $l_list, "objectArray")
@@ -89,7 +89,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67773 = JR.ne($l_eventListenerInterface, {
+jcN67776 = JR.ne($l_eventListenerInterface, {
 (jh10, jv10) = JR.get_static($h, "NullEventListener", "NULL_EVENT_LISTENER")
 $h = jh10
 jv10
@@ -97,7 +97,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67773) {
+if JR.truth(jcN67776) {
 _ = {
 (jh11, jv11) = JR.call_inherited($h, this, "GameNotificationEventHandler", "addListenerInterface_1", [$l_eventListenerInterface])
 $h = jh11
@@ -113,7 +113,7 @@ return ($h, JNull)
     jm_GameNotificationEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameNotificationEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67883 = {
+jrN67886 = {
 (jh12, jv12) = JR.get_static($h, "GameNotificationEventHandler", "instance")
 $h = jh12
 jv12
@@ -121,7 +121,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67883)
+return ($h, jrN67886)
     }
 
     jm_GameNotificationEventHandler_process_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -129,7 +129,7 @@ return ($h, jrN67883)
 var $h = jh0
 var $l_eventObject = JR.arg(jargs, 0)
 var $l_eventListenerInterface = JR.arg(jargs, 1)
-jcN67937 = JR.not({
+jcN67940 = JR.not({
 (jh13, jv13) = JR.get_field($h, this, "enabled")
 $h = jh13
 jv13
@@ -137,7 +137,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67937) {
+if JR.truth(jcN67940) {
 return ($h, JNull)
 }
 var $l_gameNotificationListenerInterface = $l_eventListenerInterface

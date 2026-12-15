@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_VelocityProperties_getMaxForwardVelocity_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VelocityProperties_getMaxForwardVelocity_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66886 = JR.as_i({
+jrN66887 = JR.as_i({
 (jh3, jv3) = JR.get_field($h, this, "maxForwardVelocity")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66886)
+return ($h, jrN66887)
     }
 
     jm_VelocityProperties_setMaxForwardVelocity_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -63,7 +63,7 @@ return ($h, JNull)
     jm_VelocityProperties_getMaxReverseVelocity_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VelocityProperties_getMaxReverseVelocity_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67022 = JR.as_i({
+jrN67023 = JR.as_i({
 (jh5, jv5) = JR.get_field($h, this, "maxReverseVelocity")
 $h = jh5
 jv5
@@ -71,7 +71,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67022)
+return ($h, jrN67023)
     }
 
     jm_VelocityProperties_setMaxReverseVelocity_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -206,7 +206,7 @@ return ($h, JNull)
     jm_VelocityProperties_isOverXYMaxForwardVelocity_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VelocityProperties_isOverXYMaxForwardVelocity_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67500 = {
+jrN67501 = {
 ja20_2 = [{
 (jh19, jv19) = JR.call($h, this, "getMaxForwardVelocity_0", [])
 $h = jh19
@@ -219,13 +219,13 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67500)
+return ($h, jrN67501)
     }
 
     jm_VelocityProperties_isOverXYMaxReverseVelocity_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VelocityProperties_isOverXYMaxReverseVelocity_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67555 = {
+jrN67556 = {
 ja22_2 = [{
 (jh21, jv21) = JR.call($h, this, "getMaxReverseVelocity_0", [])
 $h = jh21
@@ -238,7 +238,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67555)
+return ($h, jrN67556)
     }
 
     jm_VelocityProperties_limitXYToForwardAndReverseMaxVelocity_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -290,7 +290,7 @@ return ($h, JNull)
     jm_VelocityProperties_limitMaxPositiveYVelocity_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_maxVelocity = JR.as_i(JR.arg(jargs, 0))
-jcN67788 = JR.gt({
+jcN67789 = JR.gt({
 ja28_0 = {
 (jh27, jv27) = JR.get_inherited($h, this, "VelocityProperties", "velocityYBasicDecimal")
 $h = jh27
@@ -303,7 +303,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67788) {
+if JR.truth(jcN67789) {
 _ = {
 ja30_0 = {
 (jh29, jv29) = JR.get_inherited($h, this, "VelocityProperties", "velocityYBasicDecimal")
@@ -325,7 +325,7 @@ return ($h, JNull)
     jm_VelocityProperties_limitMaxNegativeYVelocity_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_maxVelocity = JR.as_i(JR.arg(jargs, 0))
-jcN67906 = JR.lt({
+jcN67907 = JR.lt({
 ja32_0 = {
 (jh31, jv31) = JR.get_inherited($h, this, "VelocityProperties", "velocityYBasicDecimal")
 $h = jh31
@@ -338,7 +338,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67906) {
+if JR.truth(jcN67907) {
 _ = {
 ja34_0 = {
 (jh33, jv33) = JR.get_inherited($h, this, "VelocityProperties", "velocityYBasicDecimal")
@@ -383,7 +383,7 @@ return ($h, JNull)
     jm_VelocityProperties_limitMaxXVelocity_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_maxVelocity = JR.as_i(JR.arg(jargs, 0))
-jcN68127 = JR.gt({
+jcN68128 = JR.gt({
 ja38_0 = {
 (jh37, jv37) = JR.get_inherited($h, this, "VelocityProperties", "velocityXBasicDecimal")
 $h = jh37
@@ -396,7 +396,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68127) {
+if JR.truth(jcN68128) {
 _ = {
 ja40_0 = {
 (jh39, jv39) = JR.get_inherited($h, this, "VelocityProperties", "velocityXBasicDecimal")
@@ -411,7 +411,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN68204 = JR.lt({
+jcN68205 = JR.lt({
 ja42_0 = {
 (jh41, jv41) = JR.get_inherited($h, this, "VelocityProperties", "velocityXBasicDecimal")
 $h = jh41
@@ -424,7 +424,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68204) {
+if JR.truth(jcN68205) {
 _ = {
 ja44_0 = {
 (jh43, jv43) = JR.get_inherited($h, this, "VelocityProperties", "velocityXBasicDecimal")
@@ -446,7 +446,7 @@ return ($h, JNull)
     jm_VelocityProperties_isOverXYMaxVelocity_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_maxVelocity = JR.as_i(JR.arg(jargs, 0))
-jcN68332 = JR.gt({
+jcN68333 = JR.gt({
 ja46_0 = {
 (jh45, jv45) = JR.get_inherited($h, this, "VelocityProperties", "velocityXBasicDecimal")
 $h = jh45
@@ -459,10 +459,10 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68332) {
+if JR.truth(jcN68333) {
 return ($h, JZ(Bool.True))
 }
-jcN68383 = JR.lt({
+jcN68384 = JR.lt({
 ja48_0 = {
 (jh47, jv47) = JR.get_inherited($h, this, "VelocityProperties", "velocityXBasicDecimal")
 $h = jh47
@@ -475,10 +475,10 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68383) {
+if JR.truth(jcN68384) {
 return ($h, JZ(Bool.True))
 }
-jcN68439 = JR.gt({
+jcN68440 = JR.gt({
 ja50_0 = {
 (jh49, jv49) = JR.get_inherited($h, this, "VelocityProperties", "velocityYBasicDecimal")
 $h = jh49
@@ -491,10 +491,10 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68439) {
+if JR.truth(jcN68440) {
 return ($h, JZ(Bool.True))
 }
-jcN68490 = JR.lt({
+jcN68491 = JR.lt({
 ja52_0 = {
 (jh51, jv51) = JR.get_inherited($h, this, "VelocityProperties", "velocityYBasicDecimal")
 $h = jh51
@@ -507,7 +507,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68490) {
+if JR.truth(jcN68491) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))

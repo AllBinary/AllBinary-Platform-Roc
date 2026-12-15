@@ -27,7 +27,7 @@ var $l_velocityProperties = JR.arg(jargs, 2)
 var $l_layer = JR.arg(jargs, 3)
 var $l_x = JR.as_i(JR.arg(jargs, 4))
 var $l_y = JR.as_i(JR.arg(jargs, 5))
-jrN71071 = {
+jrN71100 = {
 (jh1, jv1) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh1
 jv1
@@ -35,7 +35,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71071)
+return ($h, jrN71100)
     }
 
     jm_GeographicMapTopViewLayerBehavior_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -46,7 +46,7 @@ var $l_geographicMapCellTypeArray = JR.arg(jargs, 1)
 var $l_geographicMapCellPosition = JR.arg(jargs, 2)
 var $l_velocityProperties = JR.arg(jargs, 3)
 var $l_layer = JR.arg(jargs, 4)
-jrN71274 = {
+jrN71303 = {
 (jh2, jv2) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh2
 jv2
@@ -54,7 +54,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71274)
+return ($h, jrN71303)
     }
 
     jm_GeographicMapTopViewLayerBehavior_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -65,7 +65,7 @@ var $l_geographicMapCellTypeArray = JR.arg(jargs, 1)
 var $l_geographicMapCellPositionList = JR.arg(jargs, 2)
 var $l_velocityProperties = JR.arg(jargs, 3)
 var $l_layer = JR.arg(jargs, 4)
-jrN71468 = {
+jrN71497 = {
 (jh3, jv3) = JR.get_static($h, "SimpleGeographicMapCellPositionFactory", "NULL_GEOGRAPHIC_MAP_CELL_POSITION")
 $h = jh3
 jv3
@@ -73,7 +73,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71468)
+return ($h, jrN71497)
     }
 
     jm_GeographicMapTopViewLayerBehavior_gravity_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -165,7 +165,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72622 = {
+jcN72651 = {
 ja9_0 = {
 (jh7, jv7) = JR.get_field($h, $l_basicTopViewGeographicMapCellTypeFactory, "BLOCK_CELL_TYPE")
 $h = jh7
@@ -183,12 +183,12 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72622) {
+if JR.truth(jcN72651) {
 return ($h, JZ(Bool.True))
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2754 {
+if $jj == 2760 {
 $jj = 0
 }
 {}
@@ -230,7 +230,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72987 = {
+jcN73016 = {
 ja15_0 = {
 (jh13, jv13) = JR.get_field($h, $l_basicTopViewGeographicMapCellTypeFactory, "OFF_MAP_CELL_TYPE")
 $h = jh13
@@ -248,12 +248,12 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72987) {
+if JR.truth(jcN73016) {
 return ($h, JZ(Bool.True))
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2940 {
+if $jj == 2946 {
 $jj = 0
 }
 {}

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ChangedGameFeatureListener_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ChangedGameFeatureListener_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66735 = {
+jrN66736 = {
 (jh3, jv3) = JR.get_static($h, "ChangedGameFeatureListener", "gameFeatureListener")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66735)
+return ($h, jrN66736)
     }
 
     jm_ChangedGameFeatureListener_isChangedGameConfiguration_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ChangedGameFeatureListener_isChangedGameConfiguration_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameConfiguration = JR.arg(jargs, 0)
-jrN66789 = {
+jrN66790 = {
 ja5_0 = {
 (jh4, jv4) = JR.get_inherited($h, this, "ChangedGameFeatureListener", "list")
 $h = jh4
@@ -62,7 +62,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66789)
+return ($h, jrN66790)
     }
 
     jinit_ChangedGameFeatureListener_0 : Heap, JV, List(JV) -> (Heap, JV)

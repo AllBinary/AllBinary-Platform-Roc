@@ -244,7 +244,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86055 = {
+jcN86098 = {
 (jh33, jv33) = JR.get_field($h, this, "submitted")
 $h = jh33
 jv33
@@ -252,7 +252,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86055) {
+if JR.truth(jcN86098) {
 _ = {
 ja35_0 = {
 (jh34, jv34) = JR.get_field($h, this, "highScoreUtil")
@@ -466,7 +466,7 @@ jv59
 if JR.pend($h) {
 return ($h, this)
 }
-jcN85265 = {
+jcN85308 = {
 (jh60, jv60) = JR.call($h, $l_operatingSystemInterface, "isOverScan_0", [])
 $h = jh60
 jv60
@@ -474,7 +474,7 @@ jv60
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN85265) {
+if JR.truth(jcN85308) {
 var $l_username = {
 ja62_0 = {
 (jh61, jv61) = JR.call_static($h, "InApplicationPurchaseFactory", "getInstance_0", [])

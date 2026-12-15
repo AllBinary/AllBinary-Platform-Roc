@@ -52,7 +52,7 @@ var $h = jh0
     jm_PathFindingNode_getParentP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PathFindingNode_getParentP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67250 = {
+jrN67253 = {
 (jh6, jv6) = JR.get_field($h, this, "parent")
 $h = jh6
 jv6
@@ -60,7 +60,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67250)
+return ($h, jrN67253)
     }
 
     jm_PathFindingNode_setGeographicMapCellPositionP_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -217,7 +217,7 @@ return ($h, JNull)
 if $jj == 886 {
 $jj = 0
 }
-jrN67783 = {
+jrN67786 = {
 (jh27, jv27) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh27
 jv27
@@ -225,7 +225,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67783)
+return ($h, jrN67786)
     }
 
     jinit_PathFindingNode_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -265,7 +265,7 @@ jv31
 if JR.pend($h) {
 return ($h, this)
 }
-jcN67096 = JR.eq({
+jcN67099 = JR.eq({
 (jh32, jv32) = JR.get_field($h, this, "geographicMapCellPosition")
 $h = jh32
 jv32
@@ -277,13 +277,13 @@ jv33
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN67096) {
-jtN67136 = {
+if JR.truth(jcN67099) {
+jtN67139 = {
 (jh34, jv34) = JR.new($h, "Exception", [JR.s("No GeographicMapCellPosition")])
 $h = jh34
 jv34
 }
-$h = JR.throw($h, jtN67136)
+$h = JR.throw($h, jtN67139)
 return ($h, this)
 }
 ($h, this)

@@ -161,7 +161,7 @@ return ($h, JNull)
     jm_UpgradableWideRTSLayerPaintable_getCost_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UpgradableWideRTSLayerPaintable_getCost_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76600 = {
+jrN76646 = {
 (jh22, jv22) = JR.get_field($h, this, "cost")
 $h = jh22
 jv22
@@ -169,7 +169,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76600)
+return ($h, jrN76646)
     }
 
     jinit_UpgradableWideRTSLayerPaintable_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -55,7 +55,7 @@ return ($h, JNull)
     jm_ExceptionUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ExceptionUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66024 = {
+jrN66025 = {
 (jh6, jv6) = JR.get_static($h, "ExceptionUtil", "instance")
 $h = jh6
 jv6
@@ -63,7 +63,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66024)
+return ($h, jrN66025)
     }
 
     jm_ExceptionUtil_getStackTrace_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -78,7 +78,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN66219 = {
+jrN66220 = {
 (jh8, jv8) = JR.get_field($h, this, "NONE")
 $h = jh8
 jv8
@@ -86,7 +86,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66219)
+return ($h, jrN66220)
     }
 
     jinit_ExceptionUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

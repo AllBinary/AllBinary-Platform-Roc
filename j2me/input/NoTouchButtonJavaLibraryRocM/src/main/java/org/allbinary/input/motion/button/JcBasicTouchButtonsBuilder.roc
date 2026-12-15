@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_BasicTouchButtonsBuilder_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicTouchButtonsBuilder_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67932 = {
+jrN67936 = {
 (jh5, jv5) = JR.get_static($h, "BasicTouchButtonsBuilder", "SINGLETON")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67932)
+return ($h, jrN67936)
     }
 
     jm_BasicTouchButtonsBuilder_getList_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -107,9 +107,9 @@ return ($h, $l_list)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68177, jxN68177) = JR.take_exc($h)
-$h = jhN68177
-var $l_e = jxN68177
+(jhN68181, jxN68181) = JR.take_exc($h)
+$h = jhN68181
+var $l_e = jxN68181
 _ = {
 ja18_0 = {
 (jh13, jv13) = JR.get_field($h, this, "logUtil")
@@ -142,7 +142,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68260 = {
+jrN68264 = {
 ja20_0 = {
 (jh19, jv19) = JR.call_static($h, "BasicArrayListUtil", "getInstance_0", [])
 $h = jh19
@@ -155,7 +155,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68260)
+return ($h, jrN68264)
 }
 if JR.pend($h) {
 return ($h, JNull)

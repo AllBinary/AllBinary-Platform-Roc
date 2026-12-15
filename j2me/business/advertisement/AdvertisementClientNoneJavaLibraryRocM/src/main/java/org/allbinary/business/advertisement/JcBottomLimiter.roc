@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_BottomLimiter_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BottomLimiter_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68473 = {
+jrN68476 = {
 (jh3, jv3) = JR.get_static($h, "BottomLimiter", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68473)
+return ($h, jrN68476)
     }
 
     jm_BottomLimiter_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -93,7 +93,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68857 = {
+jcN68860 = {
 (jh9, jv9) = JR.call($h, $l_gameAdState, "isShowingAt_0", [])
 $h = jh9
 jv9
@@ -101,7 +101,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68857) {
+if JR.truth(jcN68860) {
 _ = {
 ja11_2 = JR.as_i({
 (jh10, jv10) = JR.get_field($h, this, "higher")
@@ -153,7 +153,7 @@ return ($h, JNull)
     jm_BottomLimiter_getDeltaY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BottomLimiter_getDeltaY_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69038 = JR.as_i({
+jrN69041 = JR.as_i({
 (jh17, jv17) = JR.get_field($h, this, "deltaY")
 $h = jh17
 jv17
@@ -161,13 +161,13 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69038)
+return ($h, jrN69041)
     }
 
     jm_BottomLimiter_getBottom_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BottomLimiter_getBottom_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69079 = JR.as_i({
+jrN69082 = JR.as_i({
 (jh18, jv18) = JR.get_field($h, this, "bottom")
 $h = jh18
 jv18
@@ -175,7 +175,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69079)
+return ($h, jrN69082)
     }
 
     jinit_BottomLimiter_0 : Heap, JV, List(JV) -> (Heap, JV)

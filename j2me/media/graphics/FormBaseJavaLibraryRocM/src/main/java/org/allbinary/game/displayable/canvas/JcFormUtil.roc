@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_FormUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FormUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68425 = {
+jrN68426 = {
 (jh3, jv3) = JR.get_static($h, "FormUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68425)
+return ($h, jrN68426)
     }
 
     jm_FormUtil_createFormRectangle_0 : Heap, JV, List(JV) -> (Heap, JV)

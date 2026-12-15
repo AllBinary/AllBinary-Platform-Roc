@@ -159,174 +159,172 @@ return ($h, JNull)
 var $h = jh0
 var $jj = 0
 var $l_resource = JR.arg(jargs, 0)
-jcN76768 = {
-ja18_0 = $l_resource
-ja18_2 = [{
+jcN76903 = (if JR.truth((if JR.truth(JR.ne($l_resource, JNull)) {
+JR.ne({
 (jh17, jv17) = JR.get_static($h, "Manager", "TONE_DEVICE_LOCATOR")
 $h = jh17
 jv17
-}]
-(jh18, jv18) = JR.call($h, ja18_0, "startsWith_1", ja18_2)
+}, JNull)
+} else {
+JZ(Bool.False)
+})) {
+{
+ja19_0 = $l_resource
+ja19_2 = [{
+(jh18, jv18) = JR.get_static($h, "Manager", "TONE_DEVICE_LOCATOR")
 $h = jh18
 jv18
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-if JR.truth(jcN76768) {
-jrN77290 = {
-ja25_2 = [{
-ja21_1 = [{
-ja20_0 = {
-(jh19, jv19) = JR.call_static($h, "NullUtil", "getInstance_0", [])
+}]
+(jh19, jv19) = JR.call($h, ja19_0, "startsWith_1", ja19_2)
 $h = jh19
 jv19
 }
-(jh20, jv20) = JR.get_field($h, ja20_0, "NULL_BYTE_ARRAY")
+} else {
+JZ(Bool.False)
+})
+if JR.pend($h) {
+return ($h, JNull)
+}
+if JR.truth(jcN76903) {
+jrN77475 = {
+ja26_2 = [{
+ja22_1 = [{
+ja21_0 = {
+(jh20, jv20) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh20
 jv20
-}]
-(jh21, jv21) = JR.new($h, "ByteArrayInputStream", ja21_1)
+}
+(jh21, jv21) = JR.get_field($h, ja21_0, "NULL_BYTE_ARRAY")
 $h = jh21
 jv21
-}, {
-ja24_0 = {
-ja23_0 = {
-(jh22, jv22) = JR.call_static($h, "AudioContentTypeDataFactory", "getInstance_0", [])
+}]
+(jh22, jv22) = JR.new($h, "ByteArrayInputStream", ja22_1)
 $h = jh22
 jv22
-}
-(jh23, jv23) = JR.get_field($h, ja23_0, "MIME_AUDIO_TONE")
+}, {
+ja25_0 = {
+ja24_0 = {
+(jh23, jv23) = JR.call_static($h, "AudioContentTypeDataFactory", "getInstance_0", [])
 $h = jh23
 jv23
 }
-(jh24, jv24) = JR.call($h, ja24_0, "getName_0", [])
+(jh24, jv24) = JR.get_field($h, ja24_0, "MIME_AUDIO_TONE")
 $h = jh24
 jv24
-}]
-(jh25, jv25) = JR.call_static($h, "AllBinaryMediaManager", "createPlayerFromInputStream_2", ja25_2)
+}
+(jh25, jv25) = JR.call($h, ja25_0, "getName_0", [])
 $h = jh25
 jv25
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-return ($h, jrN77290)
-} else {
-jcN76806 = {
-ja29_0 = {
-(jh26, jv26) = JR.call_static($h, "Features", "getInstance_0", [])
+}]
+(jh26, jv26) = JR.call_static($h, "AllBinaryMediaManager", "createPlayerFromInputStream_2", ja26_2)
 $h = jh26
 jv26
 }
-ja29_2 = [{
-ja28_0 = {
-(jh27, jv27) = JR.call_static($h, "GameFeatureFactory", "getInstance_0", [])
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN77475)
+} else {
+jcN76991 = {
+ja30_0 = {
+(jh27, jv27) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh27
 jv27
 }
-(jh28, jv28) = JR.get_field($h, ja28_0, "SOUND")
+ja30_2 = [{
+ja29_0 = {
+(jh28, jv28) = JR.call_static($h, "GameFeatureFactory", "getInstance_0", [])
 $h = jh28
 jv28
-}]
-(jh29, jv29) = JR.call($h, ja29_0, "isFeature_1", ja29_2)
+}
+(jh29, jv29) = JR.get_field($h, ja29_0, "SOUND")
 $h = jh29
 jv29
+}]
+(jh30, jv30) = JR.call($h, ja30_0, "isFeature_1", ja30_2)
+$h = jh30
+jv30
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76806) {
+if JR.truth(jcN76991) {
 while Bool.True {
 var $l_inputStream = {
-ja31_0 = {
-(jh30, jv30) = JR.call_static($h, "ResourceUtil", "getInstance_0", [])
-$h = jh30
-jv30
-}
-(jh31, jv31) = JR.call($h, ja31_0, "getResourceAsStream_1", [$l_resource])
+ja32_0 = {
+(jh31, jv31) = JR.call_static($h, "ResourceUtil", "getInstance_0", [])
 $h = jh31
 jv31
 }
-if JR.pend($h) {
-break
-}
-var $l_bufferedInputStream = {
-(jh32, jv32) = JR.new($h, "BufferedInputStream", [$l_inputStream])
+(jh32, jv32) = JR.call($h, ja32_0, "getResourceAsStream_1", [$l_resource])
 $h = jh32
 jv32
 }
 if JR.pend($h) {
 break
 }
-jrN77030 = {
-(jh33, jv33) = JR.new($h, "PCClipWavPlayer", [$l_bufferedInputStream])
+var $l_bufferedInputStream = {
+(jh33, jv33) = JR.new($h, "BufferedInputStream", [$l_inputStream])
 $h = jh33
 jv33
 }
 if JR.pend($h) {
 break
 }
-return ($h, jrN77030)
-break
-}
-if JR.catches($h, ["Exception"]) {
-(jhN77061, jxN77061) = JR.take_exc($h)
-$h = jhN77061
-var $l_e = jxN77061
-var $l_logUtil = {
-(jh34, jv34) = JR.call_static($h, "LogUtil", "getInstance_0", [])
+jrN77215 = {
+(jh34, jv34) = JR.new($h, "PCClipWavPlayer", [$l_bufferedInputStream])
 $h = jh34
 jv34
 }
 if JR.pend($h) {
-return ($h, JNull)
+break
 }
-var $l_commonString = {
-(jh35, jv35) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
+return ($h, jrN77215)
+break
+}
+if JR.catches($h, ["Exception"]) {
+(jhN77246, jxN77246) = JR.take_exc($h)
+$h = jhN77246
+var $l_e = jxN77246
+var $l_logUtil = {
+(jh35, jv35) = JR.call_static($h, "LogUtil", "getInstance_0", [])
 $h = jh35
 jv35
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-_ = {
-ja39_0 = $l_logUtil
-ja39_2 = [{
-(jh36, jv36) = JR.get_field($h, $l_commonString, "EXCEPTION")
+var $l_commonString = {
+(jh36, jv36) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh36
 jv36
-}, {
-(jh37, jv37) = JR.get_static($h, "AllBinaryMediaManager", "THIS")
-$h = jh37
-jv37
-}, {
-(jh38, jv38) = JR.get_static($h, "AllBinaryMediaManager", "CREATE_PLAYER")
-$h = jh38
-jv38
-}, $l_e]
-(jh39, jv39) = JR.call($h, ja39_0, "put_4", ja39_2)
-$h = jh39
-jv39
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN77240 = {
-(jh40, jv40) = JR.get_static($h, "NoPlayer", "NO_PLAYER")
+_ = {
+ja40_0 = $l_logUtil
+ja40_2 = [{
+(jh37, jv37) = JR.get_field($h, $l_commonString, "EXCEPTION")
+$h = jh37
+jv37
+}, {
+(jh38, jv38) = JR.get_static($h, "AllBinaryMediaManager", "THIS")
+$h = jh38
+jv38
+}, {
+(jh39, jv39) = JR.get_static($h, "AllBinaryMediaManager", "CREATE_PLAYER")
+$h = jh39
+jv39
+}, $l_e]
+(jh40, jv40) = JR.call($h, ja40_0, "put_4", ja40_2)
 $h = jh40
 jv40
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77240)
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-} else {
-jrN76865 = {
+jrN77425 = {
 (jh41, jv41) = JR.get_static($h, "NoPlayer", "NO_PLAYER")
 $h = jh41
 jv41
@@ -334,7 +332,21 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76865)
+return ($h, jrN77425)
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+} else {
+jrN77050 = {
+(jh42, jv42) = JR.get_static($h, "NoPlayer", "NO_PLAYER")
+$h = jh42
+jv42
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN77050)
 }
 }
 ($h, JNull)
@@ -345,12 +357,12 @@ return ($h, jrN76865)
 var $h = jh0
 var $l_stream = JR.arg(jargs, 0)
 var $l_type = JR.arg(jargs, 1)
-jtN77459 = {
-(jh42, jv42) = JR.new($h, "MediaException", [JR.s("No Impl")])
-$h = jh42
-jv42
+jtN77644 = {
+(jh43, jv43) = JR.new($h, "MediaException", [JR.s("No Impl")])
+$h = jh43
+jv43
 }
-$h = JR.throw($h, jtN77459)
+$h = JR.throw($h, jtN77644)
 return ($h, JNull)
     }
 
@@ -360,12 +372,12 @@ var $h = jh0
 var $l_frequency = JR.as_i(JR.arg(jargs, 0))
 var $l_time = JR.as_i(JR.arg(jargs, 1))
 var $l_volume = JR.as_i(JR.arg(jargs, 2))
-jtN77586 = {
-(jh43, jv43) = JR.new($h, "MediaException", [JR.s("No Impl")])
-$h = jh43
-jv43
+jtN77771 = {
+(jh44, jv44) = JR.new($h, "MediaException", [JR.s("No Impl")])
+$h = jh44
+jv44
 }
-$h = JR.throw($h, jtN77586)
+$h = JR.throw($h, jtN77771)
 return ($h, JNull)
     }
 
@@ -379,17 +391,17 @@ return ($h, JZ(Bool.True))
     jinit_AllBinaryMediaManager_0 = |jh0, this, jargs| {
 var $h = jh0
 _ = {
-(jh44, jv44) = JR.super_init($h, "Object", this, [])
-$h = jh44
-jv44
+(jh45, jv45) = JR.super_init($h, "Object", this, [])
+$h = jh45
+jv45
 }
 if JR.pend($h) {
 return ($h, this)
 }
 _ = {
-(jh45, jv45) = jf_AllBinaryMediaManager($h, this)
-$h = jh45
-jv45
+(jh46, jv46) = jf_AllBinaryMediaManager($h, this)
+$h = jh46
+jv46
 }
 if JR.pend($h) {
 return ($h, this)

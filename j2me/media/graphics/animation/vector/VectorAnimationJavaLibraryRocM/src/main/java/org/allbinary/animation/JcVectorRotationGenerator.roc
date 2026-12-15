@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_VectorRotationGenerator_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorRotationGenerator_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68684 = {
+jrN68687 = {
 (jh9, jv9) = JR.get_static($h, "VectorRotationGenerator", "instance")
 $h = jh9
 jv9
@@ -81,14 +81,14 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68684)
+return ($h, jrN68687)
     }
 
     jm_VectorRotationGenerator_getInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorRotationGenerator_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_vectorRotationInfo = JR.arg(jargs, 0)
-jrN68810 = {
+jrN68813 = {
 ja14_2 = [{
 (jh10, jv10) = JR.call($h, $l_vectorRotationInfo, "getWidth_0", [])
 $h = jh10
@@ -113,7 +113,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68810)
+return ($h, jrN68813)
     }
 
     jm_VectorRotationGenerator_getInstanceFrames_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -303,9 +303,9 @@ return ($h, $l_newPoints)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69762, jxN69762) = JR.take_exc($h)
-$h = jhN69762
-var $l_e = jxN69762
+(jhN69765, jxN69765) = JR.take_exc($h)
+$h = jhN69765
+var $l_e = jxN69765
 var $l_commonStrings = {
 (jh37, jv37) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh37
@@ -336,7 +336,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69889 = {
+jrN69892 = {
 ja43_0 = {
 (jh42, jv42) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh42
@@ -349,7 +349,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69889)
+return ($h, jrN69892)
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -404,7 +404,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN70322 = {
+jrN70325 = {
 (jh49, jv49) = JR.call($h, $l_graphicsPipe, "getMatrix_0", [])
 $h = jh49
 jv49
@@ -412,7 +412,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70322)
+return ($h, jrN70325)
     }
 
     jinit_VectorRotationGenerator_0 : Heap, JV, List(JV) -> (Heap, JV)

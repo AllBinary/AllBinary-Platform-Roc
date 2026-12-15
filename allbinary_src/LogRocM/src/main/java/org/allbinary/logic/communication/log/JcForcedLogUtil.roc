@@ -25,19 +25,19 @@ var $jj = 0
 var $l_message = JR.arg(jargs, 0)
 var $l_anyType = JR.arg(jargs, 1)
 while Bool.True {
-jtN66475 = {
+jtN66476 = {
 (jh1, jv1) = JR.new($h, "Exception", [$l_message])
 $h = jh1
 jv1
 }
-$h = JR.throw($h, jtN66475)
+$h = JR.throw($h, jtN66476)
 break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN66506, jxN66506) = JR.take_exc($h)
-$h = jhN66506
-var $l_e = jxN66506
+(jhN66507, jxN66507) = JR.take_exc($h)
+$h = jhN66507
+var $l_e = jxN66507
 _ = {
 ja4_2 = [{
 ja3_0 = {

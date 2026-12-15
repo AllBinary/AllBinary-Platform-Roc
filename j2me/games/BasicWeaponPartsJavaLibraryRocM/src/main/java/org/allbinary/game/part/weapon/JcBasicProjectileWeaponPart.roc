@@ -23,7 +23,7 @@ var $h = jh0
 var $h = jh0
 var $l_animationInterface = JR.arg(jargs, 0)
 var $l_weaponLayerCircularStaticPool = JR.arg(jargs, 1)
-jrN73104 = {
+jrN73126 = {
 ja5_1 = [$l_animationInterface, {
 (jh1, jv1) = JR.get_static($h, "AllBinaryLayer", "NULL_ALLBINARY_LAYER")
 $h = jh1
@@ -48,7 +48,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73104)
+return ($h, jrN73126)
     }
 
     jm_BasicProjectileWeaponPart_processScore_5 : Heap, JV, List(JV) -> (Heap, JV)

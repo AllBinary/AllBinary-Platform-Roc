@@ -1551,7 +1551,7 @@ return ($h, JNull)
     jm_CommonDataFileStrings_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CommonDataFileStrings_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69333 = {
+jrN69337 = {
 (jh193, jv193) = JR.get_static($h, "CommonDataFileStrings", "instance")
 $h = jh193
 jv193
@@ -1559,7 +1559,7 @@ jv193
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69333)
+return ($h, jrN69337)
     }
 
     jinit_CommonDataFileStrings_0 : Heap, JV, List(JV) -> (Heap, JV)

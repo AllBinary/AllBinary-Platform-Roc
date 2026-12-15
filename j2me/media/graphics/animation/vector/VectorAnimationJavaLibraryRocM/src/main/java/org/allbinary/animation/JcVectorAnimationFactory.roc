@@ -23,7 +23,7 @@ var $h = jh0
 var $h = jh0
 var $l_points = JR.arg(jargs, 0)
 var $l_basicColor = JR.arg(jargs, 1)
-jrN67288 = {
+jrN67290 = {
 ja2_1 = [$l_points, $l_basicColor, {
 (jh1, jv1) = JR.call_static($h, "AnimationBehavior", "getInstance_0", [])
 $h = jh1
@@ -36,7 +36,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67288)
+return ($h, jrN67290)
     }
 
     jinit_VectorAnimationFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

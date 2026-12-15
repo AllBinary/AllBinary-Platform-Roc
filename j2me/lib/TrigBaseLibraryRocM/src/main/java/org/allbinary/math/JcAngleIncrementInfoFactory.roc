@@ -57,7 +57,7 @@ return ($h, JNull)
     jm_AngleIncrementInfoFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AngleIncrementInfoFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66419 = {
+jrN66420 = {
 (jh7, jv7) = JR.get_static($h, "AngleIncrementInfoFactory", "instance")
 $h = jh7
 jv7
@@ -65,7 +65,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66419)
+return ($h, jrN66420)
     }
 
     jm_AngleIncrementInfoFactory_getAt_1 : Heap, JV, List(JV) -> (Heap, JV)

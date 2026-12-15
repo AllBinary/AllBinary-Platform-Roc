@@ -232,7 +232,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69526 = JR.not({
+jcN69531 = JR.not({
 (jh31, jv31) = JR.call($h, this, "isChanged_0", [])
 $h = jh31
 jv31
@@ -240,7 +240,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69526) {
+if JR.truth(jcN69531) {
 _ = {
 ja33_0 = {
 (jh32, jv32) = JR.get_field($h, this, "list")
@@ -377,7 +377,7 @@ return ($h, $l_isChanged)
     jm_BaseChangedGameFeatureListener_isChanged_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseChangedGameFeatureListener_isChanged_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70072 = {
+jrN70077 = {
 (jh50, jv50) = JR.get_field($h, this, "changed")
 $h = jh50
 jv50
@@ -385,7 +385,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70072)
+return ($h, jrN70077)
     }
 
     jinit_BaseChangedGameFeatureListener_0 : Heap, JV, List(JV) -> (Heap, JV)

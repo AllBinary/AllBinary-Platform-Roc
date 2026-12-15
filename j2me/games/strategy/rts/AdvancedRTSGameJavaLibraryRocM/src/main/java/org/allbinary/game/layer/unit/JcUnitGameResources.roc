@@ -525,7 +525,7 @@ return ($h, JNull)
     jm_UnitGameResources_getString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UnitGameResources_getString_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68420 = {
+jcN68423 = {
 (jh82, jv82) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh82
 jv82
@@ -533,8 +533,8 @@ jv82
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68420) {
-jrN68466 = {
+if JR.truth(jcN68423) {
+jrN68469 = {
 ja86_0 = {
 (jh83, jv83) = JR.call_static($h, "GameGraphicsResourceUtil", "getInstance_0", [])
 $h = jh83
@@ -557,9 +557,9 @@ jv86
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68466)
+return ($h, jrN68469)
 } else {
-jrN68444 = {
+jrN68447 = {
 (jh87, jv87) = JR.call_super($h, "BasicGameResources", this, "getString_0", [])
 $h = jh87
 jv87
@@ -567,7 +567,7 @@ jv87
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68444)
+return ($h, jrN68447)
 }
 ($h, JNull)
     }

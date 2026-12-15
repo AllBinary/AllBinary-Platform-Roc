@@ -34,7 +34,7 @@ var $h = jh0
     jm_Sound_getResource_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Sound_getResource_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70209 = {
+jrN70212 = {
 (jh3, jv3) = JR.get_field($h, this, "resource")
 $h = jh3
 jv3
@@ -42,13 +42,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70209)
+return ($h, jrN70212)
     }
 
     jm_Sound_getPlayerP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Sound_getPlayerP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70265 = {
+jrN70268 = {
 (jh4, jv4) = JR.get_field($h, this, "player")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70265)
+return ($h, jrN70268)
     }
 
     jm_Sound_setPlayerP_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -107,9 +107,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN70518, jxN70518) = JR.take_exc($h)
-$h = jhN70518
-var $l_e = jxN70518
+(jhN70521, jxN70521) = JR.take_exc($h)
+$h = jhN70521
+var $l_e = jxN70521
 var $l_commonStrings = {
 (jh8, jv8) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh8

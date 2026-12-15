@@ -87,9 +87,9 @@ return ($h, $l_abFileArray)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN67502, jxN67502) = JR.take_exc($h)
-$h = jhN67502
-var $l_e = jxN67502
+(jhN67504, jxN67504) = JR.take_exc($h)
+$h = jhN67504
+var $l_e = jxN67504
 _ = {
 (jh7, jv7) = JR.call_static($h, "PreLogUtil", "putSE_4", [JR.s("Exception Wrapping Files"), JR.s("FileWrapperUtil"), JR.s("wrapFiles"), $l_e])
 $h = jh7
@@ -98,7 +98,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67553 = {
+jrN67555 = {
 (jh8, jv8) = JR.new_array($h, "L", 1, [JI(0)])
 $h = jh8
 jv8
@@ -106,7 +106,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67553)
+return ($h, jrN67555)
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -120,7 +120,7 @@ var $h = jh0
 var $jj = 0
 var $l_file = JR.arg(jargs, 0)
 while Bool.True {
-jrN67678 = {
+jrN67680 = {
 (jh9, jv9) = JR.new($h, "AbFile", [$l_file])
 $h = jh9
 jv9
@@ -128,13 +128,13 @@ jv9
 if JR.pend($h) {
 break
 }
-return ($h, jrN67678)
+return ($h, jrN67680)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN67709, jxN67709) = JR.take_exc($h)
-$h = jhN67709
-var $l_e = jxN67709
+(jhN67711, jxN67711) = JR.take_exc($h)
+$h = jhN67711
+var $l_e = jxN67711
 _ = {
 (jh10, jv10) = JR.call_static($h, "PreLogUtil", "putSE_4", [JR.s("Exception Wrapping File"), JR.s("FileWrapperUtil"), JR.s("wrapFile"), $l_e])
 $h = jh10
@@ -143,7 +143,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67760 = {
+jrN67762 = {
 (jh11, jv11) = JR.get_static($h, "AbFile", "NULL_FILE")
 $h = jh11
 jv11
@@ -151,7 +151,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67760)
+return ($h, jrN67762)
 }
 if JR.pend($h) {
 return ($h, JNull)

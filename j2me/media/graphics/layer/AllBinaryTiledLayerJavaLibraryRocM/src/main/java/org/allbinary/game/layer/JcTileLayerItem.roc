@@ -28,7 +28,7 @@ var $l_owner = JR.arg(jargs, 0)
     jm_TileLayerItem_getMinimumWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TileLayerItem_getMinimumWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76511 = JR.as_i({
+jrN76533 = JR.as_i({
 ja2_0 = {
 (jh1, jv1) = JR.get_field($h, this, "tiledLayer")
 $h = jh1
@@ -41,13 +41,13 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76511)
+return ($h, jrN76533)
     }
 
     jm_TileLayerItem_getMinimumHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TileLayerItem_getMinimumHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76571 = JR.as_i({
+jrN76593 = JR.as_i({
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "tiledLayer")
 $h = jh3
@@ -60,13 +60,13 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76571)
+return ($h, jrN76593)
     }
 
     jm_TileLayerItem_getMinContentHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TileLayerItem_getMinContentHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76631 = JR.as_i({
+jrN76653 = JR.as_i({
 ja6_0 = {
 (jh5, jv5) = JR.get_field($h, this, "tiledLayer")
 $h = jh5
@@ -79,13 +79,13 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76631)
+return ($h, jrN76653)
     }
 
     jm_TileLayerItem_getMinContentWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TileLayerItem_getMinContentWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76680 = JR.as_i({
+jrN76702 = JR.as_i({
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, this, "tiledLayer")
 $h = jh7
@@ -98,14 +98,14 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76680)
+return ($h, jrN76702)
     }
 
     jm_TileLayerItem_getPrefContentHeight_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TileLayerItem_getPrefContentHeight_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_width = JR.as_i(JR.arg(jargs, 0))
-jrN76729 = JR.as_i({
+jrN76751 = JR.as_i({
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "tiledLayer")
 $h = jh9
@@ -118,14 +118,14 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76729)
+return ($h, jrN76751)
     }
 
     jm_TileLayerItem_getPrefContentWidth_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TileLayerItem_getPrefContentWidth_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_height = JR.as_i(JR.arg(jargs, 0))
-jrN76794 = JR.as_i({
+jrN76816 = JR.as_i({
 ja12_0 = {
 (jh11, jv11) = JR.get_field($h, this, "tiledLayer")
 $h = jh11
@@ -138,7 +138,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76794)
+return ($h, jrN76816)
     }
 
     jm_TileLayerItem_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -198,7 +198,7 @@ var $l_y = JR.as_i(JR.arg(jargs, 2))
     jm_TileLayerItem_getLabel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TileLayerItem_getLabel_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77122 = {
+jrN77144 = {
 (jh19, jv19) = JR.call_super($h, "ABCustomItem", this, "getLabel_0", [])
 $h = jh19
 jv19
@@ -206,7 +206,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77122)
+return ($h, jrN77144)
     }
 
     jinit_TileLayerItem_6 : Heap, JV, List(JV) -> (Heap, JV)

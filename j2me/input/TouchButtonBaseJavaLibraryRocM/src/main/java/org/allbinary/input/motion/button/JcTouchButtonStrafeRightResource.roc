@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_TouchButtonStrafeRightResource_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TouchButtonStrafeRightResource_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65961 = {
+jrN65962 = {
 (jh3, jv3) = JR.get_static($h, "TouchButtonStrafeRightResource", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65961)
+return ($h, jrN65962)
     }
 
     jinit_TouchButtonStrafeRightResource_0 : Heap, JV, List(JV) -> (Heap, JV)

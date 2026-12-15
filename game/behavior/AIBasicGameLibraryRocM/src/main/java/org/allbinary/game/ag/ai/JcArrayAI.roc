@@ -73,7 +73,7 @@ $jj = 0
     jm_ArrayAI_getArtificialIntelligenceInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ArrayAI_getArtificialIntelligenceInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70396 = {
+jrN70407 = {
 (jh6, jv6) = JR.get_field($h, this, "artificialIntelligenceInterfaceArray")
 $h = jh6
 jv6
@@ -81,7 +81,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70396)
+return ($h, jrN70407)
     }
 
     jinit_ArrayAI_3 : Heap, JV, List(JV) -> (Heap, JV)

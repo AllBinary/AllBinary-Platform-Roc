@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ImageCompleteUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageCompleteUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70199 = {
+jrN70232 = {
 (jh3, jv3) = JR.get_static($h, "ImageCompleteUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70199)
+return ($h, jrN70232)
     }
 
     jm_ImageCompleteUtil_waitForImage_2 : Heap, JV, List(JV) -> (Heap, JV)

@@ -83,7 +83,7 @@ return ($h, JNull)
     jm_TextNotificationUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TextNotificationUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68411 = {
+jrN68417 = {
 (jh11, jv11) = JR.get_static($h, "TextNotificationUtil", "instance")
 $h = jh11
 jv11
@@ -91,7 +91,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68411)
+return ($h, jrN68417)
     }
 
     jm_TextNotificationUtil_fireError_1 : Heap, JV, List(JV) -> (Heap, JV)

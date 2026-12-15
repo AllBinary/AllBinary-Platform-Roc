@@ -36,7 +36,7 @@ return ($h, JNull)
     jm_ScrollMapEvent_getDx_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScrollMapEvent_getDx_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66297 = JR.as_i({
+jrN66298 = JR.as_i({
 (jh2, jv2) = JR.get_field($h, this, "dx")
 $h = jh2
 jv2
@@ -44,7 +44,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66297)
+return ($h, jrN66298)
     }
 
     jm_ScrollMapEvent_setDy_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_ScrollMapEvent_getDy_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScrollMapEvent_getDy_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66407 = JR.as_i({
+jrN66408 = JR.as_i({
 (jh4, jv4) = JR.get_field($h, this, "dy")
 $h = jh4
 jv4
@@ -73,7 +73,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66407)
+return ($h, jrN66408)
     }
 
     jm_ScrollMapEvent_setDxDy_2 : Heap, JV, List(JV) -> (Heap, JV)

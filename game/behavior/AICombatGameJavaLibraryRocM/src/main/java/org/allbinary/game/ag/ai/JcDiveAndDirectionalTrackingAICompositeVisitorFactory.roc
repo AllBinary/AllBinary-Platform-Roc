@@ -22,7 +22,7 @@ var $h = jh0
     jm_DiveAndDirectionalTrackingAICompositeVisitorFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_diveBombAI = JR.arg(jargs, 0)
-jrN68636 = {
+jrN68639 = {
 (jh1, jv1) = JR.call_static($h, "Visitor", "getInstance_0", [])
 $h = jh1
 jv1
@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68636)
+return ($h, jrN68639)
     }
 
     jinit_DiveAndDirectionalTrackingAICompositeVisitorFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

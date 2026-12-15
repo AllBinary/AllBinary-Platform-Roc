@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84820 = (if JR.truth(JR.ne($l_hashtable, JNull)) {
+jcN84860 = (if JR.truth(JR.ne($l_hashtable, JNull)) {
 JR.gt({
 (jh2, jv2) = JR.call($h, $l_hashtable, "size_0", [])
 $h = jh2
@@ -41,7 +41,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84820) {
+if JR.truth(jcN84860) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -90,7 +90,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN85038 = {
+jrN85078 = {
 (jh9, jv9) = JR.get_static($h, "NullGameCanvasRunnable", "NULL_GAME_CANVAS_RUNNABLE")
 $h = jh9
 jv9
@@ -98,14 +98,14 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85038)
+return ($h, jrN85078)
     }
 
     jm_DemoGameMidlet_createGameCanvasRunnable_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DemoGameMidlet_createGameCanvasRunnable_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryGameLayerManager = JR.arg(jargs, 0)
-jtN85099 = {
+jtN85139 = {
 ja12_1 = [{
 ja11_0 = {
 (jh10, jv10) = JR.get_inherited($h, this, "DemoGameMidlet", "commonStrings")
@@ -120,14 +120,14 @@ jv11
 $h = jh12
 jv12
 }
-$h = JR.throw($h, jtN85099)
+$h = JR.throw($h, jtN85139)
 return ($h, JNull)
     }
 
     jm_DemoGameMidlet_createGameCanvasRunnableInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DemoGameMidlet_createGameCanvasRunnableInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN85198 = {
+jrN85238 = {
 ja14_2 = [{
 (jh13, jv13) = JR.call_inherited($h, this, "DemoGameMidlet", "createGameLayerManager_0", [])
 $h = jh13
@@ -140,7 +140,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85198)
+return ($h, jrN85238)
     }
 
     jm_DemoGameMidlet_demoSetup_0 : Heap, JV, List(JV) -> (Heap, JV)

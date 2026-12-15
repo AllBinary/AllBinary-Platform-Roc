@@ -34,7 +34,7 @@ var $h = jh0
     jm_TweenedImageAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TweenedImageAnimation_getAnimationSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72373 = JR.as_i({
+jrN72382 = JR.as_i({
 (jh3, jv3) = JR.call($h, this, "getSize_0", [])
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72373)
+return ($h, jrN72382)
     }
 
     jm_TweenedImageAnimation_nextFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -106,7 +106,7 @@ return ($h, JNull)
     jm_TweenedImageAnimation_getFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TweenedImageAnimation_getFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72640 = JR.as_i({
+jrN72649 = JR.as_i({
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "circularIndexUtil")
 $h = jh10
@@ -119,13 +119,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72640)
+return ($h, jrN72649)
     }
 
     jm_TweenedImageAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TweenedImageAnimation_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72700 = JR.as_i({
+jrN72709 = JR.as_i({
 (jh12, jv12) = JR.get_field($h, this, "totalFrames")
 $h = jh12
 jv12
@@ -133,7 +133,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72700)
+return ($h, jrN72709)
     }
 
     jm_TweenedImageAnimation_setSequence_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -146,7 +146,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_TweenedImageAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TweenedImageAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72805 = {
+jrN72814 = {
 (jh13, jv13) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh13
 jv13
@@ -154,7 +154,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72805)
+return ($h, jrN72814)
     }
 
     jm_TweenedImageAnimation_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)

@@ -36,7 +36,7 @@ return ($h, JNull)
 var $h = jh0
 var $jj = 0
 while Bool.True {
-jrN66089 = {
+jrN66091 = {
 (jh3, jv3) = JR.new($h, "Life", [JR.to_s(JI(0)), JR.to_s(JI(0))])
 $h = jh3
 jv3
@@ -44,19 +44,19 @@ jv3
 if JR.pend($h) {
 break
 }
-return ($h, jrN66089)
+return ($h, jrN66091)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN66136, jxN66136) = JR.take_exc($h)
-$h = jhN66136
-var $l_e = jxN66136
-jtN66144 = {
+(jhN66138, jxN66138) = JR.take_exc($h)
+$h = jhN66138
+var $l_e = jxN66138
+jtN66146 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN66144)
+$h = JR.throw($h, jtN66146)
 return ($h, JNull)
 }
 if JR.pend($h) {
@@ -68,7 +68,7 @@ return ($h, JNull)
     jm_Life_get_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Life_get_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66552 = JR.as_s({
+jrN66554 = JR.as_s({
 (jh5, jv5) = JR.get_field($h, this, "lives")
 $h = jh5
 jv5
@@ -76,7 +76,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66552)
+return ($h, jrN66554)
     }
 
     jm_Life_set_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -117,7 +117,7 @@ return ($h, JNull)
     jm_Life_add_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_lives = JR.as_s(JR.arg(jargs, 0))
-jcN66751 = JR.not({
+jcN66753 = JR.not({
 (jh9, jv9) = JR.call($h, this, "reachedLimit_0", [])
 $h = jh9
 jv9
@@ -125,8 +125,8 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66751) {
-jcN66775 = JR.le(JR.add({
+if JR.truth(jcN66753) {
+jcN66777 = JR.le(JR.add({
 (jh10, jv10) = JR.get_field($h, this, "lives")
 $h = jh10
 jv10
@@ -138,7 +138,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66775) {
+if JR.truth(jcN66777) {
 _ = {
 ja13_2 = JR.as_s(JR.to_s((JR.add({
 (jh12, jv12) = JR.get_field($h, this, "lives")
@@ -174,7 +174,7 @@ return ($h, JNull)
     jm_Life_isAlive_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Life_isAlive_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN66975 = JR.le(JR.to_i({
+jcN66977 = JR.le(JR.to_i({
 (jh16, jv16) = JR.get_field($h, this, "lives")
 $h = jh16
 jv16
@@ -182,7 +182,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66975) {
+if JR.truth(jcN66977) {
 return ($h, JZ(Bool.False))
 } else {
 return ($h, JZ(Bool.True))
@@ -193,7 +193,7 @@ return ($h, JZ(Bool.True))
     jm_Life_getMaxlives_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Life_getMaxlives_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67066 = JR.as_s({
+jrN67068 = JR.as_s({
 (jh17, jv17) = JR.get_field($h, this, "maxlives")
 $h = jh17
 jv17
@@ -201,13 +201,13 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67066)
+return ($h, jrN67068)
     }
 
     jm_Life_reachedLimit_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Life_reachedLimit_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67118 = (if JR.truth(JR.gt({
+jcN67120 = (if JR.truth(JR.gt({
 (jh18, jv18) = JR.get_field($h, this, "lives")
 $h = jh18
 jv18
@@ -227,7 +227,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67118) {
+if JR.truth(jcN67120) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -239,7 +239,7 @@ return ($h, JZ(Bool.False))
     jm_Life_deaths_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_lives = JR.as_s(JR.arg(jargs, 0))
-jcN67230 = JR.not({
+jcN67232 = JR.not({
 (jh21, jv21) = JR.call($h, this, "reachedLimit_0", [])
 $h = jh21
 jv21
@@ -247,8 +247,8 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67230) {
-jcN67254 = JR.ge(JR.sub({
+if JR.truth(jcN67232) {
+jcN67256 = JR.ge(JR.sub({
 (jh22, jv22) = JR.get_field($h, this, "lives")
 $h = jh22
 jv22
@@ -256,7 +256,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67254) {
+if JR.truth(jcN67256) {
 _ = {
 ja24_2 = JR.as_s(JR.to_s((JR.sub({
 (jh23, jv23) = JR.get_field($h, this, "lives")
@@ -287,7 +287,7 @@ return ($h, JNull)
     jm_Life_getStartLives_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Life_getStartLives_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67440 = JR.as_s({
+jrN67442 = JR.as_s({
 (jh26, jv26) = JR.get_field($h, this, "startLives")
 $h = jh26
 jv26
@@ -295,7 +295,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67440)
+return ($h, jrN67442)
     }
 
     jm_Life_setStartLives_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -342,7 +342,7 @@ jv30
 if JR.pend($h) {
 return ($h, this)
 }
-jcN66376 = JR.gt($l_lives, {
+jcN66378 = JR.gt($l_lives, {
 (jh31, jv31) = JR.get_field($h, this, "maxlives")
 $h = jh31
 jv31
@@ -350,13 +350,13 @@ jv31
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN66376) {
-jtN66408 = {
+if JR.truth(jcN66378) {
+jtN66410 = {
 (jh32, jv32) = JR.new($h, "Exception", [JR.s("To Many Lives")])
 $h = jh32
 jv32
 }
-$h = JR.throw($h, jtN66408)
+$h = JR.throw($h, jtN66410)
 return ($h, this)
 }
 _ = {

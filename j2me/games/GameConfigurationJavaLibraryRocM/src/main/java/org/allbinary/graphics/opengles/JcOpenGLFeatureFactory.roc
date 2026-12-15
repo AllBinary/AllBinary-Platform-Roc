@@ -320,7 +320,7 @@ return ($h, JNull)
     jm_OpenGLFeatureFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLFeatureFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66438 = {
+jrN66441 = {
 (jh47, jv47) = JR.get_static($h, "OpenGLFeatureFactory", "instance")
 $h = jh47
 jv47
@@ -328,7 +328,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66438)
+return ($h, jrN66441)
     }
 
     jinit_OpenGLFeatureFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

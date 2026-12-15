@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72666 = JR.eq($l_key, {
+jcN72674 = JR.eq($l_key, {
 (jh2, jv2) = JR.get_static($h, "Canvas", "UP")
 $h = jh2
 jv2
@@ -38,8 +38,8 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72666) {
-jrN72943 = {
+if JR.truth(jcN72674) {
+jrN72951 = {
 (jh3, jv3) = JR.get_field($h, $l_commonPhoneStrings, "UP")
 $h = jh3
 jv3
@@ -47,9 +47,9 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72943)
+return ($h, jrN72951)
 } else {
-jcN72698 = JR.eq($l_key, {
+jcN72706 = JR.eq($l_key, {
 (jh4, jv4) = JR.get_static($h, "Canvas", "DOWN")
 $h = jh4
 jv4
@@ -57,8 +57,8 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72698) {
-jrN72915 = {
+if JR.truth(jcN72706) {
+jrN72923 = {
 (jh5, jv5) = JR.get_field($h, $l_commonPhoneStrings, "DOWN")
 $h = jh5
 jv5
@@ -66,9 +66,9 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72915)
+return ($h, jrN72923)
 } else {
-jcN72730 = JR.eq($l_key, {
+jcN72738 = JR.eq($l_key, {
 (jh6, jv6) = JR.get_static($h, "Canvas", "RIGHT")
 $h = jh6
 jv6
@@ -76,8 +76,8 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72730) {
-jrN72887 = {
+if JR.truth(jcN72738) {
+jrN72895 = {
 (jh7, jv7) = JR.get_field($h, $l_commonPhoneStrings, "RIGHT")
 $h = jh7
 jv7
@@ -85,9 +85,9 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72887)
+return ($h, jrN72895)
 } else {
-jcN72762 = JR.eq($l_key, {
+jcN72770 = JR.eq($l_key, {
 (jh8, jv8) = JR.get_static($h, "Canvas", "LEFT")
 $h = jh8
 jv8
@@ -95,8 +95,8 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72762) {
-jrN72859 = {
+if JR.truth(jcN72770) {
+jrN72867 = {
 (jh9, jv9) = JR.get_field($h, $l_commonPhoneStrings, "LEFT")
 $h = jh9
 jv9
@@ -104,9 +104,9 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72859)
+return ($h, jrN72867)
 } else {
-jcN72794 = JR.eq($l_key, {
+jcN72802 = JR.eq($l_key, {
 (jh10, jv10) = JR.get_static($h, "Canvas", "FIRE")
 $h = jh10
 jv10
@@ -114,8 +114,8 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72794) {
-jrN72831 = {
+if JR.truth(jcN72802) {
+jrN72839 = {
 (jh11, jv11) = JR.get_field($h, $l_commonPhoneStrings, "FIRE")
 $h = jh11
 jv11
@@ -123,7 +123,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72831)
+return ($h, jrN72839)
 }
 }
 }

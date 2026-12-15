@@ -21,7 +21,7 @@ var $h = jh0
     jm_FallingPickupLayerFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FallingPickupLayerFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71187 = {
+jrN71201 = {
 ja2_1 = [{
 (jh1, jv1) = JR.get_static($h, "RemoteInfo", "REMOTE_INFO")
 $h = jh1
@@ -34,7 +34,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71187)
+return ($h, jrN71201)
     }
 
     jinit_FallingPickupLayerFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

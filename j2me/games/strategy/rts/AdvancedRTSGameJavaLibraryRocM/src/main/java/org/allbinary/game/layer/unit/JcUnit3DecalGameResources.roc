@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_Unit3DecalGameResources_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Unit3DecalGameResources_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN66874 = JR.eq({
+jcN66877 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "Unit3DecalGameResources", "instance")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66874) {
+if JR.truth(jcN66877) {
 _ = {
 ja8_2 = {
 (jh7, jv7) = JR.new($h, "Unit3DecalGameResources", [])
@@ -71,7 +71,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN66967 = {
+jrN66970 = {
 (jh9, jv9) = JR.get_static($h, "Unit3DecalGameResources", "instance")
 $h = jh9
 jv9
@@ -79,7 +79,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66967)
+return ($h, jrN66970)
     }
 
     jm_Unit3DecalGameResources_append_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -101,7 +101,7 @@ return ($h, JNull)
     jm_Unit3DecalGameResources_getString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Unit3DecalGameResources_getString_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67537 = {
+jcN67540 = {
 (jh11, jv11) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh11
 jv11
@@ -109,8 +109,8 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67537) {
-jrN67583 = {
+if JR.truth(jcN67540) {
+jrN67586 = {
 ja15_0 = {
 (jh12, jv12) = JR.call_static($h, "GameGraphicsResourceUtil", "getInstance_0", [])
 $h = jh12
@@ -133,9 +133,9 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67583)
+return ($h, jrN67586)
 } else {
-jrN67561 = {
+jrN67564 = {
 (jh16, jv16) = JR.call_super($h, "BasicGameResources", this, "getString_0", [])
 $h = jh16
 jv16
@@ -143,7 +143,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67561)
+return ($h, jrN67564)
 }
 ($h, JNull)
     }

@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_ResourceUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ResourceUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71060 = {
+jrN71066 = {
 (jh8, jv8) = JR.get_static($h, "ResourceUtil", "instance")
 $h = jh8
 jv8
@@ -73,7 +73,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71060)
+return ($h, jrN71066)
     }
 
     jm_ResourceUtil_setLoadingPaths_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -187,7 +187,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_inputStream, JNull)) {
-jtN71637 = {
+jtN71643 = {
 ja28_1 = [{
 ja27_0 = {
 ja26_0 = {
@@ -212,7 +212,7 @@ jv27
 $h = jh28
 jv28
 }
-$h = JR.throw($h, jtN71637)
+$h = JR.throw($h, jtN71643)
 return ($h, JNull)
 }
 }

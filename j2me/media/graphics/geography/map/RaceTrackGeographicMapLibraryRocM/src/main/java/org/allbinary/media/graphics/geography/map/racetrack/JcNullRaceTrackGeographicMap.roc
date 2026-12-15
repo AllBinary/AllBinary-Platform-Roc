@@ -34,48 +34,48 @@ return ($h, JNull)
     jm_NullRaceTrackGeographicMap_getId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRaceTrackGeographicMap_getId_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN68849 = {
+jtN68856 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN68849)
+$h = JR.throw($h, jtN68856)
 return ($h, JNull)
     }
 
     jm_NullRaceTrackGeographicMap_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRaceTrackGeographicMap_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN68906 = {
+jtN68913 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN68906)
+$h = JR.throw($h, jtN68913)
 return ($h, JNull)
     }
 
     jm_NullRaceTrackGeographicMap_reset_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRaceTrackGeographicMap_reset_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN68963 = {
+jtN68970 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN68963)
+$h = JR.throw($h, jtN68970)
 return ($h, JNull)
     }
 
     jm_NullRaceTrackGeographicMap_getAllBinaryTiledLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRaceTrackGeographicMap_getAllBinaryTiledLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN69015 = {
+jtN69022 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN69015)
+$h = JR.throw($h, jtN69022)
 return ($h, JNull)
     }
 
@@ -85,12 +85,12 @@ var $h = jh0
 var $l_layer = JR.arg(jargs, 0)
 var $l_currentCellPositionArray = JR.arg(jargs, 1)
 var $l_cellPositionArray = JR.arg(jargs, 2)
-jtN69072 = {
+jtN69079 = {
 (jh7, jv7) = JR.new($h, "RuntimeException", [])
 $h = jh7
 jv7
 }
-$h = JR.throw($h, jtN69072)
+$h = JR.throw($h, jtN69079)
 return ($h, JNull)
     }
 
@@ -99,12 +99,12 @@ return ($h, JNull)
 var $h = jh0
 var $l_x = JR.as_i(JR.arg(jargs, 0))
 var $l_y = JR.as_i(JR.arg(jargs, 1))
-jtN69210 = {
+jtN69217 = {
 (jh8, jv8) = JR.new($h, "RuntimeException", [])
 $h = jh8
 jv8
 }
-$h = JR.throw($h, jtN69210)
+$h = JR.throw($h, jtN69217)
 return ($h, JNull)
     }
 
@@ -113,12 +113,12 @@ return ($h, JNull)
 var $h = jh0
 var $l_x = JR.as_i(JR.arg(jargs, 0))
 var $l_y = JR.as_i(JR.arg(jargs, 1))
-jtN69307 = {
+jtN69314 = {
 (jh9, jv9) = JR.new($h, "RuntimeException", [])
 $h = jh9
 jv9
 }
-$h = JR.throw($h, jtN69307)
+$h = JR.throw($h, jtN69314)
 return ($h, JNull)
     }
 
@@ -126,12 +126,12 @@ return ($h, JNull)
     jm_NullRaceTrackGeographicMap_getCellTypeFromMapCellTypeInt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_cellTypeId = JR.as_i(JR.arg(jargs, 0))
-jtN69404 = {
+jtN69411 = {
 (jh10, jv10) = JR.new($h, "RuntimeException", [])
 $h = jh10
 jv10
 }
-$h = JR.throw($h, jtN69404)
+$h = JR.throw($h, jtN69411)
 return ($h, JNull)
     }
 
@@ -140,12 +140,12 @@ return ($h, JNull)
 var $h = jh0
 var $l_x = JR.as_i(JR.arg(jargs, 0))
 var $l_y = JR.as_i(JR.arg(jargs, 1))
-jtN69473 = {
+jtN69480 = {
 (jh11, jv11) = JR.new($h, "RuntimeException", [])
 $h = jh11
 jv11
 }
-$h = JR.throw($h, jtN69473)
+$h = JR.throw($h, jtN69480)
 return ($h, JNull)
     }
 
@@ -153,72 +153,72 @@ return ($h, JNull)
     jm_NullRaceTrackGeographicMap_getCellTypeAt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_geographicMapCellPosition = JR.arg(jargs, 0)
-jtN69570 = {
+jtN69577 = {
 (jh12, jv12) = JR.new($h, "RuntimeException", [])
 $h = jh12
 jv12
 }
-$h = JR.throw($h, jtN69570)
+$h = JR.throw($h, jtN69577)
 return ($h, JNull)
     }
 
     jm_NullRaceTrackGeographicMap_getGeographicMapCellPositionFactory_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRaceTrackGeographicMap_getGeographicMapCellPositionFactory_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN69658 = {
+jtN69665 = {
 (jh13, jv13) = JR.new($h, "RuntimeException", [])
 $h = jh13
 jv13
 }
-$h = JR.throw($h, jtN69658)
+$h = JR.throw($h, jtN69665)
 return ($h, JNull)
     }
 
     jm_NullRaceTrackGeographicMap_getGeographicMapCellPositionFactoryInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRaceTrackGeographicMap_getGeographicMapCellPositionFactoryInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN69715 = {
+jtN69722 = {
 (jh14, jv14) = JR.new($h, "RuntimeException", [])
 $h = jh14
 jv14
 }
-$h = JR.throw($h, jtN69715)
+$h = JR.throw($h, jtN69722)
 return ($h, JNull)
     }
 
     jm_NullRaceTrackGeographicMap_getForegroundBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRaceTrackGeographicMap_getForegroundBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN69772 = {
+jtN69779 = {
 (jh15, jv15) = JR.new($h, "RuntimeException", [])
 $h = jh15
 jv15
 }
-$h = JR.throw($h, jtN69772)
+$h = JR.throw($h, jtN69779)
 return ($h, JNull)
     }
 
     jm_NullRaceTrackGeographicMap_getBackgroundBasicColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRaceTrackGeographicMap_getBackgroundBasicColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN69829 = {
+jtN69836 = {
 (jh16, jv16) = JR.new($h, "RuntimeException", [])
 $h = jh16
 jv16
 }
-$h = JR.throw($h, jtN69829)
+$h = JR.throw($h, jtN69836)
 return ($h, JNull)
     }
 
     jm_NullRaceTrackGeographicMap_getRaceTrackInfo_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRaceTrackGeographicMap_getRaceTrackInfo_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN69886 = {
+jtN69893 = {
 (jh17, jv17) = JR.new($h, "RuntimeException", [])
 $h = jh17
 jv17
 }
-$h = JR.throw($h, jtN69886)
+$h = JR.throw($h, jtN69893)
 return ($h, JNull)
     }
 
@@ -226,24 +226,24 @@ return ($h, JNull)
     jm_NullRaceTrackGeographicMap_setRaceTrackInfo_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_aRaceTrackInfo = JR.arg(jargs, 0)
-jtN69943 = {
+jtN69950 = {
 (jh18, jv18) = JR.new($h, "RuntimeException", [])
 $h = jh18
 jv18
 }
-$h = JR.throw($h, jtN69943)
+$h = JR.throw($h, jtN69950)
 return ($h, JNull)
     }
 
     jm_NullRaceTrackGeographicMap_getRaceTrackData_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullRaceTrackGeographicMap_getRaceTrackData_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN70015 = {
+jtN70022 = {
 (jh19, jv19) = JR.new($h, "RuntimeException", [])
 $h = jh19
 jv19
 }
-$h = JR.throw($h, jtN70015)
+$h = JR.throw($h, jtN70022)
 return ($h, JNull)
     }
 
@@ -251,12 +251,12 @@ return ($h, JNull)
     jm_NullRaceTrackGeographicMap_setRaceTrackData_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_raceTrackData = JR.arg(jargs, 0)
-jtN70072 = {
+jtN70079 = {
 (jh20, jv20) = JR.new($h, "RuntimeException", [])
 $h = jh20
 jv20
 }
-$h = JR.throw($h, jtN70072)
+$h = JR.throw($h, jtN70079)
 return ($h, JNull)
     }
 

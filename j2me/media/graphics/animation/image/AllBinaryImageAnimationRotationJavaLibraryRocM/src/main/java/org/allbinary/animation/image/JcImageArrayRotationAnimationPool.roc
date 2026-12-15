@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_ImageArrayRotationAnimationPool_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayRotationAnimationPool_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69172 = {
+jrN69182 = {
 (jh4, jv4) = JR.get_static($h, "ImageArrayRotationAnimationPool", "IMAGE_ROTATION_ANIMATION_POOL")
 $h = jh4
 jv4
@@ -47,7 +47,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69172)
+return ($h, jrN69182)
     }
 
     jm_ImageArrayRotationAnimationPool_remove_1 : Heap, JV, List(JV) -> (Heap, JV)

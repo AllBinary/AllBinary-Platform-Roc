@@ -55,7 +55,7 @@ return ($h, JNull)
     jm_DamageUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DamageUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71233 = {
+jrN71244 = {
 (jh6, jv6) = JR.get_static($h, "DamageUtil", "instance")
 $h = jh6
 jv6
@@ -63,7 +63,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71233)
+return ($h, jrN71244)
     }
 
     jm_DamageUtil_process_2 : Heap, JV, List(JV) -> (Heap, JV)

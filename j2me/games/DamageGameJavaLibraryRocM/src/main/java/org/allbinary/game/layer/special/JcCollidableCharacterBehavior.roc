@@ -44,7 +44,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70751 = JR.eq($l_collisionType, {
+jcN70764 = JR.eq($l_collisionType, {
 (jh4, jv4) = JR.get_field($h, $l_collisionTypeFactory, "PICKUP")
 $h = jh4
 jv4
@@ -52,7 +52,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70751) {
+if JR.truth(jcN70764) {
 var $l_collidableDestroyableDamageableLayer = $l_ownerLayer
 _ = {
 ja6_0 = {

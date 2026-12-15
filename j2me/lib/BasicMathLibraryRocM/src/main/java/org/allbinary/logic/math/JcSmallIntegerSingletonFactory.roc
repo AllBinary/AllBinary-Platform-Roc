@@ -118,7 +118,7 @@ return ($h, JNull)
     jm_SmallIntegerSingletonFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SmallIntegerSingletonFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67327 = {
+jrN67328 = {
 (jh16, jv16) = JR.get_static($h, "SmallIntegerSingletonFactory", "instance")
 $h = jh16
 jv16
@@ -126,7 +126,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67327)
+return ($h, jrN67328)
     }
 
     jm_SmallIntegerSingletonFactory_getMin_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -140,7 +140,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67754 = JR.le({
+jcN67755 = JR.le({
 (jh18, jv18) = JR.get_field($h, this, "MIN")
 $h = jh18
 jv18
@@ -148,8 +148,8 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67754) {
-jcN67786 = {
+if JR.truth(jcN67755) {
+jcN67787 = {
 (jh19, jv19) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh19
 jv19
@@ -157,9 +157,9 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67786) {
+if JR.truth(jcN67787) {
 } else {
-jcN67805 = {
+jcN67806 = {
 (jh20, jv20) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh20
 jv20
@@ -167,7 +167,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67805) {
+if JR.truth(jcN67806) {
 var $l_logUtil = {
 (jh21, jv21) = JR.call_static($h, "LogUtil", "getInstance_0", [])
 $h = jh21
@@ -272,7 +272,7 @@ return ($h, JNull)
 }
 }
 }
-jcN68176 = JR.le({
+jcN68177 = JR.le({
 (jh37, jv37) = JR.get_field($h, this, "MIN")
 $h = jh37
 jv37
@@ -280,7 +280,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68176) {
+if JR.truth(jcN68177) {
 var $l_logUtil = {
 (jh38, jv38) = JR.call_static($h, "LogUtil", "getInstance_0", [])
 $h = jh38
@@ -304,7 +304,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN68307 = JR.as_i({
+jrN68308 = JR.as_i({
 (jh41, jv41) = JR.get_field($h, this, "MIN")
 $h = jh41
 jv41
@@ -312,13 +312,13 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68307)
+return ($h, jrN68308)
     }
 
     jm_SmallIntegerSingletonFactory_getMinAllowed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SmallIntegerSingletonFactory_getMinAllowed_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68348 = {
+jcN68349 = {
 (jh42, jv42) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh42
 jv42
@@ -326,10 +326,10 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68348) {
+if JR.truth(jcN68349) {
 return ($h, JR.as_i(JI(0)))
 } else {
-jcN68372 = {
+jcN68373 = {
 (jh43, jv43) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh43
 jv43
@@ -337,7 +337,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68372) {
+if JR.truth(jcN68373) {
 return ($h, JR.as_i(JI(0x101.I64.to_i32_wrap())))
 } else {
 return ($h, JR.as_i(JI(23)))
@@ -355,7 +355,7 @@ var $l_negativeValue = JR.as_i(JR.arg(jargs, 1))
 _ = {
 var $l_index = JR.as_i(JR.sub($l_value, JI(1)))
 while Bool.True {
-jcN68547 = JR.ge($l_index, {
+jcN68548 = JR.ge($l_index, {
 (jh44, jv44) = JR.get_field($h, this, "lastMin")
 $h = jh44
 jv44
@@ -363,7 +363,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN68547) {
+if !JR.truth(jcN68548) {
 break
 }
 _ = {
@@ -399,7 +399,7 @@ $jj = 0
 _ = {
 var $l_index = JR.as_i(JR.sub($l_negativeValue, JI(1)))
 while Bool.True {
-jcN68697 = JR.ge($l_index, {
+jcN68698 = JR.ge($l_index, {
 (jh49, jv49) = JR.get_field($h, this, "lastNegativeMin")
 $h = jh49
 jv49
@@ -407,7 +407,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN68697) {
+if !JR.truth(jcN68698) {
 break
 }
 _ = {
@@ -436,7 +436,7 @@ $jj = 0
 }
 {}
 }
-jcN68777 = JR.lt({
+jcN68778 = JR.lt({
 (jh53, jv53) = JR.get_field($h, this, "lastMin")
 $h = jh53
 jv53
@@ -444,7 +444,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68777) {
+if JR.truth(jcN68778) {
 _ = {
 (jh54, jv54) = JR.set_field($h, this, "lastMin", JR.as_i($l_value))
 $h = jh54
@@ -462,7 +462,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN68868 = JR.lt({
+jcN68869 = JR.lt({
 (jh56, jv56) = JR.get_field($h, this, "lastNegativeMin")
 $h = jh56
 jv56
@@ -470,7 +470,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68868) {
+if JR.truth(jcN68869) {
 _ = {
 (jh57, jv57) = JR.set_field($h, this, "lastNegativeMin", JR.as_i($l_negativeValue))
 $h = jh57
@@ -487,7 +487,7 @@ return ($h, JNull)
     jm_SmallIntegerSingletonFactory_init_0 = |jh0, this, jargs| {
 var $h = jh0
 var $jj = 0
-jcN68985 = (if JR.truth(JR.lt({
+jcN68986 = (if JR.truth(JR.lt({
 (jh58, jv58) = JR.get_field($h, this, "lastMin")
 $h = jh58
 jv58
@@ -511,7 +511,7 @@ jv61
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68985) {
+if JR.truth(jcN68986) {
 _ = {
 var $l_index = JR.as_i(JR.sub({
 (jh62, jv62) = JR.get_field($h, this, "POSITIVE_MAX")
@@ -522,7 +522,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN69133 = JR.ge($l_index, {
+jcN69134 = JR.ge($l_index, {
 (jh63, jv63) = JR.get_field($h, this, "lastMin")
 $h = jh63
 jv63
@@ -530,7 +530,7 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN69133) {
+if !JR.truth(jcN69134) {
 break
 }
 _ = {
@@ -573,7 +573,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN69286 = JR.ge($l_index, {
+jcN69287 = JR.ge($l_index, {
 (jh69, jv69) = JR.get_field($h, this, "lastNegativeMin")
 $h = jh69
 jv69
@@ -581,7 +581,7 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN69286) {
+if !JR.truth(jcN69287) {
 break
 }
 _ = {
@@ -657,7 +657,7 @@ return ($h, JNull)
     jm_SmallIntegerSingletonFactory_getAt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jrN69538 = {
+jrN69539 = {
 ja81_0 = {
 (jh79, jv79) = JR.get_field($h, this, "INTEGER_ARRAY")
 $h = jh79
@@ -675,14 +675,14 @@ jv81
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69538)
+return ($h, jrN69539)
     }
 
     jm_SmallIntegerSingletonFactory_getAtNoThrow_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SmallIntegerSingletonFactory_getAtNoThrow_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jcN69635 = JR.gt(JR.add($l_index, {
+jcN69636 = JR.gt(JR.add($l_index, {
 (jh82, jv82) = JR.get_field($h, this, "NEGATIVE_MAX")
 $h = jh82
 jv82
@@ -699,8 +699,8 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69635) {
-jrN69700 = {
+if JR.truth(jcN69636) {
+jrN69701 = {
 ja87_0 = {
 (jh85, jv85) = JR.get_field($h, this, "INTEGER_ARRAY")
 $h = jh85
@@ -718,9 +718,9 @@ jv87
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69700)
+return ($h, jrN69701)
 }
-jrN69751 = {
+jrN69752 = {
 ja90_0 = {
 (jh88, jv88) = JR.get_field($h, this, "INTEGER_ARRAY")
 $h = jh88
@@ -738,7 +738,7 @@ jv90
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69751)
+return ($h, jrN69752)
     }
 
     jm_SmallIntegerSingletonFactory_createInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -778,7 +778,7 @@ jv93
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70072 = JR.eq({
+jcN70073 = JR.eq({
 ja95_0 = {
 (jh94, jv94) = JR.get_field($h, this, "STRING_ARRAY")
 $h = jh94
@@ -791,7 +791,7 @@ jv95
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70072) {
+if JR.truth(jcN70073) {
 _ = {
 ja100_0 = {
 (jh96, jv96) = JR.get_field($h, this, "STRING_ARRAY")
@@ -822,7 +822,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN70177 = {
+jrN70178 = {
 ja102_0 = {
 (jh101, jv101) = JR.get_field($h, this, "STRING_ARRAY")
 $h = jh101
@@ -835,7 +835,7 @@ jv102
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70177)
+return ($h, jrN70178)
     }
 
     jinit_SmallIntegerSingletonFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

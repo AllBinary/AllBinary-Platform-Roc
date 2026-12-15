@@ -57,7 +57,7 @@ var $h = jh0
     jm_Group_getGroupName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Group_getGroupName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68816 = {
+jrN68821 = {
 (jh7, jv7) = JR.get_field($h, this, "name")
 $h = jh7
 jv7
@@ -65,7 +65,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68816)
+return ($h, jrN68821)
     }
 
     jm_Group_setName_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -171,7 +171,7 @@ return ($h, JNull)
     jm_Group_getGroupId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Group_getGroupId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69230 = JR.as_s({
+jrN69235 = JR.as_s({
 (jh21, jv21) = JR.get_field($h, this, "teamId")
 $h = jh21
 jv21
@@ -179,13 +179,13 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69230)
+return ($h, jrN69235)
     }
 
     jm_Group_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Group_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69282 = {
+jrN69287 = {
 (jh22, jv22) = JR.get_field($h, this, "string")
 $h = jh22
 jv22
@@ -193,7 +193,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69282)
+return ($h, jrN69287)
     }
 
     jinit_Group_2 : Heap, JV, List(JV) -> (Heap, JV)

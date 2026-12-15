@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_PlatformKeyFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68399 = JR.eq({
+jcN68401 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "PlatformKeyFactory", "instance")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68399) {
+if JR.truth(jcN68401) {
 _ = {
 ja8_2 = {
 (jh7, jv7) = JR.new($h, "PlatformKeyFactory", [])
@@ -71,7 +71,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN68492 = {
+jrN68494 = {
 (jh9, jv9) = JR.get_static($h, "PlatformKeyFactory", "instance")
 $h = jh9
 jv9
@@ -79,14 +79,14 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68492)
+return ($h, jrN68494)
     }
 
     jm_PlatformKeyFactory_getString_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_getString_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_keyCode = JR.as_i(JR.arg(jargs, 0))
-jrN68558 = {
+jrN68560 = {
 (jh10, jv10) = JR.call_static($h, "PCGameKey", "getString_1", [$l_keyCode])
 $h = jh10
 jv10
@@ -94,14 +94,14 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68558)
+return ($h, jrN68560)
     }
 
     jm_PlatformKeyFactory_isSubmission_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isSubmission_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN68635 = {
+jrN68637 = {
 ja12_0 = {
 (jh11, jv11) = JR.call_static($h, "PCKeyFactory", "getInstance_0", [])
 $h = jh11
@@ -114,14 +114,14 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68635)
+return ($h, jrN68637)
     }
 
     jm_PlatformKeyFactory_isDelete_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isDelete_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN68720 = {
+jrN68722 = {
 ja14_0 = {
 (jh13, jv13) = JR.call_static($h, "PCKeyFactory", "getInstance_0", [])
 $h = jh13
@@ -134,14 +134,14 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68720)
+return ($h, jrN68722)
     }
 
     jm_PlatformKeyFactory_isBackSpace_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isBackSpace_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN68805 = {
+jrN68807 = {
 ja16_0 = {
 (jh15, jv15) = JR.call_static($h, "PCKeyFactory", "getInstance_0", [])
 $h = jh15
@@ -154,14 +154,14 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68805)
+return ($h, jrN68807)
     }
 
     jm_PlatformKeyFactory_isUp_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isUp_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN68890 = {
+jrN68892 = {
 ja18_0 = {
 (jh17, jv17) = JR.call_static($h, "PCKeyFactory", "getInstance_0", [])
 $h = jh17
@@ -174,14 +174,14 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68890)
+return ($h, jrN68892)
     }
 
     jm_PlatformKeyFactory_isDown_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isDown_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN68975 = {
+jrN68977 = {
 ja20_0 = {
 (jh19, jv19) = JR.call_static($h, "PCKeyFactory", "getInstance_0", [])
 $h = jh19
@@ -194,14 +194,14 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68975)
+return ($h, jrN68977)
     }
 
     jm_PlatformKeyFactory_isEnter_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isEnter_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN69060 = {
+jrN69062 = {
 ja22_0 = {
 (jh21, jv21) = JR.call_static($h, "PCKeyFactory", "getInstance_0", [])
 $h = jh21
@@ -214,14 +214,14 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69060)
+return ($h, jrN69062)
     }
 
     jm_PlatformKeyFactory_isLeft_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isLeft_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN69145 = {
+jrN69147 = {
 ja24_0 = {
 (jh23, jv23) = JR.call_static($h, "PCKeyFactory", "getInstance_0", [])
 $h = jh23
@@ -234,14 +234,14 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69145)
+return ($h, jrN69147)
     }
 
     jm_PlatformKeyFactory_isRight_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformKeyFactory_isRight_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jrN69230 = {
+jrN69232 = {
 ja26_0 = {
 (jh25, jv25) = JR.call_static($h, "PCKeyFactory", "getInstance_0", [])
 $h = jh25
@@ -254,7 +254,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69230)
+return ($h, jrN69232)
     }
 
     jinit_PlatformKeyFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

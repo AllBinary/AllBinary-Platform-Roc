@@ -47,7 +47,7 @@ var $h = jh0
     jm_AbstractArrayListPool_clear_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AbstractArrayListPool_clear_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN67041 = {
+jtN67044 = {
 ja7_1 = [{
 ja6_0 = {
 (jh5, jv5) = JR.get_field($h, this, "commonStrings")
@@ -62,7 +62,7 @@ jv6
 $h = jh7
 jv7
 }
-$h = JR.throw($h, jtN67041)
+$h = JR.throw($h, jtN67044)
 return ($h, JNull)
     }
 
@@ -70,7 +70,7 @@ return ($h, JNull)
     jm_AbstractArrayListPool_remove_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_key = JR.arg(jargs, 0)
-jtN67126 = {
+jtN67129 = {
 ja10_1 = [{
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "commonStrings")
@@ -85,7 +85,7 @@ jv9
 $h = jh10
 jv10
 }
-$h = JR.throw($h, jtN67126)
+$h = JR.throw($h, jtN67129)
 return ($h, JNull)
     }
 
@@ -117,7 +117,7 @@ var $l_cacheableInterfaces = JR.arg(jargs, 0)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN67401 = JR.lt($l_index, {
+jcN67404 = JR.lt($l_index, {
 (jh13, jv13) = JR.alen($h, $l_cacheableInterfaces)
 $h = jh13
 jv13
@@ -125,7 +125,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN67401) {
+if !JR.truth(jcN67404) {
 break
 }
 _ = {

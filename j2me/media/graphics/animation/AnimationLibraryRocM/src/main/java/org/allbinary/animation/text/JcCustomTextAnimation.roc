@@ -132,12 +132,12 @@ var $h = jh0
 var $l_scaleX = JR.as_f(JR.arg(jargs, 0))
 var $l_scaleY = JR.as_f(JR.arg(jargs, 1))
 if JR.truth(JR.ne($l_scaleX, $l_scaleY)) {
-jtN70044 = {
+jtN70052 = {
 (jh16, jv16) = JR.new($h, "RuntimeException", [])
 $h = jh16
 jv16
 }
-$h = JR.throw($h, jtN70044)
+$h = JR.throw($h, jtN70052)
 return ($h, JNull)
 }
 _ = {
@@ -197,7 +197,7 @@ return ($h, JNull)
     jm_CustomTextAnimation_setText_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_text = JR.arg(jargs, 0)
-jcN70402 = JR.ne({
+jcN70410 = JR.ne({
 (jh24, jv24) = JR.get_field($h, this, "lastText")
 $h = jh24
 jv24
@@ -205,7 +205,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70402) {
+if JR.truth(jcN70410) {
 _ = {
 (jh25, jv25) = JR.set_field($h, this, "hasChanged", JZ(Bool.True))
 $h = jh25
@@ -237,7 +237,7 @@ return ($h, JNull)
     jm_CustomTextAnimation_getText_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomTextAnimation_getText_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70582 = {
+jrN70590 = {
 (jh28, jv28) = JR.get_field($h, this, "lastText")
 $h = jh28
 jv28
@@ -245,13 +245,13 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70582)
+return ($h, jrN70590)
     }
 
     jm_CustomTextAnimation_getWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomTextAnimation_getWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN70664 = {
+jcN70672 = {
 (jh29, jv29) = JR.get_field($h, this, "hasChanged")
 $h = jh29
 jv29
@@ -259,7 +259,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70664) {
+if JR.truth(jcN70672) {
 _ = {
 ja34_2 = JR.as_i({
 ja33_0 = {
@@ -297,7 +297,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN70771 = JR.as_i({
+jrN70779 = JR.as_i({
 (jh36, jv36) = JR.get_field($h, this, "textWidth")
 $h = jh36
 jv36
@@ -305,13 +305,13 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70771)
+return ($h, jrN70779)
     }
 
     jm_CustomTextAnimation_getFontHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CustomTextAnimation_getFontHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70823 = JR.as_i({
+jrN70831 = JR.as_i({
 ja38_0 = {
 (jh37, jv37) = JR.get_field($h, this, "font")
 $h = jh37
@@ -324,7 +324,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70823)
+return ($h, jrN70831)
     }
 
     jinit_CustomTextAnimation_3 : Heap, JV, List(JV) -> (Heap, JV)

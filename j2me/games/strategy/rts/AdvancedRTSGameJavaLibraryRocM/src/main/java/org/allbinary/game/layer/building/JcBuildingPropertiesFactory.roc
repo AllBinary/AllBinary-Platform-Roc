@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_BuildingPropertiesFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingPropertiesFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77668 = {
+jrN77767 = {
 (jh5, jv5) = JR.get_static($h, "BuildingPropertiesFactory", "instance")
 $h = jh5
 jv5
@@ -55,14 +55,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77668)
+return ($h, jrN77767)
     }
 
     jm_BuildingPropertiesFactory_getEfficiencyPerLevel_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingPropertiesFactory_getEfficiencyPerLevel_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_buildingLayer = JR.arg(jargs, 0)
-jrN77726 = JR.as_i(JR.add({
+jrN77825 = JR.as_i(JR.add({
 ja7_0 = JI(10000)
 ja7_1 = {
 (jh6, jv6) = JR.call($h, $l_buildingLayer, "getMaxLevel_0", [])
@@ -86,7 +86,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77726)
+return ($h, jrN77825)
     }
 
     jm_BuildingPropertiesFactory_getDamageFloaters_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -101,7 +101,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77927 = {
+jcN78026 = {
 ja14_0 = {
 (jh11, jv11) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh11
@@ -124,7 +124,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77927) {
+if JR.truth(jcN78026) {
 $l_damageFloaters = {
 (jh15, jv15) = JR.new($h, "PtsDamageFloaters", [$l_buildingLayer])
 $h = jh15
@@ -166,7 +166,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78205 = {
+jcN78304 = {
 ja22_0 = {
 (jh19, jv19) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh19
@@ -189,7 +189,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78205) {
+if JR.truth(jcN78304) {
 $l_healthBar = {
 ja27_1 = [$l_buildingLayer, {
 (jh23, jv23) = JR.call($h, $l_buildingLayer, "getHealthInterface_0", [])
@@ -224,7 +224,7 @@ return ($h, $l_healthBar)
     jm_BuildingPropertiesFactory_getHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingPropertiesFactory_getHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78471 = {
+jrN78570 = {
 ja29_0 = {
 (jh28, jv28) = JR.call_static($h, "StdUtil", "getInstance_0", [])
 $h = jh28
@@ -237,14 +237,14 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78471)
+return ($h, jrN78570)
     }
 
     jm_BuildingPropertiesFactory_getTrackingEvent_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BuildingPropertiesFactory_getTrackingEvent_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_buildingLayer = JR.arg(jargs, 0)
-jrN78548 = {
+jrN78647 = {
 (jh30, jv30) = JR.new($h, "TrackingEvent", [$l_buildingLayer])
 $h = jh30
 jv30
@@ -252,7 +252,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78548)
+return ($h, jrN78647)
     }
 
     jinit_BuildingPropertiesFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

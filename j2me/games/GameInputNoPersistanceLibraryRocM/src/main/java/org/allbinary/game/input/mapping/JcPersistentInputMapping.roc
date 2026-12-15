@@ -117,7 +117,7 @@ return ($h, JNull)
     jm_PersistentInputMapping_getNullInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PersistentInputMapping_getNullInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN70264 = JR.eq({
+jcN70271 = JR.eq({
 (jh16, jv16) = JR.get_static($h, "PersistentInputMapping", "instance")
 $h = jh16
 jv16
@@ -134,7 +134,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70264) {
+if JR.truth(jcN70271) {
 _ = {
 ja22_2 = {
 ja21_1 = [{
@@ -159,7 +159,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN70384 = {
+jrN70391 = {
 (jh23, jv23) = JR.get_static($h, "PersistentInputMapping", "instance")
 $h = jh23
 jv23
@@ -167,13 +167,13 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70384)
+return ($h, jrN70391)
     }
 
     jm_PersistentInputMapping_getTotalMapped_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PersistentInputMapping_getTotalMapped_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70811 = JR.as_i({
+jrN70818 = JR.as_i({
 ja26_0 = {
 ja25_0 = {
 (jh24, jv24) = JR.call($h, this, "getInputMapping_0", [])
@@ -191,7 +191,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70811)
+return ($h, jrN70818)
     }
 
     jm_PersistentInputMapping_isDefaultNew_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -203,7 +203,7 @@ return ($h, JZ(Bool.False))
     jm_PersistentInputMapping_getDefault_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PersistentInputMapping_getDefault_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70902 = {
+jrN70909 = {
 (jh27, jv27) = JR.call_static($h, "InputToGameKeyMapping", "getNullInstance_0", [])
 $h = jh27
 jv27
@@ -211,7 +211,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70902)
+return ($h, jrN70909)
     }
 
     jm_PersistentInputMapping_setDefault_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -333,7 +333,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71374 = JR.ne({
+jcN71381 = JR.ne({
 (jh44, jv44) = JR.call($h, this, "getInputMappingEventListenerInterface_0", [])
 $h = jh44
 jv44
@@ -341,7 +341,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71374) {
+if JR.truth(jcN71381) {
 _ = {
 ja47_0 = {
 (jh45, jv45) = JR.call($h, this, "getInputMappingEventListenerInterface_0", [])
@@ -418,9 +418,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71625, jxN71625) = JR.take_exc($h)
-$h = jhN71625
-var $l_e = jxN71625
+(jhN71632, jxN71632) = JR.take_exc($h)
+$h = jhN71632
+var $l_e = jxN71632
 _ = {
 ja60_2 = [{
 ja57_0 = {
@@ -540,7 +540,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN72395 = {
+jcN72402 = {
 ja73_0 = {
 (jh72, jv72) = JR.get_field($h, this, "enumerationUtil")
 $h = jh72
@@ -553,7 +553,7 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN72395) {
+if !JR.truth(jcN72402) {
 break
 }
 $l_mappedToInput = {
@@ -699,7 +699,7 @@ return ($h, JNull)
     jm_PersistentInputMapping_getInputMappingEventListenerInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PersistentInputMapping_getInputMappingEventListenerInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72857 = {
+jrN72864 = {
 (jh91, jv91) = JR.get_field($h, this, "inputMappingEventListenerInterface")
 $h = jh91
 jv91
@@ -707,13 +707,13 @@ jv91
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72857)
+return ($h, jrN72864)
     }
 
     jm_PersistentInputMapping_getInputMapping_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PersistentInputMapping_getInputMapping_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72902 = {
+jrN72909 = {
 (jh92, jv92) = JR.get_field($h, this, "inputMapping")
 $h = jh92
 jv92
@@ -721,14 +721,14 @@ jv92
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72902)
+return ($h, jrN72909)
     }
 
     jm_PersistentInputMapping_isDelete_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PersistentInputMapping_isDelete_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jtN72947 = {
+jtN72954 = {
 ja95_1 = [{
 ja94_0 = {
 (jh93, jv93) = JR.get_field($h, this, "commonStrings")
@@ -743,7 +743,7 @@ jv94
 $h = jh95
 jv95
 }
-$h = JR.throw($h, jtN72947)
+$h = JR.throw($h, jtN72954)
 return ($h, JNull)
     }
 
@@ -751,7 +751,7 @@ return ($h, JNull)
     jm_PersistentInputMapping_isSystemInput_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jtN73046 = {
+jtN73053 = {
 ja98_1 = [{
 ja97_0 = {
 (jh96, jv96) = JR.get_field($h, this, "commonStrings")
@@ -766,7 +766,7 @@ jv97
 $h = jh98
 jv98
 }
-$h = JR.throw($h, jtN73046)
+$h = JR.throw($h, jtN73053)
 return ($h, JNull)
     }
 

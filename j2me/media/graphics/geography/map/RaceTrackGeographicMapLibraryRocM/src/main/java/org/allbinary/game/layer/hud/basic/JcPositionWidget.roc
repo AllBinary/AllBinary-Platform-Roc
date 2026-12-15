@@ -39,7 +39,7 @@ var $h = jh0
     jm_PositionWidget_get_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PositionWidget_get_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68904 = JR.as_i({
+jrN68907 = JR.as_i({
 (jh4, jv4) = JR.get_field($h, this, "position")
 $h = jh4
 jv4
@@ -47,7 +47,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68904)
+return ($h, jrN68907)
     }
 
     jm_PositionWidget_set_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -170,7 +170,7 @@ return ($h, JNull)
 }
 }
 }
-jrN69434 = {
+jrN69437 = {
 (jh18, jv18) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh18
 jv18
@@ -178,7 +178,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69434)
+return ($h, jrN69437)
     }
 
     jinit_PositionWidget_4 : Heap, JV, List(JV) -> (Heap, JV)

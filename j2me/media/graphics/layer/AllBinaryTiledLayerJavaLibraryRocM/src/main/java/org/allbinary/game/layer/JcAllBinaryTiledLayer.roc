@@ -243,7 +243,7 @@ while Bool.True {
 if !JR.truth(JR.lt($l_row, $l_rows)) {
 break
 }
-jcN70648 = JR.eq($l_fromTileId, {
+jcN70651 = JR.eq($l_fromTileId, {
 ja26_0 = {
 (jh25, jv25) = JR.aget($h, $l_mapTwoDArray, $l_row)
 $h = jh25
@@ -256,7 +256,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70648) {
+if JR.truth(jcN70651) {
 _ = {
 ja28_0 = {
 (jh27, jv27) = JR.aget($h, $l_mapTwoDArray, $l_row)
@@ -312,7 +312,7 @@ $jj = 0
     jm_AllBinaryTiledLayer_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryTiledLayer_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71053 = {
+jrN71056 = {
 ja33_0 = {
 (jh32, jv32) = JR.call_inherited($h, this, "AllBinaryTiledLayer", "getClass_0", [])
 $h = jh32
@@ -325,7 +325,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71053)
+return ($h, jrN71056)
     }
 
     jm_AllBinaryTiledLayer_paint_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -345,7 +345,7 @@ var $l_graphics = JR.arg(jargs, 0)
     jm_AllBinaryTiledLayer_getX2_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryTiledLayer_getX2_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71235 = JR.as_i(JR.add({
+jrN71238 = JR.as_i(JR.add({
 (jh34, jv34) = JR.get_inherited($h, this, "AllBinaryTiledLayer", "x")
 $h = jh34
 jv34
@@ -357,13 +357,13 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71235)
+return ($h, jrN71238)
     }
 
     jm_AllBinaryTiledLayer_getY2_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryTiledLayer_getY2_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71292 = JR.as_i(JR.add({
+jrN71295 = JR.as_i(JR.add({
 (jh36, jv36) = JR.get_inherited($h, this, "AllBinaryTiledLayer", "y")
 $h = jh36
 jv36
@@ -375,13 +375,13 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71292)
+return ($h, jrN71295)
     }
 
     jm_AllBinaryTiledLayer_getZ2_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryTiledLayer_getZ2_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71349 = JR.as_i(JR.to_i((JR.add({
+jrN71352 = JR.as_i(JR.to_i((JR.add({
 (jh38, jv38) = JR.get_inherited($h, this, "AllBinaryTiledLayer", "z")
 $h = jh38
 jv38
@@ -393,13 +393,13 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71349)
+return ($h, jrN71352)
     }
 
     jm_AllBinaryTiledLayer_getCellWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryTiledLayer_getCellWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71418 = JR.as_i({
+jrN71421 = JR.as_i({
 (jh40, jv40) = JR.get_field($h, this, "cellWidth")
 $h = jh40
 jv40
@@ -407,13 +407,13 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71418)
+return ($h, jrN71421)
     }
 
     jm_AllBinaryTiledLayer_getCellHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryTiledLayer_getCellHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71459 = JR.as_i({
+jrN71462 = JR.as_i({
 (jh41, jv41) = JR.get_field($h, this, "cellHeight")
 $h = jh41
 jv41
@@ -421,7 +421,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71459)
+return ($h, jrN71462)
     }
 
     jm_AllBinaryTiledLayer_getCell_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -456,7 +456,7 @@ var $l_tileIndex = JR.as_i(JR.arg(jargs, 2))
     jm_AllBinaryTiledLayer_getHalfWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryTiledLayer_getHalfWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71744 = JR.as_i({
+jrN71747 = JR.as_i({
 (jh42, jv42) = JR.get_field($h, this, "halfWidth")
 $h = jh42
 jv42
@@ -464,13 +464,13 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71744)
+return ($h, jrN71747)
     }
 
     jm_AllBinaryTiledLayer_getHalfHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryTiledLayer_getHalfHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71785 = JR.as_i({
+jrN71788 = JR.as_i({
 (jh43, jv43) = JR.get_field($h, this, "halfHeight")
 $h = jh43
 jv43
@@ -478,13 +478,13 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71785)
+return ($h, jrN71788)
     }
 
     jm_AllBinaryTiledLayer_getDataId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryTiledLayer_getDataId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71826 = {
+jrN71829 = {
 (jh44, jv44) = JR.get_field($h, this, "dataId")
 $h = jh44
 jv44
@@ -492,13 +492,13 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71826)
+return ($h, jrN71829)
     }
 
     jm_AllBinaryTiledLayer_getHalfCellWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryTiledLayer_getHalfCellWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71871 = JR.as_i({
+jrN71874 = JR.as_i({
 (jh45, jv45) = JR.get_field($h, this, "halfCellWidth")
 $h = jh45
 jv45
@@ -506,13 +506,13 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71871)
+return ($h, jrN71874)
     }
 
     jm_AllBinaryTiledLayer_getHalfCellHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryTiledLayer_getHalfCellHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71912 = JR.as_i({
+jrN71915 = JR.as_i({
 (jh46, jv46) = JR.get_field($h, this, "halfCellHeight")
 $h = jh46
 jv46
@@ -520,7 +520,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71912)
+return ($h, jrN71915)
     }
 
     jm_AllBinaryTiledLayer_isOnTileLayer_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -528,7 +528,7 @@ return ($h, jrN71912)
 var $h = jh0
 var $l_column = JR.as_i(JR.arg(jargs, 0))
 var $l_row = JR.as_i(JR.arg(jargs, 1))
-jcN71953 = (if JR.truth((if JR.truth((if JR.truth(JR.gt({
+jcN71956 = (if JR.truth((if JR.truth((if JR.truth(JR.gt({
 (jh47, jv47) = JR.call($h, this, "getColumns_0", [])
 $h = jh47
 jv47
@@ -552,7 +552,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71953) {
+if JR.truth(jcN71956) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))

@@ -22,7 +22,7 @@ var $h = jh0
     jm_CustomMapGeneratorFactory_create_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_raceTrackGeographicMap = JR.arg(jargs, 0)
-jrN68609 = {
+jrN68618 = {
 (jh1, jv1) = JR.new($h, "CustomMapGenerator", [$l_raceTrackGeographicMap])
 $h = jh1
 jv1
@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68609)
+return ($h, jrN68618)
     }
 
     jinit_CustomMapGeneratorFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

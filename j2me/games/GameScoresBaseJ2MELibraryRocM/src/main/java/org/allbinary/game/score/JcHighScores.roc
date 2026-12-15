@@ -57,7 +57,7 @@ return ($h, JNull)
     jm_HighScores_getList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScores_getList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67686 = {
+jrN67689 = {
 (jh5, jv5) = JR.get_field($h, this, "orderedHighScoresList")
 $h = jh5
 jv5
@@ -65,13 +65,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67686)
+return ($h, jrN67689)
     }
 
     jm_HighScores_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScores_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67742 = {
+jrN67745 = {
 (jh6, jv6) = JR.get_field($h, this, "name")
 $h = jh6
 jv6
@@ -79,13 +79,13 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67742)
+return ($h, jrN67745)
     }
 
     jm_HighScores_getTotal_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScores_getTotal_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67787 = JR.as_i({
+jrN67790 = JR.as_i({
 ja8_0 = {
 (jh7, jv7) = JR.call($h, this, "getList_0", [])
 $h = jh7
@@ -98,7 +98,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67787)
+return ($h, jrN67790)
     }
 
     jm_HighScores_addHighScore_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -124,7 +124,7 @@ return ($h, JNull)
     jm_HighScores_getHeading_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScores_getHeading_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67937 = {
+jrN67940 = {
 (jh11, jv11) = JR.get_field($h, this, "heading")
 $h = jh11
 jv11
@@ -132,13 +132,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67937)
+return ($h, jrN67940)
     }
 
     jm_HighScores_getColumnOneHeading_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScores_getColumnOneHeading_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67982 = {
+jrN67985 = {
 (jh12, jv12) = JR.get_field($h, this, "columnOneHeading")
 $h = jh12
 jv12
@@ -146,13 +146,13 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67982)
+return ($h, jrN67985)
     }
 
     jm_HighScores_getColumnTwoHeading_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScores_getColumnTwoHeading_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68027 = {
+jrN68030 = {
 (jh13, jv13) = JR.get_field($h, this, "columnTwoHeading")
 $h = jh13
 jv13
@@ -160,7 +160,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68027)
+return ($h, jrN68030)
     }
 
     jm_HighScores_isBestScore_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -260,7 +260,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68399 = {
+jrN68402 = {
 (jh27, jv27) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh27
 jv27
@@ -268,7 +268,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68399)
+return ($h, jrN68402)
     }
 
     jinit_HighScores_3 : Heap, JV, List(JV) -> (Heap, JV)

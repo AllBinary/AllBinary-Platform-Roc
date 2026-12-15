@@ -49,7 +49,7 @@ return ($h, JNull)
     jm_SensorGameUpdateProcessor_getInputSensor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SensorGameUpdateProcessor_getInputSensor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66763 = {
+jrN66765 = {
 (jh4, jv4) = JR.get_field($h, this, "inputSensor")
 $h = jh4
 jv4
@@ -57,7 +57,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66763)
+return ($h, jrN66765)
     }
 
     jm_SensorGameUpdateProcessor_process_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -77,7 +77,7 @@ var $l_anyType = JR.arg(jargs, 0)
     jm_SensorGameUpdateProcessor_isAnySensor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SensorGameUpdateProcessor_isAnySensor_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN66920 = JR.eq({
+jcN66922 = JR.eq({
 (jh5, jv5) = JR.get_field($h, this, "inputSensor")
 $h = jh5
 jv5
@@ -89,7 +89,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66920) {
+if JR.truth(jcN66922) {
 return ($h, JZ(Bool.False))
 } else {
 return ($h, JZ(Bool.True))

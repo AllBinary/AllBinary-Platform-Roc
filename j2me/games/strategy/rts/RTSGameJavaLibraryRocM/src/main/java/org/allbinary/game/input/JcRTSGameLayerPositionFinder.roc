@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_RTSGameLayerPositionFinder_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSGameLayerPositionFinder_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68680 = {
+jrN68702 = {
 (jh3, jv3) = JR.get_static($h, "RTSGameLayerPositionFinder", "instance")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68680)
+return ($h, jrN68702)
     }
 
     jm_RTSGameLayerPositionFinder_getLayerInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RTSGameLayerPositionFinder_getLayerInterface_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_geographicMapCellPosition = JR.arg(jargs, 0)
-jrN68756 = {
+jrN68778 = {
 ja5_0 = {
 (jh4, jv4) = JR.call_static($h, "DropCellPositionHistory", "getInstance_0", [])
 $h = jh4
@@ -62,7 +62,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68756)
+return ($h, jrN68778)
     }
 
     jinit_RTSGameLayerPositionFinder_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -235,9 +235,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71641, jxN71641) = JR.take_exc($h)
-$h = jhN71641
-var $l_e = jxN71641
+(jhN71645, jxN71645) = JR.take_exc($h)
+$h = jhN71645
+var $l_e = jxN71645
 var $l_commonStrings = {
 (jh36, jv36) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh36
@@ -296,7 +296,7 @@ return ($h, JNull)
     jm_BasicHud_getLocation_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicHud_getLocation_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71892 = JR.as_i({
+jrN71896 = JR.as_i({
 (jh44, jv44) = JR.get_field($h, this, "location")
 $h = jh44
 jv44
@@ -304,13 +304,13 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71892)
+return ($h, jrN71896)
     }
 
     jm_BasicHud_getDirection_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicHud_getDirection_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71933 = JR.as_i({
+jrN71937 = JR.as_i({
 (jh45, jv45) = JR.get_field($h, this, "direction")
 $h = jh45
 jv45
@@ -318,7 +318,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71933)
+return ($h, jrN71937)
     }
 
     jm_BasicHud_getHudGraphicsPositionWH_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -339,7 +339,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN72105 = JR.eq({
+jcN72109 = JR.eq({
 (jh47, jv47) = JR.get_field($h, $l_basicHudFactory, "BOTTOMLEFT")
 $h = jh47
 jv47
@@ -351,7 +351,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72105) {
+if JR.truth(jcN72109) {
 $l_x = JR.as_i(JR.add({
 (jh49, jv49) = JR.get_field($h, this, "bufferZone")
 $h = jh49
@@ -381,7 +381,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN72140 = JR.eq({
+jcN72144 = JR.eq({
 (jh53, jv53) = JR.get_field($h, $l_basicHudFactory, "BOTTOMRIGHT")
 $h = jh53
 jv53
@@ -393,7 +393,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72140) {
+if JR.truth(jcN72144) {
 $l_x = JR.as_i(JR.sub($l_width, $l_maxWidth))
 $l_y = JR.as_i(JR.sub(JR.sub($l_height, $l_maxHeight), {
 (jh55, jv55) = JR.get_field($h, this, "bufferZone")
@@ -416,7 +416,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN72175 = JR.eq({
+jcN72179 = JR.eq({
 (jh58, jv58) = JR.get_field($h, $l_basicHudFactory, "TOPLEFT")
 $h = jh58
 jv58
@@ -428,7 +428,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72175) {
+if JR.truth(jcN72179) {
 $l_x = JR.as_i(JR.add({
 (jh60, jv60) = JR.get_field($h, this, "bufferZone")
 $h = jh60
@@ -454,7 +454,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN72210 = JR.eq({
+jcN72214 = JR.eq({
 (jh63, jv63) = JR.get_field($h, $l_basicHudFactory, "TOPRIGHT")
 $h = jh63
 jv63
@@ -466,7 +466,7 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72210) {
+if JR.truth(jcN72214) {
 $l_x = JR.as_i(JR.sub($l_width, $l_maxWidth))
 $l_y = JR.as_i({
 (jh65, jv65) = JR.get_field($h, this, "bufferZoneY")
@@ -489,7 +489,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN72245 = JR.eq({
+jcN72249 = JR.eq({
 (jh68, jv68) = JR.get_field($h, $l_basicHudFactory, "TOPCENTER")
 $h = jh68
 jv68
@@ -501,7 +501,7 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72245) {
+if JR.truth(jcN72249) {
 $l_x = JR.as_i(({
 (jh70, jv70) = JR.div($h, (JR.sub($l_width, $l_maxWidth)), JI(2))
 $h = jh70
@@ -531,7 +531,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN72280 = JR.eq({
+jcN72284 = JR.eq({
 (jh74, jv74) = JR.get_field($h, $l_basicHudFactory, "BOTTOMCENTER")
 $h = jh74
 jv74
@@ -543,7 +543,7 @@ jv75
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72280) {
+if JR.truth(jcN72284) {
 $l_x = JR.as_i(({
 (jh76, jv76) = JR.div($h, (JR.sub($l_width, $l_maxWidth)), JI(2))
 $h = jh76
@@ -573,7 +573,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN72315 = JR.eq({
+jcN72319 = JR.eq({
 (jh80, jv80) = JR.get_field($h, $l_basicHudFactory, "ABSOLUTE")
 $h = jh80
 jv80
@@ -585,7 +585,7 @@ jv81
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72315) {
+if JR.truth(jcN72319) {
 $l_x = JR.as_i($l_maxHeight)
 $l_y = JR.as_i($l_maxWidth)
 $l_anchor = JR.as_i(JI(0))
@@ -596,7 +596,7 @@ $l_anchor = JR.as_i(JI(0))
 }
 }
 }
-jrN73286 = {
+jrN73290 = {
 ja83_1 = [{
 (jh82, jv82) = JR.call($h, this, "getPoint_2", [$l_x, $l_y])
 $h = jh82
@@ -609,7 +609,7 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73286)
+return ($h, jrN73290)
     }
 
     jm_BasicHud_onEvent_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -662,7 +662,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_x = JR.as_i(JR.arg(jargs, 0))
 var $l_y = JR.as_i(JR.arg(jargs, 1))
-jrN73660 = {
+jrN73664 = {
 ja90_0 = {
 (jh89, jv89) = JR.call_static($h, "PointFactory", "getInstance_0", [])
 $h = jh89
@@ -675,13 +675,13 @@ jv90
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73660)
+return ($h, jrN73664)
     }
 
     jm_BasicHud_getBufferZone_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicHud_getBufferZone_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73780 = JR.as_i({
+jrN73784 = JR.as_i({
 (jh91, jv91) = JR.get_field($h, this, "bufferZone")
 $h = jh91
 jv91
@@ -689,7 +689,7 @@ jv91
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73780)
+return ($h, jrN73784)
     }
 
     jm_BasicHud_setBufferZone_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -704,7 +704,7 @@ jv92
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73849 = {
+jcN73853 = {
 (jh93, jv93) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
 $h = jh93
 jv93
@@ -712,7 +712,7 @@ jv93
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73849) {
+if JR.truth(jcN73853) {
 _ = {
 ja95_2 = JR.as_i({
 (jh94, jv94) = JR.get_field($h, this, "bufferZone")
@@ -777,7 +777,7 @@ return ($h, JNull)
     jm_BasicHud_getHudGraphicsPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicHud_getHudGraphicsPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74154 = {
+jrN74158 = {
 (jh100, jv100) = JR.get_field($h, this, "hudGraphicsPosition")
 $h = jh100
 jv100
@@ -785,13 +785,13 @@ jv100
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74154)
+return ($h, jrN74158)
     }
 
     jm_BasicHud_getColor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicHud_getColor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74199 = JR.as_i({
+jrN74203 = JR.as_i({
 (jh101, jv101) = JR.get_field($h, this, "color")
 $h = jh101
 jv101
@@ -799,13 +799,13 @@ jv101
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74199)
+return ($h, jrN74203)
     }
 
     jm_BasicHud_getX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicHud_getX_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74244 = JR.as_i({
+jrN74248 = JR.as_i({
 (jh102, jv102) = JR.get_field($h, this, "x")
 $h = jh102
 jv102
@@ -813,7 +813,7 @@ jv102
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74244)
+return ($h, jrN74248)
     }
 
     jm_BasicHud_setX_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -849,7 +849,7 @@ return ($h, JNull)
     jm_BasicHud_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicHud_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74449 = {
+jrN74453 = {
 (jh105, jv105) = JR.get_field($h, this, "basicColor")
 $h = jh105
 jv105
@@ -857,7 +857,7 @@ jv105
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74449)
+return ($h, jrN74453)
     }
 
     jm_BasicHud_setY_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -878,7 +878,7 @@ return ($h, JNull)
     jm_BasicHud_getY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicHud_getY_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74570 = JR.as_i({
+jrN74574 = JR.as_i({
 (jh107, jv107) = JR.get_field($h, this, "y")
 $h = jh107
 jv107
@@ -886,7 +886,7 @@ jv107
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74570)
+return ($h, jrN74574)
     }
 
     jm_BasicHud_paintSSO_4 : Heap, JV, List(JV) -> (Heap, JV)

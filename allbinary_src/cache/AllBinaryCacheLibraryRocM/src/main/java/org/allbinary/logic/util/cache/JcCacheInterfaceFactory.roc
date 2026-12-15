@@ -23,7 +23,7 @@ var $h = jh0
 var $h = jh0
 var $l_cacheType = JR.arg(jargs, 0)
 var $l_cachePolicy = JR.arg(jargs, 1)
-jtN66196 = {
+jtN66197 = {
 ja3_1 = [{
 ja2_0 = JR.s("No such ")
 ja2_1 = {
@@ -39,7 +39,7 @@ jv2
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN66196)
+$h = JR.throw($h, jtN66197)
 return ($h, JNull)
     }
 

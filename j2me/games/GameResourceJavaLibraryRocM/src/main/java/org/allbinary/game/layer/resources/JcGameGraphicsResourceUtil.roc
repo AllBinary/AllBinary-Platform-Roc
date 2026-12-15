@@ -86,7 +86,7 @@ return ($h, JNull)
     jm_GameGraphicsResourceUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameGraphicsResourceUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68732 = JR.eq({
+jcN68736 = JR.eq({
 (jh11, jv11) = JR.get_static($h, "GameGraphicsResourceUtil", "instance")
 $h = jh11
 jv11
@@ -103,7 +103,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68732) {
+if JR.truth(jcN68736) {
 _ = {
 ja15_2 = {
 (jh14, jv14) = JR.new($h, "GameGraphicsResourceUtil", [])
@@ -118,7 +118,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN68825 = {
+jrN68829 = {
 (jh16, jv16) = JR.get_static($h, "GameGraphicsResourceUtil", "instance")
 $h = jh16
 jv16
@@ -126,7 +126,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68825)
+return ($h, jrN68829)
     }
 
     jm_GameGraphicsResourceUtil_getString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -156,7 +156,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69428 = {
+jcN69432 = {
 ja21_0 = $l_features
 ja21_2 = [{
 (jh20, jv20) = JR.get_field($h, $l_graphicsFeatureFactory, "IMAGE_TO_ARRAY_GRAPHICS")
@@ -170,7 +170,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69428) {
+if JR.truth(jcN69432) {
 $l_graphicsFeature = {
 (jh22, jv22) = JR.get_field($h, $l_graphicsFeatureFactory, "IMAGE_TO_ARRAY_GRAPHICS")
 $h = jh22
@@ -180,7 +180,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN69466 = {
+jcN69470 = {
 ja24_0 = $l_features
 ja24_2 = [{
 (jh23, jv23) = JR.get_field($h, $l_graphicsFeatureFactory, "SPRITE_FULL_GRAPHICS")
@@ -194,7 +194,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69466) {
+if JR.truth(jcN69470) {
 $l_graphicsFeature = {
 (jh25, jv25) = JR.get_field($h, $l_graphicsFeatureFactory, "SPRITE_FULL_GRAPHICS")
 $h = jh25
@@ -204,7 +204,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN69504 = {
+jcN69508 = {
 ja27_0 = $l_features
 ja27_2 = [{
 (jh26, jv26) = JR.get_field($h, $l_graphicsFeatureFactory, "SPRITE_QUARTER_ROTATION_GRAPHICS")
@@ -218,7 +218,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69504) {
+if JR.truth(jcN69508) {
 $l_graphicsFeature = {
 (jh28, jv28) = JR.get_field($h, $l_graphicsFeatureFactory, "SPRITE_QUARTER_ROTATION_GRAPHICS")
 $h = jh28
@@ -228,7 +228,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN69542 = {
+jcN69546 = {
 ja30_0 = $l_features
 ja30_2 = [{
 (jh29, jv29) = JR.get_field($h, $l_graphicsFeatureFactory, "IMAGE_ROTATION_ON_THE_FLY")
@@ -242,7 +242,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69542) {
+if JR.truth(jcN69546) {
 $l_graphicsFeature = {
 (jh31, jv31) = JR.get_field($h, $l_graphicsFeatureFactory, "IMAGE_ROTATION_ON_THE_FLY")
 $h = jh31
@@ -255,7 +255,7 @@ return ($h, JNull)
 }
 }
 }
-jrN69744 = {
+jrN69748 = {
 (jh32, jv32) = JR.call($h, this, "getStringForFeature_1", [$l_graphicsFeature])
 $h = jh32
 jv32
@@ -263,7 +263,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69744)
+return ($h, jrN69748)
     }
 
     jm_GameGraphicsResourceUtil_getStringForFeature_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -308,7 +308,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70000 = {
+jcN70004 = {
 ja39_0 = $l_features
 ja39_2 = [{
 (jh38, jv38) = JR.get_field($h, $l_graphicsFeatureFactory, "VECTOR_GRAPHICS")
@@ -322,9 +322,9 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70000) {
+if JR.truth(jcN70004) {
 } else {
-jcN70038 = {
+jcN70042 = {
 ja41_0 = $l_features
 ja41_2 = [{
 (jh40, jv40) = JR.get_field($h, $l_graphicsFeatureFactory, "IMAGE_GRAPHICS")
@@ -338,8 +338,8 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70038) {
-jcN70193 = (if JR.truth(JR.eq($l_graphicsFeature, {
+if JR.truth(jcN70042) {
+jcN70197 = (if JR.truth(JR.eq($l_graphicsFeature, {
 (jh42, jv42) = JR.get_field($h, $l_graphicsFeatureFactory, "IMAGE_TO_ARRAY_GRAPHICS")
 $h = jh42
 jv42
@@ -355,9 +355,9 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70193) {
+if JR.truth(jcN70197) {
 } else {
-jcN70259 = JR.eq($l_graphicsFeature, {
+jcN70263 = JR.eq($l_graphicsFeature, {
 (jh44, jv44) = JR.get_field($h, $l_graphicsFeatureFactory, "SPRITE_FULL_GRAPHICS")
 $h = jh44
 jv44
@@ -365,7 +365,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70259) {
+if JR.truth(jcN70263) {
 _ = {
 ja46_0 = $l_stringBuffer
 ja46_2 = [{
@@ -381,7 +381,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN70291 = JR.eq($l_graphicsFeature, {
+jcN70295 = JR.eq($l_graphicsFeature, {
 (jh47, jv47) = JR.get_field($h, $l_graphicsFeatureFactory, "SPRITE_QUARTER_ROTATION_GRAPHICS")
 $h = jh47
 jv47
@@ -389,7 +389,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70291) {
+if JR.truth(jcN70295) {
 _ = {
 ja49_0 = $l_stringBuffer
 ja49_2 = [{
@@ -419,18 +419,18 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN70328 = {
+jtN70332 = {
 (jh52, jv52) = JR.new($h, "Exception", [JR.s("None/Unknown Sub Image Resource Type Specified")])
 $h = jh52
 jv52
 }
-$h = JR.throw($h, jtN70328)
+$h = JR.throw($h, jtN70332)
 return ($h, JNull)
 }
 }
 }
 } else {
-jcN70076 = {
+jcN70080 = {
 ja54_0 = {
 (jh53, jv53) = JR.call_static($h, "OpenGLFeatureUtil", "getInstance_0", [])
 $h = jh53
@@ -443,7 +443,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70076) {
+if JR.truth(jcN70080) {
 _ = {
 ja57_0 = $l_stringBuffer
 ja57_2 = [{
@@ -464,17 +464,17 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN70108 = {
+jtN70112 = {
 (jh58, jv58) = JR.new($h, "Exception", [JR.s("None/Unknown Main Image Resource Type Specified")])
 $h = jh58
 jv58
 }
-$h = JR.throw($h, jtN70108)
+$h = JR.throw($h, jtN70112)
 return ($h, JNull)
 }
 }
 }
-jrN70482 = {
+jrN70486 = {
 (jh59, jv59) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh59
 jv59
@@ -482,13 +482,13 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70482)
+return ($h, jrN70486)
     }
 
     jm_GameGraphicsResourceUtil_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameGraphicsResourceUtil_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70570 = {
+jrN70574 = {
 (jh60, jv60) = JR.get_field($h, this, "name")
 $h = jh60
 jv60
@@ -496,7 +496,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70570)
+return ($h, jrN70574)
     }
 
     jinit_GameGraphicsResourceUtil_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -536,9 +536,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69114, jxN69114) = JR.take_exc($h)
-$h = jhN69114
-var $l_e = jxN69114
+(jhN69118, jxN69118) = JR.take_exc($h)
+$h = jhN69118
+var $l_e = jxN69118
 var $l_commonStrings = {
 (jh65, jv65) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh65

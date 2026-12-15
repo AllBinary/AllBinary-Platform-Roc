@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_CurrentlyPressedTouchButtonSingleton_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentlyPressedTouchButtonSingleton_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66822 = {
+jrN66826 = {
 (jh5, jv5) = JR.get_static($h, "CurrentlyPressedTouchButtonSingleton", "instance")
 $h = jh5
 jv5
@@ -55,13 +55,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66822)
+return ($h, jrN66826)
     }
 
     jm_CurrentlyPressedTouchButtonSingleton_size_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentlyPressedTouchButtonSingleton_size_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66940 = JR.as_i({
+jrN66944 = JR.as_i({
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "list")
 $h = jh6
@@ -74,14 +74,14 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66940)
+return ($h, jrN66944)
     }
 
     jm_CurrentlyPressedTouchButtonSingleton_removeAt_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentlyPressedTouchButtonSingleton_removeAt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jrN66989 = {
+jrN66993 = {
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "list")
 $h = jh8
@@ -94,14 +94,14 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66989)
+return ($h, jrN66993)
     }
 
     jm_CurrentlyPressedTouchButtonSingleton_remove_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentlyPressedTouchButtonSingleton_remove_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_touchButtonInput = JR.arg(jargs, 0)
-jrN67081 = {
+jrN67085 = {
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "list")
 $h = jh10
@@ -114,14 +114,14 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67081)
+return ($h, jrN67085)
     }
 
     jm_CurrentlyPressedTouchButtonSingleton_get_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentlyPressedTouchButtonSingleton_get_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jrN67161 = {
+jrN67165 = {
 ja14_0 = {
 ja13_0 = {
 (jh12, jv12) = JR.get_field($h, this, "list")
@@ -139,14 +139,14 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67161)
+return ($h, jrN67165)
     }
 
     jm_CurrentlyPressedTouchButtonSingleton_contains_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CurrentlyPressedTouchButtonSingleton_contains_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_touchButtonInput = JR.arg(jargs, 0)
-jrN67254 = {
+jrN67258 = {
 ja16_0 = {
 (jh15, jv15) = JR.get_field($h, this, "list")
 $h = jh15
@@ -159,7 +159,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67254)
+return ($h, jrN67258)
     }
 
     jm_CurrentlyPressedTouchButtonSingleton_add_1 : Heap, JV, List(JV) -> (Heap, JV)

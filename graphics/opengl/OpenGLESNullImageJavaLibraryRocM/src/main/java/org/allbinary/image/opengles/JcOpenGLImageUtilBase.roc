@@ -24,12 +24,12 @@ var $h = jh0
 var $l_alphaBitmap = JR.arg(jargs, 0)
 var $l_originalBitmap = JR.arg(jargs, 1)
 var $l_index = JR.as_i(JR.arg(jargs, 2))
-jtN68168 = {
+jtN68174 = {
 (jh1, jv1) = JR.new($h, "RuntimeException", [])
 $h = jh1
 jv1
 }
-$h = JR.throw($h, jtN68168)
+$h = JR.throw($h, jtN68174)
 return ($h, JNull)
     }
 
@@ -40,12 +40,12 @@ var $l_colorBitmap = JR.arg(jargs, 0)
 var $l_originalBitmap = JR.arg(jargs, 1)
 var $l_alpha = JR.as_i(JR.arg(jargs, 2))
 var $l_basicColor = JR.arg(jargs, 3)
-jtN68285 = {
+jtN68291 = {
 (jh2, jv2) = JR.new($h, "RuntimeException", [])
 $h = jh2
 jv2
 }
-$h = JR.throw($h, jtN68285)
+$h = JR.throw($h, jtN68291)
 return ($h, JNull)
     }
 
@@ -53,12 +53,12 @@ return ($h, JNull)
     jm_OpenGLImageUtilBase_createImage_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_name = JR.arg(jargs, 0)
-jtN68426 = {
+jtN68432 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN68426)
+$h = JR.throw($h, jtN68432)
 return ($h, JNull)
     }
 
@@ -66,12 +66,12 @@ return ($h, JNull)
     jm_OpenGLImageUtilBase_createImageFromInputStream_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_inputStream = JR.arg(jargs, 0)
-jtN68510 = {
+jtN68516 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN68510)
+$h = JR.throw($h, jtN68516)
 return ($h, JNull)
     }
 

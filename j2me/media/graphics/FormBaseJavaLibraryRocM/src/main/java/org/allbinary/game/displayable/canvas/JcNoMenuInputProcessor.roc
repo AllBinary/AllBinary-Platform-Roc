@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NoMenuInputProcessor_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoMenuInputProcessor_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74751 = {
+jrN74768 = {
 (jh3, jv3) = JR.get_static($h, "NoMenuInputProcessor", "SINGLETON")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74751)
+return ($h, jrN74768)
     }
 
     jm_NoMenuInputProcessor_onDownGameKeyEvent_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -21,7 +21,7 @@ var $h = jh0
     jm_UrlGlobalsInterface_getMainPath_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UrlGlobalsInterface_getMainPath_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66058 = {
+jrN66059 = {
 ja2_0 = {
 (jh1, jv1) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh1
@@ -34,13 +34,13 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66058)
+return ($h, jrN66059)
     }
 
     jm_UrlGlobalsInterface_getTestHtmlPath_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UrlGlobalsInterface_getTestHtmlPath_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66120 = {
+jrN66121 = {
 ja4_0 = {
 (jh3, jv3) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh3
@@ -53,13 +53,13 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66120)
+return ($h, jrN66121)
     }
 
     jm_UrlGlobalsInterface_getWebappPath_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_UrlGlobalsInterface_getWebappPath_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66171 = {
+jrN66172 = {
 ja6_0 = {
 (jh5, jv5) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh5
@@ -72,7 +72,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66171)
+return ($h, jrN66172)
     }
 
     jm_UrlGlobalsInterface_isTestingMode_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -21,7 +21,7 @@ var $h = jh0
     jm_CharacterFrictionProperties_getWATER_FRICTION_NOMINATOR_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CharacterFrictionProperties_getWATER_FRICTION_NOMINATOR_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66057 = JR.as_i({
+jrN66058 = JR.as_i({
 (jh1, jv1) = JR.get_field($h, this, "WATER_FRICTION_NOMINATOR")
 $h = jh1
 jv1
@@ -29,13 +29,13 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66057)
+return ($h, jrN66058)
     }
 
     jm_CharacterFrictionProperties_getAIR_FRICTION_NOMINATOR_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CharacterFrictionProperties_getAIR_FRICTION_NOMINATOR_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66098 = JR.as_i({
+jrN66099 = JR.as_i({
 (jh2, jv2) = JR.get_field($h, this, "AIR_FRICTION_NOMINATOR")
 $h = jh2
 jv2
@@ -43,13 +43,13 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66098)
+return ($h, jrN66099)
     }
 
     jm_CharacterFrictionProperties_getCOLLISION_FRICTION_NOMINATOR_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CharacterFrictionProperties_getCOLLISION_FRICTION_NOMINATOR_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66139 = JR.as_i({
+jrN66140 = JR.as_i({
 (jh3, jv3) = JR.get_field($h, this, "COLLISION_FRICTION_NOMINATOR")
 $h = jh3
 jv3
@@ -57,7 +57,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66139)
+return ($h, jrN66140)
     }
 
     jinit_CharacterFrictionProperties_3 : Heap, JV, List(JV) -> (Heap, JV)

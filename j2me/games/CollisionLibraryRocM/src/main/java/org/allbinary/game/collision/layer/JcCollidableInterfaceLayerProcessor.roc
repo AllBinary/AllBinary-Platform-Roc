@@ -25,7 +25,7 @@ var $l_allBinaryLayerManager = JR.arg(jargs, 0)
 var $l_layerInterface = JR.arg(jargs, 1)
 var $l_index = JR.as_i(JR.arg(jargs, 2))
 var $l_collidableInterfaceCompositeInterface = $l_layerInterface
-jcN70408 = {
+jcN70421 = {
 ja2_0 = {
 (jh1, jv1) = JR.call($h, $l_collidableInterfaceCompositeInterface, "getCollidableInferface_0", [])
 $h = jh1
@@ -38,7 +38,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70408) {
+if JR.truth(jcN70421) {
 _ = {
 ja5_0 = {
 (jh3, jv3) = JR.call_static($h, "AllBinaryCollisionManager", "getInstance_0", [])
@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_CollidableInterfaceLayerProcessor_isProcessorLayer_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jcN70621 = {
+jcN70634 = {
 (jh6, jv6) = JR.call($h, $l_layerInterface, "implmentsCollidableInterface_0", [])
 $h = jh6
 jv6
@@ -73,7 +73,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70621) {
+if JR.truth(jcN70634) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))

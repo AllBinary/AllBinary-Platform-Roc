@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NullPlayerGameInputComposite_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullPlayerGameInputComposite_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68309 = {
+jrN68315 = {
 ja4_0 = {
 (jh3, jv3) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh3
@@ -47,7 +47,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68309)
+return ($h, jrN68315)
     }
 
     jm_NullPlayerGameInputComposite_processInput_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -66,7 +66,7 @@ var $h = jh0
     jm_NullPlayerGameInputComposite_getPlayerGameInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullPlayerGameInputComposite_getPlayerGameInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68473 = {
+jrN68479 = {
 (jh5, jv5) = JR.call_static($h, "NoPlayerGameInput", "getInstance_0", [])
 $h = jh5
 jv5
@@ -74,7 +74,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68473)
+return ($h, jrN68479)
     }
 
     jinit_NullPlayerGameInputComposite_0 : Heap, JV, List(JV) -> (Heap, JV)

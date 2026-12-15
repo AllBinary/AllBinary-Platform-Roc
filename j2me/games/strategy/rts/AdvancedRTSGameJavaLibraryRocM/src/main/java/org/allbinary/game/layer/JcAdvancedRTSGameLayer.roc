@@ -63,7 +63,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN92194 = {
+jrN93162 = {
 ja21_1 = [{
 (jh7, jv7) = JR.get_static($h, "RemoteInfo", "REMOTE_INFO")
 $h = jh7
@@ -131,7 +131,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN92194)
+return ($h, jrN93162)
     }
 
     jm_AdvancedRTSGameLayer_updateWaypointBehavior_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -177,7 +177,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_rtsPlayerLayerInterface = JR.arg(jargs, 0)
 var $l_advancedRTSPlayerLayerInterface = $l_rtsPlayerLayerInterface
-jcN93687 = (if JR.truth({
+jcN94655 = (if JR.truth({
 (jh27, jv27) = JR.call($h, $l_advancedRTSPlayerLayerInterface, "isLocalPlayer_0", [])
 $h = jh27
 jv27
@@ -202,7 +202,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN93687) {
+if JR.truth(jcN94655) {
 _ = {
 (jh31, jv31) = JR.call_inherited($h, this, "AdvancedRTSGameLayer", "setVisible_1", [JZ(Bool.True)])
 $h = jh31
@@ -282,7 +282,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN94055 = {
+jcN95023 = {
 (jh40, jv40) = JR.call_inherited($h, this, "AdvancedRTSGameLayer", "isDestroyed_0", [])
 $h = jh40
 jv40
@@ -290,7 +290,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN94055) {
+if JR.truth(jcN95023) {
 _ = {
 ja44_0 = {
 (jh41, jv41) = JR.call_static($h, "BuildingEventHandler", "getInstance_0", [])
@@ -370,7 +370,7 @@ return ($h, JNull)
     jm_AdvancedRTSGameLayer_getParentLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedRTSGameLayer_getParentLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN94312 = {
+jrN95280 = {
 (jh53, jv53) = JR.get_field($h, this, "parentLayer")
 $h = jh53
 jv53
@@ -378,7 +378,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN94312)
+return ($h, jrN95280)
     }
 
     jm_AdvancedRTSGameLayer_setParentLayer_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -399,7 +399,7 @@ return ($h, JNull)
     jm_AdvancedRTSGameLayer_getWaypointBehavior_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedRTSGameLayer_getWaypointBehavior_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN94445 = {
+jrN95413 = {
 (jh55, jv55) = JR.get_field($h, this, "waypointBehaviorBase")
 $h = jh55
 jv55
@@ -407,7 +407,7 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN94445)
+return ($h, jrN95413)
     }
 
     jm_AdvancedRTSGameLayer_setWaypointBehavior_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -428,7 +428,7 @@ return ($h, JNull)
     jm_AdvancedRTSGameLayer_getWaypointLogHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedRTSGameLayer_getWaypointLogHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN94586 = {
+jrN95554 = {
 (jh57, jv57) = JR.get_inherited($h, this, "AdvancedRTSGameLayer", "waypointLogHelperP")
 $h = jh57
 jv57
@@ -436,13 +436,13 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN94586)
+return ($h, jrN95554)
     }
 
     jm_AdvancedRTSGameLayer_getWaypoint2LogHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedRTSGameLayer_getWaypoint2LogHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN94642 = {
+jrN95610 = {
 (jh58, jv58) = JR.get_inherited($h, this, "AdvancedRTSGameLayer", "waypoint2LogHelperP")
 $h = jh58
 jv58
@@ -450,13 +450,13 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN94642)
+return ($h, jrN95610)
     }
 
     jm_AdvancedRTSGameLayer_getWaypointRunnableLogHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedRTSGameLayer_getWaypointRunnableLogHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN94698 = {
+jrN95666 = {
 (jh59, jv59) = JR.get_inherited($h, this, "AdvancedRTSGameLayer", "waypointRunnableLogHelperP")
 $h = jh59
 jv59
@@ -464,13 +464,13 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN94698)
+return ($h, jrN95666)
     }
 
     jm_AdvancedRTSGameLayer_shouldAddWaypointFromBuilding_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedRTSGameLayer_shouldAddWaypointFromBuilding_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN94754 = JR.ne({
+jcN95722 = JR.ne({
 (jh60, jv60) = JR.get_field($h, this, "parentLayer")
 $h = jh60
 jv60
@@ -482,7 +482,7 @@ jv61
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN94754) {
+if JR.truth(jcN95722) {
 var $l_parentAdvancedRTSGameLayer = {
 (jh62, jv62) = JR.get_field($h, this, "parentLayer")
 $h = jh62
@@ -491,7 +491,7 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN94851 = JR.ne({
+jcN95819 = JR.ne({
 (jh63, jv63) = JR.call($h, $l_parentAdvancedRTSGameLayer, "getType_0", [])
 $h = jh63
 jv63
@@ -499,7 +499,7 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN94851) {
+if JR.truth(jcN95819) {
 return ($h, JZ(Bool.True))
 }
 }
@@ -509,7 +509,7 @@ return ($h, JZ(Bool.False))
     jm_AdvancedRTSGameLayer_isWaypointListEmptyOrOnlyTargets_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedRTSGameLayer_isWaypointListEmptyOrOnlyTargets_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN94943 = JR.ne({
+jcN95911 = JR.ne({
 (jh64, jv64) = JR.call_inherited($h, this, "AdvancedRTSGameLayer", "getType_0", [])
 $h = jh64
 jv64
@@ -517,7 +517,7 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN94943) {
+if JR.truth(jcN95911) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -588,7 +588,7 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN95338 = JR.eq($l_buildingDirection, {
+jcN96306 = JR.eq($l_buildingDirection, {
 ja75_0 = {
 (jh74, jv74) = JR.call_static($h, "DirectionFactory", "getInstance_0", [])
 $h = jh74
@@ -601,7 +601,7 @@ jv75
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN95338) {
+if JR.truth(jcN96306) {
 _ = {
 ja77_0 = {
 (jh76, jv76) = JR.get_inherited($h, this, "AdvancedRTSGameLayer", "rtsLayer2LogHelper")
@@ -703,7 +703,7 @@ return ($h, JZ(Bool.True))
 }
 }
 } else {
-jcN95378 = JR.eq($l_buildingDirection, {
+jcN96346 = JR.eq($l_buildingDirection, {
 ja91_0 = {
 (jh90, jv90) = JR.call_static($h, "DirectionFactory", "getInstance_0", [])
 $h = jh90
@@ -716,7 +716,7 @@ jv91
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN95378) {
+if JR.truth(jcN96346) {
 _ = {
 ja93_0 = {
 (jh92, jv92) = JR.get_inherited($h, this, "AdvancedRTSGameLayer", "rtsLayer2LogHelper")
@@ -818,7 +818,7 @@ return ($h, JZ(Bool.True))
 }
 }
 } else {
-jcN95418 = JR.eq($l_buildingDirection, {
+jcN96386 = JR.eq($l_buildingDirection, {
 ja107_0 = {
 (jh106, jv106) = JR.call_static($h, "DirectionFactory", "getInstance_0", [])
 $h = jh106
@@ -831,7 +831,7 @@ jv107
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN95418) {
+if JR.truth(jcN96386) {
 _ = {
 ja109_0 = {
 (jh108, jv108) = JR.get_inherited($h, this, "AdvancedRTSGameLayer", "rtsLayer2LogHelper")
@@ -933,7 +933,7 @@ return ($h, JZ(Bool.True))
 }
 }
 } else {
-jcN95458 = JR.eq($l_buildingDirection, {
+jcN96426 = JR.eq($l_buildingDirection, {
 ja123_0 = {
 (jh122, jv122) = JR.call_static($h, "DirectionFactory", "getInstance_0", [])
 $h = jh122
@@ -946,7 +946,7 @@ jv123
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN95458) {
+if JR.truth(jcN96426) {
 _ = {
 ja125_0 = {
 (jh124, jv124) = JR.get_inherited($h, this, "AdvancedRTSGameLayer", "rtsLayer2LogHelper")
@@ -1097,7 +1097,7 @@ jv142
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN97311 = {
+jrN98279 = {
 ja144_0 = {
 (jh143, jv143) = JR.get_inherited($h, this, "AdvancedRTSGameLayer", "geographicMapCellPositionAreaBase")
 $h = jh143
@@ -1110,7 +1110,7 @@ jv144
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN97311)
+return ($h, jrN98279)
     }
 
     jm_AdvancedRTSGameLayer_setSelected_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1125,7 +1125,7 @@ jv145
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN97412 = {
+jcN98380 = {
 (jh146, jv146) = JR.get_inherited($h, this, "AdvancedRTSGameLayer", "debug")
 $h = jh146
 jv146
@@ -1133,7 +1133,7 @@ jv146
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN97412) {
+if JR.truth(jcN98380) {
 if JR.truth($l_selected) {
 _ = {
 ja148_3 = {
@@ -1272,9 +1272,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN97922, jxN97922) = JR.take_exc($h)
-$h = jhN97922
-var $l_e = jxN97922
+(jhN98890, jxN98890) = JR.take_exc($h)
+$h = jhN98890
+var $l_e = jxN98890
 _ = {
 ja168_0 = {
 (jh165, jv165) = JR.get_inherited($h, this, "AdvancedRTSGameLayer", "logUtil")

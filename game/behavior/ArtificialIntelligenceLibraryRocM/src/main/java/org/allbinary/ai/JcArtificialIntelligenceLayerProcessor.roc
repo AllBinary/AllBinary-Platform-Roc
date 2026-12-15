@@ -45,7 +45,7 @@ return ($h, JNull)
     jm_ArtificialIntelligenceLayerProcessor_isProcessorLayer_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jcN69867 = {
+jcN69878 = {
 (jh3, jv3) = JR.call($h, $l_layerInterface, "implmentsArtificialIntelligenceCompositeInterface_0", [])
 $h = jh3
 jv3
@@ -53,7 +53,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69867) {
+if JR.truth(jcN69878) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))

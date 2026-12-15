@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67305 = {
+jcN67311 = {
 ja4_0 = {
 (jh2, jv2) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh2
@@ -47,7 +47,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67305) {
+if JR.truth(jcN67311) {
 _ = {
 ja7_0 = {
 (jh5, jv5) = JR.call_static($h, "AccelerometerSensorFactory", "getInstance_0", [])
@@ -67,7 +67,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN67351 = {
+jcN67357 = {
 ja10_0 = {
 (jh8, jv8) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh8
@@ -85,7 +85,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67351) {
+if JR.truth(jcN67357) {
 _ = {
 ja13_0 = {
 (jh11, jv11) = JR.call_static($h, "AccelerometerSensorFactory", "getInstance_0", [])
@@ -105,7 +105,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN67397 = {
+jcN67403 = {
 ja16_0 = {
 (jh14, jv14) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh14
@@ -123,7 +123,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67397) {
+if JR.truth(jcN67403) {
 _ = {
 ja19_0 = {
 (jh17, jv17) = JR.call_static($h, "AccelerometerSensorFactory", "getInstance_0", [])
@@ -143,12 +143,12 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN67448 = {
+jtN67454 = {
 (jh20, jv20) = JR.new($h, "Exception", [JR.s("Sensor Feature Not Set")])
 $h = jh20
 jv20
 }
-$h = JR.throw($h, jtN67448)
+$h = JR.throw($h, jtN67454)
 return ($h, JNull)
 }
 }

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_TsUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TsUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66509 = {
+jrN66511 = {
 (jh3, jv3) = JR.get_static($h, "TsUtil", "instance")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66509)
+return ($h, jrN66511)
     }
 
     jm_TsUtil_longBitsToDouble_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TsUtil_longBitsToDouble_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_bits = JR.as_j(JR.arg(jargs, 0))
-jrN66567 = JR.as_d({
+jrN66569 = JR.as_d({
 (jh4, jv4) = JR.call_static($h, "Double", "longBitsToDouble_1", [$l_bits])
 $h = jh4
 jv4
@@ -57,14 +57,14 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66567)
+return ($h, jrN66569)
     }
 
     jm_TsUtil_intBitsToFloat_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TsUtil_intBitsToFloat_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_bits = JR.as_i(JR.arg(jargs, 0))
-jrN66647 = JR.as_f({
+jrN66649 = JR.as_f({
 (jh5, jv5) = JR.call_static($h, "Float", "intBitsToFloat_1", [$l_bits])
 $h = jh5
 jv5
@@ -72,14 +72,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66647)
+return ($h, jrN66649)
     }
 
     jm_TsUtil_hashCode_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TsUtil_hashCode_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_anyType = JR.arg(jargs, 0)
-jrN66727 = JR.as_i({
+jrN66729 = JR.as_i({
 (jh6, jv6) = JR.call($h, $l_anyType, "hashCode_0", [])
 $h = jh6
 jv6
@@ -87,7 +87,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66727)
+return ($h, jrN66729)
     }
 
     jm_TsUtil_waitFor_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -112,7 +112,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_a = JR.arg(jargs, 0)
 var $l_b = JR.arg(jargs, 1)
-jrN66954 = JR.as_i({
+jrN66956 = JR.as_i({
 (jh8, jv8) = JR.call($h, $l_a, "compareTo_1", [$l_b])
 $h = jh8
 jv8
@@ -120,7 +120,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66954)
+return ($h, jrN66956)
     }
 
     jinit_TsUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

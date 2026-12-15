@@ -57,7 +57,7 @@ return ($h, JNull)
     jm_ReleaseTouchInputToGameKeyEventAction_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ReleaseTouchInputToGameKeyEventAction_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN67951 = JR.eq({
+jcN67959 = JR.eq({
 (jh7, jv7) = JR.get_static($h, "ReleaseTouchInputToGameKeyEventAction", "instance")
 $h = jh7
 jv7
@@ -74,7 +74,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67951) {
+if JR.truth(jcN67959) {
 _ = {
 ja11_2 = {
 (jh10, jv10) = JR.new($h, "ReleaseTouchInputToGameKeyEventAction", [])
@@ -89,7 +89,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN68044 = {
+jrN68052 = {
 (jh12, jv12) = JR.get_static($h, "ReleaseTouchInputToGameKeyEventAction", "instance")
 $h = jh12
 jv12
@@ -97,7 +97,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68044)
+return ($h, jrN68052)
     }
 
     jm_ReleaseTouchInputToGameKeyEventAction_update_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -190,9 +190,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68336, jxN68336) = JR.take_exc($h)
-$h = jhN68336
-var $l_e = jxN68336
+(jhN68344, jxN68344) = JR.take_exc($h)
+$h = jhN68344
+var $l_e = jxN68344
 var $l_commonStrings = {
 (jh26, jv26) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh26

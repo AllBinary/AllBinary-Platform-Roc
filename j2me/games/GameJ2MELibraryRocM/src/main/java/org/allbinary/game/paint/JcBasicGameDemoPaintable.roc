@@ -106,7 +106,7 @@ return ($h, JNull)
     jm_BasicGameDemoPaintable_getHelpPaintableInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGameDemoPaintable_getHelpPaintableInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67234 = {
+jrN67238 = {
 (jh11, jv11) = JR.get_field($h, this, "helpPaintableInterface")
 $h = jh11
 jv11
@@ -114,7 +114,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67234)
+return ($h, jrN67238)
     }
 
     jm_BasicGameDemoPaintable_setCurrentStatePaintable_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -135,7 +135,7 @@ return ($h, JNull)
     jm_BasicGameDemoPaintable_getCurrentStatePaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGameDemoPaintable_getCurrentStatePaintable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67356 = {
+jrN67360 = {
 (jh13, jv13) = JR.get_field($h, this, "currentStatePaintable")
 $h = jh13
 jv13
@@ -143,13 +143,13 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67356)
+return ($h, jrN67360)
     }
 
     jm_BasicGameDemoPaintable_getMainDemoStatePaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGameDemoPaintable_getMainDemoStatePaintable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67401 = {
+jrN67405 = {
 (jh14, jv14) = JR.get_field($h, this, "mainDemoStatePaintable")
 $h = jh14
 jv14
@@ -157,7 +157,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67401)
+return ($h, jrN67405)
     }
 
     jinit_BasicGameDemoPaintable_3 : Heap, JV, List(JV) -> (Heap, JV)

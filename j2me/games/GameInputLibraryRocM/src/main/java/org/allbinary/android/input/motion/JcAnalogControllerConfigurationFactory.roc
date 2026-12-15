@@ -83,7 +83,7 @@ return ($h, JNull)
     jm_AnalogControllerConfigurationFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnalogControllerConfigurationFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67057 = {
+jrN67060 = {
 (jh11, jv11) = JR.get_static($h, "AnalogControllerConfigurationFactory", "instance")
 $h = jh11
 jv11
@@ -91,13 +91,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67057)
+return ($h, jrN67060)
     }
 
     jm_AnalogControllerConfigurationFactory_isAvailable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnalogControllerConfigurationFactory_isAvailable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67315 = {
+jrN67318 = {
 (jh12, jv12) = JR.get_field($h, this, "available")
 $h = jh12
 jv12
@@ -105,7 +105,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67315)
+return ($h, jrN67318)
     }
 
     jm_AnalogControllerConfigurationFactory_setAvailable_1 : Heap, JV, List(JV) -> (Heap, JV)

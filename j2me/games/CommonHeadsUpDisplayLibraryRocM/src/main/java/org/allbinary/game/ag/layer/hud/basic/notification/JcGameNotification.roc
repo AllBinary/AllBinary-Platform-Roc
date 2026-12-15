@@ -117,7 +117,7 @@ var $h = jh0
 var $l_string = JR.arg(jargs, 0)
 var $l_seconds = JR.arg(jargs, 1)
 var $l_basicColor = JR.arg(jargs, 2)
-jcN67688 = JR.not({
+jcN67691 = JR.not({
 ja19_0 = {
 (jh18, jv18) = JR.get_field($h, this, "stringList")
 $h = jh18
@@ -130,7 +130,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67688) {
+if JR.truth(jcN67691) {
 _ = {
 ja21_0 = {
 (jh20, jv20) = JR.get_field($h, this, "stringList")
@@ -222,7 +222,7 @@ return ($h, JNull)
     jm_GameNotification_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameNotification_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68009 = JR.as_i({
+jrN68012 = JR.as_i({
 ja33_0 = {
 (jh32, jv32) = JR.get_field($h, this, "stringList")
 $h = jh32
@@ -235,7 +235,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68009)
+return ($h, jrN68012)
     }
 
     jinit_GameNotification_0 : Heap, JV, List(JV) -> (Heap, JV)

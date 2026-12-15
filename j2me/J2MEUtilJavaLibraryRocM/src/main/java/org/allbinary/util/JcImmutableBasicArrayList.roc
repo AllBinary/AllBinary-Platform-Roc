@@ -62,7 +62,7 @@ return ($h, JNull)
     jm_ImmutableBasicArrayList_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImmutableBasicArrayList_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66744 = {
+jrN66746 = {
 (jh5, jv5) = JR.get_field($h, this, "name")
 $h = jh5
 jv5
@@ -70,7 +70,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66744)
+return ($h, jrN66746)
     }
 
     jinit_ImmutableBasicArrayList_2 : Heap, JV, List(JV) -> (Heap, JV)

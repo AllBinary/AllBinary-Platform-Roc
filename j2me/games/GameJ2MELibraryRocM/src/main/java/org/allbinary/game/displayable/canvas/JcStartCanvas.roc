@@ -524,9 +524,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN98994, jxN98994) = JR.take_exc($h)
-$h = jhN98994
-var $l_e = jxN98994
+(jhN99446, jxN99446) = JR.take_exc($h)
+$h = jhN99446
+var $l_e = jxN99446
 _ = {
 ja82_0 = {
 (jh77, jv77) = JR.get_inherited($h, this, "StartCanvas", "logUtil")
@@ -578,7 +578,7 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN99205 = {
+jcN99657 = {
 (jh84, jv84) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
 $h = jh84
 jv84
@@ -586,7 +586,7 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN99205) {
+if JR.truth(jcN99657) {
 var $l_commandArray = {
 ja90_1 = [{
 (jh85, jv85) = JR.get_field($h, $l_gameCommandsFactory, "START_COMMAND")
@@ -649,7 +649,7 @@ jv94
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN99364 = {
+jcN99816 = {
 (jh95, jv95) = JR.call($h, $l_inApplicationPurchaseFactory, "isEnabled_0", [])
 $h = jh95
 jv95
@@ -657,7 +657,7 @@ jv95
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN99364) {
+if JR.truth(jcN99816) {
 var $l_list = {
 ja97_0 = {
 (jh96, jv96) = JR.call_static($h, "LockableFeatureFactory", "getInstance_0", [])
@@ -671,7 +671,7 @@ jv97
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN99446 = (if JR.truth(JR.gt({
+jcN99898 = (if JR.truth(JR.gt({
 (jh98, jv98) = JR.call($h, $l_list, "size_0", [])
 $h = jh98
 jv98
@@ -693,7 +693,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN99446) {
+if JR.truth(jcN99898) {
 _ = {
 ja102_0 = $l_commandList
 ja102_2 = [{
@@ -748,7 +748,7 @@ jv108
 if JR.pend($h) {
 break
 }
-jcN99705 = {
+jcN100157 = {
 (jh109, jv109) = JR.get_static($h, "SWTUtil", "isSWT")
 $h = jh109
 jv109
@@ -756,7 +756,7 @@ jv109
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN99705) {
+if JR.truth(jcN100157) {
 _ = {
 ja111_0 = $l_commandList
 ja111_2 = [{
@@ -820,9 +820,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN99920, jxN99920) = JR.take_exc($h)
-$h = jhN99920
-var $l_e = jxN99920
+(jhN100372, jxN100372) = JR.take_exc($h)
+$h = jhN100372
+var $l_e = jxN100372
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -904,7 +904,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 13120 {
+if $jj == 13254 {
 $jj = 0
 }
 {}
@@ -1087,7 +1087,7 @@ return ($h, JNull)
     jm_StartCanvas_getSourceId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getSourceId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN101145 = JR.as_i({
+jrN101597 = JR.as_i({
 (jh147, jv147) = JR.get_static($h, "StartCanvas", "id")
 $h = jh147
 jv147
@@ -1095,7 +1095,7 @@ jv147
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN101145)
+return ($h, jrN101597)
     }
 
     jm_StartCanvas_keyPressed_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1180,7 +1180,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_keyCode = JR.as_i(JR.arg(jargs, 0))
 var $l_deviceId = JR.as_i(JR.arg(jargs, 1))
-jcN101718 = {
+jcN102170 = {
 (jh153, jv153) = JR.get_field($h, this, "isSingleKeyRepeatableProcessing")
 $h = jh153
 jv153
@@ -1188,7 +1188,7 @@ jv153
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN101718) {
+if JR.truth(jcN102170) {
 _ = {
 (jh154, jv154) = JR.call($h, this, "addGameKeyEvent_2", [$l_keyCode, JZ(Bool.True)])
 $h = jh154
@@ -1221,7 +1221,7 @@ jv156
 if JR.pend($h) {
 break
 }
-jcN102019 = JR.ne($l_gameKey, {
+jcN102471 = JR.ne($l_gameKey, {
 (jh157, jv157) = JR.get_field($h, this, "NONE")
 $h = jh157
 jv157
@@ -1229,7 +1229,7 @@ jv157
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN102019) {
+if JR.truth(jcN102471) {
 var $l_gameKeyEvent = {
 ja159_0 = {
 (jh158, jv158) = JR.get_field($h, this, "gameKeyEventFactory")
@@ -1313,9 +1313,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN102289, jxN102289) = JR.take_exc($h)
-$h = jhN102289
-var $l_e = jxN102289
+(jhN102741, jxN102741) = JR.take_exc($h)
+$h = jhN102741
+var $l_e = jxN102741
 _ = {
 ja175_0 = {
 (jh172, jv172) = JR.get_inherited($h, this, "StartCanvas", "logUtil")
@@ -1366,7 +1366,7 @@ jv177
 if JR.pend($h) {
 break
 }
-jcN102505 = JR.ne($l_gameKey, {
+jcN102957 = JR.ne($l_gameKey, {
 (jh178, jv178) = JR.get_field($h, this, "NONE")
 $h = jh178
 jv178
@@ -1374,7 +1374,7 @@ jv178
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN102505) {
+if JR.truth(jcN102957) {
 var $l_gameKeyEvent = {
 ja180_0 = {
 (jh179, jv179) = JR.get_field($h, this, "gameKeyEventFactory")
@@ -1458,9 +1458,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN102775, jxN102775) = JR.take_exc($h)
-$h = jhN102775
-var $l_e = jxN102775
+(jhN103227, jxN103227) = JR.take_exc($h)
+$h = jhN103227
+var $l_e = jxN103227
 _ = {
 ja196_0 = {
 (jh193, jv193) = JR.get_inherited($h, this, "StartCanvas", "logUtil")
@@ -1538,7 +1538,7 @@ return ($h, JNull)
     jm_StartCanvas_isPausable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_isPausable_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN103073 = JR.eq({
+jcN103525 = JR.eq({
 ja202_0 = {
 (jh201, jv201) = JR.call_static($h, "CurrentDisplayableFactory", "getInstance_0", [])
 $h = jh201
@@ -1555,7 +1555,7 @@ jv203
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN103073) {
+if JR.truth(jcN103525) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -1648,7 +1648,7 @@ jv215
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN103496 = {
+jrN103948 = {
 ja217_0 = {
 (jh216, jv216) = JR.get_inherited($h, this, "StartCanvas", "stdUtil")
 $h = jh216
@@ -1661,7 +1661,7 @@ jv217
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN103496)
+return ($h, jrN103948)
     }
 
     jm_StartCanvas_getCurrentStateHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1680,7 +1680,7 @@ jv219
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN103627 = {
+jrN104079 = {
 ja221_0 = {
 (jh220, jv220) = JR.get_inherited($h, this, "StartCanvas", "stdUtil")
 $h = jh220
@@ -1693,7 +1693,7 @@ jv221
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN103627)
+return ($h, jrN104079)
     }
 
     jm_StartCanvas_setHighScoreSubmitted_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1855,7 +1855,7 @@ if JR.truth(JR.gt($l_newState, JI(2))) {
 $l_newState = JR.as_i(JI(0))
 } else {
 if JR.truth(JR.eq($l_newState, JI(2))) {
-jcN104358 = JR.not({
+jcN104810 = JR.not({
 ja242_0 = {
 (jh241, jv241) = JR.get_field($h, this, "highScoresHelper")
 $h = jh241
@@ -1868,7 +1868,7 @@ jv242
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104358) {
+if JR.truth(jcN104810) {
 $l_newState = JR.as_i(JI(0))
 } else {
 var $l_highScores = {
@@ -1884,7 +1884,7 @@ jv244
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN104443 = JR.eq($l_highScores, {
+jcN104895 = JR.eq($l_highScores, {
 (jh245, jv245) = JR.call_static($h, "NullHighScoresSingletonFactory", "getInstance_0", [])
 $h = jh245
 jv245
@@ -1892,7 +1892,7 @@ jv245
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104443) {
+if JR.truth(jcN104895) {
 $l_newState = JR.as_i(JI(0))
 } else {
 _ = {
@@ -1984,7 +1984,7 @@ jv258
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN104840 = JR.eq({
+jcN105292 = JR.eq({
 (jh259, jv259) = JR.get_field($h, this, "state")
 $h = jh259
 jv259
@@ -1992,7 +1992,7 @@ jv259
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104840) {
+if JR.truth(jcN105292) {
 _ = {
 ja261_2 = {
 (jh260, jv260) = JR.call_static($h, "NullPaintable", "getInstance_0", [])
@@ -2033,7 +2033,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN104863 = JR.eq({
+jcN105315 = JR.eq({
 (jh266, jv266) = JR.get_field($h, this, "state")
 $h = jh266
 jv266
@@ -2041,7 +2041,7 @@ jv266
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104863) {
+if JR.truth(jcN105315) {
 _ = {
 ja268_2 = {
 (jh267, jv267) = JR.call_static($h, "SpecialAnimation", "getInstance_0", [])
@@ -2056,7 +2056,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN104886 = JR.eq({
+jcN105338 = JR.eq({
 (jh269, jv269) = JR.get_field($h, this, "state")
 $h = jh269
 jv269
@@ -2064,7 +2064,7 @@ jv269
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN104886) {
+if JR.truth(jcN105338) {
 _ = {
 ja271_2 = {
 (jh270, jv270) = JR.call($h, this, "getRealHighScoresPaintable_0", [])
@@ -2108,7 +2108,7 @@ return ($h, JNull)
     jm_StartCanvas_getNextRandom_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getNextRandom_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN105193 = {
+jtN105645 = {
 ja277_1 = [{
 ja276_0 = {
 (jh275, jv275) = JR.get_inherited($h, this, "StartCanvas", "commonStrings")
@@ -2123,7 +2123,7 @@ jv276
 $h = jh277
 jv277
 }
-$h = JR.throw($h, jtN105193)
+$h = JR.throw($h, jtN105645)
 return ($h, JNull)
     }
 
@@ -2131,7 +2131,7 @@ return ($h, JNull)
     jm_StartCanvas_createGameLayerManager_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_randomValue = JR.as_i(JR.arg(jargs, 0))
-jtN105268 = {
+jtN105720 = {
 ja280_1 = [{
 ja279_0 = {
 (jh278, jv278) = JR.get_inherited($h, this, "StartCanvas", "commonStrings")
@@ -2146,7 +2146,7 @@ jv279
 $h = jh280
 jv280
 }
-$h = JR.throw($h, jtN105268)
+$h = JR.throw($h, jtN105720)
 return ($h, JNull)
     }
 
@@ -2154,7 +2154,7 @@ return ($h, JNull)
     jm_StartCanvas_createRunnable_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_randomLevel = JR.as_i(JR.arg(jargs, 0))
-jtN105363 = {
+jtN105815 = {
 ja283_1 = [{
 ja282_0 = {
 (jh281, jv281) = JR.get_inherited($h, this, "StartCanvas", "commonStrings")
@@ -2169,7 +2169,7 @@ jv282
 $h = jh283
 jv283
 }
-$h = JR.throw($h, jtN105363)
+$h = JR.throw($h, jtN105815)
 return ($h, JNull)
     }
 
@@ -2249,7 +2249,7 @@ jv291
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN105690 = JR.eq({
+jcN106142 = JR.eq({
 (jh292, jv292) = JR.get_field($h, this, "state")
 $h = jh292
 jv292
@@ -2257,7 +2257,7 @@ jv292
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN105690) {
+if JR.truth(jcN106142) {
 var $l_indexedAnimationBehavior = {
 ja294_0 = {
 (jh293, jv293) = JR.call($h, this, "getSpecialAnimationInterface_0", [])
@@ -2271,7 +2271,7 @@ jv294
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN105787 = JR.lt({
+jcN106239 = JR.lt({
 (jh295, jv295) = JR.get_field($h, $l_indexedAnimationBehavior, "loopIndex")
 $h = jh295
 jv295
@@ -2279,7 +2279,7 @@ jv295
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN105787) {
+if JR.truth(jcN106239) {
 _ = {
 ja297_0 = {
 (jh296, jv296) = JR.get_field($h, this, "timeDelayHelper")
@@ -2421,7 +2421,7 @@ jv313
 if JR.pend($h) {
 break
 }
-jcN106292 = {
+jcN106744 = {
 ja317_0 = {
 (jh314, jv314) = JR.get_field($h, this, "features")
 $h = jh314
@@ -2444,7 +2444,7 @@ jv317
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106292) {
+if JR.truth(jcN106744) {
 _ = {
 (jh318, jv318) = JR.call($h, $l_progressCanvas, "end_0", [])
 $h = jh318
@@ -2505,7 +2505,7 @@ jv325
 if JR.pend($h) {
 break
 }
-jcN106496 = {
+jcN106948 = {
 ja329_0 = {
 (jh326, jv326) = JR.get_field($h, this, "features")
 $h = jh326
@@ -2528,7 +2528,7 @@ jv329
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106496) {
+if JR.truth(jcN106948) {
 _ = {
 ja331_0 = {
 (jh330, jv330) = JR.call_static($h, "OpenGLThreadUtil", "getInstance_0", [])
@@ -2543,7 +2543,7 @@ if JR.pend($h) {
 break
 }
 }
-jcN106584 = (if JR.truth({
+jcN107036 = (if JR.truth({
 ja335_0 = {
 (jh332, jv332) = JR.get_field($h, this, "features")
 $h = jh332
@@ -2574,10 +2574,10 @@ jv336
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN106584) {
+if JR.truth(jcN107036) {
 } else {
 while Bool.True {
-jcN106717 = {
+jcN107169 = {
 (jh337, jv337) = JR.call_inherited($h, this, "StartCanvas", "isRunning_0", [])
 $h = jh337
 jv337
@@ -2585,7 +2585,7 @@ jv337
 if JR.pend($h) {
 break
 }
-if !JR.truth(jcN106717) {
+if !JR.truth(jcN107169) {
 break
 }
 _ = {
@@ -2618,7 +2618,7 @@ if JR.pend($h) {
 break
 }
 }
-if $jj == 16458 {
+if $jj == 16592 {
 $jj = 0
 }
 if $jj != 0 {
@@ -2639,9 +2639,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN106758, jxN106758) = JR.take_exc($h)
-$h = jhN106758
-var $l_e = jxN106758
+(jhN107210, jxN107210) = JR.take_exc($h)
+$h = jhN107210
+var $l_e = jxN107210
 _ = {
 ja348_0 = {
 (jh343, jv343) = JR.get_inherited($h, this, "StartCanvas", "logUtil")
@@ -2727,7 +2727,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN107000 = (if JR.truth(((if JR.truth({
+jcN107452 = (if JR.truth(((if JR.truth({
 ja359_0 = {
 (jh356, jv356) = JR.get_field($h, this, "features")
 $h = jh356
@@ -2762,7 +2762,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN107000) {
+if JR.truth(jcN107452) {
 var $l_currentDisplayableFactory = {
 (jh361, jv361) = JR.call_static($h, "CurrentDisplayableFactory", "getInstance_0", [])
 $h = jh361
@@ -2791,9 +2791,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN107188, jxN107188) = JR.take_exc($h)
-$h = jhN107188
-var $l_e = jxN107188
+(jhN107640, jxN107640) = JR.take_exc($h)
+$h = jhN107640
+var $l_e = jxN107640
 _ = {
 ja368_0 = {
 (jh364, jv364) = JR.get_inherited($h, this, "StartCanvas", "logUtil")
@@ -2915,7 +2915,7 @@ jv383
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN107640 = {
+jcN108092 = {
 ja387_0 = {
 (jh384, jv384) = JR.get_field($h, this, "features")
 $h = jh384
@@ -2938,7 +2938,7 @@ jv387
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN107640) {
+if JR.truth(jcN108092) {
 _ = {
 (jh388, jv388) = JR.call($h, $l_progressCanvas, "start_0", [])
 $h = jh388
@@ -3005,7 +3005,7 @@ var $l_gameState = JR.arg(jargs, 0)
     jm_StartCanvas_getGameState_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getGameState_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN107906 = {
+jrN108358 = {
 ja397_0 = {
 (jh396, jv396) = JR.get_field($h, this, "gameStateFactory")
 $h = jh396
@@ -3018,13 +3018,13 @@ jv397
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN107906)
+return ($h, jrN108358)
     }
 
     jm_StartCanvas_getState_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getState_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN107970 = JR.as_i({
+jrN108422 = JR.as_i({
 (jh398, jv398) = JR.get_field($h, this, "state")
 $h = jh398
 jv398
@@ -3032,7 +3032,7 @@ jv398
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN107970)
+return ($h, jrN108422)
     }
 
     jm_StartCanvas_setState_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3072,7 +3072,7 @@ return ($h, JZ(Bool.False))
     jm_StartCanvas_getRealHighScoresPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getRealHighScoresPaintable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN108170 = {
+jrN108622 = {
 (jh402, jv402) = JR.get_field($h, this, "realHighScoresPaintable")
 $h = jh402
 jv402
@@ -3080,7 +3080,7 @@ jv402
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN108170)
+return ($h, jrN108622)
     }
 
     jm_StartCanvas_setSpecialAnimationInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3109,7 +3109,7 @@ return ($h, JNull)
     jm_StartCanvas_getSpecialAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getSpecialAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN108323 = {
+jrN108775 = {
 (jh405, jv405) = JR.get_field($h, this, "specialAnimationInterface")
 $h = jh405
 jv405
@@ -3117,7 +3117,7 @@ jv405
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN108323)
+return ($h, jrN108775)
     }
 
     jm_StartCanvas_setPaintableInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3138,7 +3138,7 @@ return ($h, JNull)
     jm_StartCanvas_getPaintableInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getPaintableInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN108441 = {
+jrN108893 = {
 (jh407, jv407) = JR.get_field($h, this, "paintableInterface")
 $h = jh407
 jv407
@@ -3146,7 +3146,7 @@ jv407
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN108441)
+return ($h, jrN108893)
     }
 
     jm_StartCanvas_setDefaultPaintableInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3167,7 +3167,7 @@ return ($h, JNull)
     jm_StartCanvas_getDefaultPaintableInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getDefaultPaintableInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN108559 = {
+jrN109011 = {
 (jh409, jv409) = JR.get_field($h, this, "defaultPaintableInterface")
 $h = jh409
 jv409
@@ -3175,13 +3175,13 @@ jv409
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN108559)
+return ($h, jrN109011)
     }
 
     jm_StartCanvas_getHighScoresFactoryInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getHighScoresFactoryInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN108604 = {
+jrN109056 = {
 (jh410, jv410) = JR.get_field($h, this, "highScoresFactoryInterface")
 $h = jh410
 jv410
@@ -3189,7 +3189,7 @@ jv410
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN108604)
+return ($h, jrN109056)
     }
 
     jm_StartCanvas_setMenuInputProcessor_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3210,7 +3210,7 @@ return ($h, JNull)
     jm_StartCanvas_getMenuInputProcessor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getMenuInputProcessor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN108722 = {
+jrN109174 = {
 (jh412, jv412) = JR.get_field($h, this, "menuInputProcessor")
 $h = jh412
 jv412
@@ -3218,13 +3218,13 @@ jv412
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN108722)
+return ($h, jrN109174)
     }
 
     jm_StartCanvas_getMenuForm_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getMenuForm_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN108767 = {
+jrN109219 = {
 (jh413, jv413) = JR.get_field($h, this, "menuForm")
 $h = jh413
 jv413
@@ -3232,7 +3232,7 @@ jv413
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN108767)
+return ($h, jrN109219)
     }
 
     jm_StartCanvas_setMenuForm_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3253,7 +3253,7 @@ return ($h, JNull)
     jm_StartCanvas_isInitialized_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_isInitialized_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN108893 = {
+jrN109345 = {
 (jh415, jv415) = JR.get_field($h, this, "initialized")
 $h = jh415
 jv415
@@ -3261,13 +3261,13 @@ jv415
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN108893)
+return ($h, jrN109345)
     }
 
     jm_StartCanvas_getOverlayPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getOverlayPaintable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN108949 = {
+jrN109401 = {
 (jh416, jv416) = JR.get_field($h, this, "overlayPaintable")
 $h = jh416
 jv416
@@ -3275,7 +3275,7 @@ jv416
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN108949)
+return ($h, jrN109401)
     }
 
     jm_StartCanvas_setBasicGameDemoPaintable_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3296,7 +3296,7 @@ return ($h, JNull)
     jm_StartCanvas_getBasicGameDemoPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getBasicGameDemoPaintable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN109067 = {
+jrN109519 = {
 (jh418, jv418) = JR.get_field($h, this, "basicGameDemoPaintable")
 $h = jh418
 jv418
@@ -3304,7 +3304,7 @@ jv418
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN109067)
+return ($h, jrN109519)
     }
 
     jm_StartCanvas_setTempWait_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3325,7 +3325,7 @@ return ($h, JNull)
     jm_StartCanvas_getTempWait_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getTempWait_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN109181 = JR.as_i({
+jrN109633 = JR.as_i({
 (jh420, jv420) = JR.get_field($h, this, "tempWait")
 $h = jh420
 jv420
@@ -3333,13 +3333,13 @@ jv420
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN109181)
+return ($h, jrN109633)
     }
 
     jm_StartCanvas_isSingleThread_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_isSingleThread_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN109222 = (if JR.truth({
+jrN109674 = (if JR.truth({
 ja422_0 = {
 (jh421, jv421) = JR.call_static($h, "OpenGLFeatureUtil", "getInstance_0", [])
 $h = jh421
@@ -3360,7 +3360,7 @@ jv423
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN109222)
+return ($h, jrN109674)
     }
 
     jm_StartCanvas_isRunningInAnotherThread_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3382,7 +3382,7 @@ jv425
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN109408 = {
+jcN109860 = {
 ja427_0 = $l_features
 ja427_2 = [{
 (jh426, jv426) = JR.get_field($h, $l_openGLFeatureFactory, "OPENGL_AS_GAME_THREAD")
@@ -3396,10 +3396,10 @@ jv427
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN109408) {
+if JR.truth(jcN109860) {
 return ($h, JZ(Bool.True))
 } else {
-jrN109451 = {
+jrN109903 = {
 (jh428, jv428) = JR.call_inherited($h, this, "StartCanvas", "isRunning_0", [])
 $h = jh428
 jv428
@@ -3407,7 +3407,7 @@ jv428
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN109451)
+return ($h, jrN109903)
 }
 ($h, JNull)
     }
@@ -3415,7 +3415,7 @@ return ($h, jrN109451)
     jm_StartCanvas_getGameInitializationInterfaceFactoryInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getGameInitializationInterfaceFactoryInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN109510 = {
+jrN109962 = {
 (jh429, jv429) = JR.get_field($h, this, "gameInitializationInterfaceFactoryInterface")
 $h = jh429
 jv429
@@ -3423,13 +3423,13 @@ jv429
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN109510)
+return ($h, jrN109962)
     }
 
     jm_StartCanvas_getTitle_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getTitle_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN109559 = {
+jrN110011 = {
 (jh430, jv430) = JR.call_super($h, "RunnableCanvas", this, "getTitle_0", [])
 $h = jh430
 jv430
@@ -3437,13 +3437,13 @@ jv430
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN109559)
+return ($h, jrN110011)
     }
 
     jm_StartCanvas_isPaused_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_isPaused_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN109619 = {
+jrN110071 = {
 (jh431, jv431) = JR.call_super($h, "RunnableCanvas", this, "isPaused_0", [])
 $h = jh431
 jv431
@@ -3451,13 +3451,13 @@ jv431
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN109619)
+return ($h, jrN110071)
     }
 
     jm_StartCanvas_getType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StartCanvas_getType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN109675 = JR.as_i({
+jrN110127 = JR.as_i({
 (jh432, jv432) = JR.call_super($h, "RunnableCanvas", this, "getType_0", [])
 $h = jh432
 jv432
@@ -3465,7 +3465,7 @@ jv432
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN109675)
+return ($h, jrN110127)
     }
 
     jinit_StartCanvas_7 : Heap, JV, List(JV) -> (Heap, JV)
@@ -3613,7 +3613,7 @@ if JR.pend($h) {
 return ($h, this)
 }
 }
-jcN98333 = {
+jcN98785 = {
 ja456_0 = {
 (jh453, jv453) = JR.call_static($h, "ChangedGameFeatureListener", "getInstance_0", [])
 $h = jh453
@@ -3636,7 +3636,7 @@ jv456
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN98333) {
+if JR.truth(jcN98785) {
 _ = {
 (jh457, jv457) = JR.call($h, this, "mediaInit_0", [])
 $h = jh457

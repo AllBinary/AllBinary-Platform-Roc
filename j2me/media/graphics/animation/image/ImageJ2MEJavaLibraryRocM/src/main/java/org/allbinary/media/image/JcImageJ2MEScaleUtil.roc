@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ImageJ2MEScaleUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageJ2MEScaleUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70192 = {
+jrN70198 = {
 (jh3, jv3) = JR.get_static($h, "ImageJ2MEScaleUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70192)
+return ($h, jrN70198)
     }
 
     jm_ImageJ2MEScaleUtil_scaleArray_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -229,9 +229,9 @@ $l_dx = JR.as_i(JR.shr((JR.mul($l_index2, $l_widthRatioFactor)), JI(3)))
 _ = {
 ja24_0 = $l_scaledData
 ja24_1 = {
-jtN71313 = $l_scaledIndex
-$l_scaledIndex = JR.dec(jtN71313)
-jtN71313
+jtN71319 = $l_scaledIndex
+$l_scaledIndex = JR.dec(jtN71319)
+jtN71319
 }
 ja24_2 = JR.as_i({
 (jh23, jv23) = JR.aget($h, $l_originalData, JR.add((JR.mul($l_sourceWidth, $l_dy)), $l_dx))

@@ -65,7 +65,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN66561 = {
+jrN66563 = {
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "cipher")
 $h = jh8
@@ -78,7 +78,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66561)
+return ($h, jrN66563)
     }
 
     jm_SecretComposite_decrypt_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -107,7 +107,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN66722 = {
+jrN66724 = {
 ja16_2 = [{
 ja15_0 = {
 (jh14, jv14) = JR.get_field($h, this, "cipher")
@@ -125,7 +125,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66722)
+return ($h, jrN66724)
     }
 
     jm_SecretComposite_mutilate_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -136,7 +136,7 @@ var $l_array = JR.arg(jargs, 0)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN67013 = JR.lt($l_index, {
+jcN67015 = JR.lt($l_index, {
 ja18_0 = {
 (jh17, jv17) = JR.get_field($h, this, "key")
 $h = jh17
@@ -149,7 +149,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN67013) {
+if !JR.truth(jcN67015) {
 break
 }
 var $l_value = JR.as_b({

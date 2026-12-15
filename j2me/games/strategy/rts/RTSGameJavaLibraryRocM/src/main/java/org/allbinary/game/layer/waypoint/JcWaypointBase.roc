@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_WaypointBase_getSound_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBase_getSound_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71923 = {
+jrN71954 = {
 (jh8, jv8) = JR.get_field($h, this, "sound")
 $h = jh8
 jv8
@@ -73,7 +73,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71923)
+return ($h, jrN71954)
     }
 
     jm_WaypointBase_setAllBinaryGameLayerManager_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -94,7 +94,7 @@ return ($h, JNull)
     jm_WaypointBase_getConnectedWaypointList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WaypointBase_getConnectedWaypointList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72063 = {
+jrN72094 = {
 (jh10, jv10) = JR.get_field($h, this, "connectedWaypointList")
 $h = jh10
 jv10
@@ -102,7 +102,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72063)
+return ($h, jrN72094)
     }
 
     jm_WaypointBase_onEvent_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -134,12 +134,12 @@ return ($h, JNull)
     jm_WaypointBase_getPathFindingInfo_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_geographicMapCellPosition = JR.arg(jargs, 0)
-jtN72225 = {
+jtN72256 = {
 (jh14, jv14) = JR.new($h, "RuntimeException", [])
 $h = jh14
 jv14
 }
-$h = JR.throw($h, jtN72225)
+$h = JR.throw($h, jtN72256)
 return ($h, JNull)
     }
 
@@ -149,12 +149,12 @@ var $h = jh0
 var $l_geographicMapCellPosition = JR.arg(jargs, 0)
 var $l_pathFindingInfo = JR.arg(jargs, 1)
 var $l_multipassState = JR.arg(jargs, 2)
-jtN72309 = {
+jtN72340 = {
 (jh15, jv15) = JR.new($h, "RuntimeException", [])
 $h = jh15
 jv15
 }
-$h = JR.throw($h, jtN72309)
+$h = JR.throw($h, jtN72340)
 return ($h, JNull)
     }
 
@@ -162,12 +162,12 @@ return ($h, JNull)
     jm_WaypointBase_getPathsListRunnable_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_geographicMapCellPosition = JR.arg(jargs, 0)
-jtN72441 = {
+jtN72472 = {
 (jh16, jv16) = JR.new($h, "RuntimeException", [])
 $h = jh16
 jv16
 }
-$h = JR.throw($h, jtN72441)
+$h = JR.throw($h, jtN72472)
 return ($h, JNull)
     }
 
@@ -175,12 +175,12 @@ return ($h, JNull)
     jm_WaypointBase_getPathsListFromCacheOnly_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_geographicMapCellPosition = JR.arg(jargs, 0)
-jtN72525 = {
+jtN72556 = {
 (jh17, jv17) = JR.new($h, "RuntimeException", [])
 $h = jh17
 jv17
 }
-$h = JR.throw($h, jtN72525)
+$h = JR.throw($h, jtN72556)
 return ($h, JNull)
     }
 

@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_InputProbability_getLikelyhoodIntegerArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InputProbability_getLikelyhoodIntegerArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68218 = {
+jrN68224 = {
 (jh4, jv4) = JR.get_field($h, this, "likelyhoodIntegerArray")
 $h = jh4
 jv4
@@ -47,13 +47,13 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68218)
+return ($h, jrN68224)
     }
 
     jm_InputProbability_getRepeatLikelyhoodIntegerArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InputProbability_getRepeatLikelyhoodIntegerArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68273 = {
+jrN68279 = {
 (jh5, jv5) = JR.get_field($h, this, "repeatLikelyhoodIntegerArray")
 $h = jh5
 jv5
@@ -61,13 +61,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68273)
+return ($h, jrN68279)
     }
 
     jm_InputProbability_getMax_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InputProbability_getMax_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68323 = JR.as_i({
+jrN68329 = JR.as_i({
 (jh6, jv6) = JR.get_field($h, this, "max")
 $h = jh6
 jv6
@@ -75,13 +75,13 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68323)
+return ($h, jrN68329)
     }
 
     jm_InputProbability_getTimeDelayHelper_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InputProbability_getTimeDelayHelper_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68364 = {
+jrN68370 = {
 (jh7, jv7) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh7
 jv7
@@ -89,7 +89,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68364)
+return ($h, jrN68370)
     }
 
     jm_InputProbability_toHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)

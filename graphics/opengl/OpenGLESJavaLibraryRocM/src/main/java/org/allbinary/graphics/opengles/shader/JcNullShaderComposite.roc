@@ -82,7 +82,7 @@ return ($h, JNull)
     jm_NullShaderComposite_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullShaderComposite_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69677 = {
+jrN69679 = {
 (jh14, jv14) = JR.get_static($h, "NullShaderComposite", "instance")
 $h = jh14
 jv14
@@ -90,7 +90,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69677)
+return ($h, jrN69679)
     }
 
     jinit_NullShaderComposite_8 : Heap, JV, List(JV) -> (Heap, JV)

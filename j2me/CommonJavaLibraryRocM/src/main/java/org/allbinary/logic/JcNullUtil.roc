@@ -169,7 +169,7 @@ return ($h, JNull)
     jm_NullUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66424 = {
+jrN66426 = {
 (jh24, jv24) = JR.get_static($h, "NullUtil", "instance")
 $h = jh24
 jv24
@@ -177,7 +177,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66424)
+return ($h, jrN66426)
     }
 
     jinit_NullUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

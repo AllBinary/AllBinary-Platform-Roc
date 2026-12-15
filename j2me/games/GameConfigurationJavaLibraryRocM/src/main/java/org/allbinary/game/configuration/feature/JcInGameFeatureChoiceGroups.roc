@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_InGameFeatureChoiceGroups_getExclusiveInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InGameFeatureChoiceGroups_getExclusiveInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67848 = {
+jrN67854 = {
 (jh8, jv8) = JR.get_static($h, "InGameFeatureChoiceGroups", "gameFeatureChoiceGroupsExclusive")
 $h = jh8
 jv8
@@ -73,13 +73,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67848)
+return ($h, jrN67854)
     }
 
     jm_InGameFeatureChoiceGroups_getMultipleInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InGameFeatureChoiceGroups_getMultipleInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67902 = {
+jrN67908 = {
 (jh9, jv9) = JR.get_static($h, "InGameFeatureChoiceGroups", "gameFeatureChoiceGroupsMultiple")
 $h = jh9
 jv9
@@ -87,13 +87,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67902)
+return ($h, jrN67908)
     }
 
     jm_InGameFeatureChoiceGroups_get_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InGameFeatureChoiceGroups_get_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67956 = {
+jrN67962 = {
 (jh10, jv10) = JR.get_field($h, this, "hashtable")
 $h = jh10
 jv10
@@ -101,7 +101,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67956)
+return ($h, jrN67962)
     }
 
     jm_InGameFeatureChoiceGroups_add_2 : Heap, JV, List(JV) -> (Heap, JV)

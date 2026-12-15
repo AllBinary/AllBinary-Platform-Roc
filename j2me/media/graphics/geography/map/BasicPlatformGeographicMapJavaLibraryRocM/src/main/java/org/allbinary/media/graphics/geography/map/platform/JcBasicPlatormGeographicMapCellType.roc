@@ -64,7 +64,7 @@ return ($h, $l_basicPlatormGeographicMapCellType)
     jm_BasicPlatormGeographicMapCellType_isType_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_type = JR.arg(jargs, 0)
-jrN67524 = {
+jrN67525 = {
 ja7_2 = [{
 (jh6, jv6) = JR.call($h, $l_type, "getType_0", [])
 $h = jh6
@@ -77,7 +77,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67524)
+return ($h, jrN67525)
     }
 
     jm_BasicPlatormGeographicMapCellType_hasType_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -104,7 +104,7 @@ while Bool.True {
 if !JR.truth(JR.lt($l_index, $l_size)) {
 break
 }
-jcN67665 = JR.eq({
+jcN67666 = JR.eq({
 ja11_0 = {
 (jh10, jv10) = JR.get_field($h, this, "types")
 $h = jh10
@@ -117,7 +117,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67665) {
+if JR.truth(jcN67666) {
 return ($h, JZ(Bool.True))
 }
 $l_index = JR.inc($l_index)

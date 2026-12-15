@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_FullScreenUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FullScreenUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN75268 = {
+jrN75281 = {
 (jh3, jv3) = JR.get_static($h, "FullScreenUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75268)
+return ($h, jrN75281)
     }
 
     jm_FullScreenUtil_initOnRun_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -91,7 +91,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75606 = {
+jcN75619 = {
 ja9_0 = $l_features
 ja9_2 = [{
 (jh8, jv8) = JR.get_field($h, $l_mainFeatureFactory, "FULL_SCREEN")
@@ -105,7 +105,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75606) {
+if JR.truth(jcN75619) {
 _ = {
 (jh10, jv10) = JR.call($h, $l_fullScreenInterface, "setFullScreenMode_1", [JZ(Bool.True)])
 $h = jh10
@@ -147,7 +147,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75855 = JR.ne({
+jcN75868 = JR.ne({
 ja15_0 = $l_features
 ja15_2 = [{
 (jh14, jv14) = JR.get_field($h, $l_mainFeatureFactory, "FULL_SCREEN")
@@ -161,7 +161,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75855) {
+if JR.truth(jcN75868) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -171,7 +171,7 @@ return ($h, JZ(Bool.False))
     jm_FullScreenUtil_isScreenChangeCanvas_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_fullScreenInterface = JR.arg(jargs, 0)
-jrN75976 = {
+jrN75989 = {
 ja17_2 = [{
 (jh16, jv16) = JR.call($h, $l_fullScreenInterface, "isFullScreenMode_0", [])
 $h = jh16
@@ -184,7 +184,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75976)
+return ($h, jrN75989)
     }
 
     jinit_FullScreenUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

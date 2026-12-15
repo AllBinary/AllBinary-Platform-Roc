@@ -69,7 +69,7 @@ return ($h, JNull)
     jm_GeographicMapCellPositionEvent_getGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPositionEvent_getGeographicMapCellPosition_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67177 = {
+jrN67180 = {
 (jh6, jv6) = JR.get_field($h, this, "geographicMapCellPosition")
 $h = jh6
 jv6
@@ -77,7 +77,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67177)
+return ($h, jrN67180)
     }
 
     jm_GeographicMapCellPositionEvent_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -131,7 +131,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67395 = {
+jrN67398 = {
 (jh14, jv14) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh14
 jv14
@@ -139,7 +139,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67395)
+return ($h, jrN67398)
     }
 
     jinit_GeographicMapCellPositionEvent_2 : Heap, JV, List(JV) -> (Heap, JV)

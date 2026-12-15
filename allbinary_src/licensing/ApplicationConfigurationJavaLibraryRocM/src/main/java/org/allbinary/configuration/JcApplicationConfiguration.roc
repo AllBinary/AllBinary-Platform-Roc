@@ -84,7 +84,7 @@ return ($h, JNull)
     jm_ApplicationConfiguration_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ApplicationConfiguration_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN71784 = JR.eq({
+jcN71796 = JR.eq({
 (jh10, jv10) = JR.get_static($h, "ApplicationConfiguration", "instance")
 $h = jh10
 jv10
@@ -101,7 +101,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71784) {
+if JR.truth(jcN71796) {
 _ = {
 ja14_2 = {
 (jh13, jv13) = JR.new($h, "ApplicationConfiguration", [])
@@ -116,7 +116,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN71877 = {
+jrN71889 = {
 (jh15, jv15) = JR.get_static($h, "ApplicationConfiguration", "instance")
 $h = jh15
 jv15
@@ -124,7 +124,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71877)
+return ($h, jrN71889)
     }
 
     jm_ApplicationConfiguration_read_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -197,12 +197,12 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN72623 = {
+jtN72635 = {
 (jh25, jv25) = JR.new($h, "Exception", [JR.s("Invalid FullScreen ActivityConfiguration")])
 $h = jh25
 jv25
 }
-$h = JR.throw($h, jtN72623)
+$h = JR.throw($h, jtN72635)
 return ($h, JNull)
 }
 }
@@ -234,12 +234,12 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN72799 = {
+jtN72811 = {
 (jh29, jv29) = JR.new($h, "Exception", [JR.s("Invalid ProgressBarView ActivityConfiguration")])
 $h = jh29
 jv29
 }
-$h = JR.throw($h, jtN72799)
+$h = JR.throw($h, jtN72811)
 return ($h, JNull)
 }
 }
@@ -271,12 +271,12 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN72975 = {
+jtN72987 = {
 (jh33, jv33) = JR.new($h, "Exception", [JR.s("Invalid ShowTitleBar ActivityConfiguration")])
 $h = jh33
 jv33
 }
-$h = JR.throw($h, jtN72975)
+$h = JR.throw($h, jtN72987)
 return ($h, JNull)
 }
 }
@@ -384,7 +384,7 @@ if JR.pend($h) {
 break
 }
 $l_closeable = $l_dataOutputStream
-jcN73527 = {
+jcN73539 = {
 (jh49, jv49) = JR.call($h, this, "isFullscreen_0", [])
 $h = jh49
 jv49
@@ -392,7 +392,7 @@ jv49
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN73527) {
+if JR.truth(jcN73539) {
 _ = {
 (jh50, jv50) = JR.call($h, $l_dataOutputStream, "writeInt_1", [JI(1)])
 $h = jh50
@@ -411,7 +411,7 @@ if JR.pend($h) {
 break
 }
 }
-jcN73610 = {
+jcN73622 = {
 (jh52, jv52) = JR.call($h, this, "isProgressBarView_0", [])
 $h = jh52
 jv52
@@ -419,7 +419,7 @@ jv52
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN73610) {
+if JR.truth(jcN73622) {
 _ = {
 (jh53, jv53) = JR.call($h, $l_dataOutputStream, "writeInt_1", [JI(1)])
 $h = jh53
@@ -438,7 +438,7 @@ if JR.pend($h) {
 break
 }
 }
-jcN73693 = {
+jcN73705 = {
 (jh55, jv55) = JR.call($h, this, "isShowTitleBar_0", [])
 $h = jh55
 jv55
@@ -446,7 +446,7 @@ jv55
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN73693) {
+if JR.truth(jcN73705) {
 _ = {
 (jh56, jv56) = JR.call($h, $l_dataOutputStream, "writeInt_1", [JI(1)])
 $h = jh56
@@ -476,15 +476,15 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN73800, jxN73800) = JR.take_exc($h)
-$h = jhN73800
-var $l_e = jxN73800
-jtN73808 = $l_e
-$h = JR.throw($h, jtN73808)
+(jhN73812, jxN73812) = JR.take_exc($h)
+$h = jhN73812
+var $l_e = jxN73812
+jtN73820 = $l_e
+$h = JR.throw($h, jtN73820)
 return ($h, JNull)
 }
-(jhN73196, jvN73196) = JR.take_exc($h)
-$h = jhN73196
+(jhN73208, jvN73208) = JR.take_exc($h)
+$h = jhN73208
 _ = {
 _ = {
 ja60_0 = {
@@ -501,7 +501,7 @@ return ($h, JNull)
 }
 {}
 }
-$h = JR.restore_exc($h, jvN73196)
+$h = JR.restore_exc($h, jvN73208)
 if JR.pend($h) {
 return ($h, JNull)
 }
@@ -512,7 +512,7 @@ return ($h, JNull)
     jm_ApplicationConfiguration_update_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameFeature = JR.arg(jargs, 0)
-jcN73878 = JR.eq($l_gameFeature, {
+jcN73890 = JR.eq($l_gameFeature, {
 ja62_0 = {
 (jh61, jv61) = JR.call_static($h, "MainFeatureFactory", "getInstance_0", [])
 $h = jh61
@@ -525,7 +525,7 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73878) {
+if JR.truth(jcN73890) {
 var $l_features = {
 (jh63, jv63) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh63
@@ -534,7 +534,7 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73973 = {
+jcN73985 = {
 (jh64, jv64) = JR.call($h, $l_features, "isFeature_1", [$l_gameFeature])
 $h = jh64
 jv64
@@ -542,8 +542,8 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73973) {
-jcN74074 = JR.not({
+if JR.truth(jcN73985) {
+jcN74086 = JR.not({
 (jh65, jv65) = JR.call($h, this, "isFullscreen_0", [])
 $h = jh65
 jv65
@@ -551,7 +551,7 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74074) {
+if JR.truth(jcN74086) {
 _ = {
 (jh66, jv66) = JR.call($h, this, "setFullscreen_1", [JZ(Bool.True)])
 $h = jh66
@@ -570,7 +570,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN74008 = {
+jcN74020 = {
 (jh68, jv68) = JR.call($h, this, "isFullscreen_0", [])
 $h = jh68
 jv68
@@ -578,7 +578,7 @@ jv68
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74008) {
+if JR.truth(jcN74020) {
 _ = {
 (jh69, jv69) = JR.call($h, this, "setFullscreen_1", [JZ(Bool.False)])
 $h = jh69
@@ -619,7 +619,7 @@ return ($h, JNull)
     jm_ApplicationConfiguration_isFullscreen_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ApplicationConfiguration_isFullscreen_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74283 = {
+jrN74295 = {
 (jh72, jv72) = JR.get_field($h, this, "fullscreen")
 $h = jh72
 jv72
@@ -627,7 +627,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74283)
+return ($h, jrN74295)
     }
 
     jm_ApplicationConfiguration_setShowTitleBar_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -648,7 +648,7 @@ return ($h, JNull)
     jm_ApplicationConfiguration_isShowTitleBar_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ApplicationConfiguration_isShowTitleBar_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74400 = {
+jrN74412 = {
 (jh74, jv74) = JR.get_field($h, this, "showTitleBar")
 $h = jh74
 jv74
@@ -656,7 +656,7 @@ jv74
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74400)
+return ($h, jrN74412)
     }
 
     jm_ApplicationConfiguration_setProgressBarView_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -677,7 +677,7 @@ return ($h, JNull)
     jm_ApplicationConfiguration_isProgressBarView_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ApplicationConfiguration_isProgressBarView_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74517 = {
+jrN74529 = {
 (jh76, jv76) = JR.get_field($h, this, "progressBarView")
 $h = jh76
 jv76
@@ -685,7 +685,7 @@ jv76
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74517)
+return ($h, jrN74529)
     }
 
     jm_ApplicationConfiguration_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -765,7 +765,7 @@ jv86
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN74787 = {
+jrN74799 = {
 (jh87, jv87) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh87
 jv87
@@ -773,7 +773,7 @@ jv87
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74787)
+return ($h, jrN74799)
     }
 
     jinit_ApplicationConfiguration_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -797,7 +797,7 @@ if JR.pend($h) {
 return ($h, this)
 }
 while Bool.True {
-jcN72083 = {
+jcN72095 = {
 ja92_0 = {
 (jh90, jv90) = JR.call_static($h, "FileFactory", "getInstance_0", [])
 $h = jh90
@@ -815,7 +815,7 @@ jv92
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN72083) {
+if JR.truth(jcN72095) {
 _ = {
 (jh93, jv93) = JR.call($h, this, "read_0", [])
 $h = jh93
@@ -837,9 +837,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN72173, jxN72173) = JR.take_exc($h)
-$h = jhN72173
-var $l_e = jxN72173
+(jhN72185, jxN72185) = JR.take_exc($h)
+$h = jhN72185
+var $l_e = jxN72185
 var $l_commonStrings = {
 (jh95, jv95) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh95

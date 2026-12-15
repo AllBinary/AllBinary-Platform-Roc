@@ -49,7 +49,7 @@ var $h = jh0
 var $h = jh0
 var $jj = 0
 while Bool.True {
-jcN68069 = JR.ge({
+jcN68072 = JR.ge({
 (jh5, jv5) = JR.get_inherited($h, this, "KeylessBasicArrayListCache", "index")
 $h = jh5
 jv5
@@ -66,7 +66,7 @@ jv7
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN68069) {
+if JR.truth(jcN68072) {
 _ = {
 (jh8, jv8) = JR.call_inherited($h, this, "KeylessBasicArrayListCache", "addDefault_0", [])
 $h = jh8
@@ -78,17 +78,17 @@ break
 }
 var $l_list = {
 ja11_3 = [{
-jtN68163 = {
+jtN68166 = {
 (jh9, jv9) = JR.get_inherited($h, this, "KeylessBasicArrayListCache", "index")
 $h = jh9
 jv9
 }
 _ = {
-(jh10, jv10) = JR.set_inherited($h, this, "KeylessBasicArrayListCache", "index", JR.inc(jtN68163))
+(jh10, jv10) = JR.set_inherited($h, this, "KeylessBasicArrayListCache", "index", JR.inc(jtN68166))
 $h = jh10
 jv10
 }
-jtN68163
+jtN68166
 }]
 (jh11, jv11) = JR.call_inherited($h, this, "KeylessBasicArrayListCache", "getAt_1", ja11_3)
 $h = jh11
@@ -101,9 +101,9 @@ return ($h, $l_list)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN68222, jxN68222) = JR.take_exc($h)
-$h = jhN68222
-var $l_e = jxN68222
+(jhN68225, jxN68225) = JR.take_exc($h)
+$h = jhN68225
+var $l_e = jxN68225
 _ = {
 ja17_0 = {
 (jh12, jv12) = JR.get_field($h, this, "logUtil")
@@ -136,7 +136,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN68305 = {
+jrN68308 = {
 ja19_0 = {
 (jh18, jv18) = JR.get_field($h, this, "basicArrayListUtil")
 $h = jh18
@@ -149,7 +149,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68305)
+return ($h, jrN68308)
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -330,7 +330,7 @@ $jj = 0
 }
 {}
 }
-jrN69044 = {
+jrN69047 = {
 (jh40, jv40) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh40
 jv40
@@ -338,7 +338,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69044)
+return ($h, jrN69047)
     }
 
     jinit_KeylessBasicArrayListCache_0 : Heap, JV, List(JV) -> (Heap, JV)

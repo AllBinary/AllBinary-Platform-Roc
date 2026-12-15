@@ -51,7 +51,7 @@ return ($h, JNull)
     jm_DemoGameMidletEvent_getDemoGameMidletState_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DemoGameMidletEvent_getDemoGameMidletState_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66389 = {
+jrN66390 = {
 (jh3, jv3) = JR.get_field($h, this, "demoGameMidletState")
 $h = jh3
 jv3
@@ -59,7 +59,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66389)
+return ($h, jrN66390)
     }
 
     jinit_DemoGameMidletEvent_2 : Heap, JV, List(JV) -> (Heap, JV)

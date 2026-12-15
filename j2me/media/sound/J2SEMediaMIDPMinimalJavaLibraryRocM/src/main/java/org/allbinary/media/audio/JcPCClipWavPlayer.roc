@@ -104,7 +104,7 @@ return ($h, JNull)
     jm_PCClipWavPlayer_getContentType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PCClipWavPlayer_getContentType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN83776 = {
+jrN83861 = {
 ja13_0 = {
 (jh12, jv12) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh12
@@ -117,7 +117,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN83776)
+return ($h, jrN83861)
     }
 
     jm_PCClipWavPlayer_start_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -290,7 +290,7 @@ return ($h, JNull)
     jm_PCClipWavPlayer_getControl_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_controlType = JR.arg(jargs, 0)
-jrN84762 = {
+jrN84847 = {
 (jh34, jv34) = JR.new($h, "NullControl", [])
 $h = jh34
 jv34
@@ -298,13 +298,13 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84762)
+return ($h, jrN84847)
     }
 
     jm_PCClipWavPlayer_getControls_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PCClipWavPlayer_getControls_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84839 = {
+jrN84924 = {
 (jh35, jv35) = JR.new_array($h, "L", 1, [JI(0)])
 $h = jh35
 jv35
@@ -312,7 +312,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84839)
+return ($h, jrN84924)
     }
 
     jm_PCClipWavPlayer_setVolume_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -362,7 +362,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN85127 = JR.as_f(JR.to_f({
+jrN85212 = JR.as_f(JR.to_f({
 ja44_2 = [JF(10.0), {
 ja43_0 = {
 (jh42, jv42) = JR.call($h, $l_masterGainFloatControl, "getValue_0", [])
@@ -380,7 +380,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85127)
+return ($h, jrN85212)
     }
 
     jm_PCClipWavPlayer_setVolumeF_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -392,7 +392,7 @@ JZ(Bool.True)
 } else {
 JR.gt($l_volume, JF(1.0))
 })) {
-jtN85260 = {
+jtN85345 = {
 ja46_1 = [{
 (jh45, jv45) = JR.concat($h, JR.s("Volume: "), $l_volume)
 $h = jh45
@@ -402,7 +402,7 @@ jv45
 $h = jh46
 jv46
 }
-$h = JR.throw($h, jtN85260)
+$h = JR.throw($h, jtN85345)
 return ($h, JNull)
 }
 var $l_masterGainFloatControl = {
@@ -448,7 +448,7 @@ return ($h, JNull)
     jm_PCClipWavPlayer_getDuration_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PCClipWavPlayer_getDuration_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN85506 = JR.as_j({
+jrN85591 = JR.as_j({
 ja55_0 = {
 ja54_0 = {
 (jh53, jv53) = JR.get_field($h, this, "clip")
@@ -466,7 +466,7 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85506)
+return ($h, jrN85591)
     }
 
     jm_PCClipWavPlayer_update_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -474,7 +474,7 @@ return ($h, jrN85506)
 var $h = jh0
 var $jj = 0
 var $l_event = JR.arg(jargs, 0)
-jcN85575 = {
+jcN85660 = {
 ja59_0 = {
 (jh56, jv56) = JR.call($h, $l_event, "getType_0", [])
 $h = jh56
@@ -497,7 +497,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85575) {
+if JR.truth(jcN85660) {
 var $l_size = JR.as_i({
 ja61_0 = {
 (jh60, jv60) = JR.get_inherited($h, this, "PCClipWavPlayer", "listenersList")
@@ -546,7 +546,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 7672 {
+if $jj == 7696 {
 $jj = 0
 }
 {}
@@ -656,20 +656,20 @@ jv80
 if JR.pend($h) {
 break
 }
-jtN83207 = {
+jtN83292 = {
 (jh81, jv81) = JR.new($h, "RuntimeException", [])
 $h = jh81
 jv81
 }
-$h = JR.throw($h, jtN83207)
+$h = JR.throw($h, jtN83292)
 break
 }
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN83230, jxN83230) = JR.take_exc($h)
-$h = jhN83230
-var $l_e = jxN83230
+(jhN83315, jxN83315) = JR.take_exc($h)
+$h = jhN83315
+var $l_e = jxN83315
 _ = {
 ja87_0 = {
 (jh82, jv82) = JR.get_field($h, this, "logUtil")
@@ -760,9 +760,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN83506, jxN83506) = JR.take_exc($h)
-$h = jhN83506
-var $l_e = jxN83506
+(jhN83591, jxN83591) = JR.take_exc($h)
+$h = jhN83591
+var $l_e = jxN83591
 _ = {
 ja96_2 = [{
 ja93_0 = {
@@ -851,9 +851,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN83918, jxN83918) = JR.take_exc($h)
-$h = jhN83918
-var $l_e = jxN83918
+(jhN84003, jxN84003) = JR.take_exc($h)
+$h = jhN84003
+var $l_e = jxN84003
 _ = {
 ja105_2 = [{
 ja102_0 = {
@@ -942,9 +942,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN84500, jxN84500) = JR.take_exc($h)
-$h = jhN84500
-var $l_e = jxN84500
+(jhN84585, jxN84585) = JR.take_exc($h)
+$h = jhN84585
+var $l_e = jxN84585
 _ = {
 ja114_2 = [{
 ja111_0 = {

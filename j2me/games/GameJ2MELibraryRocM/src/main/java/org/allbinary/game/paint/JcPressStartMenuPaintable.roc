@@ -184,7 +184,7 @@ return ($h, JNull)
     jm_PressStartMenuPaintable_paint_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_graphics = JR.arg(jargs, 0)
-jcN70655 = {
+jcN70660 = {
 ja26_0 = {
 (jh25, jv25) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh25
@@ -197,8 +197,8 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70655) {
-jcN70682 = {
+if JR.truth(jcN70660) {
+jcN70687 = {
 (jh27, jv27) = JR.call($h, this, "isFlash_0", [])
 $h = jh27
 jv27
@@ -206,7 +206,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70682) {
+if JR.truth(jcN70687) {
 _ = {
 (jh28, jv28) = JR.call($h, this, "setFlash_1", [JZ(Bool.False)])
 $h = jh28
@@ -226,7 +226,7 @@ return ($h, JNull)
 }
 }
 }
-jcN70758 = {
+jcN70763 = {
 (jh30, jv30) = JR.call($h, this, "isFlash_0", [])
 $h = jh30
 jv30
@@ -234,7 +234,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70758) {
+if JR.truth(jcN70763) {
 _ = {
 ja32_0 = {
 (jh31, jv31) = JR.get_field($h, this, "myFontProcessor")
@@ -314,7 +314,7 @@ return ($h, JNull)
     jm_PressStartMenuPaintable_isFlash_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PressStartMenuPaintable_isFlash_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71042 = {
+jrN71047 = {
 (jh43, jv43) = JR.get_field($h, this, "flash")
 $h = jh43
 jv43
@@ -322,7 +322,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71042)
+return ($h, jrN71047)
     }
 
     jinit_PressStartMenuPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -344,7 +344,7 @@ jv45
 if JR.pend($h) {
 return ($h, this)
 }
-jcN70057 = {
+jcN70062 = {
 ja47_0 = {
 (jh46, jv46) = JR.call_static($h, "TouchScreenFactory", "getInstance_0", [])
 $h = jh46
@@ -357,7 +357,7 @@ jv47
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN70057) {
+if JR.truth(jcN70062) {
 _ = {
 ja49_2 = {
 (jh48, jv48) = JR.get_field($h, this, "PRESS_START")
@@ -372,7 +372,7 @@ if JR.pend($h) {
 return ($h, this)
 }
 } else {
-jcN70084 = {
+jcN70089 = {
 (jh50, jv50) = JR.call_static($h, "AppletUtil", "isAppletLoader_1", [this])
 $h = jh50
 jv50
@@ -380,7 +380,7 @@ jv50
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN70084) {
+if JR.truth(jcN70089) {
 _ = {
 ja52_2 = {
 (jh51, jv51) = JR.get_field($h, this, "KEY_START")

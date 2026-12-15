@@ -65,7 +65,7 @@ return ($h, JNull)
     jm_Features_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Features_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN69552 = JR.eq({
+jcN69563 = JR.eq({
 (jh8, jv8) = JR.get_static($h, "Features", "SINGLETON")
 $h = jh8
 jv8
@@ -82,7 +82,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69552) {
+if JR.truth(jcN69563) {
 _ = {
 ja12_2 = {
 (jh11, jv11) = JR.new($h, "Features", [])
@@ -97,7 +97,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN69645 = {
+jrN69656 = {
 (jh13, jv13) = JR.get_static($h, "Features", "SINGLETON")
 $h = jh13
 jv13
@@ -105,7 +105,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69645)
+return ($h, jrN69656)
     }
 
     jm_Features_addDefault_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -120,7 +120,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70010 = JR.not({
+jcN70021 = JR.not({
 ja16_0 = {
 (jh15, jv15) = JR.get_field($h, this, "defaultList")
 $h = jh15
@@ -133,7 +133,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70010) {
+if JR.truth(jcN70021) {
 _ = {
 ja18_0 = {
 (jh17, jv17) = JR.get_field($h, this, "defaultList")
@@ -155,7 +155,7 @@ return ($h, JNull)
     jm_Features_add_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameFeature = JR.arg(jargs, 0)
-jcN70157 = JR.not({
+jcN70168 = JR.not({
 ja20_0 = {
 (jh19, jv19) = JR.get_field($h, this, "list")
 $h = jh19
@@ -168,7 +168,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70157) {
+if JR.truth(jcN70168) {
 _ = {
 ja31_0 = {
 (jh21, jv21) = JR.get_field($h, this, "logUtil")
@@ -346,7 +346,7 @@ return ($h, JNull)
     jm_Features_remove_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameFeature = JR.arg(jargs, 0)
-jcN70746 = {
+jcN70757 = {
 ja51_0 = {
 (jh50, jv50) = JR.get_field($h, this, "list")
 $h = jh50
@@ -359,7 +359,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70746) {
+if JR.truth(jcN70757) {
 _ = {
 ja57_0 = {
 (jh52, jv52) = JR.get_field($h, this, "logUtil")
@@ -586,7 +586,7 @@ jv85
 if JR.pend($h) {
 break
 }
-jcN71559 = {
+jcN71570 = {
 (jh86, jv86) = JR.call($h, $l_operatingSystemInterface, "isOverScan_0", [])
 $h = jh86
 jv86
@@ -594,7 +594,7 @@ jv86
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN71559) {
+if JR.truth(jcN71570) {
 _ = {
 ja88_2 = [{
 (jh87, jv87) = JR.get_field($h, $l_sensorFeatureFactory, "NO_ORIENTATION")
@@ -701,9 +701,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71859, jxN71859) = JR.take_exc($h)
-$h = jhN71859
-var $l_e = jxN71859
+(jhN71870, jxN71870) = JR.take_exc($h)
+$h = jhN71870
+var $l_e = jxN71870
 _ = {
 ja107_2 = [{
 ja104_0 = {
@@ -742,7 +742,7 @@ return ($h, JNull)
     jm_Features_isDefault_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameFeature = JR.arg(jargs, 0)
-jrN71996 = {
+jrN72007 = {
 ja109_0 = {
 (jh108, jv108) = JR.get_field($h, this, "defaultList")
 $h = jh108
@@ -755,14 +755,14 @@ jv109
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71996)
+return ($h, jrN72007)
     }
 
     jm_Features_isFeature_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Features_isFeature_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameFeature = JR.arg(jargs, 0)
-jrN72087 = {
+jrN72098 = {
 ja111_0 = {
 (jh110, jv110) = JR.get_field($h, this, "list")
 $h = jh110
@@ -775,14 +775,14 @@ jv111
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72087)
+return ($h, jrN72098)
     }
 
     jm_Features_toggle_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Features_toggle_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gameFeature = JR.arg(jargs, 0)
-jcN72174 = {
+jcN72185 = {
 (jh112, jv112) = JR.call($h, this, "isFeature_1", [$l_gameFeature])
 $h = jh112
 jv112
@@ -790,7 +790,7 @@ jv112
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72174) {
+if JR.truth(jcN72185) {
 _ = {
 (jh113, jv113) = JR.call($h, this, "remove_1", [$l_gameFeature])
 $h = jh113

@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_AllBinaryRenderer_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryRenderer_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67885 = {
+jrN67886 = {
 (jh3, jv3) = JR.get_static($h, "AllBinaryRenderer", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67885)
+return ($h, jrN67886)
     }
 
     jm_AllBinaryRenderer_setRunnable_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -150,7 +150,7 @@ return ($h, JNull)
 }
 $l_index2 = JR.cast_like($l_index2, JR.add($l_index2, JI(7)))
 }
-if $jj == 784 {
+if $jj == 794 {
 $jj = 0
 }
 if $jj != 0 {
@@ -160,7 +160,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 778 {
+if $jj == 788 {
 $jj = 0
 }
 {}

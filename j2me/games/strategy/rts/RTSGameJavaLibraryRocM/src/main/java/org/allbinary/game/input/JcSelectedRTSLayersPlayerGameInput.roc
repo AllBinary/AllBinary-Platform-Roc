@@ -215,7 +215,7 @@ return ($h, JNull)
     jm_SelectedRTSLayersPlayerGameInput_isSelected_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_rtsLayer = JR.arg(jargs, 0)
-jcN90644 = {
+jcN90799 = {
 ja33_0 = {
 (jh32, jv32) = JR.get_field($h, this, "selectedRTSLayersList")
 $h = jh32
@@ -228,7 +228,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90644) {
+if JR.truth(jcN90799) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -272,7 +272,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN90858 = {
+jcN91013 = {
 (jh38, jv38) = JR.call($h, $l_rtsLayer, "isUpgradeable_0", [])
 $h = jh38
 jv38
@@ -280,7 +280,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90858) {
+if JR.truth(jcN91013) {
 var $l_capital = {
 ja40_0 = {
 (jh39, jv39) = JR.get_field($h, this, "rtsPlayerLayerInterface")
@@ -302,7 +302,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN90967 = JR.le($l_upgradeCost, {
+jcN91122 = JR.le($l_upgradeCost, {
 (jh42, jv42) = JR.call($h, $l_capital, "getTotalMoney_0", [])
 $h = jh42
 jv42
@@ -310,7 +310,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90967) {
+if JR.truth(jcN91122) {
 $l_anyChanged = JZ(Bool.True)
 _ = {
 ja45_0 = {
@@ -346,7 +346,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN91248 = JR.not({
+jcN91403 = JR.not({
 ja49_0 = {
 (jh48, jv48) = JR.get_field($h, this, "rtsPlayerLayerInterface")
 $h = jh48
@@ -359,7 +359,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN91248) {
+if JR.truth(jcN91403) {
 _ = {
 ja52_0 = {
 (jh50, jv50) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
@@ -398,7 +398,7 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN91046 = JR.not({
+jcN91201 = JR.not({
 ja57_0 = {
 (jh56, jv56) = JR.get_field($h, this, "rtsPlayerLayerInterface")
 $h = jh56
@@ -411,7 +411,7 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN91046) {
+if JR.truth(jcN91201) {
 _ = {
 ja60_0 = {
 (jh58, jv58) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
@@ -435,7 +435,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 9230 {
+if $jj == 9266 {
 $jj = 0
 }
 {}
@@ -505,7 +505,7 @@ jv67
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN91673 = {
+jcN91828 = {
 (jh68, jv68) = JR.call($h, $l_rtsLayer, "isDowngradeable_0", [])
 $h = jh68
 jv68
@@ -513,7 +513,7 @@ jv68
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN91673) {
+if JR.truth(jcN91828) {
 $l_anyChanged = JZ(Bool.True)
 _ = {
 ja71_0 = {
@@ -570,7 +570,7 @@ jv76
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN91896 = JR.not({
+jcN92051 = JR.not({
 ja78_0 = {
 (jh77, jv77) = JR.get_field($h, this, "rtsPlayerLayerInterface")
 $h = jh77
@@ -583,7 +583,7 @@ jv78
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN91896) {
+if JR.truth(jcN92051) {
 _ = {
 ja81_0 = {
 (jh79, jv79) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
@@ -605,7 +605,7 @@ return ($h, JNull)
 }
 }
 }
-if $jj == 9652 {
+if $jj == 9688 {
 $jj = 0
 }
 {}
@@ -705,7 +705,7 @@ return ($h, JNull)
     jm_SelectedRTSLayersPlayerGameInput_processInputKey_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_key = JR.as_i(JR.arg(jargs, 0))
-jcN92369 = JR.ne({
+jcN92524 = JR.ne({
 (jh95, jv95) = JR.get_field($h, this, "selectedRTSLayersList")
 $h = jh95
 jv95
@@ -713,7 +713,7 @@ jv95
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN92369) {
+if JR.truth(jcN92524) {
 _ = {
 ja100_0 = {
 ja97_0 = {
@@ -802,7 +802,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 10176 {
+if $jj == 10212 {
 $jj = 0
 }
 if $jj != 0 {
@@ -813,7 +813,7 @@ break
 }
 {}
 }
-jcN92800 = {
+jcN92955 = {
 (jh107, jv107) = JR.get_field($h, this, "isSingleKeyProcessing")
 $h = jh107
 jv107
@@ -821,7 +821,7 @@ jv107
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN92800) {
+if JR.truth(jcN92955) {
 _ = {
 (jh108, jv108) = JR.call_inherited($h, this, "SelectedRTSLayersPlayerGameInput", "clear_0", [])
 $h = jh108
@@ -843,9 +843,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN92863, jxN92863) = JR.take_exc($h)
-$h = jhN92863
-var $l_e = jxN92863
+(jhN93018, jxN93018) = JR.take_exc($h)
+$h = jhN93018
+var $l_e = jxN93018
 _ = {
 ja115_0 = {
 (jh110, jv110) = JR.get_inherited($h, this, "SelectedRTSLayersPlayerGameInput", "logUtil")
@@ -888,7 +888,7 @@ return ($h, JNull)
     jm_SelectedRTSLayersPlayerGameInput_getSelectedBasicArrayList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectedRTSLayersPlayerGameInput_getSelectedBasicArrayList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN93024 = {
+jrN93179 = {
 (jh116, jv116) = JR.get_field($h, this, "selectedRTSLayersList")
 $h = jh116
 jv116
@@ -896,7 +896,7 @@ jv116
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN93024)
+return ($h, jrN93179)
     }
 
     jm_SelectedRTSLayersPlayerGameInput_addSelectedRTSLayer_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -921,7 +921,7 @@ jv119
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN93117 = JR.eq($l_selectedLayer, {
+jcN93272 = JR.eq($l_selectedLayer, {
 (jh120, jv120) = JR.call_static($h, "CollidableDestroyableDamageableLayer", "getNullInstance_0", [])
 $h = jh120
 jv120
@@ -929,7 +929,7 @@ jv120
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN93117) {
+if JR.truth(jcN93272) {
 _ = {
 (jh121, jv121) = JR.call($h, this, "deselectAll_0", [])
 $h = jh121
@@ -952,7 +952,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN93154 = JR.not({
+jcN93309 = JR.not({
 ja125_0 = {
 (jh124, jv124) = JR.get_field($h, this, "selectedRTSLayersList")
 $h = jh124
@@ -965,7 +965,7 @@ jv125
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN93154) {
+if JR.truth(jcN93309) {
 _ = {
 ja127_0 = {
 (jh126, jv126) = JR.get_field($h, this, "selectedRTSLayersList")
@@ -1090,7 +1090,7 @@ jv142
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN93643 = JR.gt({
+jcN93798 = JR.gt({
 ja144_0 = {
 (jh143, jv143) = JR.get_field($h, this, "selectedRTSLayersList")
 $h = jh143
@@ -1103,7 +1103,7 @@ jv144
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN93643) {
+if JR.truth(jcN93798) {
 _ = {
 ja146_0 = {
 (jh145, jv145) = JR.call($h, this, "getPreSelectedRTSLayersList_0", [])
@@ -1190,7 +1190,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN93911 = JR.ne($l_selectedLayer, {
+jcN94066 = JR.ne($l_selectedLayer, {
 (jh159, jv159) = JR.call_static($h, "CollidableDestroyableDamageableLayer", "getNullInstance_0", [])
 $h = jh159
 jv159
@@ -1198,7 +1198,7 @@ jv159
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN93911) {
+if JR.truth(jcN94066) {
 _ = {
 ja161_0 = {
 (jh160, jv160) = JR.get_field($h, this, "selectedRTSLayersList")
@@ -1232,7 +1232,7 @@ return ($h, JNull)
     jm_SelectedRTSLayersPlayerGameInput_getLastSelectedRtsLayer_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectedRTSLayersPlayerGameInput_getLastSelectedRtsLayer_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN94065 = {
+jcN94220 = {
 (jh164, jv164) = JR.call($h, this, "isAnyRTSLayerSelected_0", [])
 $h = jh164
 jv164
@@ -1240,8 +1240,8 @@ jv164
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN94065) {
-jrN94111 = {
+if JR.truth(jcN94220) {
+jrN94266 = {
 ja168_0 = {
 (jh165, jv165) = JR.get_field($h, this, "selectedRTSLayersList")
 $h = jh165
@@ -1264,9 +1264,9 @@ jv168
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN94111)
+return ($h, jrN94266)
 } else {
-jrN94084 = {
+jrN94239 = {
 (jh169, jv169) = JR.call_static($h, "CollidableDestroyableDamageableLayer", "getNullInstance_0", [])
 $h = jh169
 jv169
@@ -1274,7 +1274,7 @@ jv169
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN94084)
+return ($h, jrN94239)
 }
 ($h, JNull)
     }
@@ -1377,7 +1377,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 11102 {
+if $jj == 11138 {
 $jj = 0
 }
 {}
@@ -1483,7 +1483,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 11296 {
+if $jj == 11332 {
 $jj = 0
 }
 {}
@@ -1549,7 +1549,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 11416 {
+if $jj == 11452 {
 $jj = 0
 }
 {}
@@ -1560,7 +1560,7 @@ $jj = 0
     jm_SelectedRTSLayersPlayerGameInput_isAnyRTSLayerSelected_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectedRTSLayersPlayerGameInput_isAnyRTSLayerSelected_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN95185 = JR.eq({
+jcN95340 = JR.eq({
 ja204_0 = {
 (jh203, jv203) = JR.get_field($h, this, "selectedRTSLayersList")
 $h = jh203
@@ -1573,7 +1573,7 @@ jv204
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN95185) {
+if JR.truth(jcN95340) {
 return ($h, JZ(Bool.False))
 }
 return ($h, JZ(Bool.True))
@@ -1582,7 +1582,7 @@ return ($h, JZ(Bool.True))
     jm_SelectedRTSLayersPlayerGameInput_getPaintSelectedRTSLayersList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectedRTSLayersPlayerGameInput_getPaintSelectedRTSLayersList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN95266 = {
+jrN95421 = {
 (jh205, jv205) = JR.get_field($h, this, "paintSelectedRTSLayersList")
 $h = jh205
 jv205
@@ -1590,13 +1590,13 @@ jv205
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN95266)
+return ($h, jrN95421)
     }
 
     jm_SelectedRTSLayersPlayerGameInput_getPreSelectedRTSLayersList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SelectedRTSLayersPlayerGameInput_getPreSelectedRTSLayersList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN95311 = {
+jrN95466 = {
 (jh206, jv206) = JR.get_field($h, this, "preSelectedRTSLayersList")
 $h = jh206
 jv206
@@ -1604,7 +1604,7 @@ jv206
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN95311)
+return ($h, jrN95466)
     }
 
     jinit_SelectedRTSLayersPlayerGameInput_5 : Heap, JV, List(JV) -> (Heap, JV)

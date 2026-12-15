@@ -232,7 +232,7 @@ return ($h, JNull)
     jm_GeographicMapCellPositionArea_getOccupyingGeographicMapCellPositionList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPositionArea_getOccupyingGeographicMapCellPositionList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71335 = {
+jrN71362 = {
 (jh36, jv36) = JR.get_field($h, this, "occupyingGeographicMapCellPositionList")
 $h = jh36
 jv36
@@ -240,13 +240,13 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71335)
+return ($h, jrN71362)
     }
 
     jm_GeographicMapCellPositionArea_getSurroundingGeographicMapCellPositionList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GeographicMapCellPositionArea_getSurroundingGeographicMapCellPositionList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71395 = {
+jrN71422 = {
 (jh37, jv37) = JR.get_field($h, this, "surroundingGeographicMapCellPositionList")
 $h = jh37
 jv37
@@ -254,7 +254,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71395)
+return ($h, jrN71422)
     }
 
     jm_GeographicMapCellPositionArea_getNextSurroundingGeographicMapCellPosition_0 : Heap, JV, List(JV) -> (Heap, JV)

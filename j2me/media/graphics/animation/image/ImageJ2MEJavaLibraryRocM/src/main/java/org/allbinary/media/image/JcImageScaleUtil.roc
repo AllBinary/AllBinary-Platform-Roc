@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ImageScaleUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageScaleUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72722 = {
+jrN72731 = {
 (jh3, jv3) = JR.get_static($h, "ImageScaleUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72722)
+return ($h, jrN72731)
     }
 
     jm_ImageScaleUtil_createImage2_7 : Heap, JV, List(JV) -> (Heap, JV)
@@ -55,7 +55,7 @@ var $l_scaleDenominatorX = JR.as_f(JR.arg(jargs, 3))
 var $l_scaleNominatorY = JR.as_f(JR.arg(jargs, 4))
 var $l_scaleDenominatorY = JR.as_f(JR.arg(jargs, 5))
 var $l_cached = JR.arg(jargs, 6)
-jrN72798 = {
+jrN72807 = {
 (jh4, jv4) = JR.call($h, this, "createImage3_8", [$l_imageCache, $l_originalImage, $l_scaleNominatorX, $l_scaleDenominatorX, $l_scaleNominatorY, $l_scaleDenominatorY, $l_cached, JZ(Bool.True)])
 $h = jh4
 jv4
@@ -63,7 +63,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72798)
+return ($h, jrN72807)
     }
 
     jm_ImageScaleUtil_createImage3_8 : Heap, JV, List(JV) -> (Heap, JV)

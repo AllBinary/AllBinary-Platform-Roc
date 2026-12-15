@@ -47,7 +47,7 @@ var $h = jh0
     jm_IndexedAnimation_getAnimationBehavior_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_IndexedAnimation_getAnimationBehavior_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68200 = {
+jrN68202 = {
 (jh5, jv5) = JR.get_field($h, this, "animationBehaviorP")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68200)
+return ($h, jrN68202)
     }
 
     jm_IndexedAnimation_reset_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -101,7 +101,7 @@ return ($h, JR.as_i(JI(0)))
     jm_IndexedAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_IndexedAnimation_getAnimationSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN68430 = {
+jtN68432 = {
 ja11_1 = [{
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "commonStrings")
@@ -116,7 +116,7 @@ jv10
 $h = jh11
 jv11
 }
-$h = JR.throw($h, jtN68430)
+$h = JR.throw($h, jtN68432)
 return ($h, JNull)
     }
 
@@ -135,7 +135,7 @@ var $h = jh0
     jm_IndexedAnimation_isLastFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_IndexedAnimation_isLastFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68582 = JR.eq({
+jcN68584 = JR.eq({
 (jh12, jv12) = JR.call($h, this, "getFrame_0", [])
 $h = jh12
 jv12
@@ -147,7 +147,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68582) {
+if JR.truth(jcN68584) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -165,7 +165,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_IndexedAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_IndexedAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68738 = {
+jrN68740 = {
 (jh14, jv14) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh14
 jv14
@@ -173,7 +173,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68738)
+return ($h, jrN68740)
     }
 
     jm_IndexedAnimation_setState_1 : Heap, JV, List(JV) -> (Heap, JV)

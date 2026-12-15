@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_PostLoadPlatformImage_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PostLoadPlatformImage_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66243 = {
+jrN66244 = {
 (jh3, jv3) = JR.get_static($h, "PostLoadPlatformImage", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66243)
+return ($h, jrN66244)
     }
 
     jinit_PostLoadPlatformImage_0 : Heap, JV, List(JV) -> (Heap, JV)

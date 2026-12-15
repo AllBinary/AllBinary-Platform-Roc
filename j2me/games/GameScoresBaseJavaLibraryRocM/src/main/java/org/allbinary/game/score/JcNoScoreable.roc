@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NoScoreable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoScoreable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65884 = {
+jrN65885 = {
 (jh3, jv3) = JR.get_static($h, "NoScoreable", "SINGLETON")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65884)
+return ($h, jrN65885)
     }
 
     jm_NoScoreable_addPoints_1 : Heap, JV, List(JV) -> (Heap, JV)

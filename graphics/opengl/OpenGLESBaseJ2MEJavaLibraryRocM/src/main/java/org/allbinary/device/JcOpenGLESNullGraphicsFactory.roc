@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_OpenGLESNullGraphicsFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLESNullGraphicsFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68769 = {
+jrN68771 = {
 (jh3, jv3) = JR.get_static($h, "OpenGLESNullGraphicsFactory", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68769)
+return ($h, jrN68771)
     }
 
     jinit_OpenGLESNullGraphicsFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

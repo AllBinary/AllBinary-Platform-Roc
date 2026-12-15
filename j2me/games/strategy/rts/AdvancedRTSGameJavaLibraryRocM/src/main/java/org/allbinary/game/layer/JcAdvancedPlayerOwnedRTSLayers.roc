@@ -487,7 +487,7 @@ return ($h, JNull)
     jm_AdvancedPlayerOwnedRTSLayers_getUnitsList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedPlayerOwnedRTSLayers_getUnitsList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76715 = {
+jrN76760 = {
 (jh63, jv63) = JR.get_field($h, this, "unitsList")
 $h = jh63
 jv63
@@ -495,13 +495,13 @@ jv63
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76715)
+return ($h, jrN76760)
     }
 
     jm_AdvancedPlayerOwnedRTSLayers_getWaypointsList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedPlayerOwnedRTSLayers_getWaypointsList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76764 = {
+jrN76809 = {
 (jh64, jv64) = JR.get_field($h, this, "waypointsList")
 $h = jh64
 jv64
@@ -509,13 +509,13 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76764)
+return ($h, jrN76809)
     }
 
     jm_AdvancedPlayerOwnedRTSLayers_getBaseList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedPlayerOwnedRTSLayers_getBaseList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76813 = {
+jrN76858 = {
 (jh65, jv65) = JR.get_field($h, this, "baseList")
 $h = jh65
 jv65
@@ -523,13 +523,13 @@ jv65
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76813)
+return ($h, jrN76858)
     }
 
     jm_AdvancedPlayerOwnedRTSLayers_getGarrisonList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedPlayerOwnedRTSLayers_getGarrisonList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76862 = {
+jrN76907 = {
 (jh66, jv66) = JR.get_field($h, this, "garrisonList")
 $h = jh66
 jv66
@@ -537,13 +537,13 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76862)
+return ($h, jrN76907)
     }
 
     jm_AdvancedPlayerOwnedRTSLayers_getHouseList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedPlayerOwnedRTSLayers_getHouseList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76911 = {
+jrN76956 = {
 (jh67, jv67) = JR.get_field($h, this, "houseList")
 $h = jh67
 jv67
@@ -551,13 +551,13 @@ jv67
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76911)
+return ($h, jrN76956)
     }
 
     jm_AdvancedPlayerOwnedRTSLayers_getLabList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedPlayerOwnedRTSLayers_getLabList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76960 = {
+jrN77005 = {
 (jh68, jv68) = JR.get_field($h, this, "labList")
 $h = jh68
 jv68
@@ -565,13 +565,13 @@ jv68
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76960)
+return ($h, jrN77005)
     }
 
     jm_AdvancedPlayerOwnedRTSLayers_getFactoryList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedPlayerOwnedRTSLayers_getFactoryList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77009 = {
+jrN77054 = {
 (jh69, jv69) = JR.get_field($h, this, "factoryList")
 $h = jh69
 jv69
@@ -579,13 +579,13 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77009)
+return ($h, jrN77054)
     }
 
     jm_AdvancedPlayerOwnedRTSLayers_getTotalBuildings_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedPlayerOwnedRTSLayers_getTotalBuildings_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77058 = JR.as_i(JR.add(JR.add(JR.add(JR.add({
+jrN77103 = JR.as_i(JR.add(JR.add(JR.add(JR.add({
 ja71_0 = {
 (jh70, jv70) = JR.get_field($h, this, "baseList")
 $h = jh70
@@ -634,7 +634,7 @@ jv79
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77058)
+return ($h, jrN77103)
     }
 
     jm_AdvancedPlayerOwnedRTSLayers_removeBuilding_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -654,7 +654,7 @@ jv81
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77237 = {
+jcN77282 = {
 ja83_0 = {
 (jh82, jv82) = JR.call($h, this, "getBaseList_0", [])
 $h = jh82
@@ -667,7 +667,7 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77237) {
+if JR.truth(jcN77282) {
 _ = {
 ja85_0 = {
 (jh84, jv84) = JR.get_inherited($h, this, "AdvancedPlayerOwnedRTSLayers", "rtsLayerList")
@@ -682,7 +682,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN77270 = {
+jcN77315 = {
 ja87_0 = {
 (jh86, jv86) = JR.call($h, this, "getFactoryList_0", [])
 $h = jh86
@@ -695,7 +695,7 @@ jv87
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77270) {
+if JR.truth(jcN77315) {
 _ = {
 ja89_0 = {
 (jh88, jv88) = JR.get_inherited($h, this, "AdvancedPlayerOwnedRTSLayers", "rtsLayerList")
@@ -710,7 +710,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN77303 = {
+jcN77348 = {
 ja91_0 = {
 (jh90, jv90) = JR.call($h, this, "getGarrisonList_0", [])
 $h = jh90
@@ -723,7 +723,7 @@ jv91
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77303) {
+if JR.truth(jcN77348) {
 _ = {
 ja93_0 = {
 (jh92, jv92) = JR.get_inherited($h, this, "AdvancedPlayerOwnedRTSLayers", "rtsLayerList")
@@ -738,7 +738,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN77336 = {
+jcN77381 = {
 ja95_0 = {
 (jh94, jv94) = JR.call($h, this, "getLabList_0", [])
 $h = jh94
@@ -751,7 +751,7 @@ jv95
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77336) {
+if JR.truth(jcN77381) {
 _ = {
 ja97_0 = {
 (jh96, jv96) = JR.get_inherited($h, this, "AdvancedPlayerOwnedRTSLayers", "rtsLayerList")
@@ -766,7 +766,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN77369 = {
+jcN77414 = {
 ja99_0 = {
 (jh98, jv98) = JR.call($h, this, "getHouseList_0", [])
 $h = jh98
@@ -779,7 +779,7 @@ jv99
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77369) {
+if JR.truth(jcN77414) {
 _ = {
 ja101_0 = {
 (jh100, jv100) = JR.get_inherited($h, this, "AdvancedPlayerOwnedRTSLayers", "rtsLayerList")
@@ -1015,7 +1015,7 @@ jv132
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN78224 = {
+jrN78269 = {
 (jh133, jv133) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh133
 jv133
@@ -1023,13 +1023,13 @@ jv133
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78224)
+return ($h, jrN78269)
     }
 
     jm_AdvancedPlayerOwnedRTSLayers_getBuildingList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdvancedPlayerOwnedRTSLayers_getBuildingList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78274 = {
+jrN78319 = {
 (jh134, jv134) = JR.get_field($h, this, "buildingList")
 $h = jh134
 jv134
@@ -1037,7 +1037,7 @@ jv134
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78274)
+return ($h, jrN78319)
     }
 
     jinit_AdvancedPlayerOwnedRTSLayers_0 : Heap, JV, List(JV) -> (Heap, JV)

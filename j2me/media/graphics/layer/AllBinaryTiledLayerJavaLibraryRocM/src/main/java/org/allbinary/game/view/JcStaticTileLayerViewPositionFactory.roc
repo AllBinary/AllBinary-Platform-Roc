@@ -21,7 +21,7 @@ var $h = jh0
     jm_StaticTileLayerViewPositionFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StaticTileLayerViewPositionFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66868 = {
+jrN66873 = {
 (jh1, jv1) = JR.new($h, "StaticTileLayerIntoPositionViewPosition", [])
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66868)
+return ($h, jrN66873)
     }
 
     jinit_StaticTileLayerViewPositionFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

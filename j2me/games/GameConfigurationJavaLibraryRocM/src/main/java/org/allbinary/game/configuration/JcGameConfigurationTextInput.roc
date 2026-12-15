@@ -158,7 +158,7 @@ return ($h, JNull)
     jm_GameConfigurationTextInput_getText_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfigurationTextInput_getText_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72877 = {
+jrN72887 = {
 (jh20, jv20) = JR.get_field($h, this, "text")
 $h = jh20
 jv20
@@ -166,7 +166,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72877)
+return ($h, jrN72887)
     }
 
     jm_GameConfigurationTextInput_setLabel_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -187,7 +187,7 @@ return ($h, JNull)
     jm_GameConfigurationTextInput_getLabel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfigurationTextInput_getLabel_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72995 = {
+jrN73005 = {
 (jh22, jv22) = JR.get_field($h, this, "label")
 $h = jh22
 jv22
@@ -195,13 +195,13 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72995)
+return ($h, jrN73005)
     }
 
     jm_GameConfigurationTextInput_getHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfigurationTextInput_getHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73040 = {
+jrN73050 = {
 (jh23, jv23) = JR.get_static($h, "GameConfigurationTextInput", "hashtable")
 $h = jh23
 jv23
@@ -209,7 +209,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73040)
+return ($h, jrN73050)
     }
 
     jinit_GameConfigurationTextInput_2 : Heap, JV, List(JV) -> (Heap, JV)

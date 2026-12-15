@@ -46,9 +46,9 @@ var $l_index = JR.as_i(JI(0))
 _ = {
 ja5_0 = $l_soundInterfaceArray
 ja5_1 = {
-jtN66527 = $l_index
-$l_index = JR.inc(jtN66527)
-jtN66527
+jtN66532 = $l_index
+$l_index = JR.inc(jtN66532)
+jtN66532
 }
 ja5_2 = {
 (jh4, jv4) = JR.call_static($h, "SelectSound", "getInstance_0", [])
@@ -65,9 +65,9 @@ return ($h, JNull)
 _ = {
 ja7_0 = $l_soundInterfaceArray
 ja7_1 = {
-jtN66577 = $l_index
-$l_index = JR.inc(jtN66577)
-jtN66577
+jtN66582 = $l_index
+$l_index = JR.inc(jtN66582)
+jtN66582
 }
 ja7_2 = {
 (jh6, jv6) = JR.call_static($h, "ErrorSound", "getInstance_0", [])
@@ -87,7 +87,7 @@ return ($h, $l_soundInterfaceArray)
     jm_EarlySoundsFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_EarlySoundsFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66690 = {
+jrN66695 = {
 (jh8, jv8) = JR.get_static($h, "EarlySoundsFactory", "instance")
 $h = jh8
 jv8
@@ -95,7 +95,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66690)
+return ($h, jrN66695)
     }
 
     jinit_EarlySoundsFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

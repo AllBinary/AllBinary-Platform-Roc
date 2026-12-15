@@ -112,7 +112,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67253 = JR.ne({
+jcN67256 = JR.ne({
 (jh11, jv11) = JR.call($h, $l_secondPoint, "getX_0", [])
 $h = jh11
 jv11
@@ -120,7 +120,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67253) {
+if JR.truth(jcN67256) {
 _ = {
 ja15_0 = $l_newBasicArrayList
 ja15_2 = [{
@@ -258,7 +258,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68099 = JR.ne({
+jcN68102 = JR.ne({
 (jh27, jv27) = JR.call($h, $l_secondPoint, "getX_0", [])
 $h = jh27
 jv27
@@ -266,7 +266,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68099) {
+if JR.truth(jcN68102) {
 $l_sin = JR.as_j({
 ja29_0 = {
 (jh28, jv28) = JR.get_field($h, this, "noDecimalTrigTable")
@@ -437,7 +437,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69080 = JR.ne({
+jcN69083 = JR.ne({
 (jh49, jv49) = JR.call($h, $l_secondPoint, "getX_0", [])
 $h = jh49
 jv49
@@ -445,9 +445,9 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69080) {
+if JR.truth(jcN69083) {
 $l_newX = JR.as_i(JI(0))
-jcN69172 = JR.gt({
+jcN69175 = JR.gt({
 (jh50, jv50) = JR.call($h, $l_secondPoint, "getX_0", [])
 $h = jh50
 jv50
@@ -455,7 +455,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69172) {
+if JR.truth(jcN69175) {
 $l_newX = JR.as_i(JR.sub($l_halfWidth, (JR.sub({
 (jh51, jv51) = JR.call($h, $l_secondPoint, "getX_0", [])
 $h = jh51
@@ -527,7 +527,7 @@ return ($h, JNull)
     jm_BasicGraphicsPipeline_getMatrix_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicGraphicsPipeline_getMatrix_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69593 = {
+jrN69596 = {
 (jh58, jv58) = JR.get_field($h, this, "pointBasicArrayList")
 $h = jh58
 jv58
@@ -535,7 +535,7 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69593)
+return ($h, jrN69596)
     }
 
     jinit_BasicGraphicsPipeline_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -161,7 +161,7 @@ return ($h, JNull)
     jm_GraphicsFeatureFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GraphicsFeatureFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66505 = {
+jrN66508 = {
 (jh23, jv23) = JR.get_static($h, "GraphicsFeatureFactory", "instance")
 $h = jh23
 jv23
@@ -169,7 +169,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66505)
+return ($h, jrN66508)
     }
 
     jinit_GraphicsFeatureFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

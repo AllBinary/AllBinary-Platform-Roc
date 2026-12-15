@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_AbFileSystem_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AbFileSystem_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69791 = {
+jrN69796 = {
 (jh7, jv7) = JR.get_static($h, "AbFileSystem", "instance")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69791)
+return ($h, jrN69796)
     }
 
     jm_AbFileSystem_isDirectoryOrFile_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -83,7 +83,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN70002 = (if JR.truth({
+jrN70007 = (if JR.truth({
 (jh9, jv9) = JR.call($h, $l_file, "isDirectory_0", [])
 $h = jh9
 jv9
@@ -99,14 +99,14 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70002)
+return ($h, jrN70007)
     }
 
     jm_AbFileSystem_isDirectory_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AbFileSystem_isDirectory_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_path = JR.arg(jargs, 0)
-jrN70096 = {
+jrN70101 = {
 ja12_0 = {
 (jh11, jv11) = JR.new($h, "File", [$l_path])
 $h = jh11
@@ -119,7 +119,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70096)
+return ($h, jrN70101)
     }
 
     jm_AbFileSystem_getFilesAsStringArrayForPath_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -134,7 +134,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70241 = {
+jcN70246 = {
 (jh14, jv14) = JR.call($h, $l_file, "exists_0", [])
 $h = jh14
 jv14
@@ -142,8 +142,8 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70241) {
-jrN70300 = {
+if JR.truth(jcN70246) {
+jrN70305 = {
 (jh15, jv15) = JR.call($h, $l_file, "list_0", [])
 $h = jh15
 jv15
@@ -151,9 +151,9 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70300)
+return ($h, jrN70305)
 } else {
-jrN70265 = {
+jrN70270 = {
 ja17_0 = {
 (jh16, jv16) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh16
@@ -166,7 +166,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70265)
+return ($h, jrN70270)
 }
 ($h, JNull)
     }
@@ -183,7 +183,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN70439 = {
+jrN70444 = {
 (jh19, jv19) = JR.call($h, this, "readAsString_2", [$l_fileName, $l_bytes])
 $h = jh19
 jv19
@@ -191,7 +191,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70439)
+return ($h, jrN70444)
     }
 
     jm_AbFileSystem_readAsString_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -232,7 +232,7 @@ if JR.pend($h) {
 break
 }
 if JR.truth(JR.gt($l_size, JI(0))) {
-jrN70786 = {
+jrN70791 = {
 (jh24, jv24) = JR.new($h, "String", [$l_bytes, JI(0), $l_size])
 $h = jh24
 jv24
@@ -240,14 +240,14 @@ jv24
 if JR.pend($h) {
 break
 }
-return ($h, jrN70786)
+return ($h, jrN70791)
 }
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN70832, jxN70832) = JR.take_exc($h)
-$h = jhN70832
-var $l_e = jxN70832
+(jhN70837, jxN70837) = JR.take_exc($h)
+$h = jhN70837
+var $l_e = jxN70837
 _ = {
 ja28_0 = {
 (jh25, jv25) = JR.get_field($h, this, "logUtil")
@@ -272,8 +272,8 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-(jhN70581, jvN70581) = JR.take_exc($h)
-$h = jhN70581
+(jhN70586, jvN70586) = JR.take_exc($h)
+$h = jhN70586
 _ = {
 _ = {
 (jh29, jv29) = JR.call($h, this, "close_1", [$l_closeable])
@@ -285,11 +285,11 @@ return ($h, JNull)
 }
 {}
 }
-$h = JR.restore_exc($h, jvN70581)
+$h = JR.restore_exc($h, jvN70586)
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN70926 = {
+jrN70931 = {
 ja31_0 = {
 (jh30, jv30) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh30
@@ -302,7 +302,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70926)
+return ($h, jrN70931)
     }
 
     jm_AbFileSystem_close_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -326,9 +326,9 @@ return ($h, JZ(Bool.True))
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71165, jxN71165) = JR.take_exc($h)
-$h = jhN71165
-var $l_e = jxN71165
+(jhN71170, jxN71170) = JR.take_exc($h)
+$h = jhN71170
+var $l_e = jxN71170
 _ = {
 ja38_0 = {
 (jh33, jv33) = JR.get_field($h, this, "logUtil")

@@ -22,7 +22,7 @@ var $h = jh0
     jm_LineAnimationFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_instanceId = JR.as_i(JR.arg(jargs, 0))
-jrN66840 = {
+jrN66842 = {
 ja2_1 = [{
 (jh1, jv1) = JR.get_field($h, this, "basicColor")
 $h = jh1
@@ -35,7 +35,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66840)
+return ($h, jrN66842)
     }
 
     jm_LineAnimationFactory_setInitialScale_1 : Heap, JV, List(JV) -> (Heap, JV)

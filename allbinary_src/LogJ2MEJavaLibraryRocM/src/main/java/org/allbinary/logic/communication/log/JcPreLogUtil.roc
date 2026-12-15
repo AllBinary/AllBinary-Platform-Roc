@@ -65,7 +65,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN67620 = JR.ne({
+jcN67622 = JR.ne({
 ja7_0 = {
 (jh6, jv6) = JR.call($h, $l_anyType, "getClass_0", [])
 $h = jh6
@@ -78,7 +78,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67620) {
+if JR.truth(jcN67622) {
 $l_className = {
 ja10_1 = [{
 ja9_0 = {
@@ -230,7 +230,7 @@ return ($h, JNull)
     jm_PreLogUtil_getClassName_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_anyType = JR.arg(jargs, 0)
-jrN68499 = {
+jrN68501 = {
 ja29_0 = {
 (jh28, jv28) = JR.call($h, $l_anyType, "getClass_0", [])
 $h = jh28
@@ -243,7 +243,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68499)
+return ($h, jrN68501)
     }
 
     jinit_PreLogUtil_0 : Heap, JV, List(JV) -> (Heap, JV)
