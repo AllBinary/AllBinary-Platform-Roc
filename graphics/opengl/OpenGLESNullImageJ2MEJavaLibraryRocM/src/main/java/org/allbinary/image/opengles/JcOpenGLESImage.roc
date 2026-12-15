@@ -87,7 +87,7 @@ return ($h, JNull)
     jm_OpenGLESImage_set_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gl = JR.arg(jargs, 0)
-jtN73832 = {
+jtN73859 = {
 ja14_1 = [{
 ja13_0 = {
 (jh12, jv12) = JR.get_field($h, this, "commonStrings")
@@ -102,7 +102,7 @@ jv13
 $h = jh14
 jv14
 }
-$h = JR.throw($h, jtN73832)
+$h = JR.throw($h, jtN73859)
 return ($h, JNull)
     }
 
@@ -141,7 +141,7 @@ var $l_z = JR.as_i(JR.arg(jargs, 3))
     jm_OpenGLESImage_getType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLESImage_getType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74254 = JR.as_i({
+jrN74281 = JR.as_i({
 (jh15, jv15) = JR.get_static($h, "OpenGLESImage", "TYPE")
 $h = jh15
 jv15
@@ -149,7 +149,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74254)
+return ($h, jrN74281)
     }
 
     jinit_OpenGLESImage_3 : Heap, JV, List(JV) -> (Heap, JV)

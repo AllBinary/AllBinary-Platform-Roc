@@ -54,6 +54,14 @@
         </dependency>
         <dependency>
             <groupId>org.allbinary</groupId>
+            <!-- Roc integration s1 (from the BBC BASIC integration s1 pom): LogJ2SE is BasePreloaderFile's own optional provider: its AbPathData has
+                 getExtension/getExtensionIndex/getNameFromPath that AbFilePath/PathUtil call (strict Roc program) -->
+            <artifactId>LogJ2SEJavaLibraryRoc</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <dependency>
+            <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryRoc</artifactId>
             <!-- AllBinary Platform Version Start -->
             <version>1.0.0-SNAPSHOT</version>
@@ -94,6 +102,130 @@
 
         </dependency>
 
+        <!-- C3: AbFileInterface of BasePreloaderFileJavaLibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BasePreloaderFileJavaLibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibraryRoc) of microemu-midp-for-polyglotRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-midp-for-polyglotRoc</artifactId>
+            <version>2.0.4</version>
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibraryRoc) of ApplicationStatisticsJ2MELibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibraryRoc) of NoHardwareJavaLibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibraryRoc) of GameConfigurationJ2MEJavaLibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibraryRoc) of TempJavaLibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibraryRoc) of OpenGLESBaseJavaLibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESBaseJavaLibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibraryRoc) of NoSystemJavaLibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibraryRoc) of J2MEForJ2MEJavaLibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibraryRoc) of ThreadJ2MELibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibraryRoc) of TouchJ2MENoneJavaLibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to BasePreloaderFileJavaLibraryRoc) of OpenGLNoneJavaLibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneJavaLibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to ApplicationStatisticsJ2MELibraryRoc) of TempBaseJavaLibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to ApplicationStatisticsJ2MELibraryRoc) of BaseMathLibraryRoc is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BaseMathLibraryRoc</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

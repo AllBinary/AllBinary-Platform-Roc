@@ -106,7 +106,9 @@ echo "roc files: $(find "$source_dir" -type f -name '*.roc' | wc -l)"
 # module there: reported and the module fails.
 short_tree="$(mktemp -d /tmp/rocXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
-duplicates="$(find "$tree" -type f -name '*.roc' | sed 's#.*/##' | sort | uniq -d)"
+# (Roc integration s1 2026-12-14: no sed/awk/uniq in the check; perl and grep only. Names are compared ignoring case: the
+# Windows file system keeps one of JcPOINT.roc and JcPoint.roc, so the other module would be lost without a finding)
+duplicates="$(find "$tree" -type f -name '*.roc' | perl -ne 'chomp; s#.*/##; $count{lc $_}++; $names{lc $_}{$_} = 1; END { for (sort keys %count) { print join(" ", sort keys %{$names{$_}}), "\n" if $count{$_} > 1 } }')"
 # One cp per find batch when no name repeats (2026-12-09 speed, ~6 s); with a repeated name the per file copies keep the
 # last file found, as before
 if [ -z "$duplicates" ]; then
@@ -115,42 +117,89 @@ else
     find "$tree" -type f -name '*.roc' -exec cp {} "$short_tree/" \;
 fi
 cd "$short_tree" || exit 1
-generated="$(java -Xmx1g "$generator" . JProgram.roc)" || { echo "$generated"; exit 1; }
-echo "$generated"
-cp JProgram.roc "$object_dir/"
 
+# Roc integration s1 check (2026-12-14, Teal/C3 standard). The generator writes JProgram.roc and prints its findings, the
+# summary line "Roc program: M modules, C classes, F findings", "Roc static initializers to run: N" and a new random key
+# line; its own exit status must be 0 and every one of these lines must be there exactly once (CR stripped). A module with
+# its own expect or dbg is a finding. roc check must exit 0 or 2 (2 = warnings only) with no error. roc test must exit 0
+# or 2 with "All (1) tests passed" and, on stderr, the last two non-empty lines exactly the key line and
+# "Roc static initializers run: N (K left an exception)" with N = to run and K = the reset lines printed. A Java throwable
+# an initializer leaves is a reset line and the run goes on; a Roc crash, System.exit (the runtime crashes on it), a failed
+# expect, a timeout or any other exit fails the module. No retries.
 errors=0
-findings="$(echo "$generated" | grep -c -E '^Roc (missing class|unresolved method|unresolved field|unresolved static|duplicate class|findings not shown):')"
+java -Xmx1g "$generator" . JProgram.roc > generator.out 2>&1
+generator_status=$?
+perl -pi -e 's/\r$//' generator.out
+grep -v -E '^Roc check key: ' generator.out | head -220
+findings=0
+program_lines="$(grep -c -E '^Roc program: [0-9]+ modules, [0-9]+ classes, [0-9]+ findings$' generator.out)"
+to_run_lines="$(grep -c -E '^Roc static initializers to run: [0-9]+$' generator.out)"
+key_lines="$(grep -c -E '^Roc check key: [0-9a-f]{32}$' generator.out)"
+if [ "$generator_status" != "0" ] || [ "$program_lines" != "1" ] || [ "$to_run_lines" != "1" ] || [ "$key_lines" != "1" ]; then
+    echo "Roc generator failed: exit $generator_status, summary lines $program_lines, to run lines $to_run_lines, key lines $key_lines"
+    errors=$((errors + 1))
+    to_run=-1
+    key=none
+else
+    findings="$(grep -E '^Roc program: ' generator.out | perl -ne 'print $1 if /, ([0-9]+) findings$/')"
+    to_run="$(grep -E '^Roc static initializers to run: ' generator.out | perl -ne 'print $1 if /: ([0-9]+)$/')"
+    key="$(grep -E '^Roc check key: ' generator.out | perl -ne 'print $1 if /: ([0-9a-f]{32})$/')"
+    cp JProgram.roc "$object_dir/"
+fi
 errors=$((errors + findings))
 duplicate_count=0
 if [ -n "$duplicates" ]; then
-    duplicate_count="$(echo "$duplicates" | wc -l)"
-    echo "$duplicates" | sed 's/^/Roc duplicate module: /'
+    duplicate_count="$(echo "$duplicates" | grep -c .)"
+    echo "$duplicates" | perl -pe 's/^/Roc duplicate module: /'
 fi
 errors=$((errors + duplicate_count))
 
-# roc check type checks every module of the program (exit 1 on an error, 2 on warnings only); only the errors are shown
-check="$(timeout "$run_seconds" "$compiler" check JProgram.roc 2>&1)"
-check_status=$?
-echo "$check" | awk '/^── ✗/ { show = 1; shown++ } /^── ●/ { show = 0 } /^── [0-9]+ error/ { print; show = 0 } show && shown <= 20 { print }' | head -300
-check_errors="$(echo "$check" | grep -c '^── ✗')"
-if [ "$check_status" != "0" ] && [ "$check_status" != "2" ] && [ "$check_errors" = "0" ]; then
-    check_errors=1
-fi
-errors=$((errors + check_errors))
-
+check_status=skipped
+check_errors=0
 test_status=skipped
-if [ "$check_errors" = "0" ]; then
-    # roc test runs the expect of JProgram.roc: every static initializer (an uncaught Roc crash or a failed expect fails)
-    run="$(timeout "$run_seconds" "$compiler" test JProgram.roc 2>&1)"
-    test_status=$?
-    echo "$run" | grep -E '^\[dbg\] "Roc ' | sed -e 's/^\[dbg\] "//' -e 's/"$//' | head -200
-    echo "$run" | grep -E 'tests? (passed|failed)|passed|failed|crash|panic' | grep -v '^\[dbg\]' | head -10
-    if [ "$test_status" != "0" ] && [ "$test_status" != "2" ]; then
-        errors=$((errors + 1))
+if [ "$errors" = "0" ]; then
+    # roc check type checks every module of the program (exit 1 on an error, 2 on warnings only); only the errors are shown
+    timeout -k 10 "$run_seconds" "$compiler" check JProgram.roc > check.out 2>&1 < /dev/null
+    check_status=$?
+    perl -pi -e 's/\r$//' check.out
+    perl -ne 'if (/^── ✗/) { $show = 1; $shown++ } if (/^── ●/) { $show = 0 } if (/^── [0-9]+ error/) { print; $show = 0 } print if $show && $shown <= 20' check.out | head -300
+    check_errors="$(grep -c '^── ✗' check.out)"
+    summary_errors="$(grep -E '^── [0-9]+ errors? and [0-9]+ warnings?' check.out | perl -ne 'print "$1\n" if /^── ([0-9]+) error/' | tail -1)"
+    if [ -n "$summary_errors" ] && [ "$summary_errors" != "0" ] && [ "$check_errors" = "0" ]; then
+        check_errors="$summary_errors"
     fi
-    if ! echo "$run" | grep -q '^\[dbg\] "Roc static initializers run: '; then
+    if [ "$check_status" != "0" ] && [ "$check_status" != "2" ] && [ "$check_errors" = "0" ]; then
+        check_errors=1
+    fi
+    errors=$((errors + check_errors))
+fi
+
+if [ "$errors" = "0" ]; then
+    # roc test runs the expect of JProgram.roc: every static initializer
+    timeout -k 10 "$run_seconds" "$compiler" test JProgram.roc > test.out 2> test.err < /dev/null
+    test_status=$?
+    perl -pi -e 's/\r$//' test.out test.err
+    grep -E '^\[dbg\] "Roc ' test.err | grep -v -E '^\[dbg\] "Roc (check key|static initializers run): ' | perl -pe 's/^\[dbg\] "//; s/"$//' | head -200
+    grep -v -E '^\s*$' test.out | tail -5
+    if [ "$test_status" != "0" ] && [ "$test_status" != "2" ]; then
+        echo "Roc test failed: exit $test_status"
+        grep -v -E '^\s*$' test.err | grep -v -E '^\[dbg\] ' | tail -20
         errors=$((errors + 1))
+    elif ! grep -q -E '^All \(1\) tests passed in ' test.out; then
+        echo "Roc test failed: no \"All (1) tests passed\" line"
+        errors=$((errors + 1))
+    else
+        last_two="$(grep -v -E '^\s*$' test.err | tail -2)"
+        resets="$(grep -c -E '^\[dbg\] "Roc static initializer .* left exception .*"$' test.err)"
+        expected="$(printf '[dbg] "Roc check key: %s"\n[dbg] "Roc static initializers run: %s (%s left an exception)"' "$key" "$to_run" "$resets")"
+        if [ "$last_two" != "$expected" ]; then
+            echo "Roc test failed: the last two lines are not the key line and \"Roc static initializers run: $to_run ($resets left an exception)\":"
+            echo "$last_two"
+            errors=$((errors + 1))
+        else
+            echo "Roc static initializers run: $to_run ($resets left an exception)"
+            echo "Roc run checked: $artifact"
+        fi
     fi
 fi
 if [ "$errors" = "0" ]; then

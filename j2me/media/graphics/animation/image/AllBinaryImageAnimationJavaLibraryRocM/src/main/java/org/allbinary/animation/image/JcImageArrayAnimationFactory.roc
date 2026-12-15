@@ -38,7 +38,7 @@ var $h = jh0
     jm_ImageArrayAnimationFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_instanceId = JR.as_i(JR.arg(jargs, 0))
-jcN71999 = (if JR.truth(JR.ne({
+jcN72026 = (if JR.truth(JR.ne({
 (jh3, jv3) = JR.get_field($h, this, "dx")
 $h = jh3
 jv3
@@ -54,8 +54,8 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71999) {
-jrN72105 = {
+if JR.truth(jcN72026) {
+jrN72132 = {
 ja10_1 = [{
 (jh5, jv5) = JR.get_field($h, this, "imageArray")
 $h = jh5
@@ -85,9 +85,9 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72105)
+return ($h, jrN72132)
 } else {
-jrN72052 = {
+jrN72079 = {
 ja13_1 = [{
 (jh11, jv11) = JR.get_field($h, this, "imageArray")
 $h = jh11
@@ -104,7 +104,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72052)
+return ($h, jrN72079)
 }
 ($h, JNull)
     }

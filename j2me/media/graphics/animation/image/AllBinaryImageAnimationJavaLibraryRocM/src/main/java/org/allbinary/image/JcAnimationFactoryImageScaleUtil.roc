@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_AnimationFactoryImageScaleUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnimationFactoryImageScaleUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72105 = {
+jrN72132 = {
 (jh5, jv5) = JR.get_static($h, "AnimationFactoryImageScaleUtil", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72105)
+return ($h, jrN72132)
     }
 
     jm_AnimationFactoryImageScaleUtil_createImage_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -137,7 +137,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73037 = (if JR.truth(JR.ne({
+jcN73064 = (if JR.truth(JR.ne({
 (jh11, jv11) = JR.get_field($h, $l_scaleProperties, "scaleWidth")
 $h = jh11
 jv11
@@ -153,7 +153,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73037) {
+if JR.truth(jcN73064) {
 var $l_animationFactoryInitializationVisitor = {
 (jh13, jv13) = JR.call($h, $l_baseImageAnimationFactory, "getAnimationFactoryInitializationVisitorP_0", [])
 $h = jh13

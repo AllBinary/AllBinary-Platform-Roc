@@ -36,7 +36,7 @@ var $h = jh0
 var $h = jh0
 var $l_ownerLayer = JR.arg(jargs, 0)
 var $l_collisionLayer = JR.arg(jargs, 1)
-jcN70528 = JR.ne({
+jcN70543 = JR.ne({
 ja4_0 = {
 (jh3, jv3) = JR.call($h, $l_ownerLayer, "getGroupInterface_0", [])
 $h = jh3
@@ -58,8 +58,8 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70528) {
-jrN70589 = {
+if JR.truth(jcN70543) {
+jrN70604 = {
 (jh7, jv7) = JR.call_super($h, "CollidableBaseBehavior", this, "isCollision_2", [$l_ownerLayer, $l_collisionLayer])
 $h = jh7
 jv7
@@ -67,7 +67,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70589)
+return ($h, jrN70604)
 }
 return ($h, JZ(Bool.False))
     }

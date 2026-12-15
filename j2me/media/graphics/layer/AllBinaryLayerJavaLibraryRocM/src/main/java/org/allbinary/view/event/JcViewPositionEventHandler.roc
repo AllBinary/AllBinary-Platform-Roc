@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_ViewPositionEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPositionEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69253 = {
+jrN69268 = {
 (jh5, jv5) = JR.get_static($h, "ViewPositionEventHandler", "SINGLETON")
 $h = jh5
 jv5
@@ -55,14 +55,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69253)
+return ($h, jrN69268)
     }
 
     jm_ViewPositionEventHandler_addListener_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPositionEventHandler_addListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jcN69371 = JR.not({
+jcN69386 = JR.not({
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "list")
 $h = jh6
@@ -75,7 +75,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69371) {
+if JR.truth(jcN69386) {
 _ = {
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "list")
@@ -204,9 +204,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69819, jxN69819) = JR.take_exc($h)
-$h = jhN69819
-var $l_e = jxN69819
+(jhN69834, jxN69834) = JR.take_exc($h)
+$h = jhN69834
+var $l_e = jxN69834
 _ = {
 ja27_0 = {
 (jh22, jv22) = JR.get_inherited($h, this, "ViewPositionEventHandler", "logUtil")
@@ -247,7 +247,7 @@ if $jj != 0 {
 break
 }
 }
-if $jj == 1590 {
+if $jj == 1596 {
 $jj = 0
 }
 {}

@@ -26,7 +26,7 @@ var $l_life = JR.arg(jargs, 1)
 var $l_healthInterface = JR.arg(jargs, 2)
 var $l_location = JR.as_i(JR.arg(jargs, 3))
 var $l_direction = JR.as_i(JR.arg(jargs, 4))
-jrN70164 = {
+jrN70179 = {
 ja2_1 = [$l_layerInterface, $l_life, $l_healthInterface, {
 (jh1, jv1) = JR.new($h, "HealthBarTwodAnimation", [$l_layerInterface, $l_location])
 $h = jh1
@@ -39,7 +39,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70164)
+return ($h, jrN70179)
     }
 
     jm_HealthIncludingLifeBar_onHealthChange_0 : Heap, JV, List(JV) -> (Heap, JV)

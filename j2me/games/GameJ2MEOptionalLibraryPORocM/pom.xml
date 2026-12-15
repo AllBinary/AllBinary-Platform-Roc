@@ -63,7 +63,7 @@
         <module>../../../../workroc/j2me/media/graphics/FormJSEJavaLibraryRocM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryRocM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryRocM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryRocM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryRocM</module>-->
 

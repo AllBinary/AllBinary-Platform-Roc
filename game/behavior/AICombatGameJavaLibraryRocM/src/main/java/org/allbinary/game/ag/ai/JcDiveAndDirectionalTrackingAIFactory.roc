@@ -92,7 +92,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN71378 = {
+jrN71436 = {
 (jh11, jv11) = JR.new($h, "DiveAndDirectionalTrackingAI", [$l_ownerLayerInterface, $l_artificialIntelligenceInterface, $l_gameInput, $l_visitorCanBeNull])
 $h = jh11
 jv11
@@ -100,7 +100,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71378)
+return ($h, jrN71436)
     }
 
     jinit_DiveAndDirectionalTrackingAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

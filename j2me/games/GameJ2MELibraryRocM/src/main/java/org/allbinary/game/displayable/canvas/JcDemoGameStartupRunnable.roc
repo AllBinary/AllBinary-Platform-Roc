@@ -94,9 +94,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN82070, jxN82070) = JR.take_exc($h)
-$h = jhN82070
-var $l_e = jxN82070
+(jhN82154, jxN82154) = JR.take_exc($h)
+$h = jhN82154
+var $l_e = jxN82154
 _ = {
 (jh11, jv11) = JR.call_inherited($h, this, "DemoGameStartupRunnable", "setRunning_1", [JZ(Bool.False)])
 $h = jh11
@@ -145,7 +145,7 @@ return ($h, JNull)
     jm_DemoGameStartupRunnable_getType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DemoGameStartupRunnable_getType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82315 = JR.as_i({
+jrN82399 = JR.as_i({
 (jh17, jv17) = JR.get_static($h, "DemoGameStartupRunnable", "TYPE")
 $h = jh17
 jv17
@@ -153,7 +153,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82315)
+return ($h, jrN82399)
     }
 
     jinit_DemoGameStartupRunnable_1 : Heap, JV, List(JV) -> (Heap, JV)

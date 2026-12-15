@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_PreResourceImageUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PreResourceImageUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71020 = {
+jrN71047 = {
 (jh3, jv3) = JR.get_static($h, "PreResourceImageUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71020)
+return ($h, jrN71047)
     }
 
     jm_PreResourceImageUtil_encapsulate_1 : Heap, JV, List(JV) -> (Heap, JV)

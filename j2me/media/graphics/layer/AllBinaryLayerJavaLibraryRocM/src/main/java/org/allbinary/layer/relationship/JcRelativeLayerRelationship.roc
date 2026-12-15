@@ -34,7 +34,7 @@ var $h = jh0
     jm_RelativeLayerRelationship_getX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RelativeLayerRelationship_getX_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68765 = JR.as_i(JR.add({
+jrN68780 = JR.as_i(JR.add({
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "layer")
 $h = jh3
@@ -51,13 +51,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68765)
+return ($h, jrN68780)
     }
 
     jm_RelativeLayerRelationship_getY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RelativeLayerRelationship_getY_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68841 = JR.as_i(JR.add({
+jrN68856 = JR.as_i(JR.add({
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "layer")
 $h = jh6
@@ -74,13 +74,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68841)
+return ($h, jrN68856)
     }
 
     jm_RelativeLayerRelationship_getZ_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_RelativeLayerRelationship_getZ_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68917 = JR.as_i(JR.add({
+jrN68932 = JR.as_i(JR.add({
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "layer")
 $h = jh9
@@ -97,7 +97,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68917)
+return ($h, jrN68932)
     }
 
     jinit_RelativeLayerRelationship_3 : Heap, JV, List(JV) -> (Heap, JV)

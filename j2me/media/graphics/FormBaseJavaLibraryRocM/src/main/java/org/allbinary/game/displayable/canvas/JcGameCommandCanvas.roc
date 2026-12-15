@@ -401,9 +401,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN87396, jxN87396) = JR.take_exc($h)
-$h = jhN87396
-var $l_e = jxN87396
+(jhN87416, jxN87416) = JR.take_exc($h)
+$h = jhN87416
+var $l_e = jxN87416
 _ = {
 ja69_0 = {
 (jh64, jv64) = JR.get_inherited($h, this, "GameCommandCanvas", "logUtil")
@@ -623,7 +623,7 @@ jv95
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN88156 = JR.ne($l_form, {
+jcN88176 = JR.ne($l_form, {
 (jh96, jv96) = JR.call_static($h, "ScrollSelectionFormNoneFactory", "getInstance_0", [])
 $h = jh96
 jv96
@@ -631,7 +631,7 @@ jv96
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88156) {
+if JR.truth(jcN88176) {
 _ = {
 ja99_2 = [{
 ja98_1 = [{
@@ -727,7 +727,7 @@ jv111
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN88543 = {
+jrN88563 = {
 ja118_2 = [{
 ja113_0 = {
 (jh112, jv112) = JR.call_static($h, "StringUtil", "getInstance_0", [])
@@ -762,7 +762,7 @@ jv118
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88543)
+return ($h, jrN88563)
     }
 
     jm_GameCommandCanvas_createRectangle_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1015,7 +1015,7 @@ return ($h, JNull)
     jm_GameCommandCanvas_getSourceId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameCommandCanvas_getSourceId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN89575 = JR.as_i({
+jrN89595 = JR.as_i({
 (jh156, jv156) = JR.get_static($h, "GameCommandCanvas", "id")
 $h = jh156
 jv156
@@ -1023,7 +1023,7 @@ jv156
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89575)
+return ($h, jrN89595)
     }
 
     jm_GameCommandCanvas_keyPressed_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1160,7 +1160,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_keyCode = JR.as_i(JR.arg(jargs, 0))
 var $l_deviceId = JR.as_i(JR.arg(jargs, 1))
-jcN90255 = {
+jcN90275 = {
 (jh172, jv172) = JR.get_field($h, this, "isSingleKeyRepeatableProcessing")
 $h = jh172
 jv172
@@ -1168,7 +1168,7 @@ jv172
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN90255) {
+if JR.truth(jcN90275) {
 _ = {
 (jh173, jv173) = JR.call($h, this, "addGameKeyEvent_3", [$l_keyCode, $l_deviceId, JZ(Bool.True)])
 $h = jh173
@@ -1202,7 +1202,7 @@ jv175
 if JR.pend($h) {
 break
 }
-jcN90477 = JR.ne($l_gameKey, {
+jcN90497 = JR.ne($l_gameKey, {
 ja177_0 = {
 (jh176, jv176) = JR.get_field($h, this, "gameKeyFactory")
 $h = jh176
@@ -1215,7 +1215,7 @@ jv177
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN90477) {
+if JR.truth(jcN90497) {
 var $l_gameKeyEvent = {
 ja179_0 = {
 (jh178, jv178) = JR.get_field($h, this, "gameKeyEventFactory")
@@ -1317,9 +1317,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN90810, jxN90810) = JR.take_exc($h)
-$h = jhN90810
-var $l_e = jxN90810
+(jhN90830, jxN90830) = JR.take_exc($h)
+$h = jhN90830
+var $l_e = jxN90830
 _ = {
 ja198_0 = {
 (jh195, jv195) = JR.get_inherited($h, this, "GameCommandCanvas", "logUtil")
@@ -1371,7 +1371,7 @@ jv200
 if JR.pend($h) {
 break
 }
-jcN91067 = JR.ne($l_gameKey, {
+jcN91087 = JR.ne($l_gameKey, {
 ja202_0 = {
 (jh201, jv201) = JR.get_field($h, this, "gameKeyFactory")
 $h = jh201
@@ -1384,7 +1384,7 @@ jv202
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN91067) {
+if JR.truth(jcN91087) {
 var $l_gameKeyEvent = {
 ja204_0 = {
 (jh203, jv203) = JR.get_field($h, this, "gameKeyEventFactory")
@@ -1486,9 +1486,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN91400, jxN91400) = JR.take_exc($h)
-$h = jhN91400
-var $l_e = jxN91400
+(jhN91420, jxN91420) = JR.take_exc($h)
+$h = jhN91420
+var $l_e = jxN91420
 _ = {
 ja223_0 = {
 (jh220, jv220) = JR.get_inherited($h, this, "GameCommandCanvas", "logUtil")
@@ -1583,7 +1583,7 @@ return ($h, JNull)
     jm_GameCommandCanvas_getMenuInputProcessor_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameCommandCanvas_getMenuInputProcessor_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN91818 = {
+jrN91838 = {
 (jh231, jv231) = JR.get_field($h, this, "menuInputProcessor")
 $h = jh231
 jv231
@@ -1591,7 +1591,7 @@ jv231
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN91818)
+return ($h, jrN91838)
     }
 
     jinit_GameCommandCanvas_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1701,7 +1701,7 @@ jv246
 if JR.pend($h) {
 return ($h, this)
 }
-jcN86674 = JR.ne($l_cmdListener, {
+jcN86694 = JR.ne($l_cmdListener, {
 (jh247, jv247) = JR.get_static($h, "NullCommandListener", "NULL_COMMAND_LISTENER")
 $h = jh247
 jv247
@@ -1709,7 +1709,7 @@ jv247
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN86674) {
+if JR.truth(jcN86694) {
 while Bool.True {
 _ = {
 (jh248, jv248) = JR.call($h, this, "initMenu_0", [])
@@ -1735,15 +1735,15 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN86761, jxN86761) = JR.take_exc($h)
-$h = jhN86761
-var $l_e = jxN86761
-jtN86769 = {
+(jhN86781, jxN86781) = JR.take_exc($h)
+$h = jhN86781
+var $l_e = jxN86781
+jtN86789 = {
 (jh251, jv251) = JR.new($h, "RuntimeException", [])
 $h = jh251
 jv251
 }
-$h = JR.throw($h, jtN86769)
+$h = JR.throw($h, jtN86789)
 return ($h, this)
 }
 if JR.pend($h) {

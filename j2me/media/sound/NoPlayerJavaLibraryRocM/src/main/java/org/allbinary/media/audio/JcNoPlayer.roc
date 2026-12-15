@@ -40,7 +40,7 @@ var $h = jh0
     jm_NoPlayer_getContentType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoPlayer_getContentType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78803 = {
+jrN78845 = {
 ja4_0 = {
 (jh3, jv3) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh3
@@ -53,14 +53,14 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78803)
+return ($h, jrN78845)
     }
 
     jm_NoPlayer_getControl_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoPlayer_getControl_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_controlType = JR.arg(jargs, 0)
-jrN78872 = {
+jrN78914 = {
 (jh5, jv5) = JR.new($h, "NullControl", [])
 $h = jh5
 jv5
@@ -68,13 +68,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78872)
+return ($h, jrN78914)
     }
 
     jm_NoPlayer_getControls_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoPlayer_getControls_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78949 = {
+jrN78991 = {
 (jh6, jv6) = JR.new_array($h, "L", 1, [JI(0)])
 $h = jh6
 jv6
@@ -82,7 +82,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78949)
+return ($h, jrN78991)
     }
 
     jinit_NoPlayer_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -46,7 +46,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77122 = JR.le(JR.sub({
+jcN77215 = JR.le(JR.sub({
 (jh4, jv4) = JR.call($h, $l_ownerLayerInterface, "getXP_0", [])
 $h = jh4
 jv4
@@ -58,7 +58,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77122) {
+if JR.truth(jcN77215) {
 _ = {
 (jh6, jv6) = JR.call($h, this, "reverse_0", [])
 $h = jh6
@@ -76,7 +76,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN77208 = JR.gt(JR.add({
+jcN77301 = JR.gt(JR.add({
 (jh8, jv8) = JR.call($h, $l_ownerLayerInterface, "getX2_0", [])
 $h = jh8
 jv8
@@ -97,7 +97,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77208) {
+if JR.truth(jcN77301) {
 _ = {
 (jh12, jv12) = JR.call($h, this, "reverse_0", [])
 $h = jh12
@@ -123,7 +123,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN77325 = JR.eq({
+jcN77418 = JR.eq({
 (jh15, jv15) = JR.get_field($h, this, "currentRelativeAngle")
 $h = jh15
 jv15
@@ -131,7 +131,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77325) {
+if JR.truth(jcN77418) {
 $l_x = JR.cast_like($l_x, JR.add($l_x, {
 (jh16, jv16) = JR.get_field($h, this, "currentSpeed")
 $h = jh16
@@ -141,7 +141,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN77348 = JR.eq({
+jcN77441 = JR.eq({
 (jh17, jv17) = JR.get_field($h, this, "currentRelativeAngle")
 $h = jh17
 jv17
@@ -149,7 +149,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77348) {
+if JR.truth(jcN77441) {
 $l_x = JR.cast_like($l_x, JR.sub($l_x, {
 (jh18, jv18) = JR.get_field($h, this, "currentSpeed")
 $h = jh18
@@ -178,7 +178,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77510 = JR.eq({
+jcN77603 = JR.eq({
 (jh22, jv22) = JR.get_field($h, this, "currentRelativeAngle")
 $h = jh22
 jv22
@@ -186,7 +186,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77510) {
+if JR.truth(jcN77603) {
 _ = {
 ja24_3 = [{
 (jh23, jv23) = JR.get_static($h, "Canvas", "KEY_NUM0")
@@ -201,7 +201,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN77533 = JR.eq({
+jcN77626 = JR.eq({
 (jh25, jv25) = JR.get_field($h, this, "currentRelativeAngle")
 $h = jh25
 jv25
@@ -209,7 +209,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77533) {
+if JR.truth(jcN77626) {
 _ = {
 ja27_3 = [{
 (jh26, jv26) = JR.get_static($h, "Canvas", "KEY_POUND")
@@ -231,7 +231,7 @@ return ($h, JNull)
     jm_HorizontalManeuverAI_reverse_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HorizontalManeuverAI_reverse_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN77707 = JR.eq({
+jcN77800 = JR.eq({
 (jh28, jv28) = JR.get_field($h, this, "currentRelativeAngle")
 $h = jh28
 jv28
@@ -239,7 +239,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77707) {
+if JR.truth(jcN77800) {
 _ = {
 (jh29, jv29) = JR.set_field($h, this, "currentRelativeAngle", JR.as_i(JI(0)))
 $h = jh29
@@ -249,7 +249,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN77730 = JR.eq({
+jcN77823 = JR.eq({
 (jh30, jv30) = JR.get_field($h, this, "currentRelativeAngle")
 $h = jh30
 jv30
@@ -257,7 +257,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77730) {
+if JR.truth(jcN77823) {
 _ = {
 (jh31, jv31) = JR.set_field($h, this, "currentRelativeAngle", JR.as_i(JI(180)))
 $h = jh31
@@ -274,7 +274,7 @@ return ($h, JNull)
     jm_HorizontalManeuverAI_accelerate_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HorizontalManeuverAI_accelerate_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN77842 = JR.lt({
+jcN77935 = JR.lt({
 (jh32, jv32) = JR.get_field($h, this, "currentSpeed")
 $h = jh32
 jv32
@@ -282,7 +282,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77842) {
+if JR.truth(jcN77935) {
 _ = {
 ja34_2 = JR.inc({
 (jh33, jv33) = JR.get_field($h, this, "currentSpeed")
@@ -319,7 +319,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77995 = JR.gt(JR.add({
+jcN78088 = JR.gt(JR.add({
 (jh37, jv37) = JR.call($h, $l_ownerLayerInterface, "getY2_0", [])
 $h = jh37
 jv37
@@ -340,7 +340,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77995) {
+if JR.truth(jcN78088) {
 $l_y = JR.as_i(JI(0))
 } else {
 $l_y = JR.cast_like($l_y, JR.add($l_y, JR.add({

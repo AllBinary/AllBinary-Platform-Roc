@@ -35,12 +35,12 @@ return ($h, JNull)
     jm_PlatformBitmapBaseFactory_createBitmap_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_image = JR.arg(jargs, 0)
-jtN70195 = {
+jtN70222 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN70195)
+$h = JR.throw($h, jtN70222)
 return ($h, JNull)
     }
 

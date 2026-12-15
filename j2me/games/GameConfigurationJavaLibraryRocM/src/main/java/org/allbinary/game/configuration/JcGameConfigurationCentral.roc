@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_GameConfigurationCentral_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfigurationCentral_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN69793 = JR.eq({
+jcN69836 = JR.eq({
 (jh7, jv7) = JR.get_static($h, "GameConfigurationCentral", "SINGLETON")
 $h = jh7
 jv7
@@ -77,7 +77,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69793) {
+if JR.truth(jcN69836) {
 _ = {
 ja11_2 = {
 (jh10, jv10) = JR.new($h, "GameConfigurationCentral", [])
@@ -92,7 +92,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN69886 = {
+jrN69929 = {
 (jh12, jv12) = JR.get_static($h, "GameConfigurationCentral", "SINGLETON")
 $h = jh12
 jv12
@@ -100,7 +100,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69886)
+return ($h, jrN69929)
     }
 
     jm_GameConfigurationCentral_load_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -157,7 +157,7 @@ jv18
 if JR.pend($h) {
 break
 }
-jcN72517 = JR.gt({
+jcN72560 = JR.gt({
 (jh19, jv19) = JR.call($h, $l_list, "size_0", [])
 $h = jh19
 jv19
@@ -165,7 +165,7 @@ jv19
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN72517) {
+if JR.truth(jcN72560) {
 var $l_hashtable = {
 (jh20, jv20) = JR.call($h, $l_keyValuePersistance, "get_1", [JI(0)])
 $h = jh20
@@ -247,9 +247,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN72907, jxN72907) = JR.take_exc($h)
-$h = jhN72907
-var $l_e = jxN72907
+(jhN72950, jxN72950) = JR.take_exc($h)
+$h = jhN72950
+var $l_e = jxN72950
 _ = {
 ja35_0 = {
 (jh32, jv32) = JR.get_field($h, this, "logUtil")
@@ -297,7 +297,7 @@ return ($h, JNull)
     jm_GameConfigurationCentral_getGameControlFidelity_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameConfigurationCentral_getGameControlFidelity_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73134 = JR.as_i({
+jrN73177 = JR.as_i({
 (jh37, jv37) = JR.get_field($h, this, "gameControlFidelity")
 $h = jh37
 jv37
@@ -305,7 +305,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73134)
+return ($h, jrN73177)
     }
 
     jm_GameConfigurationCentral_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1250,7 +1250,7 @@ jv182
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN75489 = {
+jrN75532 = {
 (jh183, jv183) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh183
 jv183
@@ -1258,7 +1258,7 @@ jv183
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75489)
+return ($h, jrN75532)
     }
 
     jinit_GameConfigurationCentral_0 : Heap, JV, List(JV) -> (Heap, JV)

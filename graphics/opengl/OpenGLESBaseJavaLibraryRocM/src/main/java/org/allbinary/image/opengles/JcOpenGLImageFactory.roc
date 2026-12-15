@@ -37,12 +37,12 @@ var $h = jh0
 var $l_image = JR.arg(jargs, 0)
 var $l_bitmapFactory = JR.arg(jargs, 1)
 var $l_textureFactory = JR.arg(jargs, 2)
-jtN70460 = {
+jtN70487 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN70460)
+$h = JR.throw($h, jtN70487)
 return ($h, JNull)
     }
 

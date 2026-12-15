@@ -1254,7 +1254,7 @@ return ($h, JNull)
     jm_PCKeyFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PCKeyFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67820 = {
+jrN67856 = {
 (jh199, jv199) = JR.get_static($h, "PCKeyFactory", "SINGLETON")
 $h = jh199
 jv199
@@ -1262,14 +1262,14 @@ jv199
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67820)
+return ($h, jrN67856)
     }
 
     jm_PCKeyFactory_isSubmission_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PCKeyFactory_isSubmission_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN72762 = JR.eq($l_input, {
+jcN72798 = JR.eq($l_input, {
 (jh200, jv200) = JR.get_field($h, this, "ENTER")
 $h = jh200
 jv200
@@ -1277,7 +1277,7 @@ jv200
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72762) {
+if JR.truth(jcN72798) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -1287,7 +1287,7 @@ return ($h, JZ(Bool.False))
     jm_PCKeyFactory_isDelete_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN72863 = JR.eq($l_input, {
+jcN72899 = JR.eq($l_input, {
 (jh201, jv201) = JR.get_field($h, this, "DEL")
 $h = jh201
 jv201
@@ -1295,7 +1295,7 @@ jv201
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72863) {
+if JR.truth(jcN72899) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -1305,7 +1305,7 @@ return ($h, JZ(Bool.False))
     jm_PCKeyFactory_isBackSpace_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN72960 = JR.eq($l_input, {
+jcN72996 = JR.eq($l_input, {
 (jh202, jv202) = JR.get_field($h, this, "BACK_SPACE")
 $h = jh202
 jv202
@@ -1313,7 +1313,7 @@ jv202
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72960) {
+if JR.truth(jcN72996) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -1323,7 +1323,7 @@ return ($h, JZ(Bool.False))
     jm_PCKeyFactory_isUp_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN73057 = (if JR.truth(JR.eq($l_input, {
+jcN73093 = (if JR.truth(JR.eq($l_input, {
 (jh203, jv203) = JR.get_field($h, this, "DPAD_UP")
 $h = jh203
 jv203
@@ -1339,7 +1339,7 @@ jv204
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73057) {
+if JR.truth(jcN73093) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -1349,7 +1349,7 @@ return ($h, JZ(Bool.False))
     jm_PCKeyFactory_isDown_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN73183 = (if JR.truth(JR.eq($l_input, {
+jcN73219 = (if JR.truth(JR.eq($l_input, {
 (jh205, jv205) = JR.get_field($h, this, "DPAD_DOWN")
 $h = jh205
 jv205
@@ -1365,7 +1365,7 @@ jv206
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73183) {
+if JR.truth(jcN73219) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -1375,7 +1375,7 @@ return ($h, JZ(Bool.False))
     jm_PCKeyFactory_isLeft_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN73309 = (if JR.truth(JR.eq($l_input, {
+jcN73345 = (if JR.truth(JR.eq($l_input, {
 (jh207, jv207) = JR.get_field($h, this, "DPAD_LEFT")
 $h = jh207
 jv207
@@ -1391,7 +1391,7 @@ jv208
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73309) {
+if JR.truth(jcN73345) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -1401,7 +1401,7 @@ return ($h, JZ(Bool.False))
     jm_PCKeyFactory_isRight_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN73435 = (if JR.truth(JR.eq($l_input, {
+jcN73471 = (if JR.truth(JR.eq($l_input, {
 (jh209, jv209) = JR.get_field($h, this, "DPAD_RIGHT")
 $h = jh209
 jv209
@@ -1417,7 +1417,7 @@ jv210
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73435) {
+if JR.truth(jcN73471) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -1427,7 +1427,7 @@ return ($h, JZ(Bool.False))
     jm_PCKeyFactory_isEnter_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_input = JR.arg(jargs, 0)
-jcN73561 = JR.eq($l_input, {
+jcN73597 = JR.eq($l_input, {
 (jh211, jv211) = JR.get_field($h, this, "ENTER")
 $h = jh211
 jv211
@@ -1435,7 +1435,7 @@ jv211
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73561) {
+if JR.truth(jcN73597) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))

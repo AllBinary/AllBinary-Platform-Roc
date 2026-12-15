@@ -22,7 +22,7 @@ var $h = jh0
     jm_RectangleLayerBounds_visit_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_boundsVisitorInterface = JR.arg(jargs, 0)
-jcN66461 = JR.gt({
+jcN66473 = JR.gt({
 (jh1, jv1) = JR.call($h, $l_boundsVisitorInterface, "getX_0", [])
 $h = jh1
 jv1
@@ -39,7 +39,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66461) {
+if JR.truth(jcN66473) {
 _ = {
 (jh4, jv4) = JR.call($h, $l_boundsVisitorInterface, "maxX_0", [])
 $h = jh4
@@ -49,7 +49,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN66532 = JR.gt({
+jcN66544 = JR.gt({
 (jh5, jv5) = JR.call($h, $l_boundsVisitorInterface, "getY_0", [])
 $h = jh5
 jv5
@@ -66,7 +66,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66532) {
+if JR.truth(jcN66544) {
 _ = {
 (jh8, jv8) = JR.call($h, $l_boundsVisitorInterface, "maxY_0", [])
 $h = jh8
@@ -76,7 +76,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN66603 = JR.lt({
+jcN66615 = JR.lt({
 (jh9, jv9) = JR.call($h, $l_boundsVisitorInterface, "getX_0", [])
 $h = jh9
 jv9
@@ -98,7 +98,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66603) {
+if JR.truth(jcN66615) {
 _ = {
 (jh13, jv13) = JR.call($h, $l_boundsVisitorInterface, "minX_0", [])
 $h = jh13
@@ -108,7 +108,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN66682 = JR.lt({
+jcN66694 = JR.lt({
 (jh14, jv14) = JR.call($h, $l_boundsVisitorInterface, "getY_0", [])
 $h = jh14
 jv14
@@ -130,7 +130,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN66682) {
+if JR.truth(jcN66694) {
 _ = {
 (jh18, jv18) = JR.call($h, $l_boundsVisitorInterface, "minY_0", [])
 $h = jh18

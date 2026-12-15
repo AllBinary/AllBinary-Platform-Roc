@@ -276,7 +276,7 @@ var $h = jh0
 var $l_current = JR.arg(jargs, 0)
 var $l_deviceId = JR.as_i(JR.arg(jargs, 1))
 var $l_buttonMask = JR.as_i(JR.arg(jargs, 2))
-jcN71142 = (if JR.truth(JR.eq({
+jcN72325 = (if JR.truth(JR.eq({
 (jh38, jv38) = JR.get_field($h, this, "previous")
 $h = jh38
 jv38
@@ -300,7 +300,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71142) {
+if JR.truth(jcN72325) {
 _ = {
 (jh42, jv42) = JR.set_field($h, this, "previous", $l_current)
 $h = jh42
@@ -363,7 +363,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71402 = (if JR.truth(JR.lt({
+jcN72585 = (if JR.truth(JR.lt({
 ja54_0 = {
 (jh51, jv51) = JR.get_field($h, this, "j2seMath")
 $h = jh51
@@ -409,7 +409,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71402) {
+if JR.truth(jcN72585) {
 _ = {
 (jh59, jv59) = JR.set_field($h, this, "intermediate", $l_current)
 $h = jh59
@@ -472,7 +472,7 @@ return ($h, JNull)
 }
 var $l_diagonalToleranceHigher = JR.as_d(JD(12.0))
 var $l_diagonalToleranceLower = JR.as_d(JD(12.0))
-jcN71881 = {
+jcN73064 = {
 (jh67, jv67) = JR.call($h, $l_conf, "isDiagonalMotionGestureAllowed_0", [])
 $h = jh67
 jv67
@@ -480,7 +480,7 @@ jv67
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71881) {
+if JR.truth(jcN73064) {
 $l_diagonalToleranceHigher = JR.as_d(JR.to_d((JR.sub(JI(90), {
 (jh68, jv68) = JR.call($h, $l_conf, "getDiagonalTolerance_0", [])
 $h = jh68
@@ -498,7 +498,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN72003 = JR.gt($l_absGradient, {
+jcN73186 = JR.gt($l_absGradient, {
 ja71_2 = [{
 (jh70, jv70) = JR.call_static($h, "Math", "toRadians_1", [$l_diagonalToleranceHigher])
 $h = jh70
@@ -511,8 +511,8 @@ jv71
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72003) {
-jcN72549 = JR.gt({
+if JR.truth(jcN73186) {
+jcN73732 = JR.gt({
 ja73_0 = {
 (jh72, jv72) = JR.get_field($h, this, "line")
 $h = jh72
@@ -525,7 +525,7 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72549) {
+if JR.truth(jcN73732) {
 $l_newMotionGesture = {
 (jh74, jv74) = JR.get_field($h, $l_touchMotionGestureFactory, "UP")
 $h = jh74
@@ -545,7 +545,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN72070 = JR.lt($l_absGradient, {
+jcN73253 = JR.lt($l_absGradient, {
 ja77_2 = [{
 (jh76, jv76) = JR.call_static($h, "Math", "toRadians_1", [$l_diagonalToleranceLower])
 $h = jh76
@@ -558,8 +558,8 @@ jv77
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72070) {
-jcN72423 = JR.gt({
+if JR.truth(jcN73253) {
+jcN73606 = JR.gt({
 ja79_0 = {
 (jh78, jv78) = JR.get_field($h, this, "line")
 $h = jh78
@@ -572,7 +572,7 @@ jv79
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72423) {
+if JR.truth(jcN73606) {
 $l_newMotionGesture = {
 (jh80, jv80) = JR.get_field($h, $l_touchMotionGestureFactory, "LEFT")
 $h = jh80
@@ -593,7 +593,7 @@ return ($h, JNull)
 }
 } else {
 if JR.truth(JR.gt($l_gradient, JD(0.0))) {
-jcN72289 = JR.gt({
+jcN73472 = JR.gt({
 ja83_0 = {
 (jh82, jv82) = JR.get_field($h, this, "line")
 $h = jh82
@@ -606,7 +606,7 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72289) {
+if JR.truth(jcN73472) {
 $l_newMotionGesture = {
 (jh84, jv84) = JR.get_field($h, $l_touchMotionGestureFactory, "DIAGONAL_UP_LEFT")
 $h = jh84
@@ -626,7 +626,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN72162 = JR.gt({
+jcN73345 = JR.gt({
 ja87_0 = {
 (jh86, jv86) = JR.get_field($h, this, "line")
 $h = jh86
@@ -639,7 +639,7 @@ jv87
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72162) {
+if JR.truth(jcN73345) {
 $l_newMotionGesture = {
 (jh88, jv88) = JR.get_field($h, $l_touchMotionGestureFactory, "DIAGONAL_DOWN_LEFT")
 $h = jh88
@@ -892,7 +892,7 @@ return ($h, JZ(Bool.True))
     jm_MotionGestureRecognizer_getMotionGesturesHandler_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MotionGestureRecognizer_getMotionGesturesHandler_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73799 = {
+jrN74982 = {
 (jh119, jv119) = JR.get_field($h, this, "motionGesturesHandler")
 $h = jh119
 jv119
@@ -900,7 +900,7 @@ jv119
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73799)
+return ($h, jrN74982)
     }
 
     jinit_MotionGestureRecognizer_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -975,9 +975,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN70192, jxN70192) = JR.take_exc($h)
-$h = jhN70192
-var $l_e = jxN70192
+(jhN71375, jxN71375) = JR.take_exc($h)
+$h = jhN71375
+var $l_e = jxN71375
 var $l_commonStrings = {
 (jh128, jv128) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh128

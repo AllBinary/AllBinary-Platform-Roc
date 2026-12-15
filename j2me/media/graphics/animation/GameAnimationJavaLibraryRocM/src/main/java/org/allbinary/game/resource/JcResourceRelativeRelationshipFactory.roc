@@ -82,7 +82,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_listCanBeNull, JNull)) {
-jrN68386 = {
+jrN68429 = {
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "basicArrayListUtil")
 $h = jh9
@@ -95,7 +95,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68386)
+return ($h, jrN68429)
 }
 return ($h, $l_listCanBeNull)
     }
@@ -113,7 +113,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN68557 = JR.eq($l_list, {
+jcN68600 = JR.eq($l_list, {
 ja13_0 = {
 (jh12, jv12) = JR.get_field($h, this, "basicArrayListUtil")
 $h = jh12
@@ -126,7 +126,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68557) {
+if JR.truth(jcN68600) {
 $l_list = {
 (jh14, jv14) = JR.new($h, "BasicArrayListD", [])
 $h = jh14
@@ -191,7 +191,7 @@ return ($h, JNull)
     jm_ResourceRelativeRelationshipFactory_isInitialized_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ResourceRelativeRelationshipFactory_isInitialized_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68961 = {
+jrN69004 = {
 (jh19, jv19) = JR.get_field($h, this, "initialized")
 $h = jh19
 jv19
@@ -199,7 +199,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68961)
+return ($h, jrN69004)
     }
 
     jinit_ResourceRelativeRelationshipFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

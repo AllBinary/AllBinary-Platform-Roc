@@ -21,7 +21,7 @@ var $h = jh0
     jm_ABTextFieldItem_getLabel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABTextFieldItem_getLabel_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78560 = {
+jrN78646 = {
 ja2_0 = {
 (jh1, jv1) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh1
@@ -34,7 +34,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78560)
+return ($h, jrN78646)
     }
 
     jm_ABTextFieldItem_setLabel_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -47,7 +47,7 @@ var $l_label = JR.arg(jargs, 0)
     jm_ABTextFieldItem_getString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABTextFieldItem_getString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78681 = {
+jrN78767 = {
 ja4_0 = {
 (jh3, jv3) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh3
@@ -60,7 +60,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78681)
+return ($h, jrN78767)
     }
 
     jm_ABTextFieldItem_setString_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -80,7 +80,7 @@ var $l_state = JR.arg(jargs, 0)
     jm_ABTextFieldItem_getFontHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABTextFieldItem_getFontHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78817 = JR.as_i({
+jrN78903 = JR.as_i({
 ja6_0 = {
 (jh5, jv5) = JR.get_field($h, this, "font")
 $h = jh5
@@ -93,7 +93,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78817)
+return ($h, jrN78903)
     }
 
     jm_ABTextFieldItem_setBackgroundBasicColorP_1 : Heap, JV, List(JV) -> (Heap, JV)

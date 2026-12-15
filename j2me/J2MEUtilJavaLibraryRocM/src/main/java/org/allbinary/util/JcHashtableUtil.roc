@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_HashtableUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HashtableUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67090 = {
+jrN67133 = {
 (jh5, jv5) = JR.get_static($h, "HashtableUtil", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67090)
+return ($h, jrN67133)
     }
 
     jm_HashtableUtil_putAll_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -75,7 +75,7 @@ return ($h, JNull)
 var $l_keyCanBeNull = JNull
 var $l_valueCanBeNull = JNull
 while Bool.True {
-jcN67468 = {
+jcN67511 = {
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, this, "enumerationUtil")
 $h = jh7
@@ -88,7 +88,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN67468) {
+if !JR.truth(jcN67511) {
 break
 }
 $l_keyCanBeNull = {
@@ -124,7 +124,7 @@ return ($h, JNull)
 }
 }
 }
-if $jj == 672 {
+if $jj == 690 {
 $jj = 0
 }
 ($h, JNull)
@@ -158,7 +158,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN67842 = {
+jcN67885 = {
 ja17_0 = {
 (jh16, jv16) = JR.get_field($h, this, "enumerationUtil")
 $h = jh16
@@ -171,15 +171,15 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN67842) {
+if !JR.truth(jcN67885) {
 break
 }
 _ = {
 ja20_0 = $l_objectArray
 ja20_1 = {
-jtN67786 = $l_index
-$l_index = JR.inc(jtN67786)
-jtN67786
+jtN67829 = $l_index
+$l_index = JR.inc(jtN67829)
+jtN67829
 }
 ja20_2 = {
 ja19_0 = {
@@ -199,7 +199,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-if $jj == 916 {
+if $jj == 934 {
 $jj = 0
 }
 return ($h, $l_objectArray)
@@ -232,7 +232,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN68148 = {
+jcN68191 = {
 ja25_0 = {
 (jh24, jv24) = JR.get_field($h, this, "enumerationUtil")
 $h = jh24
@@ -245,7 +245,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN68148) {
+if !JR.truth(jcN68191) {
 break
 }
 _ = {
@@ -268,7 +268,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-if $jj == 1080 {
+if $jj == 1098 {
 $jj = 0
 }
 return ($h, $l_list)

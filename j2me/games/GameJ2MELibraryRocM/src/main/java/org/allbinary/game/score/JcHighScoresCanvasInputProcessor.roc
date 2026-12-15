@@ -109,7 +109,7 @@ var $l_graphics = JR.arg(jargs, 0)
     jm_HighScoresCanvasInputProcessor_getHighScoresCanvas_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScoresCanvasInputProcessor_getHighScoresCanvas_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78821 = {
+jrN78926 = {
 (jh7, jv7) = JR.get_field($h, this, "highScoresCanvas")
 $h = jh7
 jv7
@@ -117,7 +117,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78821)
+return ($h, jrN78926)
     }
 
     jinit_HighScoresCanvasInputProcessor_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -158,7 +158,7 @@ return ($h, JNull)
     jm_AllBinaryMediaManager_createPlayer_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_resource = JR.arg(jargs, 0)
-jcN76979 = {
+jcN77099 = {
 ja20_0 = {
 (jh17, jv17) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh17
@@ -181,8 +181,8 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76979) {
-jcN77065 = JR.eq({
+if JR.truth(jcN77099) {
+jcN77185 = JR.eq({
 ja23_0 = {
 (jh21, jv21) = JR.call_static($h, "TsUtil", "getInstance_0", [])
 $h = jh21
@@ -200,8 +200,8 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77065) {
-jrN77273 = {
+if JR.truth(jcN77185) {
+jrN77393 = {
 (jh24, jv24) = JR.call_static($h, "Manager", "createPlayer_1", [$l_resource])
 $h = jh24
 jv24
@@ -209,7 +209,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77273)
+return ($h, jrN77393)
 } else {
 var $l_inputStream = {
 ja26_0 = {
@@ -224,7 +224,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN77195 = {
+jrN77315 = {
 ja31_0 = {
 (jh27, jv27) = JR.call_static($h, "MIDPUtil", "getInstance_0", [])
 $h = jh27
@@ -252,10 +252,10 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77195)
+return ($h, jrN77315)
 }
 } else {
-jrN77038 = {
+jrN77158 = {
 (jh32, jv32) = JR.get_static($h, "NoPlayer", "NO_PLAYER")
 $h = jh32
 jv32
@@ -263,7 +263,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77038)
+return ($h, jrN77158)
 }
 ($h, JNull)
     }
@@ -274,7 +274,7 @@ var $h = jh0
 var $l_frequency = JR.as_i(JR.arg(jargs, 0))
 var $l_time = JR.as_i(JR.arg(jargs, 1))
 var $l_volume = JR.as_i(JR.arg(jargs, 2))
-jcN77375 = {
+jcN77495 = {
 ja36_0 = {
 (jh33, jv33) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh33
@@ -297,7 +297,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77375) {
+if JR.truth(jcN77495) {
 _ = {
 (jh37, jv37) = JR.call_static($h, "Manager", "playTone_3", [$l_frequency, $l_time, $l_volume])
 $h = jh37

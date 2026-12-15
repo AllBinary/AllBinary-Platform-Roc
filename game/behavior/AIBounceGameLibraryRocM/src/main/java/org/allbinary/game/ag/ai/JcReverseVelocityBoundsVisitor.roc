@@ -34,7 +34,7 @@ var $h = jh0
     jm_ReverseVelocityBoundsVisitor_getX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ReverseVelocityBoundsVisitor_getX_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68435 = JR.as_i({
+jrN68450 = JR.as_i({
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "layerInterface")
 $h = jh3
@@ -47,13 +47,13 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68435)
+return ($h, jrN68450)
     }
 
     jm_ReverseVelocityBoundsVisitor_getY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ReverseVelocityBoundsVisitor_getY_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68495 = JR.as_i({
+jrN68510 = JR.as_i({
 ja6_0 = {
 (jh5, jv5) = JR.get_field($h, this, "layerInterface")
 $h = jh5
@@ -66,13 +66,13 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68495)
+return ($h, jrN68510)
     }
 
     jm_ReverseVelocityBoundsVisitor_minX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ReverseVelocityBoundsVisitor_minX_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68555 = JR.lt({
+jcN68570 = JR.lt({
 ja9_0 = {
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, this, "velocityInterface")
@@ -90,7 +90,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68555) {
+if JR.truth(jcN68570) {
 _ = {
 ja12_0 = {
 ja11_0 = {
@@ -116,7 +116,7 @@ return ($h, JNull)
     jm_ReverseVelocityBoundsVisitor_maxX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ReverseVelocityBoundsVisitor_maxX_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68678 = JR.gt({
+jcN68693 = JR.gt({
 ja15_0 = {
 ja14_0 = {
 (jh13, jv13) = JR.get_field($h, this, "velocityInterface")
@@ -134,7 +134,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68678) {
+if JR.truth(jcN68693) {
 _ = {
 ja18_0 = {
 ja17_0 = {
@@ -160,7 +160,7 @@ return ($h, JNull)
     jm_ReverseVelocityBoundsVisitor_minY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ReverseVelocityBoundsVisitor_minY_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68801 = JR.lt({
+jcN68816 = JR.lt({
 ja21_0 = {
 ja20_0 = {
 (jh19, jv19) = JR.get_field($h, this, "velocityInterface")
@@ -178,7 +178,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68801) {
+if JR.truth(jcN68816) {
 _ = {
 ja24_0 = {
 ja23_0 = {
@@ -204,7 +204,7 @@ return ($h, JNull)
     jm_ReverseVelocityBoundsVisitor_maxY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ReverseVelocityBoundsVisitor_maxY_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68924 = JR.gt({
+jcN68939 = JR.gt({
 ja27_0 = {
 ja26_0 = {
 (jh25, jv25) = JR.get_field($h, this, "velocityInterface")
@@ -222,7 +222,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68924) {
+if JR.truth(jcN68939) {
 _ = {
 ja30_0 = {
 ja29_0 = {

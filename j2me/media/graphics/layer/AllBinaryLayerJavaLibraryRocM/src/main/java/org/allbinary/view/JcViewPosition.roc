@@ -34,7 +34,7 @@ var $h = jh0
     jm_ViewPosition_getInstanceD_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPosition_getInstanceD_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68252 = {
+jrN68267 = {
 (jh3, jv3) = JR.new($h, "ViewPosition", [JI(0), JI(0), JI(0)])
 $h = jh3
 jv3
@@ -42,13 +42,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68252)
+return ($h, jrN68267)
     }
 
     jm_ViewPosition_getX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPosition_getX_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68463 = JR.as_i({
+jrN68478 = JR.as_i({
 ja5_0 = {
 (jh4, jv4) = JR.get_field($h, this, "allbinaryLayer")
 $h = jh4
@@ -61,13 +61,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68463)
+return ($h, jrN68478)
     }
 
     jm_ViewPosition_getY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPosition_getY_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68523 = JR.as_i({
+jrN68538 = JR.as_i({
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "allbinaryLayer")
 $h = jh6
@@ -80,13 +80,13 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68523)
+return ($h, jrN68538)
     }
 
     jm_ViewPosition_getZ_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPosition_getZ_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68583 = JR.as_i({
+jrN68598 = JR.as_i({
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "allbinaryLayer")
 $h = jh8
@@ -99,13 +99,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68583)
+return ($h, jrN68598)
     }
 
     jm_ViewPosition_getX2_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPosition_getX2_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68643 = JR.as_i(JR.add({
+jrN68658 = JR.as_i(JR.add({
 (jh10, jv10) = JR.call($h, this, "getX_0", [])
 $h = jh10
 jv10
@@ -122,13 +122,13 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68643)
+return ($h, jrN68658)
     }
 
     jm_ViewPosition_getY2_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPosition_getY2_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68719 = JR.as_i(JR.add({
+jrN68734 = JR.as_i(JR.add({
 (jh13, jv13) = JR.call($h, this, "getY_0", [])
 $h = jh13
 jv13
@@ -145,13 +145,13 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68719)
+return ($h, jrN68734)
     }
 
     jm_ViewPosition_getZ2_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ViewPosition_getZ2_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68795 = JR.as_i(JR.to_i((JR.add(JR.to_j({
+jrN68810 = JR.as_i(JR.to_i((JR.add(JR.to_j({
 (jh16, jv16) = JR.call($h, this, "getZ_0", [])
 $h = jh16
 jv16
@@ -168,7 +168,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68795)
+return ($h, jrN68810)
     }
 
     jm_ViewPosition_setAllbinaryLayer_1 : Heap, JV, List(JV) -> (Heap, JV)

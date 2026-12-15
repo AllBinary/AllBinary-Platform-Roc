@@ -22,7 +22,7 @@ var $h = jh0
     jm_PopupCommandFormInputProcessor_processInput_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_key = JR.as_i(JR.arg(jargs, 0))
-jrN79065 = JR.as_i({
+jrN79178 = JR.as_i({
 (jh1, jv1) = JR.call_super($h, "CommandFormInputProcessor", this, "processInput_1", [$l_key])
 $h = jh1
 jv1
@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79065)
+return ($h, jrN79178)
     }
 
     jm_PopupCommandFormInputProcessor_processMotionInput_1 : Heap, JV, List(JV) -> (Heap, JV)

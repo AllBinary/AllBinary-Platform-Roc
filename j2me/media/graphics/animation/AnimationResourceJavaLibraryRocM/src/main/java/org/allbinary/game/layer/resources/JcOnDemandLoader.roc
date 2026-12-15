@@ -32,7 +32,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70228 = {
+jcN70333 = {
 ja5_0 = {
 (jh2, jv2) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh2
@@ -55,8 +55,8 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70228) {
-jcN70449 = {
+if JR.truth(jcN70333) {
+jcN70554 = {
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "resourceAnimationInterfaceFactoryInterfaceFactory")
 $h = jh6
@@ -69,7 +69,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70449) {
+if JR.truth(jcN70554) {
 return ($h, JNull)
 }
 _ = {
@@ -81,7 +81,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN70282 = JR.ne($l_level, {
+jcN70387 = JR.ne($l_level, {
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, $l_resourceLoadingLevelFactory, "LOAD_ALL")
 $h = jh9
@@ -94,7 +94,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70282) {
+if JR.truth(jcN70387) {
 var $l_layerPlacementInterfaceBasicArrayListFactoryInterface = {
 ja12_0 = {
 (jh11, jv11) = JR.get_field($h, this, "gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory")
@@ -164,7 +164,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70769 = JR.ne($l_onDemandResources, {
+jcN70874 = JR.ne($l_onDemandResources, {
 (jh18, jv18) = JR.get_static($h, "OnDemandResources", "NULL_ON_DEMAND_RESOURCES")
 $h = jh18
 jv18
@@ -172,7 +172,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70769) {
+if JR.truth(jcN70874) {
 $l_index = JR.as_i({
 ja20_0 = $l_onDemandResources
 ja20_2 = [$l_imageCache, {
@@ -189,7 +189,7 @@ return ($h, JNull)
 }
 }
 }
-if $jj == 2012 {
+if $jj == 2052 {
 $jj = 0
 }
 {}
@@ -296,7 +296,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71405 = JR.ne($l_onDemandResources, {
+jcN71510 = JR.ne($l_onDemandResources, {
 (jh34, jv34) = JR.get_static($h, "OnDemandResources", "NULL_ON_DEMAND_RESOURCES")
 $h = jh34
 jv34
@@ -304,7 +304,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71405) {
+if JR.truth(jcN71510) {
 $l_index = JR.as_i({
 ja36_0 = $l_onDemandResources
 ja36_2 = [$l_imageCache, {
@@ -321,7 +321,7 @@ return ($h, JNull)
 }
 }
 }
-if $jj == 2334 {
+if $jj == 2374 {
 $jj = 0
 }
 {}

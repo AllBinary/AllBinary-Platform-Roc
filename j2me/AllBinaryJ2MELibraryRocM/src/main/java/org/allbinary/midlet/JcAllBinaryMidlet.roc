@@ -115,7 +115,7 @@ return ($h, JNull)
     jm_AllBinaryMidlet_getNullInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryMidlet_getNullInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN86524 = JR.eq({
+jcN86719 = JR.eq({
 (jh15, jv15) = JR.get_static($h, "AllBinaryMidlet", "NULL_ALLBINARY_MIDLET")
 $h = jh15
 jv15
@@ -132,7 +132,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86524) {
+if JR.truth(jcN86719) {
 _ = {
 ja19_2 = {
 (jh18, jv18) = JR.new($h, "AllBinaryMidlet", [])
@@ -147,7 +147,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN86617 = {
+jrN86812 = {
 (jh20, jv20) = JR.get_static($h, "AllBinaryMidlet", "NULL_ALLBINARY_MIDLET")
 $h = jh20
 jv20
@@ -155,7 +155,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN86617)
+return ($h, jrN86812)
     }
 
     jm_AllBinaryMidlet_setDisplay_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -175,7 +175,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN87159 = JR.ne($l_newDisplay, {
+jcN87354 = JR.ne($l_newDisplay, {
 (jh23, jv23) = JR.get_static($h, "NullCanvas", "NULL_CANVAS")
 $h = jh23
 jv23
@@ -183,7 +183,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87159) {
+if JR.truth(jcN87354) {
 $l_title = {
 (jh24, jv24) = JR.call($h, $l_newDisplay, "getTitle_0", [])
 $h = jh24
@@ -282,7 +282,7 @@ return ($h, JNull)
     jm_AllBinaryMidlet_getDisplay_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryMidlet_getDisplay_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN87533 = {
+jrN87728 = {
 (jh40, jv40) = JR.call_static($h, "Display", "getDisplay_1", [this])
 $h = jh40
 jv40
@@ -290,13 +290,13 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN87533)
+return ($h, jrN87728)
     }
 
     jm_AllBinaryMidlet_getCurrentDisplayable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryMidlet_getCurrentDisplayable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN87589 = {
+jrN87784 = {
 ja42_0 = {
 (jh41, jv41) = JR.call_static($h, "Display", "getDisplay_1", [this])
 $h = jh41
@@ -309,7 +309,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN87589)
+return ($h, jrN87784)
     }
 
     jm_AllBinaryMidlet_setDestroyed_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -330,7 +330,7 @@ return ($h, JNull)
     jm_AllBinaryMidlet_isDestroyed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryMidlet_isDestroyed_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN87722 = {
+jrN87917 = {
 (jh44, jv44) = JR.get_field($h, this, "midletDestroyed")
 $h = jh44
 jv44
@@ -338,7 +338,7 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN87722)
+return ($h, jrN87917)
     }
 
     jm_AllBinaryMidlet_startApp_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -451,9 +451,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN88188, jxN88188) = JR.take_exc($h)
-$h = jhN88188
-var $l_e = jxN88188
+(jhN88383, jxN88383) = JR.take_exc($h)
+$h = jhN88383
+var $l_e = jxN88383
 _ = {
 ja61_0 = {
 (jh58, jv58) = JR.get_field($h, this, "logUtil")
@@ -613,7 +613,7 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN88722 = {
+jrN88917 = {
 (jh84, jv84) = JR.get_field($h, this, "hashtable")
 $h = jh84
 jv84
@@ -621,7 +621,7 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88722)
+return ($h, jrN88917)
     }
 
     jm_AllBinaryMidlet_getCurrentStateHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -650,7 +650,7 @@ jv88
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN88849 = {
+jrN89044 = {
 ja90_0 = {
 (jh89, jv89) = JR.call_static($h, "StdUtil", "getInstance_0", [])
 $h = jh89
@@ -663,7 +663,7 @@ jv90
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88849)
+return ($h, jrN89044)
     }
 
     jm_AllBinaryMidlet_commandAction_2 : Heap, JV, List(JV) -> (Heap, JV)

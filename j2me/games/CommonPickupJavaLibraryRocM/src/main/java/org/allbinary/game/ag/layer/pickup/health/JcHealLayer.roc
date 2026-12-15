@@ -29,7 +29,7 @@ var $l_graphics = JR.arg(jargs, 0)
     jm_HealLayer_visit_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_healthInterface = JR.arg(jargs, 0)
-jcN69667 = {
+jcN69694 = {
 (jh1, jv1) = JR.call($h, $l_healthInterface, "isAlive_0", [])
 $h = jh1
 jv1
@@ -37,7 +37,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69667) {
+if JR.truth(jcN69694) {
 _ = {
 (jh2, jv2) = JR.call($h, $l_healthInterface, "healMax_0", [])
 $h = jh2

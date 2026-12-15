@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_MyFormUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyFormUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76844 = {
+jrN76856 = {
 (jh9, jv9) = JR.get_static($h, "MyFormUtil", "instance")
 $h = jh9
 jv9
@@ -81,7 +81,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76844)
+return ($h, jrN76856)
     }
 
     jm_MyFormUtil_updateMeasurement_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -168,7 +168,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77465 = JR.lt({
+jcN77477 = JR.lt({
 (jh20, jv20) = JR.call($h, $l_displayInfo, "getLastHeight_0", [])
 $h = jh20
 jv20
@@ -176,7 +176,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77465) {
+if JR.truth(jcN77477) {
 _ = {
 ja24_2 = {
 ja23_1 = [{
@@ -235,7 +235,7 @@ return ($h, JNull)
     jm_MyFormUtil_getPopupMenuRectangle_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyFormUtil_getPopupMenuRectangle_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77796 = {
+jrN77808 = {
 (jh30, jv30) = JR.get_field($h, this, "popupMenuRectangle")
 $h = jh30
 jv30
@@ -243,7 +243,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77796)
+return ($h, jrN77808)
     }
 
     jinit_MyFormUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

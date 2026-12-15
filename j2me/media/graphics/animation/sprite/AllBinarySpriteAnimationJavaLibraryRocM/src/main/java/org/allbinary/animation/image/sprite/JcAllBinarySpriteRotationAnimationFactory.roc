@@ -75,7 +75,7 @@ return ($h, $l_spriteRotationAnimationFactory)
 var $h = jh0
 var $l_image = JR.arg(jargs, 0)
 var $l_animationBehaviorFactory = JR.arg(jargs, 1)
-jrN74271 = {
+jrN74298 = {
 (jh8, jv8) = JR.call_static($h, "AllBinarySpriteRotationAnimationFactory", "createWHDY_4", [$l_image, JI(0), JI(0), $l_animationBehaviorFactory])
 $h = jh8
 jv8
@@ -83,7 +83,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74271)
+return ($h, jrN74298)
     }
 
     jm_AllBinarySpriteRotationAnimationFactory_createDXY_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -169,7 +169,7 @@ return ($h, $l_spriteRotationAnimationFactory)
 var $h = jh0
 var $l_image = JR.arg(jargs, 0)
 var $l_animationBehaviorFactory = JR.arg(jargs, 1)
-jrN75056 = {
+jrN75083 = {
 ja22_1 = [$l_image, {
 (jh19, jv19) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh19
@@ -190,7 +190,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75056)
+return ($h, jrN75083)
     }
 
     jm_AllBinarySpriteRotationAnimationFactory_createWHF_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -198,7 +198,7 @@ return ($h, jrN75056)
 var $h = jh0
 var $l_image = JR.arg(jargs, 0)
 var $l_animationBehaviorFactory = JR.arg(jargs, 1)
-jrN75273 = {
+jrN75300 = {
 ja26_1 = [$l_image, {
 (jh23, jv23) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh23
@@ -219,7 +219,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75273)
+return ($h, jrN75300)
     }
 
     jm_AllBinarySpriteRotationAnimationFactory_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -422,7 +422,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76344 = (if JR.truth(JR.ne({
+jcN76371 = (if JR.truth(JR.ne({
 ja62_0 = {
 (jh61, jv61) = JR.get_inherited($h, this, "AllBinarySpriteRotationAnimationFactory", "animationFactoryInitializationVisitor")
 $h = jh61
@@ -448,8 +448,8 @@ jv64
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76344) {
-jrN76477 = {
+if JR.truth(jcN76371) {
+jrN76504 = {
 ja72_1 = [$l_sprite, {
 (jh65, jv65) = JR.call_inherited($h, this, "AllBinarySpriteRotationAnimationFactory", "getImage_0", [])
 $h = jh65
@@ -489,9 +489,9 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76477)
+return ($h, jrN76504)
 } else {
-jrN76413 = {
+jrN76440 = {
 ja76_1 = [$l_sprite, {
 (jh73, jv73) = JR.call_inherited($h, this, "AllBinarySpriteRotationAnimationFactory", "getImage_0", [])
 $h = jh73
@@ -513,7 +513,7 @@ jv76
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76413)
+return ($h, jrN76440)
 }
 ($h, JNull)
     }
@@ -522,7 +522,7 @@ return ($h, jrN76413)
     jm_AllBinarySpriteRotationAnimationFactory_getInstanceAnimation_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_animationInterface = JR.arg(jargs, 0)
-jrN76650 = {
+jrN76677 = {
 (jh77, jv77) = JR.call($h, this, "getInstance_1", [JI(0)])
 $h = jh77
 jv77
@@ -530,7 +530,7 @@ jv77
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76650)
+return ($h, jrN76677)
     }
 
     jinit_AllBinarySpriteRotationAnimationFactory_7 : Heap, JV, List(JV) -> (Heap, JV)
@@ -559,7 +559,7 @@ jv79
 if JR.pend($h) {
 return ($h, this)
 }
-jcN75578 = JR.eq($l_animationBehaviorFactory, {
+jcN75605 = JR.eq($l_animationBehaviorFactory, {
 (jh80, jv80) = JR.call_static($h, "AnimationBehaviorFactory", "getInstance_0", [])
 $h = jh80
 jv80
@@ -567,7 +567,7 @@ jv80
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN75578) {
+if JR.truth(jcN75605) {
 _ = {
 (jh81, jv81) = JR.call_static($h, "ForcedLogUtil", "log_2", [JR.s("Using default AnimationBehaviorFactory with IndexedAnimationFactory"), this])
 $h = jh81

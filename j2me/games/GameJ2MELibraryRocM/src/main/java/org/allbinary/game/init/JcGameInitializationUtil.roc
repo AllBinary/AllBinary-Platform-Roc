@@ -58,7 +58,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75880 = {
+jcN75958 = {
 ja8_0 = {
 (jh6, jv6) = JR.call_static($h, "ChangedGameFeatureListener", "getInstance_0", [])
 $h = jh6
@@ -76,7 +76,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75880) {
+if JR.truth(jcN75958) {
 var $l_gameInitializationInterface = {
 (jh9, jv9) = JR.call($h, $l_gameInitializationInterfaceFactoryInterface, "getInstance_0", [])
 $h = jh9
@@ -93,7 +93,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76017 = {
+jcN76095 = {
 ja12_0 = $l_features
 ja12_2 = [{
 (jh11, jv11) = JR.get_field($h, $l_mainFeatureFactory, "LOAD_ALL")
@@ -107,7 +107,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76017) {
+if JR.truth(jcN76095) {
 _ = {
 (jh13, jv13) = JR.call($h, this, "initGame_3", [$l_abeClientInformation, $l_canvas, $l_gameInitializationInterfaceFactoryInterface])
 $h = jh13
@@ -117,7 +117,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN76055 = {
+jcN76133 = {
 ja15_0 = $l_features
 ja15_2 = [{
 (jh14, jv14) = JR.get_field($h, $l_mainFeatureFactory, "LOAD_ONDEMAND")
@@ -131,7 +131,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76055) {
+if JR.truth(jcN76133) {
 var $l_resourceLoadingLevelFactory = {
 (jh16, jv16) = JR.call_static($h, "ResourceLoadingLevelFactory", "getInstance_0", [])
 $h = jh16
@@ -182,12 +182,12 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jtN76098 = {
+jtN76176 = {
 (jh24, jv24) = JR.new($h, "Exception", [JR.s("No Loading Feature Available")])
 $h = jh24
 jv24
 }
-$h = JR.throw($h, jtN76098)
+$h = JR.throw($h, jtN76176)
 return ($h, JNull)
 }
 }
@@ -219,7 +219,7 @@ var $h = jh0
 var $l_abeClientInformation = JR.arg(jargs, 0)
 var $l_canvas = JR.arg(jargs, 1)
 var $l_gameInitializationInterfaceFactoryInterface = JR.arg(jargs, 2)
-jcN76501 = {
+jcN76579 = {
 ja31_0 = {
 (jh28, jv28) = JR.call_static($h, "ChangedGameFeatureListener", "getInstance_0", [])
 $h = jh28
@@ -242,7 +242,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76501) {
+if JR.truth(jcN76579) {
 var $l_gameInitializationInterface = {
 (jh32, jv32) = JR.call($h, $l_gameInitializationInterfaceFactoryInterface, "getInstance_0", [])
 $h = jh32
@@ -348,7 +348,7 @@ return ($h, JNull)
     jm_GameInitializationUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInitializationUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76974 = {
+jrN77052 = {
 (jh48, jv48) = JR.get_static($h, "GameInitializationUtil", "instance")
 $h = jh48
 jv48
@@ -356,7 +356,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76974)
+return ($h, jrN77052)
     }
 
     jinit_GameInitializationUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

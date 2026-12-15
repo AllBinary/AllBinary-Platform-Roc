@@ -22,7 +22,7 @@ var $h = jh0
     jm_ImageRotationAnimationFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_instanceId = JR.as_i(JR.arg(jargs, 0))
-jcN72928 = (if JR.truth(JR.ne({
+jcN72955 = (if JR.truth(JR.ne({
 ja2_0 = {
 (jh1, jv1) = JR.get_inherited($h, this, "ImageRotationAnimationFactory", "animationFactoryInitializationVisitor")
 $h = jh1
@@ -48,7 +48,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72928) {
+if JR.truth(jcN72955) {
 _ = {
 ja6_0 = {
 (jh5, jv5) = JR.get_inherited($h, this, "ImageRotationAnimationFactory", "animationFactoryImageScaleUtil")
@@ -62,7 +62,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN73136 = {
+jrN73163 = {
 ja18_1 = [{
 (jh7, jv7) = JR.call_inherited($h, this, "ImageRotationAnimationFactory", "getImage_0", [])
 $h = jh7
@@ -120,9 +120,9 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73136)
+return ($h, jrN73163)
 } else {
-jrN72997 = {
+jrN73024 = {
 ja26_1 = [{
 (jh19, jv19) = JR.call_inherited($h, this, "ImageRotationAnimationFactory", "getImage_0", [])
 $h = jh19
@@ -162,7 +162,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72997)
+return ($h, jrN73024)
 }
 ($h, JNull)
     }
@@ -170,7 +170,7 @@ return ($h, jrN72997)
     jm_ImageRotationAnimationFactory_getAngleIncrementP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageRotationAnimationFactory_getAngleIncrementP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73359 = JR.as_s({
+jrN73386 = JR.as_s({
 (jh27, jv27) = JR.get_field($h, this, "angleIncrement")
 $h = jh27
 jv27
@@ -178,7 +178,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73359)
+return ($h, jrN73386)
     }
 
     jinit_ImageRotationAnimationFactory_7 : Heap, JV, List(JV) -> (Heap, JV)

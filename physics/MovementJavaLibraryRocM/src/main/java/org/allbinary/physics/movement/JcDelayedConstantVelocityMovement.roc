@@ -44,7 +44,7 @@ var $l_otherAngle = JR.as_i(JR.arg(jargs, 2))
     jm_DelayedConstantVelocityMovement_process_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layer = JR.arg(jargs, 0)
-jcN70039 = {
+jcN70054 = {
 ja6_0 = {
 (jh3, jv3) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh3
@@ -67,7 +67,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70039) {
+if JR.truth(jcN70054) {
 _ = {
 (jh7, jv7) = JR.call_super($h, "BasicConstantVelocityMovement", this, "process_1", [$l_layer])
 $h = jh7

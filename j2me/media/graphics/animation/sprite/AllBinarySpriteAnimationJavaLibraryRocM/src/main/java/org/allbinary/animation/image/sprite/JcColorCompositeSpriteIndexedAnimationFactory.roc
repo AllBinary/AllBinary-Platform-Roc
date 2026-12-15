@@ -89,7 +89,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN73922 = {
+jrN73949 = {
 ja18_1 = [$l_sprite, {
 (jh14, jv14) = JR.call_inherited($h, this, "ColorCompositeSpriteIndexedAnimationFactory", "getImage_0", [])
 $h = jh14
@@ -115,14 +115,14 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73922)
+return ($h, jrN73949)
     }
 
     jm_ColorCompositeSpriteIndexedAnimationFactory_getInstanceAnimation_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ColorCompositeSpriteIndexedAnimationFactory_getInstanceAnimation_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_animationInterface = JR.arg(jargs, 0)
-jrN74069 = {
+jrN74096 = {
 (jh19, jv19) = JR.call($h, this, "getInstance_1", [JI(0)])
 $h = jh19
 jv19
@@ -130,7 +130,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74069)
+return ($h, jrN74096)
     }
 
     jinit_ColorCompositeSpriteIndexedAnimationFactory_5 : Heap, JV, List(JV) -> (Heap, JV)

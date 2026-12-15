@@ -50,7 +50,7 @@ var $h = jh0
     jm_ImageArraySpecialAnimation_getLoopCount_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArraySpecialAnimation_getLoopCount_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73017 = JR.as_i({
+jrN73044 = JR.as_i({
 (jh5, jv5) = JR.get_field($h, this, "loopCount")
 $h = jh5
 jv5
@@ -58,7 +58,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73017)
+return ($h, jrN73044)
     }
 
     jm_ImageArraySpecialAnimation_setLastFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -120,7 +120,7 @@ return ($h, JNull)
     jm_ImageArraySpecialAnimation_nextFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArraySpecialAnimation_nextFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN73246 = JR.gt({
+jcN73273 = JR.gt({
 (jh13, jv13) = JR.call_inherited($h, this, "ImageArraySpecialAnimation", "getFrame_0", [])
 $h = jh13
 jv13
@@ -128,8 +128,8 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73246) {
-jcN73274 = {
+if JR.truth(jcN73273) {
+jcN73301 = {
 ja17_0 = {
 (jh14, jv14) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh14
@@ -152,7 +152,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73274) {
+if JR.truth(jcN73301) {
 _ = {
 (jh18, jv18) = JR.call_inherited($h, this, "ImageArraySpecialAnimation", "previousFrame_0", [])
 $h = jh18
@@ -161,7 +161,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73343 = JR.eq({
+jcN73370 = JR.eq({
 (jh19, jv19) = JR.call_inherited($h, this, "ImageArraySpecialAnimation", "getFrame_0", [])
 $h = jh19
 jv19
@@ -169,7 +169,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73343) {
+if JR.truth(jcN73370) {
 _ = {
 ja21_2 = JR.inc({
 (jh20, jv20) = JR.get_field($h, this, "loopCount")
@@ -192,7 +192,7 @@ return ($h, JNull)
     jm_ImageArraySpecialAnimation_isComplete_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArraySpecialAnimation_isComplete_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN73474 = (if JR.truth(JR.lt({
+jcN73501 = (if JR.truth(JR.lt({
 (jh22, jv22) = JR.get_field($h, this, "loopCount")
 $h = jh22
 jv22
@@ -212,7 +212,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73474) {
+if JR.truth(jcN73501) {
 return ($h, JZ(Bool.False))
 } else {
 return ($h, JZ(Bool.True))

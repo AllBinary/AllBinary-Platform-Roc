@@ -72,7 +72,7 @@ return ($h, JR.as_i(JI(0)))
     jm_PlatformBitmapBase_getImage_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlatformBitmapBase_getImage_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70553 = {
+jrN70580 = {
 (jh7, jv7) = JR.get_static($h, "NullImage", "NULL_IMAGE")
 $h = jh7
 jv7
@@ -80,7 +80,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70553)
+return ($h, jrN70580)
     }
 
     jinit_PlatformBitmapBase_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -60,7 +60,7 @@ return ($h, JNull)
     jm_ABToGBUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABToGBUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74702 = {
+jrN74780 = {
 (jh7, jv7) = JR.get_static($h, "ABToGBUtil", "instance")
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74702)
+return ($h, jrN74780)
     }
 
     jinit_ABToGBUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

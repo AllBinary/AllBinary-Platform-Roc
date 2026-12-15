@@ -115,7 +115,7 @@ return ($h, JNull)
     jm_BasicWeaponPart_createBasicWeaponPart_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_animationInterface = JR.arg(jargs, 0)
-jrN71597 = {
+jrN71612 = {
 ja20_1 = [$l_animationInterface, {
 (jh16, jv16) = JR.get_static($h, "AllBinaryLayer", "NULL_ALLBINARY_LAYER")
 $h = jh16
@@ -140,7 +140,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71597)
+return ($h, jrN71612)
     }
 
     jm_BasicWeaponPart_init_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -219,7 +219,7 @@ var $l_angle = JR.as_s(JR.arg(jargs, 1))
 var $l_otherAngle = JR.as_s(JR.arg(jargs, 2))
 var $l_weaponProperties = JR.arg(jargs, 3)
 var $l_scoreableInterface = JR.arg(jargs, 4)
-jtN72717 = {
+jtN72732 = {
 ja30_1 = [{
 ja29_0 = {
 (jh28, jv28) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
@@ -234,14 +234,14 @@ jv29
 $h = jh30
 jv30
 }
-$h = JR.throw($h, jtN72717)
+$h = JR.throw($h, jtN72732)
 return ($h, JNull)
     }
 
     jm_BasicWeaponPart_getOwnerLayerInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicWeaponPart_getOwnerLayerInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72922 = {
+jrN72937 = {
 (jh31, jv31) = JR.get_field($h, this, "ownerLayerInterface")
 $h = jh31
 jv31
@@ -249,7 +249,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72922)
+return ($h, jrN72937)
     }
 
     jm_BasicWeaponPart_setOwnerLayerInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -270,7 +270,7 @@ return ($h, JNull)
     jm_BasicWeaponPart_getAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicWeaponPart_getAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73047 = {
+jrN73062 = {
 (jh33, jv33) = JR.get_field($h, this, "animationInterface")
 $h = jh33
 jv33
@@ -278,7 +278,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73047)
+return ($h, jrN73062)
     }
 
     jm_BasicWeaponPart_setAnimationInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -355,7 +355,7 @@ var $l_graphics = JR.arg(jargs, 0)
     jm_BasicWeaponPart_getWeaponProperties_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicWeaponPart_getWeaponProperties_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73500 = {
+jrN73515 = {
 (jh41, jv41) = JR.get_field($h, this, "weaponProperties")
 $h = jh41
 jv41
@@ -363,7 +363,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73500)
+return ($h, jrN73515)
     }
 
     jm_BasicWeaponPart_setWeaponProperties_1 : Heap, JV, List(JV) -> (Heap, JV)

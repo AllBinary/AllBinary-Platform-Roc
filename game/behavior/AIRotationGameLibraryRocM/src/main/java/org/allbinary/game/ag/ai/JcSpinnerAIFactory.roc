@@ -37,7 +37,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN76145 = {
+jrN76281 = {
 (jh3, jv3) = JR.new($h, "SpinnerAI", [$l_direction, $l_ownerLayerInterface, $l_gameInput])
 $h = jh3
 jv3
@@ -45,7 +45,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76145)
+return ($h, jrN76281)
     }
 
     jinit_SpinnerAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

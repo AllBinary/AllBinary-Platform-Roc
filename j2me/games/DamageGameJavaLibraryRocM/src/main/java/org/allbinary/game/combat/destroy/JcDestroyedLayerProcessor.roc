@@ -53,7 +53,7 @@ return ($h, JNull)
     jm_DestroyedLayerProcessor_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DestroyedLayerProcessor_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73757 = {
+jrN73772 = {
 (jh5, jv5) = JR.get_static($h, "DestroyedLayerProcessor", "DESTROYED_LAYER_PROCESSOR")
 $h = jh5
 jv5
@@ -61,7 +61,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73757)
+return ($h, jrN73772)
     }
 
     jm_DestroyedLayerProcessor_process_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -160,7 +160,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 3100 {
+if $jj == 3106 {
 $jj = 0
 }
 {}

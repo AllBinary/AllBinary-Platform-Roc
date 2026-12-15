@@ -108,7 +108,7 @@ return ($h, JNull)
     jm_VectorToImageArrayRotationAnimationFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_instanceId = JR.as_i(JR.arg(jargs, 0))
-jcN73946 = (if JR.truth(JR.ne({
+jcN73973 = (if JR.truth(JR.ne({
 ja16_0 = {
 (jh15, jv15) = JR.get_inherited($h, this, "VectorToImageArrayRotationAnimationFactory", "animationFactoryInitializationVisitor")
 $h = jh15
@@ -134,8 +134,8 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73946) {
-jrN74149 = {
+if JR.truth(jcN73973) {
+jrN74176 = {
 ja30_1 = [{
 (jh19, jv19) = JR.get_field($h, this, "imageArray")
 $h = jh19
@@ -193,9 +193,9 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74149)
+return ($h, jrN74176)
 } else {
-jrN74015 = {
+jrN74042 = {
 ja38_2 = [{
 (jh31, jv31) = JR.get_field($h, this, "imageArray")
 $h = jh31
@@ -235,7 +235,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74015)
+return ($h, jrN74042)
 }
 ($h, JNull)
     }
@@ -243,7 +243,7 @@ return ($h, jrN74015)
     jm_VectorToImageArrayRotationAnimationFactory_getAngleIncrement_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_VectorToImageArrayRotationAnimationFactory_getAngleIncrement_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74384 = JR.as_i({
+jrN74411 = JR.as_i({
 (jh39, jv39) = JR.get_field($h, this, "angleIncrement")
 $h = jh39
 jv39
@@ -251,7 +251,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74384)
+return ($h, jrN74411)
     }
 
     jm_VectorToImageArrayRotationAnimationFactory_setInitialScale_1 : Heap, JV, List(JV) -> (Heap, JV)

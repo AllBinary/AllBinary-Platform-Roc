@@ -40,7 +40,7 @@ return ($h, JNull)
     jm_GameInputLayerProcessor_isProcessorLayer_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jcN69851 = {
+jcN69866 = {
 (jh2, jv2) = JR.call($h, $l_layerInterface, "implmentsGameInputInterface_0", [])
 $h = jh2
 jv2
@@ -48,7 +48,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69851) {
+if JR.truth(jcN69866) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))

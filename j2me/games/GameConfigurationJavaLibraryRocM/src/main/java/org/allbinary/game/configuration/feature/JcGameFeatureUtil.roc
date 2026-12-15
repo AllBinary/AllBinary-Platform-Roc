@@ -89,7 +89,7 @@ return ($h, JNull)
     jm_GameFeatureUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameFeatureUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74561 = {
+jrN74612 = {
 (jh11, jv11) = JR.get_static($h, "GameFeatureUtil", "instance")
 $h = jh11
 jv11
@@ -97,7 +97,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74561)
+return ($h, jrN74612)
     }
 
     jm_GameFeatureUtil_setDefault_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -182,7 +182,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN75765 = JR.lt($l_index, {
+jcN75816 = JR.lt($l_index, {
 (jh22, jv22) = JR.alen($h, $l_selectedArray_return)
 $h = jh22
 jv22
@@ -190,7 +190,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN75765) {
+if !JR.truth(jcN75816) {
 break
 }
 var $l_isSelected = {
@@ -281,7 +281,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75586 = {
+jcN75637 = {
 (jh35, jv35) = JR.call($h, $l_features, "isDefault_1", [$l_gameFeature])
 $h = jh35
 jv35
@@ -289,7 +289,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75586) {
+if JR.truth(jcN75637) {
 _ = {
 (jh36, jv36) = JR.call($h, $l_features, "add_1", [$l_gameFeature])
 $h = jh36
@@ -326,7 +326,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 3610 {
+if $jj == 3632 {
 $jj = 0
 }
 {}
@@ -416,7 +416,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN76864 = JR.lt($l_index, {
+jcN76915 = JR.lt($l_index, {
 (jh50, jv50) = JR.alen($h, $l_selectedArray_return)
 $h = jh50
 jv50
@@ -424,7 +424,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN76864) {
+if !JR.truth(jcN76915) {
 break
 }
 var $l_isSelected = {
@@ -515,7 +515,7 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76688 = (if JR.truth(JR.not($l_isSelected)) {
+jcN76739 = (if JR.truth(JR.not($l_isSelected)) {
 {
 (jh63, jv63) = JR.call($h, $l_features, "isFeature_1", [$l_gameFeature])
 $h = jh63
@@ -527,7 +527,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76688) {
+if JR.truth(jcN76739) {
 _ = {
 (jh64, jv64) = JR.call($h, $l_features, "remove_1", [$l_gameFeature])
 $h = jh64
@@ -537,7 +537,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN76736 = (if JR.truth($l_isSelected) {
+jcN76787 = (if JR.truth($l_isSelected) {
 JR.not({
 (jh65, jv65) = JR.call($h, $l_features, "isFeature_1", [$l_gameFeature])
 $h = jh65
@@ -549,7 +549,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76736) {
+if JR.truth(jcN76787) {
 _ = {
 (jh66, jv66) = JR.call($h, $l_features, "add_1", [$l_gameFeature])
 $h = jh66
@@ -562,7 +562,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 4182 {
+if $jj == 4204 {
 $jj = 0
 }
 {}
@@ -644,7 +644,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN77737 = JR.lt($l_index, {
+jcN77788 = JR.lt($l_index, {
 (jh76, jv76) = JR.alen($h, $l_selectedArray_return)
 $h = jh76
 jv76
@@ -652,7 +652,7 @@ jv76
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN77737) {
+if !JR.truth(jcN77788) {
 break
 }
 var $l_isSelected = {
@@ -747,7 +747,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 4728 {
+if $jj == 4750 {
 $jj = 0
 }
 {}
@@ -780,7 +780,7 @@ return ($h, JNull)
 }
 var $l_name = JNull
 while Bool.True {
-jcN78093 = {
+jcN78144 = {
 ja93_0 = {
 (jh92, jv92) = JR.get_field($h, this, "enumerationUtil")
 $h = jh92
@@ -793,7 +793,7 @@ jv93
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN78093) {
+if !JR.truth(jcN78144) {
 break
 }
 $l_name = {
@@ -809,7 +809,7 @@ jv95
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN78025 = JR.eq({
+jcN78076 = JR.eq({
 ja97_0 = {
 (jh96, jv96) = JR.get_field($h, this, "tsUtil")
 $h = jh96
@@ -822,11 +822,11 @@ jv97
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78025) {
+if JR.truth(jcN78076) {
 return ($h, JZ(Bool.True))
 }
 }
-if $jj == 5036 {
+if $jj == 5058 {
 $jj = 0
 }
 return ($h, JZ(Bool.False))
@@ -956,7 +956,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 5364 {
+if $jj == 5386 {
 $jj = 0
 }
 {}
@@ -970,7 +970,7 @@ var $h = jh0
 var $jj = 0
 var $l_gameFeature = JR.arg(jargs, 0)
 var $l_list = JR.arg(jargs, 1)
-jcN78866 = {
+jcN78917 = {
 (jh115, jv115) = JR.call($h, $l_list, "contains_1", [$l_gameFeature])
 $h = jh115
 jv115
@@ -978,7 +978,7 @@ jv115
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78866) {
+if JR.truth(jcN78917) {
 var $l_features = {
 (jh116, jv116) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh116
@@ -1052,7 +1052,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 5594 {
+if $jj == 5616 {
 $jj = 0
 }
 {}

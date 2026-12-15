@@ -114,7 +114,7 @@ jv14
 if JR.pend($h) {
 break
 }
-jcN81847 = (if JR.truth(JR.not({
+jcN81925 = (if JR.truth(JR.not({
 (jh15, jv15) = JR.call($h, $l_allBinaryGameCanvas, "isRunning_0", [])
 $h = jh15
 jv15
@@ -130,7 +130,7 @@ jv16
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN81847) {
+if JR.truth(jcN81925) {
 _ = {
 (jh17, jv17) = JR.call($h, $l_allBinaryGameCanvas, "notifyDonePainting_0", [])
 $h = jh17
@@ -143,9 +143,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN81924, jxN81924) = JR.take_exc($h)
-$h = jhN81924
-var $l_e = jxN81924
+(jhN82002, jxN82002) = JR.take_exc($h)
+$h = jhN82002
+var $l_e = jxN82002
 var $l_commonStrings = {
 (jh18, jv18) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh18

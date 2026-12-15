@@ -21,7 +21,7 @@ var $h = jh0
     jm_PointsLayerFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PointsLayerFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68312 = {
+jrN68327 = {
 ja2_1 = [{
 (jh1, jv1) = JR.get_field($h, this, "points")
 $h = jh1
@@ -34,7 +34,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68312)
+return ($h, jrN68327)
     }
 
     jinit_PointsLayerFactory_1 : Heap, JV, List(JV) -> (Heap, JV)

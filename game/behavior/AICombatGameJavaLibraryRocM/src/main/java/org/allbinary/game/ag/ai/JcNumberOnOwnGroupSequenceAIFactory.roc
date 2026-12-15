@@ -63,7 +63,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN71369 = JR.lt($l_index, {
+jcN71427 = JR.lt($l_index, {
 (jh6, jv6) = JR.alen($h, $l_integerArray)
 $h = jh6
 jv6
@@ -71,7 +71,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71369) {
+if !JR.truth(jcN71427) {
 break
 }
 var $l_integerCanBeNull = {
@@ -101,7 +101,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2072 {
+if $jj == 2096 {
 $jj = 0
 }
 {}
@@ -196,7 +196,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71757 = JR.gt(JR.sub({
+jcN71815 = JR.gt(JR.sub({
 (jh23, jv23) = JR.alen($h, $l_artificialIntelligenceInterface)
 $h = jh23
 jv23
@@ -208,16 +208,16 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71757) {
-jtN71811 = {
+if JR.truth(jcN71815) {
+jtN71869 = {
 (jh25, jv25) = JR.new($h, "Exception", [JR.s("Not enough AI properties.")])
 $h = jh25
 jv25
 }
-$h = JR.throw($h, jtN71811)
+$h = JR.throw($h, jtN71869)
 return ($h, JNull)
 }
-jcN71837 = JR.lt(JR.sub({
+jcN71895 = JR.lt(JR.sub({
 (jh26, jv26) = JR.alen($h, $l_artificialIntelligenceInterface)
 $h = jh26
 jv26
@@ -229,13 +229,13 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71837) {
-jtN71891 = {
+if JR.truth(jcN71895) {
+jtN71949 = {
 (jh28, jv28) = JR.new($h, "Exception", [JR.s("Too Many AI properties.")])
 $h = jh28
 jv28
 }
-$h = JR.throw($h, jtN71891)
+$h = JR.throw($h, jtN71949)
 return ($h, JNull)
 }
 var $l_numberOnSameTeam = {
@@ -254,7 +254,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN72063 = JR.lt($l_index, {
+jcN72121 = JR.lt($l_index, {
 (jh31, jv31) = JR.alen($h, $l_numberOnSameTeam)
 $h = jh31
 jv31
@@ -262,7 +262,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN72063) {
+if !JR.truth(jcN72121) {
 break
 }
 _ = {
@@ -287,12 +287,12 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2464 {
+if $jj == 2488 {
 $jj = 0
 }
 {}
 }
-jrN72135 = {
+jrN72193 = {
 (jh35, jv35) = JR.new($h, "NumberOnOwnGroupSequenceAI", [$l_numberOnSameTeam, $l_artificialIntelligenceInterface, $l_ownerLayerInterface, $l_gameInput])
 $h = jh35
 jv35
@@ -300,7 +300,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72135)
+return ($h, jrN72193)
     }
 
     jinit_NumberOnOwnGroupSequenceAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

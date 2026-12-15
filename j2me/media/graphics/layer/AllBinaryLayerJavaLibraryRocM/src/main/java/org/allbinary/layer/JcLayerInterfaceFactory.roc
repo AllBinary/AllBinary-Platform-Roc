@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_LayerInterfaceFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LayerInterfaceFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70868 = {
+jrN70926 = {
 (jh9, jv9) = JR.get_static($h, "LayerInterfaceFactory", "SINGLETON")
 $h = jh9
 jv9
@@ -81,7 +81,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70868)
+return ($h, jrN70926)
     }
 
     jm_LayerInterfaceFactory_init_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -207,7 +207,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN71391 = {
+jrN71449 = {
 (jh29, jv29) = JR.call($h, $l_layerInterfaceFactoryInterface, "getNextInstance_4", [$l_hashtable, $l_x, $l_y, $l_z])
 $h = jh29
 jv29
@@ -215,7 +215,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71391)
+return ($h, jrN71449)
     }
 
     jm_LayerInterfaceFactory_add_1 : Heap, JV, List(JV) -> (Heap, JV)

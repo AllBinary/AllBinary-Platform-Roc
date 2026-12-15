@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ItemIndexDx_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ItemIndexDx_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71176 = {
+jrN71184 = {
 (jh3, jv3) = JR.get_static($h, "ItemIndexDx", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71176)
+return ($h, jrN71184)
     }
 
     jm_ItemIndexDx_getDx_4 : Heap, JV, List(JV) -> (Heap, JV)

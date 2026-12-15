@@ -74,7 +74,7 @@ var $h = jh0
     jm_CollidableBaseBehavior_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableBaseBehavior_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71313 = {
+jrN71328 = {
 ja9_0 = {
 (jh8, jv8) = JR.call_inherited($h, this, "CollidableBaseBehavior", "getClass_0", [])
 $h = jh8
@@ -87,7 +87,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71313)
+return ($h, jrN71328)
     }
 
     jm_CollidableBaseBehavior_setCollidable_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -109,7 +109,7 @@ return ($h, JNull)
     jm_CollidableBaseBehavior_isCollidable_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_ownerLayer = JR.arg(jargs, 0)
-jrN71446 = {
+jrN71461 = {
 (jh11, jv11) = JR.get_field($h, this, "collidable")
 $h = jh11
 jv11
@@ -117,7 +117,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71446)
+return ($h, jrN71461)
     }
 
     jm_CollidableBaseBehavior_collide_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -125,7 +125,7 @@ return ($h, jrN71446)
 var $h = jh0
 var $l_ownerLayer = JR.arg(jargs, 0)
 var $l_allbinaryCollidableLayer = JR.arg(jargs, 1)
-jtN71529 = {
+jtN71544 = {
 ja23_1 = [{
 ja22_0 = {
 ja21_0 = {
@@ -185,7 +185,7 @@ jv22
 $h = jh23
 jv23
 }
-$h = JR.throw($h, jtN71529)
+$h = JR.throw($h, jtN71544)
 return ($h, JNull)
     }
 
@@ -194,7 +194,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_ownerLayer = JR.arg(jargs, 0)
 var $l_collisionLayer = JR.arg(jargs, 1)
-jrN71765 = {
+jrN71780 = {
 ja25_0 = {
 (jh24, jv24) = JR.get_field($h, this, "layerCollisionUtil")
 $h = jh24
@@ -207,7 +207,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71765)
+return ($h, jrN71780)
     }
 
     jm_CollidableBaseBehavior_isCollisionInterface_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -215,7 +215,7 @@ return ($h, jrN71765)
 var $h = jh0
 var $l_ownerLayer = JR.arg(jargs, 0)
 var $l_collidableInterfaceCompositeInterface = JR.arg(jargs, 1)
-jrN71899 = {
+jrN71914 = {
 ja27_0 = {
 (jh26, jv26) = JR.get_field($h, this, "layerCollisionUtil")
 $h = jh26
@@ -228,7 +228,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71899)
+return ($h, jrN71914)
     }
 
     jm_CollidableBaseBehavior_collideInterface_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -236,7 +236,7 @@ return ($h, jrN71899)
 var $h = jh0
 var $l_ownerLayer = JR.arg(jargs, 0)
 var $l_collidableInterfaceCompositeInterface = JR.arg(jargs, 1)
-jtN72034 = {
+jtN72049 = {
 ja30_1 = [{
 ja29_0 = {
 (jh28, jv28) = JR.get_field($h, this, "commonStrings")
@@ -251,7 +251,7 @@ jv29
 $h = jh30
 jv30
 }
-$h = JR.throw($h, jtN72034)
+$h = JR.throw($h, jtN72049)
 return ($h, JNull)
     }
 
@@ -267,7 +267,7 @@ var $l_graphics = JR.arg(jargs, 1)
     jm_CollidableBaseBehavior_getCollisionTypeWith_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jrN72231 = {
+jrN72246 = {
 ja32_0 = {
 (jh31, jv31) = JR.call_static($h, "CollisionTypeFactory", "getInstance_0", [])
 $h = jh31
@@ -280,7 +280,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72231)
+return ($h, jrN72246)
     }
 
     jinit_CollidableBaseBehavior_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_WebCommandProcessor_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WebCommandProcessor_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76118 = {
+jrN76324 = {
 (jh9, jv9) = JR.get_static($h, "WebCommandProcessor", "instance")
 $h = jh9
 jv9
@@ -81,7 +81,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76118)
+return ($h, jrN76324)
     }
 
     jm_WebCommandProcessor_process_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -108,9 +108,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN76322, jxN76322) = JR.take_exc($h)
-$h = jhN76322
-var $l_e = jxN76322
+(jhN76528, jxN76528) = JR.take_exc($h)
+$h = jhN76528
+var $l_e = jxN76528
 var $l_commonStrings = {
 (jh12, jv12) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh12

@@ -83,7 +83,7 @@ return ($h, JNull)
     jm_CommandForm_getNullCommandForm_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CommandForm_getNullCommandForm_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN76636 = JR.eq({
+jcN77399 = JR.eq({
 (jh11, jv11) = JR.get_static($h, "CommandForm", "NULL_COMMAND_FORM")
 $h = jh11
 jv11
@@ -100,7 +100,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76636) {
+if JR.truth(jcN77399) {
 _ = {
 ja22_2 = {
 ja21_1 = [{
@@ -147,7 +147,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN76820 = {
+jrN77583 = {
 (jh23, jv23) = JR.get_static($h, "CommandForm", "NULL_COMMAND_FORM")
 $h = jh23
 jv23
@@ -155,7 +155,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76820)
+return ($h, jrN77583)
     }
 
     jm_CommandForm_initCommands_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -328,7 +328,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 4666 {
+if $jj == 4932 {
 $jj = 0
 }
 {}
@@ -395,9 +395,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN77186, jxN77186) = JR.take_exc($h)
-$h = jhN77186
-var $l_e = jxN77186
+(jhN77949, jxN77949) = JR.take_exc($h)
+$h = jhN77949
+var $l_e = jxN77949
 _ = {
 ja56_0 = {
 (jh51, jv51) = JR.get_field($h, this, "logUtil")

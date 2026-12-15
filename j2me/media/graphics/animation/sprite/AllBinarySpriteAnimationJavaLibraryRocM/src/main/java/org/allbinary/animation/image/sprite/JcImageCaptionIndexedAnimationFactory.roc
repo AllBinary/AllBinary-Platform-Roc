@@ -222,15 +222,15 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_player, JNull)) {
-jtN78670 = {
+jtN78697 = {
 (jh38, jv38) = JR.new($h, "Exception", [JR.s("Sound Was not Initialized")])
 $h = jh38
 jv38
 }
-$h = JR.throw($h, jtN78670)
+$h = JR.throw($h, jtN78697)
 return ($h, JNull)
 }
-jrN78696 = {
+jrN78723 = {
 ja46_1 = [$l_animationInterface, $l_movieIndexedAnimationInterface, $l_player, {
 (jh39, jv39) = JR.get_field($h, this, "captionDx")
 $h = jh39
@@ -268,7 +268,7 @@ jv46
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78696)
+return ($h, jrN78723)
     }
 
     jm_ImageCaptionIndexedAnimationFactory_setInitialScale_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -316,7 +316,7 @@ jv49
 if JR.pend($h) {
 return ($h, this)
 }
-jcN77504 = JR.eq($l_animationBehaviorFactory, {
+jcN77531 = JR.eq($l_animationBehaviorFactory, {
 (jh50, jv50) = JR.call_static($h, "AnimationBehaviorFactory", "getInstance_0", [])
 $h = jh50
 jv50
@@ -324,7 +324,7 @@ jv50
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN77504) {
+if JR.truth(jcN77531) {
 _ = {
 (jh51, jv51) = JR.call_static($h, "ForcedLogUtil", "log_2", [JR.s("Using default AnimationBehaviorFactory with IndexedAnimationFactory"), this])
 $h = jh51

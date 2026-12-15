@@ -38,7 +38,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69397 = {
+jrN69412 = {
 ja9_2 = [{
 (jh3, jv3) = JR.call($h, $l_viewPosition, "getX_0", [])
 $h = jh3
@@ -71,7 +71,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69397)
+return ($h, jrN69412)
     }
 
     jm_GameLayerUtil_isInside_8 : Heap, JV, List(JV) -> (Heap, JV)

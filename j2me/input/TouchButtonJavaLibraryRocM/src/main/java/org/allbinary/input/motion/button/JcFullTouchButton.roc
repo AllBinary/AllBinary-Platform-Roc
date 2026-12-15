@@ -27,7 +27,7 @@ var $l_rawRectangle = JR.arg(jargs, 2)
 var $l_cellPosition = JR.arg(jargs, 3)
 var $l_xBorder = JR.as_i(JR.arg(jargs, 4))
 var $l_yBorder = JR.as_i(JR.arg(jargs, 5))
-jrN68161 = {
+jrN68173 = {
 ja9_1 = [$l_touchButtonInput, {
 ja4_0 = {
 ja3_0 = {
@@ -74,7 +74,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68161)
+return ($h, jrN68173)
     }
 
     jm_FullTouchButton_updateRectangle_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -250,9 +250,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69375, jxN69375) = JR.take_exc($h)
-$h = jhN69375
-var $l_e = jxN69375
+(jhN69387, jxN69387) = JR.take_exc($h)
+$h = jhN69387
+var $l_e = jxN69387
 _ = {
 ja43_0 = {
 (jh40, jv40) = JR.get_inherited($h, this, "FullTouchButton", "logUtil")

@@ -21,7 +21,7 @@ var $h = jh0
     jm_Line_getGradient_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Line_getGradient_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66427 = JR.as_d({
+jrN67610 = JR.as_d({
 ja3_0 = {
 (jh1, jv1) = JR.call($h, this, "getDeltaY_0", [])
 $h = jh1
@@ -39,7 +39,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66427)
+return ($h, jrN67610)
     }
 
     jm_Line_update_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -105,7 +105,7 @@ return ($h, JNull)
     jm_Line_getDeltaX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Line_getDeltaX_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66651 = JR.as_d({
+jrN67834 = JR.as_d({
 (jh14, jv14) = JR.get_field($h, this, "deltaX")
 $h = jh14
 jv14
@@ -113,13 +113,13 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66651)
+return ($h, jrN67834)
     }
 
     jm_Line_getDeltaY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Line_getDeltaY_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66692 = JR.as_d({
+jrN67875 = JR.as_d({
 (jh15, jv15) = JR.get_field($h, this, "deltaY")
 $h = jh15
 jv15
@@ -127,13 +127,13 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66692)
+return ($h, jrN67875)
     }
 
     jm_Line_getP1_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Line_getP1_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66733 = {
+jrN67916 = {
 (jh16, jv16) = JR.get_field($h, this, "p1")
 $h = jh16
 jv16
@@ -141,13 +141,13 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66733)
+return ($h, jrN67916)
     }
 
     jm_Line_getP2_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Line_getP2_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66778 = {
+jrN67961 = {
 (jh17, jv17) = JR.get_field($h, this, "p2")
 $h = jh17
 jv17
@@ -155,7 +155,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66778)
+return ($h, jrN67961)
     }
 
     jm_Line_setP1_1 : Heap, JV, List(JV) -> (Heap, JV)

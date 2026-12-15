@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_ThreadFactoryUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThreadFactoryUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN85092 = {
+jrN85176 = {
 (jh5, jv5) = JR.get_static($h, "ThreadFactoryUtil", "instance")
 $h = jh5
 jv5
@@ -55,14 +55,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85092)
+return ($h, jrN85176)
     }
 
     jm_ThreadFactoryUtil_getInstanceGameCanvasRunnable_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThreadFactoryUtil_getInstanceGameCanvasRunnable_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_runnable = JR.arg(jargs, 0)
-jrN85146 = {
+jrN85230 = {
 ja7_2 = [$l_runnable, {
 (jh6, jv6) = JR.call($h, $l_runnable, "getType_0", [])
 $h = jh6
@@ -75,14 +75,14 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85146)
+return ($h, jrN85230)
     }
 
     jm_ThreadFactoryUtil_getInstanceForRunnable_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ThreadFactoryUtil_getInstanceForRunnable_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_runnable = JR.arg(jargs, 0)
-jrN85245 = {
+jrN85329 = {
 ja9_2 = [$l_runnable, {
 (jh8, jv8) = JR.call($h, $l_runnable, "getType_0", [])
 $h = jh8
@@ -95,7 +95,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85245)
+return ($h, jrN85329)
     }
 
     jm_ThreadFactoryUtil_getInstanceType_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -111,7 +111,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN85394 = {
+jcN85478 = {
 (jh11, jv11) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
 $h = jh11
 jv11
@@ -119,8 +119,8 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85394) {
-jcN85418 = (if JR.truth(JR.eq($l_type, {
+if JR.truth(jcN85478) {
+jcN85502 = (if JR.truth(JR.eq($l_type, {
 (jh12, jv12) = JR.get_static($h, "DemoCanvas", "TYPE")
 $h = jh12
 jv12
@@ -136,7 +136,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN85418) {
+if JR.truth(jcN85502) {
 var $l_demoGameSingleThreadStartRunnable = {
 (jh14, jv14) = JR.new($h, "RunnableCanvasSingleThreadStartRunnable", [$l_runnable])
 $h = jh14

@@ -138,7 +138,7 @@ return ($h, JNull)
     jm_InputToGameKeyMapping_getNullInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InputToGameKeyMapping_getNullInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN74930 = JR.eq({
+jcN75008 = JR.eq({
 (jh22, jv22) = JR.get_static($h, "InputToGameKeyMapping", "instance")
 $h = jh22
 jv22
@@ -155,7 +155,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74930) {
+if JR.truth(jcN75008) {
 _ = {
 ja26_2 = {
 (jh25, jv25) = JR.new($h, "InputToGameKeyMapping", [])
@@ -170,7 +170,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN75023 = {
+jrN75101 = {
 (jh27, jv27) = JR.get_static($h, "InputToGameKeyMapping", "instance")
 $h = jh27
 jv27
@@ -178,7 +178,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75023)
+return ($h, jrN75101)
     }
 
     jm_InputToGameKeyMapping_clear_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -229,7 +229,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 3722 {
+if $jj == 3752 {
 $jj = 0
 }
 {}
@@ -285,7 +285,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75814 = JR.ne($l_input, {
+jcN75892 = JR.ne($l_input, {
 ja39_0 = {
 (jh38, jv38) = JR.get_field($h, this, "gameKeyFactory")
 $h = jh38
@@ -298,7 +298,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75814) {
+if JR.truth(jcN75892) {
 _ = {
 ja41_2 = [$l_input, {
 (jh40, jv40) = JR.call($h, $l_inputToGameKeyMapping, "getMappedInput_1", [$l_input])
@@ -315,7 +315,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 3846 {
+if $jj == 3876 {
 $jj = 0
 }
 {}
@@ -365,7 +365,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 4012 {
+if $jj == 4042 {
 $jj = 0
 }
 {}
@@ -517,7 +517,7 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76857 = (if JR.truth(JR.ge($l_id, JI(0))) {
+jcN76935 = (if JR.truth(JR.ge($l_id, JI(0))) {
 JR.lt($l_id, {
 ja68_0 = {
 (jh67, jv67) = JR.get_field($h, this, "platformToGameKeyMapping")
@@ -534,7 +534,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76857) {
+if JR.truth(jcN76935) {
 _ = {
 ja70_0 = {
 (jh69, jv69) = JR.get_field($h, this, "platformToGameKeyMapping")
@@ -555,7 +555,7 @@ return ($h, JNull)
     jm_InputToGameKeyMapping_getMaxMappable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InputToGameKeyMapping_getMaxMappable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77036 = JR.as_i({
+jrN77114 = JR.as_i({
 ja72_0 = {
 (jh71, jv71) = JR.get_field($h, this, "platformToGameKeyMapping")
 $h = jh71
@@ -568,7 +568,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77036)
+return ($h, jrN77114)
     }
 
     jm_InputToGameKeyMapping_getReverseInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -595,7 +595,7 @@ return ($h, JNull)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN77355 = JR.lt($l_index, {
+jcN77433 = JR.lt($l_index, {
 ja76_0 = {
 (jh75, jv75) = JR.get_field($h, this, "platformToGameKeyMapping")
 $h = jh75
@@ -608,10 +608,10 @@ jv76
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN77355) {
+if !JR.truth(jcN77433) {
 break
 }
-jcN77186 = JR.eq({
+jcN77264 = JR.eq({
 ja79_0 = {
 ja78_0 = {
 (jh77, jv77) = JR.get_field($h, this, "platformToGameKeyMapping")
@@ -629,7 +629,7 @@ jv79
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77186) {
+if JR.truth(jcN77264) {
 var $l_input = {
 (jh80, jv80) = JR.call($h, $l_inputFactory, "getInstanceById_1", [$l_index])
 $h = jh80
@@ -651,7 +651,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 4588 {
+if $jj == 4618 {
 $jj = 0
 }
 {}
@@ -678,7 +678,7 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77550 = (if JR.truth(JR.lt($l_key, JI(0))) {
+jcN77628 = (if JR.truth(JR.lt($l_key, JI(0))) {
 JR.lt(JR.neg($l_key), {
 ja85_0 = {
 (jh84, jv84) = JR.get_field($h, this, "negativePlatformToGameKeyMapping")
@@ -695,7 +695,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77550) {
+if JR.truth(jcN77628) {
 _ = {
 ja87_0 = {
 (jh86, jv86) = JR.get_field($h, this, "negativePlatformToGameKeyMapping")
@@ -711,7 +711,7 @@ return ($h, JNull)
 }
 } else {
 if JR.truth(JR.gt($l_key, JI(0))) {
-jcN77802 = JR.eq({
+jcN77880 = JR.eq({
 ja89_0 = {
 (jh88, jv88) = JR.get_field($h, this, "platformToGameKeyMapping")
 $h = jh88
@@ -733,7 +733,7 @@ jv91
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77802) {
+if JR.truth(jcN77880) {
 _ = {
 ja93_0 = {
 (jh92, jv92) = JR.get_field($h, this, "platformToGameKeyMapping")
@@ -871,7 +871,7 @@ if JR.truth(JR.lt($l_nextKey, $l_smallestKey)) {
 $l_smallestKey = JR.as_i($l_nextKey)
 }
 }
-if $jj == 5054 {
+if $jj == 5084 {
 $jj = 0
 }
 {}
@@ -951,7 +951,7 @@ if JR.pend($h) {
 break
 }
 }
-if $jj == 5322 {
+if $jj == 5352 {
 $jj = 0
 }
 if $jj != 0 {
@@ -1011,7 +1011,7 @@ if JR.pend($h) {
 break
 }
 }
-if $jj == 5396 {
+if $jj == 5426 {
 $jj = 0
 }
 if $jj != 0 {
@@ -1025,9 +1025,9 @@ break
 break
 }
 if JR.catches($h, ["Throwable"]) {
-(jhN78889, jxN78889) = JR.take_exc($h)
-$h = jhN78889
-var $l_t = jxN78889
+(jhN78967, jxN78967) = JR.take_exc($h)
+$h = jhN78967
+var $l_t = jxN78967
 _ = {
 ja130_0 = {
 (jh125, jv125) = JR.get_inherited($h, this, "InputToGameKeyMapping", "logUtil")
@@ -1072,7 +1072,7 @@ return ($h, JNull)
 var $h = jh0
 var $l_canvas = JR.arg(jargs, 0)
 var $l_id = JR.as_i(JR.arg(jargs, 1))
-jcN79043 = (if JR.truth(JR.ge($l_id, JI(0))) {
+jcN79121 = (if JR.truth(JR.ge($l_id, JI(0))) {
 JR.lt($l_id, {
 ja132_0 = {
 (jh131, jv131) = JR.get_field($h, this, "platformToGameKeyMapping")
@@ -1089,8 +1089,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79043) {
-jrN79237 = {
+if JR.truth(jcN79121) {
+jrN79315 = {
 ja134_0 = {
 (jh133, jv133) = JR.get_field($h, this, "platformToGameKeyMapping")
 $h = jh133
@@ -1103,9 +1103,9 @@ jv134
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79237)
+return ($h, jrN79315)
 } else {
-jcN79100 = (if JR.truth(JR.lt($l_id, JI(0))) {
+jcN79178 = (if JR.truth(JR.lt($l_id, JI(0))) {
 JR.lt(JR.neg($l_id), {
 ja136_0 = {
 (jh135, jv135) = JR.get_field($h, this, "negativePlatformToGameKeyMapping")
@@ -1122,8 +1122,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79100) {
-jrN79197 = {
+if JR.truth(jcN79178) {
+jrN79275 = {
 ja138_0 = {
 (jh137, jv137) = JR.get_field($h, this, "negativePlatformToGameKeyMapping")
 $h = jh137
@@ -1136,9 +1136,9 @@ jv138
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79197)
+return ($h, jrN79275)
 } else {
-jrN79167 = {
+jrN79245 = {
 ja140_0 = {
 (jh139, jv139) = JR.get_field($h, this, "gameKeyFactory")
 $h = jh139
@@ -1151,7 +1151,7 @@ jv140
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79167)
+return ($h, jrN79245)
 }
 }
 ($h, JNull)
@@ -1161,7 +1161,7 @@ return ($h, jrN79167)
     jm_InputToGameKeyMapping_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_id = JR.as_i(JR.arg(jargs, 0))
-jcN79334 = (if JR.truth(JR.ge($l_id, JI(0))) {
+jcN79412 = (if JR.truth(JR.ge($l_id, JI(0))) {
 JR.lt($l_id, {
 ja142_0 = {
 (jh141, jv141) = JR.get_field($h, this, "platformToGameKeyMapping")
@@ -1178,8 +1178,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79334) {
-jrN79528 = {
+if JR.truth(jcN79412) {
+jrN79606 = {
 ja144_0 = {
 (jh143, jv143) = JR.get_field($h, this, "platformToGameKeyMapping")
 $h = jh143
@@ -1192,9 +1192,9 @@ jv144
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79528)
+return ($h, jrN79606)
 } else {
-jcN79391 = (if JR.truth(JR.lt($l_id, JI(0))) {
+jcN79469 = (if JR.truth(JR.lt($l_id, JI(0))) {
 JR.lt(JR.neg($l_id), {
 ja146_0 = {
 (jh145, jv145) = JR.get_field($h, this, "negativePlatformToGameKeyMapping")
@@ -1211,8 +1211,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79391) {
-jrN79488 = {
+if JR.truth(jcN79469) {
+jrN79566 = {
 ja148_0 = {
 (jh147, jv147) = JR.get_field($h, this, "negativePlatformToGameKeyMapping")
 $h = jh147
@@ -1225,9 +1225,9 @@ jv148
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79488)
+return ($h, jrN79566)
 } else {
-jrN79458 = {
+jrN79536 = {
 ja150_0 = {
 (jh149, jv149) = JR.get_field($h, this, "gameKeyFactory")
 $h = jh149
@@ -1240,7 +1240,7 @@ jv150
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79458)
+return ($h, jrN79536)
 }
 }
 ($h, JNull)

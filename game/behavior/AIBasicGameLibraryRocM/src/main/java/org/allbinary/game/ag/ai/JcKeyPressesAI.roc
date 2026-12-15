@@ -31,7 +31,7 @@ var $h = jh0
 var $h = jh0
 var $jj = 0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jcN71398 = {
+jcN71456 = {
 (jh2, jv2) = JR.get_field($h, this, "on")
 $h = jh2
 jv2
@@ -39,11 +39,11 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71398) {
+if JR.truth(jcN71456) {
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN71476 = JR.lt($l_index, {
+jcN71534 = JR.lt($l_index, {
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "keys")
 $h = jh3
@@ -56,7 +56,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN71476) {
+if !JR.truth(jcN71534) {
 break
 }
 _ = {
@@ -84,7 +84,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2192 {
+if $jj == 2216 {
 $jj = 0
 }
 {}
@@ -96,7 +96,7 @@ $jj = 0
     jm_KeyPressesAI_toggle_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_KeyPressesAI_toggle_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN71625 = {
+jcN71683 = {
 (jh9, jv9) = JR.call($h, this, "isOn_0", [])
 $h = jh9
 jv9
@@ -104,7 +104,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71625) {
+if JR.truth(jcN71683) {
 _ = {
 (jh10, jv10) = JR.call($h, this, "setOn_1", [JZ(Bool.False)])
 $h = jh10
@@ -172,7 +172,7 @@ return ($h, JNull)
     jm_KeyPressesAI_isOn_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_KeyPressesAI_isOn_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71919 = {
+jrN71977 = {
 (jh15, jv15) = JR.get_field($h, this, "on")
 $h = jh15
 jv15
@@ -180,7 +180,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71919)
+return ($h, jrN71977)
     }
 
     jinit_KeyPressesAI_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -278,7 +278,7 @@ return ($h, this)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2046 {
+if $jj == 2070 {
 $jj = 0
 }
 {}

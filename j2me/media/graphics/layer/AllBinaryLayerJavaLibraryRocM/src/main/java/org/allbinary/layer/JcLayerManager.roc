@@ -100,7 +100,7 @@ var $h = jh0
     jm_LayerManager_contains_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerInterface = JR.arg(jargs, 0)
-jrN71281 = {
+jrN71296 = {
 ja14_0 = {
 (jh13, jv13) = JR.get_field($h, this, "list")
 $h = jh13
@@ -113,7 +113,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71281)
+return ($h, jrN71296)
     }
 
     jm_LayerManager_update_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -168,7 +168,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71580 = JR.gt({
+jcN71595 = JR.gt({
 (jh21, jv21) = JR.call($h, $l_layerInterface, "getZP_0", [])
 $h = jh21
 jv21
@@ -180,7 +180,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71580) {
+if JR.truth(jcN71595) {
 _ = {
 ja24_0 = {
 (jh23, jv23) = JR.get_field($h, this, "list")
@@ -198,7 +198,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2274 {
+if $jj == 2280 {
 $jj = 0
 }
 {}
@@ -258,7 +258,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71982 = JR.gt({
+jcN71997 = JR.gt({
 (jh31, jv31) = JR.call($h, $l_layerInterface, "getZP_0", [])
 $h = jh31
 jv31
@@ -270,7 +270,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71982) {
+if JR.truth(jcN71997) {
 _ = {
 (jh33, jv33) = JR.call($h, this, "appendAt_2", [$l_layerInterface, $l_index])
 $h = jh33
@@ -283,7 +283,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2482 {
+if $jj == 2488 {
 $jj = 0
 }
 {}
@@ -427,7 +427,7 @@ return ($h, JNull)
     jm_LayerManager_getLayerAt_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jrN72744 = {
+jrN72759 = {
 ja52_0 = {
 ja51_0 = {
 (jh50, jv50) = JR.get_field($h, this, "list")
@@ -445,13 +445,13 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72744)
+return ($h, jrN72759)
     }
 
     jm_LayerManager_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LayerManager_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72844 = JR.as_i({
+jrN72859 = JR.as_i({
 ja54_0 = {
 (jh53, jv53) = JR.get_field($h, this, "list")
 $h = jh53
@@ -464,7 +464,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72844)
+return ($h, jrN72859)
     }
 
     jm_LayerManager_cleanup_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -592,7 +592,7 @@ jv69
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73154 = (if JR.truth(JR.ne($l_comp, JNull)) {
+jcN73169 = (if JR.truth(JR.ne($l_comp, JNull)) {
 {
 (jh70, jv70) = JR.call($h, $l_comp, "isVisible_0", [])
 $h = jh70
@@ -604,7 +604,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73154) {
+if JR.truth(jcN73169) {
 _ = {
 (jh71, jv71) = JR.call($h, $l_comp, "paint_1", [$l_g])
 $h = jh71
@@ -615,7 +615,7 @@ return ($h, JNull)
 }
 }
 }
-if $jj == 3102 {
+if $jj == 3108 {
 $jj = 0
 }
 {}

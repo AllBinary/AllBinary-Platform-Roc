@@ -80,7 +80,7 @@ var $l_portion = JR.as_i(JR.arg(jargs, 0))
 var $h = jh0
 var $l_abeClientInformation = JR.arg(jargs, 0)
 var $l_portion = JR.as_i(JR.arg(jargs, 1))
-jcN82516 = {
+jcN82629 = {
 ja11_0 = {
 (jh8, jv8) = JR.call_static($h, "ChangedGameFeatureListener", "getInstance_0", [])
 $h = jh8
@@ -103,7 +103,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82516) {
+if JR.truth(jcN82629) {
 _ = {
 ja14_0 = {
 ja13_0 = {
@@ -176,7 +176,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82845 = (if JR.truth(JR.not({
+jcN82958 = (if JR.truth(JR.not({
 (jh22, jv22) = JR.call($h, this, "isInitialized_0", [])
 $h = jh22
 jv22
@@ -210,9 +210,9 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82845) {
+if JR.truth(jcN82958) {
 var $l_localPortion = JR.as_i(JI(40))
-jcN82988 = JR.eq($l_level, {
+jcN83101 = JR.eq($l_level, {
 ja28_0 = {
 (jh27, jv27) = JR.get_field($h, $l_resourceLoadingLevelFactory, "LOAD_EARLY")
 $h = jh27
@@ -225,7 +225,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82988) {
+if JR.truth(jcN83101) {
 $l_localPortion = JR.as_i(JI(8))
 }
 _ = {
@@ -411,7 +411,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83764 = (if JR.truth({
+jcN83877 = (if JR.truth({
 (jh55, jv55) = JR.call($h, this, "resourceAnimationChange_0", [])
 $h = jh55
 jv55
@@ -432,7 +432,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83764) {
+if JR.truth(jcN83877) {
 _ = {
 (jh58, jv58) = JR.call($h, this, "clearResources_0", [])
 $h = jh58
@@ -465,7 +465,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN83881 = (if JR.truth({
+jcN83994 = (if JR.truth({
 (jh63, jv63) = JR.call($h, this, "resourceAnimationChange_0", [])
 $h = jh63
 jv63
@@ -486,8 +486,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83881) {
-jcN83942 = {
+if JR.truth(jcN83994) {
+jcN84055 = {
 (jh66, jv66) = JR.get_field($h, this, "allLoaded")
 $h = jh66
 jv66
@@ -495,7 +495,7 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83942) {
+if JR.truth(jcN84055) {
 _ = {
 (jh67, jv67) = JR.call($h, this, "clearResources_0", [])
 $h = jh67
@@ -505,7 +505,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN83979 = JR.eq({
+jcN84092 = JR.eq({
 ja70_0 = {
 ja69_0 = {
 (jh68, jv68) = JR.call_static($h, "FeaturedAnimationInterfaceFactoryInterfaceFactory", "getInstance_0", [])
@@ -523,7 +523,7 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83979) {
+if JR.truth(jcN84092) {
 _ = {
 ja74_0 = {
 ja73_0 = {
@@ -602,7 +602,7 @@ jv81
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84276 = {
+jcN84389 = {
 ja83_0 = $l_changedGameFeatureListener
 ja83_2 = [{
 (jh82, jv82) = JR.get_field($h, $l_gameConfigurationCentral, "SCALE")
@@ -616,10 +616,10 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84276) {
+if JR.truth(jcN84389) {
 return ($h, JZ(Bool.True))
 }
-jcN84330 = {
+jcN84443 = {
 ja87_0 = {
 (jh84, jv84) = JR.call_static($h, "ChangedGameFeatureListener", "getInstance_0", [])
 $h = jh84
@@ -642,7 +642,7 @@ jv87
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84330) {
+if JR.truth(jcN84443) {
 return ($h, JZ(Bool.True))
 }
 return ($h, JZ(Bool.False))
@@ -717,7 +717,7 @@ return ($h, JNull)
     jm_BaseGameInitialization_isGameInitialized_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseGameInitialization_isGameInitialized_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84667 = {
+jrN84780 = {
 (jh95, jv95) = JR.get_field($h, this, "gameInitialized")
 $h = jh95
 jv95
@@ -725,13 +725,13 @@ jv95
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84667)
+return ($h, jrN84780)
     }
 
     jm_BaseGameInitialization_getPortion_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseGameInitialization_getPortion_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84708 = JR.as_i({
+jrN84821 = JR.as_i({
 (jh96, jv96) = JR.get_field($h, this, "portion")
 $h = jh96
 jv96
@@ -739,7 +739,7 @@ jv96
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84708)
+return ($h, jrN84821)
     }
 
     jm_BaseGameInitialization_setInitialized_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -760,7 +760,7 @@ return ($h, JNull)
     jm_BaseGameInitialization_isInitialized_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseGameInitialization_isInitialized_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84822 = {
+jrN84935 = {
 (jh98, jv98) = JR.get_field($h, this, "initialized")
 $h = jh98
 jv98
@@ -768,7 +768,7 @@ jv98
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84822)
+return ($h, jrN84935)
     }
 
     jinit_BaseGameInitialization_2 : Heap, JV, List(JV) -> (Heap, JV)

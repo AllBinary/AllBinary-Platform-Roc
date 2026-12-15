@@ -199,7 +199,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80052 = JR.eq($l_key, {
+jcN80157 = JR.eq($l_key, {
 (jh23, jv23) = JR.get_static($h, "Canvas", "RIGHT")
 $h = jh23
 jv23
@@ -207,7 +207,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80052) {
+if JR.truth(jcN80157) {
 _ = {
 ja26_0 = {
 ja25_0 = {
@@ -227,7 +227,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN80084 = JR.eq($l_key, {
+jcN80189 = JR.eq($l_key, {
 (jh27, jv27) = JR.get_static($h, "Canvas", "LEFT")
 $h = jh27
 jv27
@@ -235,7 +235,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80084) {
+if JR.truth(jcN80189) {
 _ = {
 ja30_0 = {
 ja29_0 = {
@@ -271,7 +271,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 5304 {
+if $jj == 5344 {
 $jj = 0
 }
 {}

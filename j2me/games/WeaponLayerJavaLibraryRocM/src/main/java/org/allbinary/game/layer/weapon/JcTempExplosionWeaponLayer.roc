@@ -48,7 +48,7 @@ var $h = jh0
     jm_TempExplosionWeaponLayer_processTick_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jcN73278 = {
+jcN73305 = {
 ja8_0 = {
 (jh5, jv5) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh5
@@ -71,7 +71,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73278) {
+if JR.truth(jcN73305) {
 _ = {
 ja10_0 = {
 (jh9, jv9) = JR.call_inherited($h, this, "TempExplosionWeaponLayer", "getCollidableInferface_0", [])

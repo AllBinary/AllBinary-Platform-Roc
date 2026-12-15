@@ -183,7 +183,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70496 = JR.gt({
+jcN70511 = JR.gt({
 ja29_0 = $l_mathUtil
 ja29_2 = [{
 (jh28, jv28) = JR.get_field($h, this, "accumulatedX")
@@ -201,7 +201,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70496) {
+if JR.truth(jcN70511) {
 _ = {
 (jh31, jv31) = JR.set_field($h, this, "accumulatedX", JR.as_i(JI(0)))
 $h = jh31
@@ -211,7 +211,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN70577 = JR.gt({
+jcN70592 = JR.gt({
 ja33_0 = $l_mathUtil
 ja33_2 = [{
 (jh32, jv32) = JR.get_field($h, this, "accumulatedY")
@@ -229,7 +229,7 @@ jv34
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70577) {
+if JR.truth(jcN70592) {
 _ = {
 (jh35, jv35) = JR.set_field($h, this, "accumulatedY", JR.as_i(JI(0)))
 $h = jh35
@@ -239,7 +239,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN70658 = JR.gt({
+jcN70673 = JR.gt({
 ja37_0 = $l_mathUtil
 ja37_2 = [{
 (jh36, jv36) = JR.get_field($h, this, "accumulatedZ")
@@ -257,7 +257,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70658) {
+if JR.truth(jcN70673) {
 _ = {
 (jh39, jv39) = JR.set_field($h, this, "accumulatedZ", JR.as_i(JI(0)))
 $h = jh39

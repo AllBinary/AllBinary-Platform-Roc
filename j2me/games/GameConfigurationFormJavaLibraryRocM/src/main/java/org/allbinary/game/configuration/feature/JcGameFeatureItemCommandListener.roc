@@ -98,7 +98,7 @@ jv13
 if JR.pend($h) {
 break
 }
-jcN77425 = {
+jcN78263 = {
 (jh14, jv14) = JR.instance_of($h, $l_item, "GameConfigurationGauge")
 $h = jh14
 jv14
@@ -106,7 +106,7 @@ jv14
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN77425) {
+if JR.truth(jcN78263) {
 _ = {
 ja17_0 = {
 (jh15, jv15) = JR.call_static($h, "GameConfigurationUtil", "getInstance_0", [])
@@ -129,9 +129,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN77522, jxN77522) = JR.take_exc($h)
-$h = jhN77522
-var $l_e = jxN77522
+(jhN78360, jxN78360) = JR.take_exc($h)
+$h = jhN78360
+var $l_e = jxN78360
 var $l_commonStrings = {
 (jh18, jv18) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh18

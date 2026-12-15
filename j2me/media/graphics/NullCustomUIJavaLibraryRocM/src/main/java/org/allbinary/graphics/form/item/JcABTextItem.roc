@@ -37,7 +37,7 @@ var $l_y = JR.as_i(JR.arg(jargs, 2))
     jm_ABTextItem_getLabelStringComponent_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABTextItem_getLabelStringComponent_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72443 = {
+jrN72451 = {
 (jh1, jv1) = JR.get_static($h, "ABStringComponent", "NULL_STRING_COMPONENT")
 $h = jh1
 jv1
@@ -45,13 +45,13 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72443)
+return ($h, jrN72451)
     }
 
     jm_ABTextItem_getMinimumWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABTextItem_getMinimumWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72493 = JR.as_i({
+jrN72501 = JR.as_i({
 (jh2, jv2) = JR.call_super($h, "CustomCustomItem", this, "getMinimumWidth_0", [])
 $h = jh2
 jv2
@@ -59,13 +59,13 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72493)
+return ($h, jrN72501)
     }
 
     jm_ABTextItem_getMinimumHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABTextItem_getMinimumHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72549 = JR.as_i({
+jrN72557 = JR.as_i({
 (jh3, jv3) = JR.call_super($h, "CustomCustomItem", this, "getMinimumHeight_0", [])
 $h = jh3
 jv3
@@ -73,13 +73,13 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72549)
+return ($h, jrN72557)
     }
 
     jm_ABTextItem_getLabel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABTextItem_getLabel_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72605 = {
+jrN72613 = {
 (jh4, jv4) = JR.call_super($h, "CustomCustomItem", this, "getLabel_0", [])
 $h = jh4
 jv4
@@ -87,7 +87,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72605)
+return ($h, jrN72613)
     }
 
     jm_ABTextItem_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)

@@ -23,7 +23,7 @@ var $h = jh0
 var $h = jh0
 var $l_myLayer = JR.arg(jargs, 0)
 var $l_myLayer2 = JR.arg(jargs, 1)
-jcN68080 = (if JR.truth((if JR.truth((if JR.truth((if JR.truth((if JR.truth(JR.ge({
+jcN68095 = (if JR.truth((if JR.truth((if JR.truth((if JR.truth((if JR.truth(JR.ge({
 (jh1, jv1) = JR.call($h, $l_myLayer2, "getXP_0", [])
 $h = jh1
 jv1
@@ -95,7 +95,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68080) {
+if JR.truth(jcN68095) {
 return ($h, JZ(Bool.False))
 } else {
 return ($h, JZ(Bool.True))

@@ -89,7 +89,7 @@ return ($h, JNull)
     jm_BasicMenuInputProcessor_getCanvas_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BasicMenuInputProcessor_getCanvas_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN75607 = {
+jrN75685 = {
 (jh8, jv8) = JR.get_field($h, this, "canvas")
 $h = jh8
 jv8
@@ -97,7 +97,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75607)
+return ($h, jrN75685)
     }
 
     jm_BasicMenuInputProcessor_processInputList_0 : Heap, JV, List(JV) -> (Heap, JV)

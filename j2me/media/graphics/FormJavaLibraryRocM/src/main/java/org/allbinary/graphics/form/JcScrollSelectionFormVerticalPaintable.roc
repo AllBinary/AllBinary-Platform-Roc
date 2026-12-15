@@ -26,7 +26,7 @@ var $l_index = JR.as_i(JR.arg(jargs, 1))
 var $l_item = JR.arg(jargs, 2)
 var $l_dx = JR.as_i(JR.arg(jargs, 3))
 var $l_dy = JR.as_i(JR.arg(jargs, 4))
-jrN73047 = JR.as_i({
+jrN73082 = JR.as_i({
 ja2_0 = {
 (jh1, jv1) = JR.get_field($h, this, "scrollSelectionForm")
 $h = jh1
@@ -39,7 +39,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73047)
+return ($h, jrN73082)
     }
 
     jinit_ScrollSelectionFormVerticalPaintable_1 : Heap, JV, List(JV) -> (Heap, JV)

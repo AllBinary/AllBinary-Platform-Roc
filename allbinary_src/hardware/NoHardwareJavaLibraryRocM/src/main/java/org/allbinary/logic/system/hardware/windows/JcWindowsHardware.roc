@@ -22,12 +22,12 @@ var $h = jh0
     jm_WindowsHardware_getMultimedia_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN68703 = {
+jtN68746 = {
 (jh1, jv1) = JR.new($h, "RuntimeException", [])
 $h = jh1
 jv1
 }
-$h = JR.throw($h, jtN68703)
+$h = JR.throw($h, jtN68746)
 return ($h, JNull)
     }
 
@@ -35,12 +35,12 @@ return ($h, JNull)
     jm_WindowsHardware_getBridge_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN68765 = {
+jtN68808 = {
 (jh2, jv2) = JR.new($h, "RuntimeException", [])
 $h = jh2
 jv2
 }
-$h = JR.throw($h, jtN68765)
+$h = JR.throw($h, jtN68808)
 return ($h, JNull)
     }
 
@@ -48,12 +48,12 @@ return ($h, JNull)
     jm_WindowsHardware_getCpu_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN68827 = {
+jtN68870 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN68827)
+$h = JR.throw($h, jtN68870)
 return ($h, JNull)
     }
 
@@ -61,12 +61,12 @@ return ($h, JNull)
     jm_WindowsHardware_getEthernet_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN68889 = {
+jtN68932 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN68889)
+$h = JR.throw($h, jtN68932)
 return ($h, JNull)
     }
 
@@ -74,12 +74,12 @@ return ($h, JNull)
     jm_WindowsHardware_getFireWire_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN68951 = {
+jtN68994 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN68951)
+$h = JR.throw($h, jtN68994)
 return ($h, JNull)
     }
 
@@ -87,12 +87,12 @@ return ($h, JNull)
     jm_WindowsHardware_getHardDriveController_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69013 = {
+jtN69056 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN69013)
+$h = JR.throw($h, jtN69056)
 return ($h, JNull)
     }
 
@@ -100,12 +100,12 @@ return ($h, JNull)
     jm_WindowsHardware_getHardDrive_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69075 = {
+jtN69118 = {
 (jh7, jv7) = JR.new($h, "RuntimeException", [])
 $h = jh7
 jv7
 }
-$h = JR.throw($h, jtN69075)
+$h = JR.throw($h, jtN69118)
 return ($h, JNull)
     }
 
@@ -113,12 +113,12 @@ return ($h, JNull)
     jm_WindowsHardware_getMachineAccessControlAddress_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69137 = {
+jtN69180 = {
 (jh8, jv8) = JR.new($h, "RuntimeException", [])
 $h = jh8
 jv8
 }
-$h = JR.throw($h, jtN69137)
+$h = JR.throw($h, jtN69180)
 return ($h, JNull)
     }
 
@@ -126,12 +126,12 @@ return ($h, JNull)
     jm_WindowsHardware_getMonitor_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69199 = {
+jtN69242 = {
 (jh9, jv9) = JR.new($h, "RuntimeException", [])
 $h = jh9
 jv9
 }
-$h = JR.throw($h, jtN69199)
+$h = JR.throw($h, jtN69242)
 return ($h, JNull)
     }
 
@@ -139,12 +139,12 @@ return ($h, JNull)
     jm_WindowsHardware_getUsb_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69261 = {
+jtN69304 = {
 (jh10, jv10) = JR.new($h, "RuntimeException", [])
 $h = jh10
 jv10
 }
-$h = JR.throw($h, jtN69261)
+$h = JR.throw($h, jtN69304)
 return ($h, JNull)
     }
 
@@ -152,12 +152,12 @@ return ($h, JNull)
     jm_WindowsHardware_getVideo_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69323 = {
+jtN69366 = {
 (jh11, jv11) = JR.new($h, "RuntimeException", [])
 $h = jh11
 jv11
 }
-$h = JR.throw($h, jtN69323)
+$h = JR.throw($h, jtN69366)
 return ($h, JNull)
     }
 
@@ -165,19 +165,19 @@ return ($h, JNull)
     jm_WindowsHardware_getComponent_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69385 = {
+jtN69428 = {
 (jh12, jv12) = JR.new($h, "RuntimeException", [])
 $h = jh12
 jv12
 }
-$h = JR.throw($h, jtN69385)
+$h = JR.throw($h, jtN69428)
 return ($h, JNull)
     }
 
     jm_WindowsHardware_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WindowsHardware_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69458 = {
+jrN69501 = {
 ja14_0 = {
 (jh13, jv13) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh13
@@ -190,7 +190,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69458)
+return ($h, jrN69501)
     }
 
     jm_WindowsHardware_compareTo_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -204,7 +204,7 @@ return ($h, JZ(Bool.True))
     jm_WindowsHardware_difference_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_hardwareInterface = JR.arg(jargs, 0)
-jrN69581 = {
+jrN69624 = {
 ja16_0 = {
 (jh15, jv15) = JR.call_static($h, "StdUtil", "getInstance_0", [])
 $h = jh15
@@ -217,7 +217,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69581)
+return ($h, jrN69624)
     }
 
     jinit_WindowsHardware_0 : Heap, JV, List(JV) -> (Heap, JV)

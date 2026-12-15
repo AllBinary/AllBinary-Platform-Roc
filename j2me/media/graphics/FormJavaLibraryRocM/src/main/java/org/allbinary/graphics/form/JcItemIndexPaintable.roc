@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ItemIndexPaintable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ItemIndexPaintable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71848 = {
+jrN71856 = {
 (jh3, jv3) = JR.get_static($h, "ItemIndexPaintable", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71848)
+return ($h, jrN71856)
     }
 
     jm_ItemIndexPaintable_paint_5 : Heap, JV, List(JV) -> (Heap, JV)

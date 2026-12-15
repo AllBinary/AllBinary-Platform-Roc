@@ -112,7 +112,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN72275 = {
+jrN72345 = {
 ja17_1 = [$l_ownerLayerInterface, $l_gameInput, {
 (jh15, jv15) = JR.new($h, "TopULayerBounds", [$l_rectangle])
 $h = jh15
@@ -129,7 +129,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72275)
+return ($h, jrN72345)
     }
 
     jinit_TopUBoundBounceAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -21,7 +21,7 @@ var $h = jh0
     jm_CollidableHelperFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CollidableHelperFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN68936 = {
+jcN68951 = {
 ja4_0 = {
 (jh1, jv1) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh1
@@ -44,8 +44,8 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68936) {
-jrN69037 = {
+if JR.truth(jcN68951) {
+jrN69052 = {
 ja6_1 = [{
 (jh5, jv5) = JR.get_static($h, "AllBinaryLayer", "NULL_ALLBINARY_LAYER")
 $h = jh5
@@ -58,9 +58,9 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69037)
+return ($h, jrN69052)
 } else {
-jrN68995 = {
+jrN69010 = {
 ja8_1 = [{
 (jh7, jv7) = JR.get_static($h, "AllBinaryLayer", "NULL_ALLBINARY_LAYER")
 $h = jh7
@@ -73,7 +73,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68995)
+return ($h, jrN69010)
 }
 ($h, JNull)
     }

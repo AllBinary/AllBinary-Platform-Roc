@@ -102,7 +102,7 @@ return ($h, JNull)
     jm_LicenseInitInfoUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LicenseInitInfoUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70677 = {
+jrN70797 = {
 (jh13, jv13) = JR.get_static($h, "LicenseInitInfoUtil", "instance")
 $h = jh13
 jv13
@@ -110,7 +110,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70677)
+return ($h, jrN70797)
     }
 
     jm_LicenseInitInfoUtil_setFilePath_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -133,7 +133,7 @@ return ($h, JNull)
 var $h = jh0
 var $jj = 0
 var $l_initData = JR.arg(jargs, 0)
-jcN71021 = JR.eq({
+jcN71141 = JR.eq({
 (jh15, jv15) = JR.get_field($h, this, "filePath")
 $h = jh15
 jv15
@@ -150,7 +150,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71021) {
+if JR.truth(jcN71141) {
 _ = {
 ja22_2 = {
 ja21_0 = {
@@ -312,7 +312,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2292 {
+if $jj == 2342 {
 $jj = 0
 }
 if $jj != 0 {
@@ -326,9 +326,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN71749, jxN71749) = JR.take_exc($h)
-$h = jhN71749
-var $l_e = jxN71749
+(jhN71869, jxN71869) = JR.take_exc($h)
+$h = jhN71869
+var $l_e = jxN71869
 _ = {
 ja45_0 = {
 (jh42, jv42) = JR.get_field($h, this, "logUtil")
@@ -375,8 +375,8 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN71879 = $l_e
-$h = JR.throw($h, jtN71879)
+jtN71999 = $l_e
+$h = JR.throw($h, jtN71999)
 return ($h, JNull)
 }
 if JR.pend($h) {
@@ -388,7 +388,7 @@ return ($h, JNull)
     jm_LicenseInitInfoUtil_read_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LicenseInitInfoUtil_read_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71973 = {
+jrN72093 = {
 (jh50, jv50) = JR.call($h, this, "readAgain_1", [JI(0)])
 $h = jh50
 jv50
@@ -396,7 +396,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71973)
+return ($h, jrN72093)
     }
 
     jm_LicenseInitInfoUtil_readAgain_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -405,7 +405,7 @@ var $h = jh0
 var $jj = 0
 var $l_initializeCounter = JR.as_i(JR.arg(jargs, 0))
 var $l_METHOD_NAME = JR.s("readAgain")
-jcN72078 = JR.eq({
+jcN72198 = JR.eq({
 (jh51, jv51) = JR.get_field($h, this, "filePath")
 $h = jh51
 jv51
@@ -422,7 +422,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72078) {
+if JR.truth(jcN72198) {
 _ = {
 ja58_2 = {
 ja57_0 = {
@@ -674,7 +674,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 3014 {
+if $jj == 3064 {
 $jj = 0
 }
 if $jj != 0 {
@@ -687,7 +687,7 @@ break
 }
 return ($h, $l_initInfo)
 } else {
-jtN72411 = {
+jtN72531 = {
 ja94_1 = [{
 ja93_0 = JR.s("Could Not Load License InitInfo: ")
 ja93_1 = {
@@ -703,15 +703,15 @@ jv93
 $h = jh94
 jv94
 }
-$h = JR.throw($h, jtN72411)
+$h = JR.throw($h, jtN72531)
 break
 }
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN73246, jxN73246) = JR.take_exc($h)
-$h = jhN73246
-var $l_e = jxN73246
+(jhN73366, jxN73366) = JR.take_exc($h)
+$h = jhN73366
+var $l_e = jxN73366
 while Bool.True {
 _ = {
 ja98_0 = {
@@ -740,9 +740,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN73335, jxN73335) = JR.take_exc($h)
-$h = jhN73335
-var $l_e2 = jxN73335
+(jhN73455, jxN73455) = JR.take_exc($h)
+$h = jhN73455
+var $l_e2 = jxN73455
 _ = {
 ja102_0 = {
 (jh99, jv99) = JR.get_field($h, this, "logUtil")
@@ -771,7 +771,7 @@ return ($h, JNull)
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN73430 = {
+jtN73550 = {
 ja105_1 = [{
 ja104_0 = JR.s("LicenseInitInfo Read Error: ")
 ja104_1 = {
@@ -787,7 +787,7 @@ jv104
 $h = jh105
 jv105
 }
-$h = JR.throw($h, jtN73430)
+$h = JR.throw($h, jtN73550)
 return ($h, JNull)
 }
 if JR.pend($h) {
@@ -799,7 +799,7 @@ return ($h, JNull)
     jm_LicenseInitInfoUtil_getFilePath_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LicenseInitInfoUtil_getFilePath_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73556 = {
+jrN73676 = {
 (jh106, jv106) = JR.get_field($h, this, "filePath")
 $h = jh106
 jv106
@@ -807,7 +807,7 @@ jv106
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73556)
+return ($h, jrN73676)
     }
 
     jinit_LicenseInitInfoUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

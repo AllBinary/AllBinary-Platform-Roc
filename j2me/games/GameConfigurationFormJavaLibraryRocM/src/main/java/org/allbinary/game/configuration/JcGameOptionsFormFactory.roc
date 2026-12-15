@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_GameOptionsFormFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameOptionsFormFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN75177 = {
+jrN76015 = {
 (jh5, jv5) = JR.get_static($h, "GameOptionsFormFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75177)
+return ($h, jrN76015)
     }
 
     jm_GameOptionsFormFactory_init_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -67,7 +67,7 @@ var $l_title = JR.arg(jargs, 1)
 var $l_backgrounBasicColor = JR.arg(jargs, 2)
 var $l_foregroundBasicColor = JR.arg(jargs, 3)
 while Bool.True {
-jrN75239 = {
+jrN76077 = {
 (jh6, jv6) = JR.new($h, "GameOptionsForm", [$l_commandListener, $l_title, $l_backgrounBasicColor, $l_foregroundBasicColor])
 $h = jh6
 jv6
@@ -75,13 +75,13 @@ jv6
 if JR.pend($h) {
 break
 }
-return ($h, jrN75239)
+return ($h, jrN76077)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN75298, jxN75298) = JR.take_exc($h)
-$h = jhN75298
-var $l_e = jxN75298
+(jhN76136, jxN76136) = JR.take_exc($h)
+$h = jhN76136
+var $l_e = jxN76136
 var $l_commonStrings = {
 (jh7, jv7) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh7
@@ -112,7 +112,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN75425 = {
+jrN76263 = {
 (jh12, jv12) = JR.call_static($h, "CommandForm", "getNullCommandForm_0", [])
 $h = jh12
 jv12
@@ -120,7 +120,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75425)
+return ($h, jrN76263)
 }
 if JR.pend($h) {
 return ($h, JNull)

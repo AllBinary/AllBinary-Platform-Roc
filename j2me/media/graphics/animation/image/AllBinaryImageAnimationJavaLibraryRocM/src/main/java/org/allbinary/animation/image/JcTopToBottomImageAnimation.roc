@@ -34,7 +34,7 @@ var $h = jh0
     jm_TopToBottomImageAnimation_nextFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TopToBottomImageAnimation_nextFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN73004 = JR.eq({
+jcN73031 = JR.eq({
 ja4_0 = {
 (jh3, jv3) = JR.call_inherited($h, this, "TopToBottomImageAnimation", "getSequence_0", [])
 $h = jh3
@@ -47,7 +47,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73004) {
+if JR.truth(jcN73031) {
 _ = {
 (jh5, jv5) = JR.call_super($h, "ImageSegmentAnimation", this, "previousFrame_0", [])
 $h = jh5
@@ -80,7 +80,7 @@ return ($h, JNull)
     jm_TopToBottomImageAnimation_previousFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TopToBottomImageAnimation_previousFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN73136 = JR.eq({
+jcN73163 = JR.eq({
 ja9_0 = {
 (jh8, jv8) = JR.call_inherited($h, this, "TopToBottomImageAnimation", "getSequence_0", [])
 $h = jh8
@@ -93,7 +93,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73136) {
+if JR.truth(jcN73163) {
 _ = {
 (jh10, jv10) = JR.call_super($h, "ImageSegmentAnimation", this, "nextFrame_0", [])
 $h = jh10
@@ -256,7 +256,7 @@ jv30
 if JR.pend($h) {
 return ($h, this)
 }
-jcN72813 = JR.eq({
+jcN72840 = JR.eq({
 ja32_0 = {
 (jh31, jv31) = JR.call_inherited($h, this, "TopToBottomImageAnimation", "getSequence_0", [])
 $h = jh31
@@ -269,7 +269,7 @@ jv32
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN72813) {
+if JR.truth(jcN72840) {
 _ = {
 ja34_2 = [JR.sub({
 (jh33, jv33) = JR.call_inherited($h, this, "TopToBottomImageAnimation", "getSize_0", [])

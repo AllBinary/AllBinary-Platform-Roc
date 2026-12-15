@@ -72,7 +72,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70766 = JR.eq({
+jcN70781 = JR.eq({
 (jh8, jv8) = JR.call($h, $l_artificialIntelligenceInterface, "getId_0", [])
 $h = jh8
 jv8
@@ -84,7 +84,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70766) {
+if JR.truth(jcN70781) {
 var $l_artificialIntelligenceTransitionInterface = $l_artificialIntelligenceInterface
 _ = {
 (jh10, jv10) = JR.call($h, $l_artificialIntelligenceTransitionInterface, "transition_0", [])
@@ -101,7 +101,7 @@ return ($h, JNull)
     jm_SequenceAI_getIndex_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SequenceAI_getIndex_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70917 = JR.as_i({
+jrN70932 = JR.as_i({
 (jh11, jv11) = JR.get_field($h, this, "index")
 $h = jh11
 jv11
@@ -109,7 +109,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70917)
+return ($h, jrN70932)
     }
 
     jm_SequenceAI_setIndex_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -130,7 +130,7 @@ return ($h, JNull)
     jm_SequenceAI_getSelectedArtificialIntelligenceInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SequenceAI_getSelectedArtificialIntelligenceInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71034 = {
+jrN71049 = {
 ja15_0 = {
 (jh13, jv13) = JR.call_inherited($h, this, "SequenceAI", "getArtificialIntelligenceInterface_0", [])
 $h = jh13
@@ -148,13 +148,13 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71034)
+return ($h, jrN71049)
     }
 
     jm_SequenceAI_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SequenceAI_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71094 = {
+jrN71109 = {
 (jh16, jv16) = JR.get_static($h, "SequenceAI", "SEQUENCE_AI")
 $h = jh16
 jv16
@@ -162,7 +162,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71094)
+return ($h, jrN71109)
     }
 
     jm_SequenceAI_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -222,7 +222,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN71323 = {
+jrN71338 = {
 (jh25, jv25) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh25
 jv25
@@ -230,7 +230,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71323)
+return ($h, jrN71338)
     }
 
     jinit_SequenceAI_3 : Heap, JV, List(JV) -> (Heap, JV)

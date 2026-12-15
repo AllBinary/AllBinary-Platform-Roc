@@ -22,12 +22,12 @@ var $h = jh0
     jm_LinuxHardware_getMultimedia_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69037 = {
+jtN69080 = {
 (jh1, jv1) = JR.new($h, "RuntimeException", [])
 $h = jh1
 jv1
 }
-$h = JR.throw($h, jtN69037)
+$h = JR.throw($h, jtN69080)
 return ($h, JNull)
     }
 
@@ -35,12 +35,12 @@ return ($h, JNull)
     jm_LinuxHardware_getBridge_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69099 = {
+jtN69142 = {
 (jh2, jv2) = JR.new($h, "RuntimeException", [])
 $h = jh2
 jv2
 }
-$h = JR.throw($h, jtN69099)
+$h = JR.throw($h, jtN69142)
 return ($h, JNull)
     }
 
@@ -48,12 +48,12 @@ return ($h, JNull)
     jm_LinuxHardware_getCpu_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69161 = {
+jtN69204 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN69161)
+$h = JR.throw($h, jtN69204)
 return ($h, JNull)
     }
 
@@ -61,12 +61,12 @@ return ($h, JNull)
     jm_LinuxHardware_getEthernet_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69223 = {
+jtN69266 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN69223)
+$h = JR.throw($h, jtN69266)
 return ($h, JNull)
     }
 
@@ -74,12 +74,12 @@ return ($h, JNull)
     jm_LinuxHardware_getFireWire_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69285 = {
+jtN69328 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN69285)
+$h = JR.throw($h, jtN69328)
 return ($h, JNull)
     }
 
@@ -87,12 +87,12 @@ return ($h, JNull)
     jm_LinuxHardware_getHardDriveController_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69347 = {
+jtN69390 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN69347)
+$h = JR.throw($h, jtN69390)
 return ($h, JNull)
     }
 
@@ -100,12 +100,12 @@ return ($h, JNull)
     jm_LinuxHardware_getHardDrive_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69409 = {
+jtN69452 = {
 (jh7, jv7) = JR.new($h, "RuntimeException", [])
 $h = jh7
 jv7
 }
-$h = JR.throw($h, jtN69409)
+$h = JR.throw($h, jtN69452)
 return ($h, JNull)
     }
 
@@ -113,12 +113,12 @@ return ($h, JNull)
     jm_LinuxHardware_getMachineAccessControlAddress_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69471 = {
+jtN69514 = {
 (jh8, jv8) = JR.new($h, "RuntimeException", [])
 $h = jh8
 jv8
 }
-$h = JR.throw($h, jtN69471)
+$h = JR.throw($h, jtN69514)
 return ($h, JNull)
     }
 
@@ -126,12 +126,12 @@ return ($h, JNull)
     jm_LinuxHardware_getMonitor_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69533 = {
+jtN69576 = {
 (jh9, jv9) = JR.new($h, "RuntimeException", [])
 $h = jh9
 jv9
 }
-$h = JR.throw($h, jtN69533)
+$h = JR.throw($h, jtN69576)
 return ($h, JNull)
     }
 
@@ -139,12 +139,12 @@ return ($h, JNull)
     jm_LinuxHardware_getUsb_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69595 = {
+jtN69638 = {
 (jh10, jv10) = JR.new($h, "RuntimeException", [])
 $h = jh10
 jv10
 }
-$h = JR.throw($h, jtN69595)
+$h = JR.throw($h, jtN69638)
 return ($h, JNull)
     }
 
@@ -152,12 +152,12 @@ return ($h, JNull)
     jm_LinuxHardware_getVideo_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69657 = {
+jtN69700 = {
 (jh11, jv11) = JR.new($h, "RuntimeException", [])
 $h = jh11
 jv11
 }
-$h = JR.throw($h, jtN69657)
+$h = JR.throw($h, jtN69700)
 return ($h, JNull)
     }
 
@@ -165,19 +165,19 @@ return ($h, JNull)
     jm_LinuxHardware_getComponent_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jtN69719 = {
+jtN69762 = {
 (jh12, jv12) = JR.new($h, "RuntimeException", [])
 $h = jh12
 jv12
 }
-$h = JR.throw($h, jtN69719)
+$h = JR.throw($h, jtN69762)
 return ($h, JNull)
     }
 
     jm_LinuxHardware_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LinuxHardware_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69792 = {
+jrN69835 = {
 ja14_0 = {
 (jh13, jv13) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh13
@@ -190,7 +190,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69792)
+return ($h, jrN69835)
     }
 
     jm_LinuxHardware_compareTo_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -204,7 +204,7 @@ return ($h, JZ(Bool.True))
     jm_LinuxHardware_difference_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_hardwareInterface = JR.arg(jargs, 0)
-jrN69915 = {
+jrN69958 = {
 ja16_0 = {
 (jh15, jv15) = JR.call_static($h, "StdUtil", "getInstance_0", [])
 $h = jh15
@@ -217,7 +217,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69915)
+return ($h, jrN69958)
     }
 
     jm_LinuxHardware_isNextHardware_1 : Heap, JV, List(JV) -> (Heap, JV)

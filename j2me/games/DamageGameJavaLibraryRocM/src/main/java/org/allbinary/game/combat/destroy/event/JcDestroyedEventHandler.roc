@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_DestroyedEventHandler_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DestroyedEventHandler_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73885 = {
+jrN73900 = {
 (jh5, jv5) = JR.get_static($h, "DestroyedEventHandler", "instance")
 $h = jh5
 jv5
@@ -55,14 +55,14 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73885)
+return ($h, jrN73900)
     }
 
     jm_DestroyedEventHandler_addListener_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DestroyedEventHandler_addListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_collidableDestroyableDamageableLayer = JR.arg(jargs, 0)
-jcN74007 = JR.not({
+jcN74022 = JR.not({
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "list")
 $h = jh6
@@ -75,7 +75,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74007) {
+if JR.truth(jcN74022) {
 _ = {
 ja9_0 = {
 (jh8, jv8) = JR.get_field($h, this, "list")
@@ -204,9 +204,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN74463, jxN74463) = JR.take_exc($h)
-$h = jhN74463
-var $l_e = jxN74463
+(jhN74478, jxN74478) = JR.take_exc($h)
+$h = jhN74478
+var $l_e = jxN74478
 _ = {
 ja27_0 = {
 (jh22, jv22) = JR.get_inherited($h, this, "DestroyedEventHandler", "logUtil")
@@ -247,7 +247,7 @@ if $jj != 0 {
 break
 }
 }
-if $jj == 3206 {
+if $jj == 3212 {
 $jj = 0
 }
 {}

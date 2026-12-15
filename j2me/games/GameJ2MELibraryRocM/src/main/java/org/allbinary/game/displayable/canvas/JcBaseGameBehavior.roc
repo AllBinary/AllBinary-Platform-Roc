@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_BaseGameBehavior_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseGameBehavior_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82294 = {
+jrN82372 = {
 (jh3, jv3) = JR.get_static($h, "BaseGameBehavior", "instanceC")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82294)
+return ($h, jrN82372)
     }
 
     jm_BaseGameBehavior_init_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -84,7 +84,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN82527 = {
+jcN82605 = {
 ja10_0 = $l_features
 ja10_2 = [{
 ja9_0 = {
@@ -103,7 +103,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82527) {
+if JR.truth(jcN82605) {
 var $l_currentDisplayableFactory = {
 (jh11, jv11) = JR.call_static($h, "CurrentDisplayableFactory", "getInstance_0", [])
 $h = jh11
@@ -134,7 +134,7 @@ return ($h, JNull)
     jm_BaseGameBehavior_unPause_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryGameCanvas = JR.arg(jargs, 0)
-jcN82745 = {
+jcN82823 = {
 ja17_0 = {
 (jh14, jv14) = JR.call_static($h, "Features", "getInstance_0", [])
 $h = jh14
@@ -157,7 +157,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82745) {
+if JR.truth(jcN82823) {
 var $l_currentDisplayableFactory = {
 (jh18, jv18) = JR.call_static($h, "CurrentDisplayableFactory", "getInstance_0", [])
 $h = jh18

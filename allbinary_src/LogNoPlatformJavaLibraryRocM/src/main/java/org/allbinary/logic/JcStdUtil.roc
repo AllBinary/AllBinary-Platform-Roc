@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_StdUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StdUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67383 = {
+jrN67452 = {
 (jh9, jv9) = JR.get_static($h, "StdUtil", "instance")
 $h = jh9
 jv9
@@ -81,13 +81,13 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67383)
+return ($h, jrN67452)
     }
 
     jm_StdUtil_createStack_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StdUtil_createStack_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67637 = {
+jrN67706 = {
 (jh10, jv10) = JR.new($h, "ABStack", [])
 $h = jh10
 jv10
@@ -95,13 +95,13 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67637)
+return ($h, jrN67706)
     }
 
     jm_StdUtil_createVector_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StdUtil_createVector_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67709 = {
+jrN67778 = {
 (jh11, jv11) = JR.new($h, "ABVector", [])
 $h = jh11
 jv11
@@ -109,13 +109,13 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67709)
+return ($h, jrN67778)
     }
 
     jm_StdUtil_createHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StdUtil_createHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67781 = {
+jrN67850 = {
 (jh12, jv12) = JR.new($h, "ABHashtable", [])
 $h = jh12
 jv12
@@ -123,13 +123,13 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67781)
+return ($h, jrN67850)
     }
 
     jm_StdUtil_createHashMap_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_StdUtil_createHashMap_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67869 = {
+jrN67938 = {
 (jh13, jv13) = JR.new($h, "ABHashMap", [])
 $h = jh13
 jv13
@@ -137,7 +137,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67869)
+return ($h, jrN67938)
     }
 
     jinit_StdUtil_0 : Heap, JV, List(JV) -> (Heap, JV)

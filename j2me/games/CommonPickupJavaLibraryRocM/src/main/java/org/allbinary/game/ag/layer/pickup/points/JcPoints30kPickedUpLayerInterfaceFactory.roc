@@ -87,7 +87,7 @@ return ($h, JR.as_i(JI(1)))
     jm_Points30kPickedUpLayerInterfaceFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Points30kPickedUpLayerInterfaceFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70727 = {
+jrN70769 = {
 (jh10, jv10) = JR.get_static($h, "Points30kPickedUpLayerInterfaceFactory", "pickedUpLayerInterfaceFactoryInterface")
 $h = jh10
 jv10
@@ -95,7 +95,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70727)
+return ($h, jrN70769)
     }
 
     jm_Points30kPickedUpLayerInterfaceFactory_process_1 : Heap, JV, List(JV) -> (Heap, JV)

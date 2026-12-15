@@ -134,7 +134,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN89627 = {
+jrN89740 = {
 (jh22, jv22) = JR.new($h, "CustomTextBoxIndexedAnimation", [$l_customTextBox])
 $h = jh22
 jv22
@@ -142,7 +142,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89627)
+return ($h, jrN89740)
     }
 
     jm_CustomTextBoxIndexedAnimationFactory_setInitialScale_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -170,7 +170,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN89806 = JR.lt({
+jcN89919 = JR.lt({
 ja27_0 = {
 (jh26, jv26) = JR.get_field($h, this, "scaleProperties")
 $h = jh26
@@ -183,7 +183,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN89806) {
+if JR.truth(jcN89919) {
 _ = {
 ja29_0 = {
 (jh28, jv28) = JR.get_field($h, this, "scaleProperties")

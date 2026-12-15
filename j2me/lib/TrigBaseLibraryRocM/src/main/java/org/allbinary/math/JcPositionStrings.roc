@@ -98,7 +98,7 @@ return ($h, JNull)
     jm_PositionStrings_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PositionStrings_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66019 = {
+jrN66055 = {
 (jh11, jv11) = JR.get_static($h, "PositionStrings", "instance")
 $h = jh11
 jv11
@@ -106,7 +106,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66019)
+return ($h, jrN66055)
     }
 
     jinit_PositionStrings_0 : Heap, JV, List(JV) -> (Heap, JV)

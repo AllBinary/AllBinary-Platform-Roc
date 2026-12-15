@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_LayerCollisionUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LayerCollisionUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69055 = {
+jrN69070 = {
 (jh3, jv3) = JR.get_static($h, "LayerCollisionUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69055)
+return ($h, jrN69070)
     }
 
     jm_LayerCollisionUtil_isCollision_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -50,7 +50,7 @@ return ($h, jrN69055)
 var $h = jh0
 var $l_myLayer = JR.arg(jargs, 0)
 var $l_myLayer2 = JR.arg(jargs, 1)
-jrN69402 = {
+jrN69417 = {
 ja5_0 = {
 (jh4, jv4) = JR.get_field($h, this, "collisionProcessor")
 $h = jh4
@@ -63,7 +63,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69402)
+return ($h, jrN69417)
     }
 
     jinit_LayerCollisionUtil_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -101,7 +101,7 @@ jv9
 if JR.pend($h) {
 return ($h, this)
 }
-jcN69229 = (if JR.truth({
+jcN69244 = (if JR.truth({
 ja11_0 = {
 (jh10, jv10) = JR.call_static($h, "OpenGLFeatureUtil", "getInstance_0", [])
 $h = jh10
@@ -128,7 +128,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN69229) {
+if JR.truth(jcN69244) {
 _ = {
 ja15_2 = {
 (jh14, jv14) = JR.new($h, "CollisionThreedProcessor", [])

@@ -139,7 +139,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80025 = {
+jcN80161 = {
 ja20_0 = {
 (jh19, jv19) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh19
@@ -152,7 +152,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80025) {
+if JR.truth(jcN80161) {
 var $l_layerInterface = {
 (jh21, jv21) = JR.call_inherited($h, this, "HorizontalScreenPatrolAI", "getOwnerLayerInterface_0", [])
 $h = jh21
@@ -169,7 +169,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80129 = JR.lt($l_currentOwnerLayerX, JR.neg({
+jcN80265 = JR.lt($l_currentOwnerLayerX, JR.neg({
 (jh23, jv23) = JR.call($h, $l_layerInterface, "getWidth_0", [])
 $h = jh23
 jv23
@@ -177,7 +177,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80129) {
+if JR.truth(jcN80265) {
 var $l_y = JR.as_i({
 ja25_0 = {
 (jh24, jv24) = JR.call_static($h, "MyRandomFactory", "getInstance_0", [])
@@ -282,7 +282,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN80483 = (if JR.truth(JR.lt($l_currentOwnerLayerX, {
+jcN80619 = (if JR.truth(JR.lt($l_currentOwnerLayerX, {
 (jh42, jv42) = JR.get_field($h, this, "firingX")
 $h = jh42
 jv42
@@ -298,7 +298,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80483) {
+if JR.truth(jcN80619) {
 _ = {
 ja45_3 = [{
 (jh44, jv44) = JR.get_static($h, "Canvas", "KEY_NUM1")
@@ -326,7 +326,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80723 = JR.gt($l_FIRE, {
+jcN80859 = JR.gt($l_FIRE, {
 (jh48, jv48) = JR.get_field($h, this, "MAX_FIRE")
 $h = jh48
 jv48
@@ -334,7 +334,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80723) {
+if JR.truth(jcN80859) {
 $l_FIRE = JR.as_i({
 (jh49, jv49) = JR.get_field($h, this, "MAX_FIRE")
 $h = jh49
@@ -344,7 +344,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN80786 = JR.gt({
+jcN80922 = JR.gt({
 (jh50, jv50) = JR.get_field($h, this, "firedIndex")
 $h = jh50
 jv50
@@ -352,7 +352,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80786) {
+if JR.truth(jcN80922) {
 _ = {
 (jh51, jv51) = JR.set_field($h, this, "firedIndex", JR.as_i(JI(0)))
 $h = jh51
@@ -440,7 +440,7 @@ jv60
 if JR.pend($h) {
 return ($h, this)
 }
-jcN79808 = JR.eq({
+jcN79944 = JR.eq({
 (jh61, jv61) = JR.get_field($h, this, "sound")
 $h = jh61
 jv61
@@ -448,13 +448,13 @@ jv61
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN79808) {
-jtN79835 = {
+if JR.truth(jcN79944) {
+jtN79971 = {
 (jh62, jv62) = JR.new($h, "Exception", [JR.s("No Sound Provided!!")])
 $h = jh62
 jv62
 }
-$h = JR.throw($h, jtN79835)
+$h = JR.throw($h, jtN79971)
 return ($h, this)
 }
 ($h, this)

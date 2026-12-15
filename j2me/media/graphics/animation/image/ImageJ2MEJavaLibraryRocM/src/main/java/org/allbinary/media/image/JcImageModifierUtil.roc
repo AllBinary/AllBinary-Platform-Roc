@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ImageModifierUtil_getInstanceOrCreate_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageModifierUtil_getInstanceOrCreate_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71072 = {
+jrN71099 = {
 (jh3, jv3) = JR.get_static($h, "ImageModifierUtil", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71072)
+return ($h, jrN71099)
     }
 
     jm_ImageModifierUtil_setColor_4 : Heap, JV, List(JV) -> (Heap, JV)

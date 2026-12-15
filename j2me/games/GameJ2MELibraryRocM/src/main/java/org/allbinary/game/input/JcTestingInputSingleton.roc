@@ -70,7 +70,7 @@ return ($h, JNull)
     jm_TestingInputSingleton_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_TestingInputSingleton_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77644 = {
+jrN77764 = {
 (jh9, jv9) = JR.get_static($h, "TestingInputSingleton", "instance")
 $h = jh9
 jv9
@@ -78,7 +78,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77644)
+return ($h, jrN77764)
     }
 
     jm_TestingInputSingleton_initInputProcessors_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -322,7 +322,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 5128 {
+if $jj == 5174 {
 $jj = 0
 }
 {}

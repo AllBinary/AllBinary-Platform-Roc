@@ -76,7 +76,7 @@ return ($h, JNull)
     jm_PopupMenuInputProcessor_processInput_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_key = JR.as_i(JR.arg(jargs, 0))
-jcN82424 = JR.eq($l_key, {
+jcN82514 = JR.eq($l_key, {
 (jh8, jv8) = JR.get_static($h, "Canvas", "KEY_STAR")
 $h = jh8
 jv8
@@ -84,7 +84,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN82424) {
+if JR.truth(jcN82514) {
 var $l_gameCanvas = {
 (jh9, jv9) = JR.call_inherited($h, this, "PopupMenuInputProcessor", "getCanvas_0", [])
 $h = jh9
@@ -165,7 +165,7 @@ jv16
 if JR.pend($h) {
 break
 }
-jcN82941 = JR.eq({
+jcN83031 = JR.eq({
 (jh17, jv17) = JR.call($h, this, "processInput_1", [$l_key])
 $h = jh17
 jv17
@@ -173,13 +173,13 @@ jv17
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN82941) {
+if JR.truth(jcN83031) {
 break
 }
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 6324 {
+if $jj == 6358 {
 $jj = 0
 }
 if $jj != 0 {
@@ -210,9 +210,9 @@ return ($h, JR.as_i(JI(-1)))
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN83152, jxN83152) = JR.take_exc($h)
-$h = jhN83152
-var $l_e = jxN83152
+(jhN83242, jxN83242) = JR.take_exc($h)
+$h = jhN83242
+var $l_e = jxN83242
 _ = {
 ja24_0 = {
 (jh19, jv19) = JR.get_inherited($h, this, "PopupMenuInputProcessor", "logUtil")
@@ -359,7 +359,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83774 = JR.eq($l_motionGestureInput, {
+jcN83864 = JR.eq($l_motionGestureInput, {
 (jh39, jv39) = JR.get_field($h, $l_touchMotionGestureFactory, "RELEASED")
 $h = jh39
 jv39
@@ -367,7 +367,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83774) {
+if JR.truth(jcN83864) {
 var $l_point = {
 (jh40, jv40) = JR.call($h, $l_motionGestureEvent, "getCurrentPoint_0", [])
 $h = jh40
@@ -389,7 +389,7 @@ jv42
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN83908 = {
+jcN83998 = {
 ja52_0 = {
 (jh43, jv43) = JR.get_field($h, this, "rectangleCollisionUtil")
 $h = jh43
@@ -437,8 +437,8 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83908) {
-jcN84053 = {
+if JR.truth(jcN83998) {
+jcN84143 = {
 ja54_0 = {
 (jh53, jv53) = JR.get_field($h, this, "clickTimeHelper")
 $h = jh53
@@ -451,7 +451,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84053) {
+if JR.truth(jcN84143) {
 var $l_gameCanvas = {
 (jh55, jv55) = JR.call_inherited($h, this, "PopupMenuInputProcessor", "getCanvas_0", [])
 $h = jh55

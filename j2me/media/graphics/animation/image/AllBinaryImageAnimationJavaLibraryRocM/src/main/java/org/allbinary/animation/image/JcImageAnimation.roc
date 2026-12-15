@@ -34,7 +34,7 @@ var $h = jh0
     jm_ImageAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageAnimation_getAnimationSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71908 = JR.as_i({
+jrN71935 = JR.as_i({
 (jh3, jv3) = JR.call($h, this, "getSize_0", [])
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71908)
+return ($h, jrN71935)
     }
 
     jm_ImageAnimation_nextFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -86,7 +86,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_ImageAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72226 = {
+jrN72253 = {
 (jh4, jv4) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh4
 jv4
@@ -94,7 +94,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72226)
+return ($h, jrN72253)
     }
 
     jm_ImageAnimation_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -127,7 +127,7 @@ return ($h, JNull)
     jm_ImageAnimation_getImage_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageAnimation_getImage_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72473 = {
+jrN72500 = {
 (jh8, jv8) = JR.get_field($h, this, "image")
 $h = jh8
 jv8
@@ -135,7 +135,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72473)
+return ($h, jrN72500)
     }
 
     jm_ImageAnimation_close_0 : Heap, JV, List(JV) -> (Heap, JV)

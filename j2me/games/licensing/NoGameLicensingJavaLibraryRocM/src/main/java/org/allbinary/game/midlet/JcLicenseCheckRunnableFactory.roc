@@ -22,7 +22,7 @@ var $h = jh0
     jm_LicenseCheckRunnableFactory_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_specialDemoGameMidlet = JR.arg(jargs, 0)
-jrN75036 = {
+jrN75059 = {
 (jh1, jv1) = JR.call_static($h, "NullABRunnable", "getInstance_0", [])
 $h = jh1
 jv1
@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75036)
+return ($h, jrN75059)
     }
 
     jinit_LicenseCheckRunnableFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -34,7 +34,7 @@ var $h = jh0
     jm_LayerManagerEvent_getLayerInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LayerManagerEvent_getLayerInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69463 = {
+jrN69478 = {
 (jh3, jv3) = JR.get_field($h, this, "layerInterface")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69463)
+return ($h, jrN69478)
     }
 
     jm_LayerManagerEvent_setLayerInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -128,7 +128,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69785 = {
+jrN69800 = {
 (jh14, jv14) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh14
 jv14
@@ -136,7 +136,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69785)
+return ($h, jrN69800)
     }
 
     jinit_LayerManagerEvent_2 : Heap, JV, List(JV) -> (Heap, JV)

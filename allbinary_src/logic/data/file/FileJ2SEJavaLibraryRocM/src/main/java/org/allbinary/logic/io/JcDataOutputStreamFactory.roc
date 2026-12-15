@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_DataOutputStreamFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DataOutputStreamFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68093 = {
+jrN68213 = {
 (jh3, jv3) = JR.get_static($h, "DataOutputStreamFactory", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68093)
+return ($h, jrN68213)
     }
 
     jm_DataOutputStreamFactory_getInstanceForAbFile_1 : Heap, JV, List(JV) -> (Heap, JV)

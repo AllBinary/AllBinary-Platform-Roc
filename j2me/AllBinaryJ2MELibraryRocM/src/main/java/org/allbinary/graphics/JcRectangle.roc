@@ -21,7 +21,7 @@ var $h = jh0
     jm_Rectangle_getPoint_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Rectangle_getPoint_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66807 = {
+jrN66819 = {
 (jh1, jv1) = JR.get_field($h, this, "point")
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66807)
+return ($h, jrN66819)
     }
 
     jm_Rectangle_setPoint_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -50,7 +50,7 @@ return ($h, JNull)
     jm_Rectangle_getMaxX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Rectangle_getMaxX_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66932 = JR.as_i(JR.add({
+jrN66944 = JR.as_i(JR.add({
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "point")
 $h = jh3
@@ -67,13 +67,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66932)
+return ($h, jrN66944)
     }
 
     jm_Rectangle_getMaxY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Rectangle_getMaxY_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN66997 = JR.as_i(JR.add({
+jrN67009 = JR.as_i(JR.add({
 ja7_0 = {
 (jh6, jv6) = JR.get_field($h, this, "point")
 $h = jh6
@@ -90,13 +90,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN66997)
+return ($h, jrN67009)
     }
 
     jm_Rectangle_getWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Rectangle_getWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67062 = JR.as_i({
+jrN67074 = JR.as_i({
 (jh9, jv9) = JR.get_field($h, this, "width")
 $h = jh9
 jv9
@@ -104,7 +104,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67062)
+return ($h, jrN67074)
     }
 
     jm_Rectangle_setWidth_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -125,7 +125,7 @@ return ($h, JNull)
     jm_Rectangle_getHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Rectangle_getHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67172 = JR.as_i({
+jrN67184 = JR.as_i({
 (jh11, jv11) = JR.get_field($h, this, "height")
 $h = jh11
 jv11
@@ -133,7 +133,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67172)
+return ($h, jrN67184)
     }
 
     jm_Rectangle_setHeight_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -329,7 +329,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN67748 = {
+jrN67760 = {
 (jh39, jv39) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh39
 jv39
@@ -337,7 +337,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67748)
+return ($h, jrN67760)
     }
 
     jinit_Rectangle_3 : Heap, JV, List(JV) -> (Heap, JV)

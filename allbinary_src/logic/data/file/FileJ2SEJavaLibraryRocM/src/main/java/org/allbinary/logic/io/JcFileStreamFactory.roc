@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_FileStreamFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FileStreamFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN69406 = JR.eq({
+jcN69526 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "FileStreamFactory", "SINGLETON")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69406) {
+if JR.truth(jcN69526) {
 _ = {
 ja8_2 = {
 (jh7, jv7) = JR.new($h, "FileStreamFactory", [])
@@ -71,7 +71,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN69499 = {
+jrN69619 = {
 (jh9, jv9) = JR.get_static($h, "FileStreamFactory", "SINGLETON")
 $h = jh9
 jv9
@@ -79,7 +79,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69499)
+return ($h, jrN69619)
     }
 
     jm_FileStreamFactory_getFileInputStreamInstance_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -103,7 +103,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69709 = {
+jrN69829 = {
 (jh12, jv12) = JR.call_static($h, "AbFileInputStream", "createFromAbFile_1", [$l_file])
 $h = jh12
 jv12
@@ -111,7 +111,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69709)
+return ($h, jrN69829)
     }
 
     jm_FileStreamFactory_getFileOutputStreamInstance_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -135,7 +135,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69958 = {
+jcN70078 = {
 (jh15, jv15) = JR.call($h, $l_file, "exists_0", [])
 $h = jh15
 jv15
@@ -143,7 +143,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69958) {
+if JR.truth(jcN70078) {
 _ = {
 (jh16, jv16) = JR.call($h, $l_file, "delete_0", [])
 $h = jh16
@@ -161,7 +161,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN70025 = {
+jrN70145 = {
 (jh18, jv18) = JR.call_static($h, "AbFileOutputStream", "createFromAbFile_1", [$l_file])
 $h = jh18
 jv18
@@ -169,7 +169,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70025)
+return ($h, jrN70145)
     }
 
     jm_FileStreamFactory_delete_2 : Heap, JV, List(JV) -> (Heap, JV)

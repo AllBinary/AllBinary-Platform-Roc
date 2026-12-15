@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_NullDisplayable_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullDisplayable_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73361 = {
+jrN73439 = {
 (jh5, jv5) = JR.get_static($h, "NullDisplayable", "SINGLETON")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73361)
+return ($h, jrN73439)
     }
 
     jm_NullDisplayable_paint_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -21,7 +21,7 @@ var $h = jh0
     jm_PlayerGameInputGameLayer_getPlayerGameInput_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerGameInputGameLayer_getPlayerGameInput_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72153 = {
+jrN72180 = {
 (jh1, jv1) = JR.get_field($h, this, "playerGameInput")
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72153)
+return ($h, jrN72180)
     }
 
     jm_PlayerGameInputGameLayer_initInputProcessors_0 : Heap, JV, List(JV) -> (Heap, JV)

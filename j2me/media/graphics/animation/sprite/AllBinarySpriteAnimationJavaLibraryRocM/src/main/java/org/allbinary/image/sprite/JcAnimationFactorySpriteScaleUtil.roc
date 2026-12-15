@@ -99,7 +99,7 @@ return ($h, JNull)
     jm_AnimationFactorySpriteScaleUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AnimationFactorySpriteScaleUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN75509 = {
+jrN75614 = {
 (jh13, jv13) = JR.get_static($h, "AnimationFactorySpriteScaleUtil", "instance")
 $h = jh13
 jv13
@@ -107,7 +107,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75509)
+return ($h, jrN75614)
     }
 
     jm_AnimationFactorySpriteScaleUtil_createImage_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -184,7 +184,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN76329 = {
+jcN76434 = {
 ja21_0 = {
 (jh20, jv20) = JR.get_field($h, this, "openGLESImageExclusionUtil")
 $h = jh20
@@ -197,7 +197,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76329) {
+if JR.truth(jcN76434) {
 var $l_width2 = JR.as_i({
 ja23_0 = {
 (jh22, jv22) = JR.get_field($h, this, "j2seMath")

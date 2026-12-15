@@ -78,7 +78,7 @@ var $h = jh0
 var $h = jh0
 var $l_gameInfo = JR.arg(jargs, 0)
 var $l_myCanvas = JR.arg(jargs, 1)
-jcN76028 = {
+jcN76106 = {
 (jh9, jv9) = JR.call($h, $l_gameInfo, "isLastLevel_0", [])
 $h = jh9
 jv9
@@ -86,7 +86,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76028) {
+if JR.truth(jcN76106) {
 _ = {
 ja11_2 = [{
 (jh10, jv10) = JR.get_field($h, this, "TEASER_DEMO_GAME_END_LAST_LEVEL")
@@ -147,7 +147,7 @@ return ($h, JNull)
     jm_EndGameInfo_getGameOverStr_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_EndGameInfo_getGameOverStr_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76258 = {
+jrN76336 = {
 (jh18, jv18) = JR.get_field($h, this, "gameOverStr")
 $h = jh18
 jv18
@@ -155,7 +155,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76258)
+return ($h, jrN76336)
     }
 
     jm_EndGameInfo_setGameOverStr_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -176,7 +176,7 @@ return ($h, JNull)
     jm_EndGameInfo_getWinStr_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_EndGameInfo_getWinStr_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76384 = {
+jrN76462 = {
 (jh20, jv20) = JR.get_field($h, this, "winStr")
 $h = jh20
 jv20
@@ -184,7 +184,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76384)
+return ($h, jrN76462)
     }
 
     jm_EndGameInfo_setWinStr_1 : Heap, JV, List(JV) -> (Heap, JV)

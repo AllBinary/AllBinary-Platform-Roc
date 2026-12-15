@@ -73,7 +73,7 @@ return ($h, JNull)
     jm_WebCommandProcessor_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WebCommandProcessor_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76207 = {
+jrN76413 = {
 (jh9, jv9) = JR.get_static($h, "WebCommandProcessor", "instance")
 $h = jh9
 jv9
@@ -81,7 +81,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76207)
+return ($h, jrN76413)
     }
 
     jm_WebCommandProcessor_process_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -92,7 +92,7 @@ var $l_midletCommandListener = JR.arg(jargs, 0)
 var $l_command = JR.arg(jargs, 1)
 var $l_canvas = JR.arg(jargs, 2)
 while Bool.True {
-jcN76373 = (if JR.truth({
+jcN76579 = (if JR.truth({
 (jh10, jv10) = JR.call_static($h, "Desktop", "isDesktopSupported_0", [])
 $h = jh10
 jv10
@@ -123,7 +123,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN76373) {
+if JR.truth(jcN76579) {
 _ = {
 ja19_0 = {
 (jh15, jv15) = JR.call_static($h, "Desktop", "getDesktop_0", [])
@@ -156,9 +156,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN76548, jxN76548) = JR.take_exc($h)
-$h = jhN76548
-var $l_e = jxN76548
+(jhN76754, jxN76754) = JR.take_exc($h)
+$h = jhN76754
+var $l_e = jxN76754
 var $l_commonStrings = {
 (jh20, jv20) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh20

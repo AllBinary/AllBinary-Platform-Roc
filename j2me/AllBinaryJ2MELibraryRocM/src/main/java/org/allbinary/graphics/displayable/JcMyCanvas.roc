@@ -112,7 +112,7 @@ var $h = jh0
     jm_MyCanvas_getWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyCanvas_getWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79765 = JR.as_i({
+jrN79877 = JR.as_i({
 (jh15, jv15) = JR.call_super($h, "Canvas", this, "getWidth_0", [])
 $h = jh15
 jv15
@@ -120,13 +120,13 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79765)
+return ($h, jrN79877)
     }
 
     jm_MyCanvas_getHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyCanvas_getHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN79821 = JR.as_i({
+jrN79933 = JR.as_i({
 (jh16, jv16) = JR.call_super($h, "Canvas", this, "getHeight_0", [])
 $h = jh16
 jv16
@@ -134,7 +134,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79821)
+return ($h, jrN79933)
     }
 
     jm_MyCanvas_setFullScreenMode_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -209,7 +209,7 @@ return ($h, JNull)
     jm_MyCanvas_getCommandStack_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyCanvas_getCommandStack_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80124 = {
+jrN80236 = {
 (jh26, jv26) = JR.get_field($h, this, "commandStack")
 $h = jh26
 jv26
@@ -217,14 +217,14 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80124)
+return ($h, jrN80236)
     }
 
     jm_MyCanvas_isCommand_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyCanvas_isCommand_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_command = JR.arg(jargs, 0)
-jrN80180 = {
+jrN80292 = {
 ja28_0 = {
 (jh27, jv27) = JR.get_field($h, this, "commandStack")
 $h = jh27
@@ -237,14 +237,14 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80180)
+return ($h, jrN80292)
     }
 
     jm_MyCanvas_addCommand_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyCanvas_addCommand_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_command = JR.arg(jargs, 0)
-jcN80264 = JR.not({
+jcN80376 = JR.not({
 ja30_0 = {
 (jh29, jv29) = JR.get_field($h, this, "commandStack")
 $h = jh29
@@ -257,7 +257,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80264) {
+if JR.truth(jcN80376) {
 _ = {
 ja32_0 = {
 (jh31, jv31) = JR.get_field($h, this, "commandStack")
@@ -354,7 +354,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 5684 {
+if $jj == 5730 {
 $jj = 0
 }
 {}
@@ -388,7 +388,7 @@ return ($h, JNull)
     jm_MyCanvas_getCustomCommandListener_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyCanvas_getCustomCommandListener_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80869 = {
+jrN80981 = {
 (jh44, jv44) = JR.get_field($h, this, "commandListener")
 $h = jh44
 jv44
@@ -396,13 +396,13 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80869)
+return ($h, jrN80981)
     }
 
     jm_MyCanvas_isPaused_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyCanvas_isPaused_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80914 = {
+jrN81026 = {
 (jh45, jv45) = JR.get_field($h, this, "paused")
 $h = jh45
 jv45
@@ -410,7 +410,7 @@ jv45
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80914)
+return ($h, jrN81026)
     }
 
     jm_MyCanvas_removePauseCommand_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -628,7 +628,7 @@ var $l_graphics = JR.arg(jargs, 0)
     jm_MyCanvas_hasChild_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_displayable = JR.arg(jargs, 0)
-jrN81559 = {
+jrN81671 = {
 ja77_0 = {
 (jh75, jv75) = JR.get_field($h, this, "childNameList")
 $h = jh75
@@ -646,7 +646,7 @@ jv77
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81559)
+return ($h, jrN81671)
     }
 
     jm_MyCanvas_destroy_0 : Heap, JV, List(JV) -> (Heap, JV)

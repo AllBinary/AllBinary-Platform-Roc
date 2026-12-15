@@ -115,7 +115,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70843 = {
+jcN70858 = {
 ja17_0 = {
 (jh16, jv16) = JR.get_field($h, this, "rightTimeElapsedHelper")
 $h = jh16
@@ -128,7 +128,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70843) {
+if JR.truth(jcN70858) {
 _ = {
 (jh18, jv18) = JR.call($h, $l_collidableDestroyableDamageableLayer, "right_0", [])
 $h = jh18
@@ -168,7 +168,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71038 = {
+jcN71053 = {
 ja24_0 = {
 (jh23, jv23) = JR.get_field($h, this, "leftTimeElapsedHelper")
 $h = jh23
@@ -181,7 +181,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71038) {
+if JR.truth(jcN71053) {
 _ = {
 (jh25, jv25) = JR.call($h, $l_collidableDestroyableDamageableLayer, "left_0", [])
 $h = jh25
@@ -221,7 +221,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71233 = {
+jcN71248 = {
 ja31_0 = {
 (jh30, jv30) = JR.get_field($h, this, "upTimeElapsedHelper")
 $h = jh30
@@ -234,7 +234,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71233) {
+if JR.truth(jcN71248) {
 _ = {
 (jh32, jv32) = JR.call($h, $l_collidableDestroyableDamageableLayer, "up_0", [])
 $h = jh32
@@ -274,7 +274,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71428 = {
+jcN71443 = {
 ja38_0 = {
 (jh37, jv37) = JR.get_field($h, this, "downTimeElapsedHelper")
 $h = jh37
@@ -287,7 +287,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71428) {
+if JR.truth(jcN71443) {
 _ = {
 (jh39, jv39) = JR.call($h, $l_collidableDestroyableDamageableLayer, "down_0", [])
 $h = jh39

@@ -174,7 +174,7 @@ return ($h, JNull)
     jm_MyCommandsFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MyCommandsFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68034 = {
+jrN68120 = {
 (jh29, jv29) = JR.get_static($h, "MyCommandsFactory", "instance")
 $h = jh29
 jv29
@@ -182,7 +182,7 @@ jv29
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68034)
+return ($h, jrN68120)
     }
 
     jinit_MyCommandsFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

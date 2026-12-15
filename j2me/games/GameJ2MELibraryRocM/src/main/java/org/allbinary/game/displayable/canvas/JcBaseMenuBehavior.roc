@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_BaseMenuBehavior_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseMenuBehavior_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80755 = {
+jrN80833 = {
 (jh3, jv3) = JR.get_static($h, "BaseMenuBehavior", "instance")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80755)
+return ($h, jrN80833)
     }
 
     jm_BaseMenuBehavior_onDisplayChangeEvent_2 : Heap, JV, List(JV) -> (Heap, JV)

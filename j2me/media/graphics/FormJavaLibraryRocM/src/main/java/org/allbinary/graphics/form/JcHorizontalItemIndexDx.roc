@@ -25,7 +25,7 @@ var $l_index = JR.as_i(JR.arg(jargs, 0))
 var $l_item = JR.arg(jargs, 1)
 var $l_dx = JR.as_i(JR.arg(jargs, 2))
 var $l_dy = JR.as_i(JR.arg(jargs, 3))
-jrN72573 = JR.as_i({
+jrN72686 = JR.as_i({
 ja2_0 = {
 (jh1, jv1) = JR.get_field($h, this, "scrollCurrentSelectionForm")
 $h = jh1
@@ -38,7 +38,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72573)
+return ($h, jrN72686)
     }
 
     jinit_HorizontalItemIndexDx_1 : Heap, JV, List(JV) -> (Heap, JV)

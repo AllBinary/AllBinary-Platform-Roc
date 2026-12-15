@@ -58,7 +58,7 @@ var $l_graphics = JR.arg(jargs, 0)
 var $l_currentIndex = JR.as_i(JR.arg(jargs, 1))
 var $l_x = JR.as_i(JR.arg(jargs, 2))
 var $l_y = JR.as_i(JR.arg(jargs, 3))
-jcN68487 = (if JR.truth({
+jcN68514 = (if JR.truth({
 ja8_0 = {
 (jh7, jv7) = JR.call_static($h, "LockedUtil", "getInstance_0", [])
 $h = jh7
@@ -79,7 +79,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN68487) {
+if JR.truth(jcN68514) {
 _ = {
 ja11_0 = {
 (jh10, jv10) = JR.call($h, this, "getAnimation_0", [])
@@ -100,7 +100,7 @@ return ($h, JNull)
     jm_LockablePaintable_getLockedIndex_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LockablePaintable_getLockedIndex_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68700 = JR.as_i({
+jrN68727 = JR.as_i({
 (jh12, jv12) = JR.get_field($h, this, "lockedIndex")
 $h = jh12
 jv12
@@ -108,13 +108,13 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68700)
+return ($h, jrN68727)
     }
 
     jm_LockablePaintable_getAnimation_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LockablePaintable_getAnimation_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68741 = {
+jrN68768 = {
 (jh13, jv13) = JR.get_field($h, this, "animation")
 $h = jh13
 jv13
@@ -122,7 +122,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68741)
+return ($h, jrN68768)
     }
 
     jinit_LockablePaintable_1 : Heap, JV, List(JV) -> (Heap, JV)

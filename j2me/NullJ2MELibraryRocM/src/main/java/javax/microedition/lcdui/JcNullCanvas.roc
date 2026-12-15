@@ -49,12 +49,12 @@ var $l_h = JR.as_i(JR.arg(jargs, 1))
     jm_NullCanvas_getCommandStack_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullCanvas_getCommandStack_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN72964 = {
+jtN73042 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN72964)
+$h = JR.throw($h, jtN73042)
 return ($h, JNull)
     }
 
@@ -62,12 +62,12 @@ return ($h, JNull)
     jm_NullCanvas_isCommand_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_command = JR.arg(jargs, 0)
-jtN73021 = {
+jtN73099 = {
 (jh4, jv4) = JR.new($h, "RuntimeException", [])
 $h = jh4
 jv4
 }
-$h = JR.throw($h, jtN73021)
+$h = JR.throw($h, jtN73099)
 return ($h, JNull)
     }
 
@@ -101,24 +101,24 @@ var $l_l = JR.arg(jargs, 0)
     jm_NullCanvas_getCustomCommandListener_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullCanvas_getCustomCommandListener_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN73260 = {
+jtN73338 = {
 (jh5, jv5) = JR.new($h, "RuntimeException", [])
 $h = jh5
 jv5
 }
-$h = JR.throw($h, jtN73260)
+$h = JR.throw($h, jtN73338)
 return ($h, JNull)
     }
 
     jm_NullCanvas_isPaused_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullCanvas_isPaused_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN73306 = {
+jtN73384 = {
 (jh6, jv6) = JR.new($h, "RuntimeException", [])
 $h = jh6
 jv6
 }
-$h = JR.throw($h, jtN73306)
+$h = JR.throw($h, jtN73384)
 return ($h, JNull)
     }
 
@@ -163,12 +163,12 @@ var $h = jh0
     jm_NullCanvas_setPaused_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_isPaused = JR.arg(jargs, 0)
-jtN73516 = {
+jtN73594 = {
 (jh7, jv7) = JR.new($h, "RuntimeException", [])
 $h = jh7
 jv7
 }
-$h = JR.throw($h, jtN73516)
+$h = JR.throw($h, jtN73594)
 return ($h, JNull)
     }
 

@@ -43,7 +43,7 @@ return ($h, JNull)
     jm_LurchRotationAI_update_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LurchRotationAI_update_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN70309 = JR.eq({
+jcN70324 = JR.eq({
 (jh3, jv3) = JR.get_inherited($h, this, "LurchRotationAI", "currentRelativeAngle")
 $h = jh3
 jv3
@@ -51,7 +51,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70309) {
+if JR.truth(jcN70324) {
 var $l_rotationAnimationInterface = {
 (jh4, jv4) = JR.get_field($h, this, "rotationAnimationInterface")
 $h = jh4
@@ -101,7 +101,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN70332 = JR.eq({
+jcN70347 = JR.eq({
 (jh11, jv11) = JR.get_inherited($h, this, "LurchRotationAI", "currentRelativeAngle")
 $h = jh11
 jv11
@@ -109,7 +109,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70332) {
+if JR.truth(jcN70347) {
 var $l_rotationAnimationInterface = {
 (jh12, jv12) = JR.get_field($h, this, "rotationAnimationInterface")
 $h = jh12

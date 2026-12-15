@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_ImageFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71625 = {
+jrN71652 = {
 (jh3, jv3) = JR.get_static($h, "ImageFactory", "instance")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71625)
+return ($h, jrN71652)
     }
 
     jm_ImageFactory_createImageUrl_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageFactory_createImageUrl_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_url = JR.arg(jargs, 0)
-jrN71683 = {
+jrN71710 = {
 (jh4, jv4) = JR.call_static($h, "Image", "createImage_1", [$l_url])
 $h = jh4
 jv4
@@ -57,7 +57,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71683)
+return ($h, jrN71710)
     }
 
     jm_ImageFactory_createImage_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -66,7 +66,7 @@ var $h = jh0
 var $l_caller = JR.arg(jargs, 0)
 var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
-jrN71782 = {
+jrN71809 = {
 ja6_0 = {
 (jh5, jv5) = JR.call_static($h, "MIDPUtil", "getInstance_0", [])
 $h = jh5
@@ -79,7 +79,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71782)
+return ($h, jrN71809)
     }
 
     jm_ImageFactory_createImageFromInputStream_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -107,7 +107,7 @@ return ($h, $l_image)
     jm_ImageFactory_createImageFromInputStream_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_inputStream = JR.arg(jargs, 0)
-jrN72114 = {
+jrN72141 = {
 ja10_0 = {
 (jh9, jv9) = JR.call_static($h, "MIDPUtil", "getInstance_0", [])
 $h = jh9
@@ -120,7 +120,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72114)
+return ($h, jrN72141)
     }
 
     jinit_ImageFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

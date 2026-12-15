@@ -36,7 +36,7 @@ return ($h, JNull)
     jm_ImageArrayRotationAnimationInfo_getImageArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayRotationAnimationInfo_getImageArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70654 = {
+jrN70681 = {
 (jh2, jv2) = JR.get_field($h, this, "imageArray")
 $h = jh2
 jv2
@@ -44,13 +44,13 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70654)
+return ($h, jrN70681)
     }
 
     jm_ImageArrayRotationAnimationInfo_getAngleInfoP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayRotationAnimationInfo_getAngleInfoP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70704 = {
+jrN70731 = {
 ja4_2 = [JR.to_s({
 (jh3, jv3) = JR.get_field($h, this, "angleIncrement")
 $h = jh3
@@ -63,7 +63,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70704)
+return ($h, jrN70731)
     }
 
     jm_ImageArrayRotationAnimationInfo_setTotalAngle_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -84,7 +84,7 @@ return ($h, JNull)
     jm_ImageArrayRotationAnimationInfo_getTotalAngle_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayRotationAnimationInfo_getTotalAngle_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70845 = JR.as_i({
+jrN70872 = JR.as_i({
 (jh6, jv6) = JR.get_field($h, this, "totalAngle")
 $h = jh6
 jv6
@@ -92,7 +92,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70845)
+return ($h, jrN70872)
     }
 
     jm_ImageArrayRotationAnimationInfo_setDx_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -113,7 +113,7 @@ return ($h, JNull)
     jm_ImageArrayRotationAnimationInfo_getDx_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayRotationAnimationInfo_getDx_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70955 = JR.as_i({
+jrN70982 = JR.as_i({
 (jh8, jv8) = JR.get_field($h, this, "dx")
 $h = jh8
 jv8
@@ -121,7 +121,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70955)
+return ($h, jrN70982)
     }
 
     jm_ImageArrayRotationAnimationInfo_setDy_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -142,7 +142,7 @@ return ($h, JNull)
     jm_ImageArrayRotationAnimationInfo_getDy_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayRotationAnimationInfo_getDy_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71065 = JR.as_i({
+jrN71092 = JR.as_i({
 (jh10, jv10) = JR.get_field($h, this, "dy")
 $h = jh10
 jv10
@@ -150,7 +150,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71065)
+return ($h, jrN71092)
     }
 
     jinit_ImageArrayRotationAnimationInfo_5 : Heap, JV, List(JV) -> (Heap, JV)

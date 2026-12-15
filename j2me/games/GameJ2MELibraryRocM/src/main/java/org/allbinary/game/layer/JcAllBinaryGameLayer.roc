@@ -91,7 +91,7 @@ var $h = jh0
     jm_AllBinaryGameLayer_createPaintable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryGameLayer_createPaintable_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN71871 = {
+jcN71898 = {
 (jh12, jv12) = JR.get_static($h, "SWTUtil", "isSWT")
 $h = jh12
 jv12
@@ -99,8 +99,8 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71871) {
-jrN71895 = {
+if JR.truth(jcN71898) {
+jrN71922 = {
 (jh13, jv13) = JR.new($h, "SWTBlackPaintable", [])
 $h = jh13
 jv13
@@ -108,9 +108,9 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71895)
+return ($h, jrN71922)
 }
-jrN71914 = {
+jrN71941 = {
 (jh14, jv14) = JR.call_static($h, "NullPaintable", "getInstance_0", [])
 $h = jh14
 jv14
@@ -118,14 +118,14 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71914)
+return ($h, jrN71941)
     }
 
     jm_AllBinaryGameLayer_set_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryGameLayer_set_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_gl = JR.arg(jargs, 0)
-jtN72185 = {
+jtN72220 = {
 ja17_1 = [{
 ja16_0 = {
 (jh15, jv15) = JR.get_field($h, this, "commonStrings")
@@ -140,7 +140,7 @@ jv16
 $h = jh17
 jv17
 }
-$h = JR.throw($h, jtN72185)
+$h = JR.throw($h, jtN72220)
 return ($h, JNull)
     }
 
@@ -153,7 +153,7 @@ var $h = jh0
     jm_AllBinaryGameLayer_getGameKeyEventList_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryGameLayer_getGameKeyEventList_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72322 = {
+jrN72357 = {
 (jh18, jv18) = JR.get_field($h, this, "gameKeyEventList")
 $h = jh18
 jv18
@@ -161,14 +161,14 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72322)
+return ($h, jrN72357)
     }
 
     jm_AllBinaryGameLayer_processInput_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryGameLayer_processInput_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jtN72367 = {
+jtN72402 = {
 ja21_1 = [{
 ja20_0 = {
 (jh19, jv19) = JR.get_field($h, this, "commonStrings")
@@ -183,7 +183,7 @@ jv20
 $h = jh21
 jv21
 }
-$h = JR.throw($h, jtN72367)
+$h = JR.throw($h, jtN72402)
 return ($h, JNull)
     }
 
@@ -191,7 +191,7 @@ return ($h, JNull)
     jm_AllBinaryGameLayer_processTick_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jtN72468 = {
+jtN72503 = {
 ja24_1 = [{
 ja23_0 = {
 (jh22, jv22) = JR.get_field($h, this, "commonStrings")
@@ -206,7 +206,7 @@ jv23
 $h = jh24
 jv24
 }
-$h = JR.throw($h, jtN72468)
+$h = JR.throw($h, jtN72503)
 return ($h, JNull)
     }
 
@@ -258,7 +258,7 @@ return ($h, JNull)
     jm_AllBinaryGameLayer_onChangeEvent_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_layerManagerEvent = JR.arg(jargs, 0)
-jcN72747 = {
+jcN72782 = {
 (jh30, jv30) = JR.call_static($h, "GameLayerUtil", "isOnScreen_1", [this])
 $h = jh30
 jv30
@@ -266,7 +266,7 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72747) {
+if JR.truth(jcN72782) {
 _ = {
 (jh31, jv31) = JR.call_inherited($h, this, "AllBinaryGameLayer", "setVisible_1", [JZ(Bool.True)])
 $h = jh31

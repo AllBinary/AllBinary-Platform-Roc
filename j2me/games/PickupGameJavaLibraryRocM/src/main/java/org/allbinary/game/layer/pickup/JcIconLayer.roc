@@ -106,7 +106,7 @@ return ($h, JNull)
     jm_IconLayer_getAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_IconLayer_getAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70512 = {
+jrN70539 = {
 (jh14, jv14) = JR.get_field($h, this, "animationInterface")
 $h = jh14
 jv14
@@ -114,7 +114,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70512)
+return ($h, jrN70539)
     }
 
     jinit_IconLayer_3 : Heap, JV, List(JV) -> (Heap, JV)

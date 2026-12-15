@@ -25,7 +25,7 @@ var $l_numberOfEnemiesLeft = JR.as_i(JR.arg(jargs, 0))
 var $l_artificialIntelligenceInterface = JR.arg(jargs, 1)
 var $l_ownerLayerInterface = JR.arg(jargs, 2)
 var $l_gameInput = JR.arg(jargs, 3)
-jrN69014 = {
+jrN69029 = {
 (jh1, jv1) = JR.new($h, "NumberLayersSequenceAI", [$l_numberOfEnemiesLeft, $l_artificialIntelligenceInterface, $l_ownerLayerInterface, $l_gameInput])
 $h = jh1
 jv1
@@ -33,7 +33,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69014)
+return ($h, jrN69029)
     }
 
     jinit_NumberLayersSequenceAIFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_ImageRotationUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageRotationUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70549 = {
+jrN70576 = {
 (jh5, jv5) = JR.get_static($h, "ImageRotationUtil", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70549)
+return ($h, jrN70576)
     }
 
     jm_ImageRotationUtil_createRotatedImage_2 : Heap, JV, List(JV) -> (Heap, JV)

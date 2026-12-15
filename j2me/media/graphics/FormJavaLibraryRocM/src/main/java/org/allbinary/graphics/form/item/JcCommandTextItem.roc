@@ -27,7 +27,7 @@ return ($h, JZ(Bool.True))
     jm_CommandTextItem_getCommand_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CommandTextItem_getCommand_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71814 = {
+jrN71900 = {
 (jh1, jv1) = JR.get_field($h, this, "command")
 $h = jh1
 jv1
@@ -35,7 +35,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71814)
+return ($h, jrN71900)
     }
 
     jinit_CommandTextItem_5 : Heap, JV, List(JV) -> (Heap, JV)

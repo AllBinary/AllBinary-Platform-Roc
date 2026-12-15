@@ -64,7 +64,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN76763 = {
+jrN77601 = {
 (jh7, jv7) = JR.get_static($h, "SaveGameForm", "FORM")
 $h = jh7
 jv7
@@ -72,13 +72,13 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76763)
+return ($h, jrN77601)
     }
 
     jm_SaveGameForm_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SaveGameForm_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76899 = {
+jrN77737 = {
 (jh8, jv8) = JR.get_static($h, "SaveGameForm", "FORM")
 $h = jh8
 jv8
@@ -86,7 +86,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76899)
+return ($h, jrN77737)
     }
 
     jm_SaveGameForm_initCommands_1 : Heap, JV, List(JV) -> (Heap, JV)

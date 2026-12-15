@@ -60,7 +60,7 @@ var $h = jh0
     jm_ImageArrayAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayAnimation_getAnimationSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72104 = JR.as_i({
+jrN72131 = JR.as_i({
 (jh7, jv7) = JR.call($h, this, "getSize_0", [])
 $h = jh7
 jv7
@@ -68,7 +68,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72104)
+return ($h, jrN72131)
     }
 
     jm_ImageArrayAnimation_nextFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -132,7 +132,7 @@ return ($h, JNull)
     jm_ImageArrayAnimation_getFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayAnimation_getFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72371 = JR.as_i({
+jrN72398 = JR.as_i({
 ja15_0 = {
 (jh14, jv14) = JR.get_field($h, this, "circularIndexUtil")
 $h = jh14
@@ -145,13 +145,13 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72371)
+return ($h, jrN72398)
     }
 
     jm_ImageArrayAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayAnimation_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72431 = JR.as_i({
+jrN72458 = JR.as_i({
 (jh16, jv16) = JR.get_field($h, this, "totalFrames")
 $h = jh16
 jv16
@@ -159,7 +159,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72431)
+return ($h, jrN72458)
     }
 
     jm_ImageArrayAnimation_setSequence_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -172,7 +172,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_ImageArrayAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72536 = {
+jrN72563 = {
 (jh17, jv17) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh17
 jv17
@@ -180,14 +180,14 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72536)
+return ($h, jrN72563)
     }
 
     jm_ImageArrayAnimation_getImage_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayAnimation_getImage_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jrN72598 = {
+jrN72625 = {
 ja19_0 = {
 (jh18, jv18) = JR.get_field($h, this, "imageArray")
 $h = jh18
@@ -200,13 +200,13 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72598)
+return ($h, jrN72625)
     }
 
     jm_ImageArrayAnimation_getImageArray_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageArrayAnimation_getImageArray_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72671 = {
+jrN72698 = {
 (jh20, jv20) = JR.get_field($h, this, "imageArray")
 $h = jh20
 jv20
@@ -214,7 +214,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72671)
+return ($h, jrN72698)
     }
 
     jm_ImageArrayAnimation_setImageArray_1 : Heap, JV, List(JV) -> (Heap, JV)

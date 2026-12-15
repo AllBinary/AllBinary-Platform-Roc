@@ -86,7 +86,7 @@ return ($h, JNull)
     jm_AdjustedImageAnimation_getDx_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdjustedImageAnimation_getDx_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72250 = JR.as_i({
+jrN72277 = JR.as_i({
 (jh7, jv7) = JR.get_field($h, this, "dx")
 $h = jh7
 jv7
@@ -94,7 +94,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72250)
+return ($h, jrN72277)
     }
 
     jm_AdjustedImageAnimation_setDy_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -115,7 +115,7 @@ return ($h, JNull)
     jm_AdjustedImageAnimation_getDy_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdjustedImageAnimation_getDy_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72382 = JR.as_i({
+jrN72409 = JR.as_i({
 (jh9, jv9) = JR.get_field($h, this, "dy")
 $h = jh9
 jv9
@@ -123,7 +123,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72382)
+return ($h, jrN72409)
     }
 
     jinit_AdjustedImageAnimation_4 : Heap, JV, List(JV) -> (Heap, JV)

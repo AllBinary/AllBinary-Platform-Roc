@@ -29,7 +29,7 @@ var $h = jh0
     jm_DestroyableSimpleBehavior_isDestroyed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DestroyableSimpleBehavior_isDestroyed_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69419 = {
+jrN69434 = {
 (jh2, jv2) = JR.get_field($h, this, "destroyed")
 $h = jh2
 jv2
@@ -37,7 +37,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69419)
+return ($h, jrN69434)
     }
 
     jm_DestroyableSimpleBehavior_setDestroyed_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -52,7 +52,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN69499 = {
+jcN69514 = {
 (jh4, jv4) = JR.call($h, this, "isDestroyed_0", [])
 $h = jh4
 jv4
@@ -60,7 +60,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69499) {
+if JR.truth(jcN69514) {
 _ = {
 ja7_0 = {
 (jh5, jv5) = JR.call_static($h, "DestroyedLayerProcessor", "getInstance_0", [])

@@ -227,7 +227,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN79903 = (if JR.truth({
+jcN79989 = (if JR.truth({
 (jh33, jv33) = JR.get_field($h, this, "firstTime")
 $h = jh33
 jv33
@@ -239,7 +239,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN79903) {
+if JR.truth(jcN79989) {
 _ = {
 ja35_0 = {
 (jh34, jv34) = JR.get_field($h, this, "logUtil")
@@ -351,7 +351,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 5472 {
+if $jj == 5506 {
 $jj = 0
 }
 {}

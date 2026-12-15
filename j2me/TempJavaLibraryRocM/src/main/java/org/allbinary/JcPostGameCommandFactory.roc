@@ -34,12 +34,12 @@ return ($h, JNull)
     jm_PostGameCommandFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PostGameCommandFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN72492 = {
+jtN72570 = {
 (jh3, jv3) = JR.new($h, "RuntimeException", [])
 $h = jh3
 jv3
 }
-$h = JR.throw($h, jtN72492)
+$h = JR.throw($h, jtN72570)
 return ($h, JNull)
     }
 

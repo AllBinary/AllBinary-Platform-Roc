@@ -57,7 +57,7 @@ return ($h, JNull)
     jm_OpenGLBitmapFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLBitmapFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71878 = {
+jrN71890 = {
 (jh7, jv7) = JR.get_static($h, "OpenGLBitmapFactory", "instance")
 $h = jh7
 jv7
@@ -65,7 +65,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71878)
+return ($h, jrN71890)
     }
 
     jm_OpenGLBitmapFactory_createBitmap_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -74,7 +74,7 @@ var $h = jh0
 var $l_width = JR.as_i(JR.arg(jargs, 0))
 var $l_height = JR.as_i(JR.arg(jargs, 1))
 var $l_config = JR.arg(jargs, 2)
-jrN72009 = {
+jrN72021 = {
 ja10_1 = [{
 ja9_0 = {
 (jh8, jv8) = JR.call_static($h, "NullUtil", "getInstance_0", [])
@@ -92,14 +92,14 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72009)
+return ($h, jrN72021)
     }
 
     jm_OpenGLBitmapFactory_decodeStream_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLBitmapFactory_decodeStream_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_inputStream = JR.arg(jargs, 0)
-jrN72128 = {
+jrN72140 = {
 ja13_1 = [{
 ja12_0 = {
 (jh11, jv11) = JR.call_static($h, "NullUtil", "getInstance_0", [])
@@ -117,14 +117,14 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72128)
+return ($h, jrN72140)
     }
 
     jm_OpenGLBitmapFactory_createBitmap_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_OpenGLBitmapFactory_createBitmap_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_image = JR.arg(jargs, 0)
-jrN72232 = {
+jrN72244 = {
 ja16_1 = [{
 ja15_0 = {
 (jh14, jv14) = JR.call_static($h, "NullUtil", "getInstance_0", [])
@@ -142,7 +142,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72232)
+return ($h, jrN72244)
     }
 
     jinit_OpenGLBitmapFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -22,7 +22,7 @@ var $h = jh0
     jm_PlatformImage_getImage_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_graphicsSurface2 = JR.arg(jargs, 0)
-jrN70244 = {
+jrN70271 = {
 (jh1, jv1) = JR.get_static($h, "NullImage", "NULL_IMAGE")
 $h = jh1
 jv1
@@ -30,7 +30,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70244)
+return ($h, jrN70271)
     }
 
     jm_PlatformImage_getSurfaceWidth_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -72,12 +72,12 @@ var $l_graphicsSurface = JR.arg(jargs, 0)
 var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
 var $l_image = JR.arg(jargs, 3)
-jtN70661 = {
+jtN70688 = {
 (jh2, jv2) = JR.new($h, "RuntimeException", [])
 $h = jh2
 jv2
 }
-$h = JR.throw($h, jtN70661)
+$h = JR.throw($h, jtN70688)
 return ($h, JNull)
     }
 
@@ -141,7 +141,7 @@ var $l_image = JR.arg(jargs, 7)
     jm_PlatformImage_getData_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_image = JR.arg(jargs, 0)
-jrN71565 = {
+jrN71592 = {
 ja4_0 = {
 (jh3, jv3) = JR.call_static($h, "NullUtil", "getInstance_0", [])
 $h = jh3
@@ -154,7 +154,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71565)
+return ($h, jrN71592)
     }
 
     jinit_PlatformImage_0 : Heap, JV, List(JV) -> (Heap, JV)

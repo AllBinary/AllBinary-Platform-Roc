@@ -120,7 +120,7 @@ return ($h, $l_eventHandlerCanBeNull)
     jm_TerrainEventHandler_addListener_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_terrainEventListener = JR.arg(jargs, 0)
-jcN69091 = JR.not({
+jcN69134 = JR.not({
 ja15_0 = {
 (jh14, jv14) = JR.get_field($h, this, "list")
 $h = jh14
@@ -133,7 +133,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN69091) {
+if JR.truth(jcN69134) {
 _ = {
 ja17_0 = {
 (jh16, jv16) = JR.get_field($h, this, "list")
@@ -257,9 +257,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN69559, jxN69559) = JR.take_exc($h)
-$h = jhN69559
-var $l_e = jxN69559
+(jhN69602, jxN69602) = JR.take_exc($h)
+$h = jhN69602
+var $l_e = jxN69602
 _ = {
 ja34_0 = {
 (jh29, jv29) = JR.get_inherited($h, this, "TerrainEventHandler", "logUtil")
@@ -300,7 +300,7 @@ if $jj != 0 {
 break
 }
 }
-if $jj == 1530 {
+if $jj == 1548 {
 $jj = 0
 }
 {}

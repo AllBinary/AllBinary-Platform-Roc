@@ -120,7 +120,7 @@ break
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN72429 = JR.lt($l_index, {
+jcN72444 = JR.lt($l_index, {
 ja15_0 = {
 (jh14, jv14) = JR.get_field($h, this, "animationInterfaceArray")
 $h = jh14
@@ -133,7 +133,7 @@ jv15
 if JR.pend($h) {
 break
 }
-if !JR.truth(jcN72429) {
+if !JR.truth(jcN72444) {
 break
 }
 var $l_animationInterface = {
@@ -149,7 +149,7 @@ jv17
 if JR.pend($h) {
 break
 }
-jcN72206 = JR.lt({
+jcN72221 = JR.lt({
 (jh18, jv18) = JR.call($h, $l_animationInterface, "getFrame_0", [])
 $h = jh18
 jv18
@@ -161,7 +161,7 @@ jv19
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN72206) {
+if JR.truth(jcN72221) {
 var $l_delta = JR.as_i(JR.mul({
 (jh20, jv20) = JR.call($h, $l_animationInterface, "getFrame_0", [])
 $h = jh20
@@ -199,7 +199,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2546 {
+if $jj == 2552 {
 $jj = 0
 }
 if $jj != 0 {
@@ -213,9 +213,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN72508, jxN72508) = JR.take_exc($h)
-$h = jhN72508
-var $l_e = jxN72508
+(jhN72523, jxN72523) = JR.take_exc($h)
+$h = jhN72523
+var $l_e = jxN72523
 var $l_commonStrings = {
 (jh25, jv25) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh25
@@ -346,7 +346,7 @@ return ($h, this)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 2170 {
+if $jj == 2176 {
 $jj = 0
 }
 {}

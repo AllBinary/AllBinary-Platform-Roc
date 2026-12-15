@@ -107,7 +107,7 @@ return ($h, JNull)
     jm_GameInfo_getGameType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInfo_getGameType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69744 = {
+jrN69787 = {
 (jh15, jv15) = JR.get_field($h, this, "gameType")
 $h = jh15
 jv15
@@ -115,13 +115,13 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69744)
+return ($h, jrN69787)
     }
 
     jm_GameInfo_getGameMode_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInfo_getGameMode_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69789 = {
+jrN69832 = {
 (jh16, jv16) = JR.get_field($h, this, "gameMode")
 $h = jh16
 jv16
@@ -129,13 +129,13 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69789)
+return ($h, jrN69832)
     }
 
     jm_GameInfo_getPlayerType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInfo_getPlayerType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69834 = {
+jrN69877 = {
 (jh17, jv17) = JR.get_field($h, this, "playerType")
 $h = jh17
 jv17
@@ -143,13 +143,13 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69834)
+return ($h, jrN69877)
     }
 
     jm_GameInfo_getHighestLevel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInfo_getHighestLevel_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69879 = JR.as_i({
+jrN69922 = JR.as_i({
 (jh18, jv18) = JR.get_field($h, this, "highestLevel")
 $h = jh18
 jv18
@@ -157,7 +157,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69879)
+return ($h, jrN69922)
     }
 
     jm_GameInfo_setHighestLevel_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -178,7 +178,7 @@ return ($h, JNull)
     jm_GameInfo_getCurrentLevel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInfo_getCurrentLevel_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69996 = JR.as_i({
+jrN70039 = JR.as_i({
 (jh20, jv20) = JR.get_field($h, this, "currentLevel")
 $h = jh20
 jv20
@@ -186,7 +186,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69996)
+return ($h, jrN70039)
     }
 
     jm_GameInfo_setCurrentLevel_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -254,7 +254,7 @@ return ($h, JNull)
     jm_GameInfo_nextGameLevel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInfo_nextGameLevel_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN70331 = JR.lt({
+jcN70374 = JR.lt({
 (jh31, jv31) = JR.call($h, this, "getCurrentLevel_0", [])
 $h = jh31
 jv31
@@ -266,7 +266,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70331) {
+if JR.truth(jcN70374) {
 _ = {
 ja34_2 = JR.inc({
 (jh33, jv33) = JR.get_field($h, this, "currentLevel")
@@ -364,7 +364,7 @@ return ($h, JNull)
     jm_GameInfo_previousGameLevel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInfo_previousGameLevel_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN70588 = JR.gt({
+jcN70631 = JR.gt({
 (jh50, jv50) = JR.call($h, this, "getCurrentLevel_0", [])
 $h = jh50
 jv50
@@ -372,7 +372,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70588) {
+if JR.truth(jcN70631) {
 _ = {
 ja52_2 = JR.dec({
 (jh51, jv51) = JR.get_field($h, this, "currentLevel")
@@ -393,7 +393,7 @@ return ($h, JNull)
     jm_GameInfo_isLastLevel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameInfo_isLastLevel_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN70657 = JR.ge({
+jcN70700 = JR.ge({
 (jh53, jv53) = JR.call($h, this, "getCurrentLevel_0", [])
 $h = jh53
 jv53
@@ -405,7 +405,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70657) {
+if JR.truth(jcN70700) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -902,7 +902,7 @@ jv130
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN72079 = {
+jrN72122 = {
 (jh131, jv131) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh131
 jv131
@@ -910,7 +910,7 @@ jv131
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72079)
+return ($h, jrN72122)
     }
 
     jinit_GameInfo_5 : Heap, JV, List(JV) -> (Heap, JV)

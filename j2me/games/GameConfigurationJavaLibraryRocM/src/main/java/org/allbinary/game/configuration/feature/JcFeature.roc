@@ -40,7 +40,7 @@ return ($h, JNull)
     jm_Feature_getInstance_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_name = JR.arg(jargs, 0)
-jrN68079 = {
+jrN68122 = {
 ja5_0 = {
 (jh4, jv4) = JR.get_static($h, "Feature", "hashtable")
 $h = jh4
@@ -53,7 +53,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68079)
+return ($h, jrN68122)
     }
 
     jm_Feature_add_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -80,7 +80,7 @@ return ($h, JNull)
     jm_Feature_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Feature_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68297 = {
+jrN68340 = {
 (jh8, jv8) = JR.call($h, this, "getName_0", [])
 $h = jh8
 jv8
@@ -88,13 +88,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68297)
+return ($h, jrN68340)
     }
 
     jm_Feature_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_Feature_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68342 = {
+jrN68385 = {
 (jh9, jv9) = JR.get_field($h, this, "name")
 $h = jh9
 jv9
@@ -102,7 +102,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68342)
+return ($h, jrN68385)
     }
 
     jinit_Feature_1 : Heap, JV, List(JV) -> (Heap, JV)

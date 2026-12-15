@@ -144,7 +144,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71774 = JR.eq($l_angle, {
+jcN71832 = JR.eq($l_angle, {
 (jh17, jv17) = JR.get_field($h, this, "DOWN")
 $h = jh17
 jv17
@@ -152,7 +152,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71774) {
+if JR.truth(jcN71832) {
 _ = {
 (jh18, jv18) = JR.call_inherited($h, this, "TerrainPatrolAI", "nextDirection_0", [])
 $h = jh18
@@ -161,7 +161,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71825 = JR.not({
+jcN71883 = JR.not({
 (jh19, jv19) = JR.get_inherited($h, this, "TerrainPatrolAI", "isFollowLimitedByTerrain")
 $h = jh19
 jv19
@@ -169,7 +169,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71825) {
+if JR.truth(jcN71883) {
 _ = {
 ja21_0 = {
 (jh20, jv20) = JR.get_inherited($h, this, "TerrainPatrolAI", "logUtil")
@@ -195,7 +195,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 2286 {
+if $jj == 2310 {
 $jj = 0
 }
 {}

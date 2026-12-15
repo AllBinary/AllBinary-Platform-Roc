@@ -83,7 +83,7 @@ return ($h, JNull)
     jm_PaintableForm_getNullPaintableForm_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PaintableForm_getNullPaintableForm_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN72636 = JR.eq({
+jcN72656 = JR.eq({
 (jh11, jv11) = JR.get_static($h, "PaintableForm", "NULL_PAINTABLE_FORM")
 $h = jh11
 jv11
@@ -100,7 +100,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72636) {
+if JR.truth(jcN72656) {
 _ = {
 ja22_2 = {
 ja21_1 = [{
@@ -147,7 +147,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN72827 = {
+jrN72847 = {
 (jh23, jv23) = JR.get_static($h, "PaintableForm", "NULL_PAINTABLE_FORM")
 $h = jh23
 jv23
@@ -155,7 +155,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72827)
+return ($h, jrN72847)
     }
 
     jm_PaintableForm_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -224,7 +224,7 @@ return ($h, JNull)
     jm_PaintableForm_getWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PaintableForm_getWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73555 = JR.as_i({
+jrN73575 = JR.as_i({
 ja33_0 = {
 (jh32, jv32) = JR.get_field($h, this, "rectangle")
 $h = jh32
@@ -237,7 +237,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73555)
+return ($h, jrN73575)
     }
 
     jinit_PaintableForm_4 : Heap, JV, List(JV) -> (Heap, JV)

@@ -115,7 +115,7 @@ return ($h, JNull)
     jm_HighScoreCommands_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_HighScoreCommands_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68016 = {
+jrN68102 = {
 (jh18, jv18) = JR.get_static($h, "HighScoreCommands", "instance")
 $h = jh18
 jv18
@@ -123,7 +123,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68016)
+return ($h, jrN68102)
     }
 
     jinit_HighScoreCommands_0 : Heap, JV, List(JV) -> (Heap, JV)

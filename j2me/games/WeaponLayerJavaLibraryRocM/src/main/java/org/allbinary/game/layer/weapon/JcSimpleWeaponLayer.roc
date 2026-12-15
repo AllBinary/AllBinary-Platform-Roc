@@ -21,7 +21,7 @@ var $h = jh0
     jm_SimpleWeaponLayer_createDestroyed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SimpleWeaponLayer_createDestroyed_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72436 = {
+jrN72463 = {
 ja7_0 = {
 ja4_0 = {
 (jh1, jv1) = JR.call_static($h, "FeaturedAnimationInterfaceFactoryInterfaceFactory", "getInstance_0", [])
@@ -59,7 +59,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72436)
+return ($h, jrN72463)
     }
 
     jinit_SimpleWeaponLayer_8 : Heap, JV, List(JV) -> (Heap, JV)

@@ -34,7 +34,7 @@ var $h = jh0
     jm_LayerBounds_getRectangleP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_LayerBounds_getRectangleP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67672 = {
+jrN67684 = {
 (jh3, jv3) = JR.get_field($h, this, "rectangle")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67672)
+return ($h, jrN67684)
     }
 
     jm_LayerBounds_visit_1 : Heap, JV, List(JV) -> (Heap, JV)

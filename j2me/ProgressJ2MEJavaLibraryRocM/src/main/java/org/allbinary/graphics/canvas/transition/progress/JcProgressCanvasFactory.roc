@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_ProgressCanvasFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ProgressCanvasFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN78737 = JR.eq({
+jcN78823 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "ProgressCanvasFactory", "PROGRESS_FORM_SCREEN")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78737) {
+if JR.truth(jcN78823) {
 _ = {
 ja14_2 = {
 ja13_1 = [{
@@ -99,7 +99,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN78905 = {
+jrN78991 = {
 (jh15, jv15) = JR.get_static($h, "ProgressCanvasFactory", "PROGRESS_FORM_SCREEN")
 $h = jh15
 jv15
@@ -107,13 +107,13 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78905)
+return ($h, jrN78991)
     }
 
     jm_ProgressCanvasFactory_getLazyInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ProgressCanvasFactory_getLazyInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78971 = {
+jrN79057 = {
 (jh16, jv16) = JR.call_static($h, "NullPaintable", "getInstance_0", [])
 $h = jh16
 jv16
@@ -121,7 +121,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78971)
+return ($h, jrN79057)
     }
 
     jinit_ProgressCanvasFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

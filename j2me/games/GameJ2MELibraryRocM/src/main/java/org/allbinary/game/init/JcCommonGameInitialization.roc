@@ -53,7 +53,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN80343 = (if JR.truth(JR.not({
+jcN80429 = (if JR.truth(JR.not({
 (jh5, jv5) = JR.call_inherited($h, this, "CommonGameInitialization", "isGameInitialized_0", [])
 $h = jh5
 jv5
@@ -74,7 +74,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN80343) {
+if JR.truth(jcN80429) {
 _ = {
 (jh8, jv8) = JR.call_inherited($h, this, "CommonGameInitialization", "setGameInitialized_1", [JZ(Bool.True)])
 $h = jh8
@@ -195,7 +195,7 @@ return ($h, JNull)
     jm_CommonGameInitialization_initGame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CommonGameInitialization_initGame_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN80854 = {
+jtN80940 = {
 ja26_1 = [{
 ja25_0 = {
 (jh24, jv24) = JR.get_field($h, this, "commonStrings")
@@ -210,7 +210,7 @@ jv25
 $h = jh26
 jv26
 }
-$h = JR.throw($h, jtN80854)
+$h = JR.throw($h, jtN80940)
 return ($h, JNull)
     }
 

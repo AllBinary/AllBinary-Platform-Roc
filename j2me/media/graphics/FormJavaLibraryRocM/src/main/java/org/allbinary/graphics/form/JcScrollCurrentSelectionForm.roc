@@ -99,7 +99,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN74180 = JR.eq($l_formType, {
+jcN74200 = JR.eq($l_formType, {
 (jh12, jv12) = JR.get_field($h, $l_formTypeFactory, "TEMP_HORIZONTAL_FORM")
 $h = jh12
 jv12
@@ -107,7 +107,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74180) {
+if JR.truth(jcN74200) {
 _ = {
 ja14_2 = {
 (jh13, jv13) = JR.new($h, "TempHorizontalFormProcessor", [this])
@@ -135,7 +135,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN74212 = JR.eq($l_formType, {
+jcN74232 = JR.eq($l_formType, {
 (jh17, jv17) = JR.get_field($h, $l_formTypeFactory, "HORIZONTAL_FORM")
 $h = jh17
 jv17
@@ -143,7 +143,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74212) {
+if JR.truth(jcN74232) {
 _ = {
 ja19_2 = {
 (jh18, jv18) = JR.new($h, "HorizontalFormProcessor", [this])
@@ -171,7 +171,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN74244 = JR.eq($l_formType, {
+jcN74264 = JR.eq($l_formType, {
 (jh22, jv22) = JR.get_field($h, $l_formTypeFactory, "VERTICAL_CENTER_FORM")
 $h = jh22
 jv22
@@ -179,7 +179,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74244) {
+if JR.truth(jcN74264) {
 _ = {
 ja24_2 = {
 (jh23, jv23) = JR.new($h, "VerticalFormProcessor", [this])
@@ -207,7 +207,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN74276 = JR.eq($l_formType, {
+jcN74296 = JR.eq($l_formType, {
 (jh27, jv27) = JR.get_field($h, $l_formTypeFactory, "NULL_FORM_TYPE")
 $h = jh27
 jv27
@@ -215,7 +215,7 @@ jv27
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74276) {
+if JR.truth(jcN74296) {
 } else {
 _ = {
 ja32_0 = {
@@ -367,7 +367,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 3718 {
+if $jj == 3726 {
 $jj = 0
 }
 {}
@@ -416,7 +416,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75412 = {
+jcN75432 = {
 (jh55, jv55) = JR.get_field($h, this, "moveForSmallScreen")
 $h = jh55
 jv55
@@ -424,9 +424,9 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75412) {
+if JR.truth(jcN75432) {
 var $l_maxTitleHeight = JR.as_i(JI(175))
-jcN75458 = JR.lt({
+jcN75478 = JR.lt({
 (jh56, jv56) = JR.get_field($h, this, "dy")
 $h = jh56
 jv56
@@ -434,7 +434,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75458) {
+if JR.truth(jcN75478) {
 _ = {
 (jh57, jv57) = JR.set_field($h, this, "dy", JR.as_i($l_maxTitleHeight))
 $h = jh57
@@ -476,7 +476,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75688 = JR.lt({
+jcN75708 = JR.lt({
 (jh60, jv60) = JR.get_field($h, this, "maxWidth")
 $h = jh60
 jv60
@@ -488,7 +488,7 @@ jv61
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75688) {
+if JR.truth(jcN75708) {
 _ = {
 ja63_2 = JR.as_i({
 (jh62, jv62) = JR.call($h, $l_item2, "getMinimumWidth_0", [])
@@ -517,7 +517,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 4002 {
+if $jj == 4010 {
 $jj = 0
 }
 {}
@@ -549,7 +549,7 @@ jv70
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75954 = JR.gt({
+jcN75974 = JR.gt({
 (jh71, jv71) = JR.call_inherited($h, this, "ScrollCurrentSelectionForm", "size_0", [])
 $h = jh71
 jv71
@@ -557,7 +557,7 @@ jv71
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75954) {
+if JR.truth(jcN75974) {
 _ = {
 ja76_2 = JR.as_i(JR.add({
 (jh72, jv72) = JR.get_inherited($h, this, "ScrollCurrentSelectionForm", "y")
@@ -585,7 +585,7 @@ jv76
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76113 = {
+jcN76133 = {
 (jh77, jv77) = JR.get_field($h, this, "moveForSmallScreen")
 $h = jh77
 jv77
@@ -593,9 +593,9 @@ jv77
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76113) {
+if JR.truth(jcN76133) {
 var $l_maxTitleHeight = JR.as_i(JI(175))
-jcN76159 = JR.lt({
+jcN76179 = JR.lt({
 (jh78, jv78) = JR.get_field($h, this, "dy")
 $h = jh78
 jv78
@@ -603,7 +603,7 @@ jv78
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76159) {
+if JR.truth(jcN76179) {
 _ = {
 (jh79, jv79) = JR.set_field($h, this, "dy", JR.as_i($l_maxTitleHeight))
 $h = jh79
@@ -639,7 +639,7 @@ var $l_index = JR.as_i(JR.arg(jargs, 0))
 var $l_item = JR.arg(jargs, 1)
 var $l_dx = JR.as_i(JR.arg(jargs, 2))
 var $l_dy = JR.as_i(JR.arg(jargs, 3))
-jrN76254 = JR.as_i({
+jrN76274 = JR.as_i({
 (jh82, jv82) = JR.call($h, this, "getDiffX_1", [$l_item])
 $h = jh82
 jv82
@@ -647,7 +647,7 @@ jv82
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76254)
+return ($h, jrN76274)
     }
 
     jm_ScrollCurrentSelectionForm_getXHorizontalForm_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -667,7 +667,7 @@ var $l_index = JR.as_i(JR.arg(jargs, 0))
 var $l_item = JR.arg(jargs, 1)
 var $l_dx = JR.as_i(JR.arg(jargs, 2))
 var $l_dy = JR.as_i(JR.arg(jargs, 3))
-jrN76490 = JR.as_i(JR.add({
+jrN76510 = JR.as_i(JR.add({
 (jh83, jv83) = JR.call($h, this, "getDiffX_1", [$l_item])
 $h = jh83
 jv83
@@ -679,14 +679,14 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76490)
+return ($h, jrN76510)
     }
 
     jm_ScrollCurrentSelectionForm_getDiffX_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScrollCurrentSelectionForm_getDiffX_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_item = JR.arg(jargs, 0)
-jrN76631 = JR.as_i((JR.shr((JR.sub({
+jrN76651 = JR.as_i((JR.shr((JR.sub({
 (jh85, jv85) = JR.get_field($h, this, "maxWidth")
 $h = jh85
 jv85
@@ -698,13 +698,13 @@ jv86
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76631)
+return ($h, jrN76651)
     }
 
     jm_ScrollCurrentSelectionForm_getDx_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScrollCurrentSelectionForm_getDx_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76741 = JR.as_i({
+jrN76761 = JR.as_i({
 (jh87, jv87) = JR.get_field($h, this, "dx")
 $h = jh87
 jv87
@@ -712,13 +712,13 @@ jv87
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76741)
+return ($h, jrN76761)
     }
 
     jm_ScrollCurrentSelectionForm_getDy_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScrollCurrentSelectionForm_getDy_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76797 = JR.as_i({
+jrN76817 = JR.as_i({
 (jh88, jv88) = JR.get_field($h, this, "dy")
 $h = jh88
 jv88
@@ -726,7 +726,7 @@ jv88
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76797)
+return ($h, jrN76817)
     }
 
     jm_ScrollCurrentSelectionForm_paint_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -818,7 +818,7 @@ jv99
 if JR.pend($h) {
 break
 }
-jcN77227 = JR.eq($l_index, {
+jcN77247 = JR.eq($l_index, {
 (jh100, jv100) = JR.call_inherited($h, this, "ScrollCurrentSelectionForm", "getSelectedIndex_0", [])
 $h = jh100
 jv100
@@ -826,7 +826,7 @@ jv100
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN77227) {
+if JR.truth(jcN77247) {
 $l_delta = JR.as_i({
 (jh101, jv101) = JR.call_inherited($h, this, "ScrollCurrentSelectionForm", "paintItem_5", [$l_graphics, $l_index, $l_item, JR.add($l_deltaX, $l_diffX), $l_deltaY])
 $h = jh101
@@ -871,7 +871,7 @@ if JR.pend($h) {
 break
 }
 }
-jcN77579 = JR.eq({
+jcN77599 = JR.eq({
 (jh107, jv107) = JR.get_inherited($h, this, "ScrollCurrentSelectionForm", "formType")
 $h = jh107
 jv107
@@ -883,9 +883,9 @@ jv108
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN77579) {
+if JR.truth(jcN77599) {
 } else {
-jcN77614 = JR.eq({
+jcN77634 = JR.eq({
 (jh109, jv109) = JR.get_inherited($h, this, "ScrollCurrentSelectionForm", "formType")
 $h = jh109
 jv109
@@ -897,10 +897,10 @@ jv110
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN77614) {
+if JR.truth(jcN77634) {
 $l_deltaX = JR.as_i($l_delta)
 } else {
-jcN77649 = JR.eq({
+jcN77669 = JR.eq({
 (jh111, jv111) = JR.get_inherited($h, this, "ScrollCurrentSelectionForm", "formType")
 $h = jh111
 jv111
@@ -912,10 +912,10 @@ jv112
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN77649) {
+if JR.truth(jcN77669) {
 $l_deltaY = JR.as_i($l_delta)
 } else {
-jtN77689 = {
+jtN77709 = {
 ja114_1 = [{
 (jh113, jv113) = JR.get_field($h, $l_formTypeFactory, "UNK")
 $h = jh113
@@ -925,14 +925,14 @@ jv113
 $h = jh114
 jv114
 }
-$h = JR.throw($h, jtN77689)
+$h = JR.throw($h, jtN77709)
 break
 }
 }
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 4752 {
+if $jj == 4760 {
 $jj = 0
 }
 if $jj != 0 {
@@ -946,9 +946,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN77866, jxN77866) = JR.take_exc($h)
-$h = jhN77866
-var $l_e = jxN77866
+(jhN77886, jxN77886) = JR.take_exc($h)
+$h = jhN77886
+var $l_e = jxN77886
 _ = {
 ja120_0 = {
 (jh115, jv115) = JR.get_inherited($h, this, "ScrollCurrentSelectionForm", "logUtil")

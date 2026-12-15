@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_DemoGameBehavior_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DemoGameBehavior_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN81704 = {
+jrN81782 = {
 (jh5, jv5) = JR.get_static($h, "DemoGameBehavior", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN81704)
+return ($h, jrN81782)
     }
 
     jm_DemoGameBehavior_init_0 : Heap, JV, List(JV) -> (Heap, JV)

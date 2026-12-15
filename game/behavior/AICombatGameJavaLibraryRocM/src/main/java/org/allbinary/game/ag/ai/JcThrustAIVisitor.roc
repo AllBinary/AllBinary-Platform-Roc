@@ -73,9 +73,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN75518, jxN75518) = JR.take_exc($h)
-$h = jhN75518
-var $l_e = jxN75518
+(jhN75596, jxN75596) = JR.take_exc($h)
+$h = jhN75596
+var $l_e = jxN75596
 var $l_commonStrings = {
 (jh8, jv8) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh8
@@ -110,7 +110,7 @@ return ($h, JNull)
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN75667 = {
+jrN75745 = {
 (jh13, jv13) = JR.get_field($h, this, "TRUE")
 $h = jh13
 jv13
@@ -118,7 +118,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75667)
+return ($h, jrN75745)
     }
 
     jinit_ThrustAIVisitor_0 : Heap, JV, List(JV) -> (Heap, JV)

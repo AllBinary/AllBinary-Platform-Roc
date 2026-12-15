@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_DestroyEventCircularStaticPool_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DestroyEventCircularStaticPool_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN82999 = {
+jrN83092 = {
 (jh5, jv5) = JR.get_static($h, "DestroyEventCircularStaticPool", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN82999)
+return ($h, jrN83092)
     }
 
     jm_DestroyEventCircularStaticPool_init_1 : Heap, JV, List(JV) -> (Heap, JV)

@@ -39,7 +39,7 @@ return ($h, JNull)
     jm_ABCustomItem_getNullInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABCustomItem_getNullInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN75975 = JR.eq({
+jcN75983 = JR.eq({
 (jh4, jv4) = JR.get_static($h, "ABCustomItem", "NULL_CUSTOM_ITEM")
 $h = jh4
 jv4
@@ -56,7 +56,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75975) {
+if JR.truth(jcN75983) {
 _ = {
 ja14_2 = {
 ja13_1 = [{
@@ -99,7 +99,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN76143 = {
+jrN76151 = {
 (jh15, jv15) = JR.get_static($h, "ABCustomItem", "NULL_CUSTOM_ITEM")
 $h = jh15
 jv15
@@ -107,7 +107,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76143)
+return ($h, jrN76151)
     }
 
     jm_ABCustomItem_setOwner_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -144,7 +144,7 @@ return ($h, JZ(Bool.False))
     jm_ABCustomItem_getLabel_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABCustomItem_getLabel_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN76490 = {
+jrN76498 = {
 ja17_0 = {
 (jh16, jv16) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh16
@@ -157,7 +157,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76490)
+return ($h, jrN76498)
     }
 
     jm_ABCustomItem_setLabel_1 : Heap, JV, List(JV) -> (Heap, JV)

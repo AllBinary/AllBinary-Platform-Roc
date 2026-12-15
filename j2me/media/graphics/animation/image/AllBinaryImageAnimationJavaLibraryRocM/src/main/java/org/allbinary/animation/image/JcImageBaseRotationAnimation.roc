@@ -34,7 +34,7 @@ var $h = jh0
     jm_ImageBaseRotationAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageBaseRotationAnimation_getAnimationSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72537 = JR.as_i({
+jrN72564 = JR.as_i({
 (jh3, jv3) = JR.call_inherited($h, this, "ImageBaseRotationAnimation", "getSize_0", [])
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72537)
+return ($h, jrN72564)
     }
 
     jm_ImageBaseRotationAnimation_setSequence_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -55,7 +55,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_ImageBaseRotationAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageBaseRotationAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72653 = {
+jrN72680 = {
 (jh4, jv4) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh4
 jv4
@@ -63,7 +63,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72653)
+return ($h, jrN72680)
     }
 
     jm_ImageBaseRotationAnimation_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -96,7 +96,7 @@ return ($h, JNull)
     jm_ImageBaseRotationAnimation_getImage_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageBaseRotationAnimation_getImage_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72921 = {
+jrN72948 = {
 (jh8, jv8) = JR.get_field($h, this, "image")
 $h = jh8
 jv8
@@ -104,13 +104,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72921)
+return ($h, jrN72948)
     }
 
     jm_ImageBaseRotationAnimation_getWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageBaseRotationAnimation_getWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72970 = JR.as_i({
+jrN72997 = JR.as_i({
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "image")
 $h = jh9
@@ -123,13 +123,13 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72970)
+return ($h, jrN72997)
     }
 
     jm_ImageBaseRotationAnimation_getHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageBaseRotationAnimation_getHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73030 = JR.as_i({
+jrN73057 = JR.as_i({
 ja12_0 = {
 (jh11, jv11) = JR.get_field($h, this, "image")
 $h = jh11
@@ -142,7 +142,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73030)
+return ($h, jrN73057)
     }
 
     jm_ImageBaseRotationAnimation_close_0 : Heap, JV, List(JV) -> (Heap, JV)

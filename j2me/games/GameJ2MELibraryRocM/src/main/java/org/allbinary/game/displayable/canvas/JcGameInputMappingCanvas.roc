@@ -417,9 +417,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN85578, jxN85578) = JR.take_exc($h)
-$h = jhN85578
-var $l_e = jxN85578
+(jhN85691, jxN85691) = JR.take_exc($h)
+$h = jhN85691
+var $l_e = jxN85691
 _ = {
 ja59_0 = {
 (jh56, jv56) = JR.get_inherited($h, this, "GameInputMappingCanvas", "logUtil")
@@ -544,7 +544,7 @@ jv73
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86006 = JR.ne({
+jcN86119 = JR.ne({
 (jh74, jv74) = JR.get_field($h, this, "selectedGameKey")
 $h = jh74
 jv74
@@ -556,7 +556,7 @@ jv75
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86006) {
+if JR.truth(jcN86119) {
 _ = {
 (jh76, jv76) = JR.call($h, this, "gameActionCrud_2", [$l_gameKey, $l_input])
 $h = jh76
@@ -779,7 +779,7 @@ jv108
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN86767 = JR.eq({
+jcN86880 = JR.eq({
 (jh109, jv109) = JR.get_field($h, this, "selectedInput")
 $h = jh109
 jv109
@@ -791,7 +791,7 @@ jv110
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86767) {
+if JR.truth(jcN86880) {
 var $l_list = {
 ja114_0 = {
 ja112_0 = {
@@ -921,7 +921,7 @@ return ($h, JNull)
 }
 }
 } else {
-jcN86797 = {
+jcN86910 = {
 ja133_0 = {
 (jh132, jv132) = JR.get_field($h, this, "inputMapping")
 $h = jh132
@@ -934,7 +934,7 @@ jv133
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86797) {
+if JR.truth(jcN86910) {
 _ = {
 (jh134, jv134) = JR.call($h, this, "deleteCurrentMapping_0", [])
 $h = jh134
@@ -1004,7 +1004,7 @@ jv142
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN87544 = (if JR.truth(JR.not($l_isInputAlreadyMapped)) {
+jcN87657 = (if JR.truth(JR.not($l_isInputAlreadyMapped)) {
 JR.not({
 ja144_0 = {
 (jh143, jv143) = JR.get_field($h, this, "inputMapping")
@@ -1021,7 +1021,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87544) {
+if JR.truth(jcN87657) {
 var $l_stringBuffer = {
 (jh145, jv145) = JR.new($h, "StringMaker", [])
 $h = jh145
@@ -1204,7 +1204,7 @@ jv171
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN88236 = JR.gt({
+jcN88349 = JR.gt({
 (jh172, jv172) = JR.call($h, $l_list, "size_0", [])
 $h = jh172
 jv172
@@ -1212,7 +1212,7 @@ jv172
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN88236) {
+if JR.truth(jcN88349) {
 var $l_stringBuffer = {
 (jh173, jv173) = JR.new($h, "StringMaker", [])
 $h = jh173
@@ -1618,12 +1618,12 @@ if JR.pend($h) {
 return ($h, this)
 }
 if JR.truth(JR.eq($l_helpPaintable, JNull)) {
-jtN84080 = {
+jtN84193 = {
 (jh234, jv234) = JR.new($h, "Exception", [JR.s("Help Paintable Exception")])
 $h = jh234
 jv234
 }
-$h = JR.throw($h, jtN84080)
+$h = JR.throw($h, jtN84193)
 return ($h, this)
 }
 _ = {

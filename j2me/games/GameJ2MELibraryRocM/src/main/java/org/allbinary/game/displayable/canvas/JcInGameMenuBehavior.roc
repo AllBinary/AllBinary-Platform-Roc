@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_InGameMenuBehavior_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_InGameMenuBehavior_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN80791 = {
+jrN80869 = {
 (jh3, jv3) = JR.get_static($h, "InGameMenuBehavior", "instanceC")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN80791)
+return ($h, jrN80869)
     }
 
     jm_InGameMenuBehavior_onDisplayChangeEvent_2 : Heap, JV, List(JV) -> (Heap, JV)

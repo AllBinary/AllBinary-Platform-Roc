@@ -29,7 +29,7 @@ var $h = jh0
     jm_ABCustomImageItem_getImage_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABCustomImageItem_getImage_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74432 = {
+jrN74467 = {
 (jh2, jv2) = JR.get_static($h, "NullImage", "NULL_IMAGE")
 $h = jh2
 jv2
@@ -37,7 +37,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74432)
+return ($h, jrN74467)
     }
 
     jinit_ABCustomImageItem_6 : Heap, JV, List(JV) -> (Heap, JV)

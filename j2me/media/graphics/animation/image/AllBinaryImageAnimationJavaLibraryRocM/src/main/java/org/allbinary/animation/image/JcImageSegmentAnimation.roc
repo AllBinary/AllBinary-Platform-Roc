@@ -79,7 +79,7 @@ return ($h, JNull)
     jm_ImageSegmentAnimation_getFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageSegmentAnimation_getFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72524 = JR.as_i({
+jrN72551 = JR.as_i({
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, this, "circularIndexUtil")
 $h = jh7
@@ -92,13 +92,13 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72524)
+return ($h, jrN72551)
     }
 
     jm_ImageSegmentAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageSegmentAnimation_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72584 = JR.as_i({
+jrN72611 = JR.as_i({
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "circularIndexUtil")
 $h = jh9
@@ -111,7 +111,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72584)
+return ($h, jrN72611)
     }
 
     jm_ImageSegmentAnimation_setSequence_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -132,7 +132,7 @@ return ($h, JNull)
     jm_ImageSegmentAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageSegmentAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72729 = {
+jrN72756 = {
 (jh12, jv12) = JR.get_field($h, this, "sequenceArray")
 $h = jh12
 jv12
@@ -140,7 +140,7 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72729)
+return ($h, jrN72756)
     }
 
     jm_ImageSegmentAnimation_paintXY_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -155,7 +155,7 @@ var $l_y = JR.as_i(JR.arg(jargs, 2))
     jm_ImageSegmentAnimation_getStartX_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageSegmentAnimation_getStartX_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72864 = JR.as_i({
+jrN72891 = JR.as_i({
 (jh13, jv13) = JR.get_field($h, this, "startX")
 $h = jh13
 jv13
@@ -163,7 +163,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72864)
+return ($h, jrN72891)
     }
 
     jm_ImageSegmentAnimation_setStartX_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -184,7 +184,7 @@ return ($h, JNull)
     jm_ImageSegmentAnimation_getStartY_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageSegmentAnimation_getStartY_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72982 = JR.as_i({
+jrN73009 = JR.as_i({
 (jh15, jv15) = JR.get_field($h, this, "startY")
 $h = jh15
 jv15
@@ -192,7 +192,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72982)
+return ($h, jrN73009)
     }
 
     jm_ImageSegmentAnimation_setStartY_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -213,7 +213,7 @@ return ($h, JNull)
     jm_ImageSegmentAnimation_getDrawWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageSegmentAnimation_getDrawWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73100 = JR.as_i({
+jrN73127 = JR.as_i({
 (jh17, jv17) = JR.get_field($h, this, "drawWidth")
 $h = jh17
 jv17
@@ -221,7 +221,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73100)
+return ($h, jrN73127)
     }
 
     jm_ImageSegmentAnimation_setDrawWidth_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -242,7 +242,7 @@ return ($h, JNull)
     jm_ImageSegmentAnimation_getDrawHeight_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageSegmentAnimation_getDrawHeight_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73218 = JR.as_i({
+jrN73245 = JR.as_i({
 (jh19, jv19) = JR.get_field($h, this, "drawHeight")
 $h = jh19
 jv19
@@ -250,7 +250,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73218)
+return ($h, jrN73245)
     }
 
     jm_ImageSegmentAnimation_setDrawHeight_1 : Heap, JV, List(JV) -> (Heap, JV)

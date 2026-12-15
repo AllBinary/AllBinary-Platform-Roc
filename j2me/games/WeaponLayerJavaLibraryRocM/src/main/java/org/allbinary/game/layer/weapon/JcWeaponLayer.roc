@@ -294,7 +294,7 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76249 = JR.eq({
+jcN76276 = JR.eq({
 ja38_0 = {
 ja37_0 = {
 (jh36, jv36) = JR.get_field($h, this, "sourceLayerInterface")
@@ -316,7 +316,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76249) {
+if JR.truth(jcN76276) {
 _ = {
 ja41_3 = [{
 (jh40, jv40) = JR.get_field($h, $l_basicGroupFactory, "ENEMY_ARRAY")
@@ -357,7 +357,7 @@ return ($h, JNull)
     jm_WeaponLayer_processTick_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_allBinaryLayerManager = JR.arg(jargs, 0)
-jcN76415 = (if JR.truth({
+jcN76442 = (if JR.truth({
 (jh45, jv45) = JR.call($h, this, "isExhausted_0", [])
 $h = jh45
 jv45
@@ -373,8 +373,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76415) {
-jcN76455 = {
+if JR.truth(jcN76442) {
+jcN76482 = {
 (jh47, jv47) = JR.call_inherited($h, this, "WeaponLayer", "isReadyForExplosion_0", [])
 $h = jh47
 jv47
@@ -382,7 +382,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76455) {
+if JR.truth(jcN76482) {
 var $l_indexedAnimationInterface = {
 (jh48, jv48) = JR.call($h, this, "getAnimationInterface_0", [])
 $h = jh48
@@ -399,7 +399,7 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76769 = JR.lt($l_currentFrame, JR.sub({
+jcN76796 = JR.lt($l_currentFrame, JR.sub({
 (jh50, jv50) = JR.call($h, $l_indexedAnimationInterface, "getAnimationSize_0", [])
 $h = jh50
 jv50
@@ -407,7 +407,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76769) {
+if JR.truth(jcN76796) {
 _ = {
 (jh51, jv51) = JR.call($h, $l_indexedAnimationInterface, "nextFrame_0", [])
 $h = jh51
@@ -435,7 +435,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN76531 = {
+jcN76558 = {
 (jh54, jv54) = JR.call($h, $l_collidableWeaponBehavior, "isCollided_0", [])
 $h = jh54
 jv54
@@ -443,7 +443,7 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76531) {
+if JR.truth(jcN76558) {
 _ = {
 ja56_2 = [{
 (jh55, jv55) = JR.get_field($h, this, "destroyedAnimationInterface")
@@ -535,7 +535,7 @@ return ($h, JNull)
     jm_WeaponLayer_isDestroyed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponLayer_isDestroyed_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77028 = {
+jrN77055 = {
 (jh68, jv68) = JR.get_field($h, this, "destroyed")
 $h = jh68
 jv68
@@ -543,7 +543,7 @@ jv68
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77028)
+return ($h, jrN77055)
     }
 
     jm_WeaponLayer_damage_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -604,7 +604,7 @@ return ($h, JNull)
     jm_WeaponLayer_isExhausted_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponLayer_isExhausted_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN77294 = (if JR.truth(JR.gt({
+jcN77321 = (if JR.truth(JR.gt({
 (jh76, jv76) = JR.get_field($h, this, "totalDamage")
 $h = jh76
 jv76
@@ -624,7 +624,7 @@ jv78
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77294) {
+if JR.truth(jcN77321) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -636,7 +636,7 @@ return ($h, JZ(Bool.False))
     jm_WeaponLayer_getDamage_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_damageType = JR.as_i(JR.arg(jargs, 0))
-jcN77414 = JR.not({
+jcN77441 = JR.not({
 (jh79, jv79) = JR.call($h, this, "isExhausted_0", [])
 $h = jh79
 jv79
@@ -644,7 +644,7 @@ jv79
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77414) {
+if JR.truth(jcN77441) {
 var $l_total = JR.as_i(JR.sub({
 (jh80, jv80) = JR.call($h, this, "getInitDamage_0", [])
 $h = jh80
@@ -682,7 +682,7 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN77622 = {
+jcN77649 = {
 (jh84, jv84) = JR.call($h, this, "isDestroyed_0", [])
 $h = jh84
 jv84
@@ -690,7 +690,7 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN77622) {
+if JR.truth(jcN77649) {
 _ = {
 ja86_2 = {
 (jh85, jv85) = JR.call_static($h, "NoScoreable", "getInstance_0", [])
@@ -724,7 +724,7 @@ return ($h, JNull)
     jm_WeaponLayer_getInitDamage_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponLayer_getInitDamage_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77755 = JR.as_i({
+jrN77782 = JR.as_i({
 (jh89, jv89) = JR.get_field($h, this, "initDamage")
 $h = jh89
 jv89
@@ -732,7 +732,7 @@ jv89
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77755)
+return ($h, jrN77782)
     }
 
     jm_WeaponLayer_setAnimationInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -753,7 +753,7 @@ return ($h, JNull)
     jm_WeaponLayer_getAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponLayer_getAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77873 = {
+jrN77900 = {
 (jh91, jv91) = JR.get_field($h, this, "animationInterface")
 $h = jh91
 jv91
@@ -761,13 +761,13 @@ jv91
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77873)
+return ($h, jrN77900)
     }
 
     jm_WeaponLayer_getInitAnimationInterfaceP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponLayer_getInitAnimationInterfaceP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77918 = {
+jrN77945 = {
 (jh92, jv92) = JR.get_field($h, this, "initAnimationInterface")
 $h = jh92
 jv92
@@ -775,7 +775,7 @@ jv92
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77918)
+return ($h, jrN77945)
     }
 
     jm_WeaponLayer_setInitAnimationInterfaceP_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -796,7 +796,7 @@ return ($h, JNull)
     jm_WeaponLayer_getDestroyedAnimationInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponLayer_getDestroyedAnimationInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78036 = {
+jrN78063 = {
 (jh94, jv94) = JR.get_field($h, this, "destroyedAnimationInterface")
 $h = jh94
 jv94
@@ -804,13 +804,13 @@ jv94
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78036)
+return ($h, jrN78063)
     }
 
     jm_WeaponLayer_getOwnerLayerInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponLayer_getOwnerLayerInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78081 = {
+jrN78108 = {
 (jh95, jv95) = JR.get_field($h, this, "sourceLayerInterface")
 $h = jh95
 jv95
@@ -818,7 +818,7 @@ jv95
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78081)
+return ($h, jrN78108)
     }
 
     jm_WeaponLayer_setOwnerLayerInterface_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -937,7 +937,7 @@ return ($h, JNull)
     jm_WeaponLayer_getMovement_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponLayer_getMovement_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78645 = {
+jrN78672 = {
 (jh113, jv113) = JR.get_field($h, this, "movement")
 $h = jh113
 jv113
@@ -945,7 +945,7 @@ jv113
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78645)
+return ($h, jrN78672)
     }
 
     jm_WeaponLayer_setMovement_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -966,7 +966,7 @@ return ($h, JNull)
     jm_WeaponLayer_getType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponLayer_getType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78771 = JR.as_i({
+jrN78798 = JR.as_i({
 (jh115, jv115) = JR.call_static($h, "WeaponLayer", "getStaticType_0", [])
 $h = jh115
 jv115
@@ -974,7 +974,7 @@ jv115
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78771)
+return ($h, jrN78798)
     }
 
     jm_WeaponLayer_getStaticType_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -986,7 +986,7 @@ return ($h, JR.as_i(JI(0)))
     jm_WeaponLayer_getMultiPlayerType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponLayer_getMultiPlayerType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78866 = JR.as_i({
+jrN78893 = JR.as_i({
 (jh116, jv116) = JR.get_field($h, this, "multiPlayerType")
 $h = jh116
 jv116
@@ -994,7 +994,7 @@ jv116
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78866)
+return ($h, jrN78893)
     }
 
     jm_WeaponLayer_setWeaponPropertiesP_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1015,7 +1015,7 @@ return ($h, JNull)
     jm_WeaponLayer_getWeaponPropertiesP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_WeaponLayer_getWeaponPropertiesP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN78991 = {
+jrN79018 = {
 (jh118, jv118) = JR.get_field($h, this, "weaponProperties")
 $h = jh118
 jv118
@@ -1023,7 +1023,7 @@ jv118
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78991)
+return ($h, jrN79018)
     }
 
     jm_WeaponLayer_implmentsTickableInterface_0 : Heap, JV, List(JV) -> (Heap, JV)

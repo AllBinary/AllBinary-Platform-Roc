@@ -47,7 +47,7 @@ var $h = jh0
     jm_DestroyedEvent_getAllBinaryGameCanvas_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DestroyedEvent_getAllBinaryGameCanvas_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN83319 = {
+jrN83412 = {
 (jh5, jv5) = JR.get_field($h, this, "allBinaryGameCanvas")
 $h = jh5
 jv5
@@ -55,13 +55,13 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN83319)
+return ($h, jrN83412)
     }
 
     jm_DestroyedEvent_getLayerInterface_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_DestroyedEvent_getLayerInterface_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN83364 = {
+jrN83457 = {
 (jh6, jv6) = JR.get_field($h, this, "allBinaryLayerInterface")
 $h = jh6
 jv6
@@ -69,7 +69,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN83364)
+return ($h, jrN83457)
     }
 
     jm_DestroyedEvent_setAllBinaryGameCanvas_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -180,7 +180,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN83789 = {
+jrN83882 = {
 (jh20, jv20) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh20
 jv20
@@ -188,7 +188,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN83789)
+return ($h, jrN83882)
     }
 
     jinit_DestroyedEvent_1 : Heap, JV, List(JV) -> (Heap, JV)

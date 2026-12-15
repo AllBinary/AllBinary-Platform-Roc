@@ -156,7 +156,7 @@ return ($h, JNull)
 _ = {
 var $l_i = JR.as_i(JI(0))
 while Bool.True {
-jcN83050 = JR.lt($l_i, {
+jcN83136 = JR.lt($l_i, {
 (jh21, jv21) = JR.alen($h, $l_soundInterfaceArray)
 $h = jh21
 jv21
@@ -164,7 +164,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN83050) {
+if !JR.truth(jcN83136) {
 break
 }
 var $l_soundInterface = {
@@ -343,7 +343,7 @@ return ($h, JNull)
 }
 $l_i = JR.inc($l_i)
 }
-if $jj == 6140 {
+if $jj == 6174 {
 $jj = 0
 }
 {}
@@ -457,7 +457,7 @@ var $l_player = JNull
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN83652 = JR.lt($l_index, {
+jcN83738 = JR.lt($l_index, {
 (jh66, jv66) = JR.alen($h, $l_soundInterfaceArray)
 $h = jh66
 jv66
@@ -465,10 +465,10 @@ jv66
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN83652) {
+if !JR.truth(jcN83738) {
 break
 }
-jcN83465 = JR.ne({
+jcN83551 = JR.ne({
 (jh67, jv67) = JR.aget($h, $l_soundInterfaceArray, $l_index)
 $h = jh67
 jv67
@@ -476,7 +476,7 @@ jv67
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83465) {
+if JR.truth(jcN83551) {
 $l_player = {
 ja69_0 = {
 (jh68, jv68) = JR.aget($h, $l_soundInterfaceArray, $l_index)
@@ -522,7 +522,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 6638 {
+if $jj == 6672 {
 $jj = 0
 }
 {}
@@ -591,7 +591,7 @@ var $l_player = JNull
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN84157 = JR.lt($l_index, {
+jcN84243 = JR.lt($l_index, {
 (jh83, jv83) = JR.alen($h, $l_soundInterfaceArray)
 $h = jh83
 jv83
@@ -599,10 +599,10 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN84157) {
+if !JR.truth(jcN84243) {
 break
 }
-jcN83970 = JR.ne({
+jcN84056 = JR.ne({
 (jh84, jv84) = JR.aget($h, $l_soundInterfaceArray, $l_index)
 $h = jh84
 jv84
@@ -610,7 +610,7 @@ jv84
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83970) {
+if JR.truth(jcN84056) {
 $l_player = {
 ja86_0 = {
 (jh85, jv85) = JR.aget($h, $l_soundInterfaceArray, $l_index)
@@ -656,7 +656,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 6900 {
+if $jj == 6934 {
 $jj = 0
 }
 {}

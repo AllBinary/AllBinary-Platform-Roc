@@ -49,7 +49,7 @@ return ($h, JNull)
 var $h = jh0
 var $jj = 0
 while Bool.True {
-jrN83313 = {
+jrN83391 = {
 ja6_1 = [{
 (jh5, jv5) = JR.call_static($h, "AllBinaryGameLayerManager", "getNullInstance_0", [])
 $h = jh5
@@ -62,13 +62,13 @@ jv6
 if JR.pend($h) {
 break
 }
-return ($h, jrN83313)
+return ($h, jrN83391)
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN83352, jxN83352) = JR.take_exc($h)
-$h = jhN83352
-var $l_e = jxN83352
+(jhN83430, jxN83430) = JR.take_exc($h)
+$h = jhN83430
+var $l_e = jxN83430
 _ = {
 ja12_0 = {
 (jh7, jv7) = JR.call_static($h, "LogUtil", "getInstance_0", [])
@@ -101,12 +101,12 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-jtN83451 = {
+jtN83529 = {
 (jh13, jv13) = JR.new($h, "RuntimeException", [])
 $h = jh13
 jv13
 }
-$h = JR.throw($h, jtN83451)
+$h = JR.throw($h, jtN83529)
 return ($h, JNull)
 }
 if JR.pend($h) {
@@ -118,7 +118,7 @@ return ($h, JNull)
     jm_NullGameCanvas_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullGameCanvas_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN83581 = JR.eq({
+jcN83659 = JR.eq({
 (jh14, jv14) = JR.get_static($h, "NullGameCanvas", "instance")
 $h = jh14
 jv14
@@ -135,7 +135,7 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN83581) {
+if JR.truth(jcN83659) {
 _ = {
 ja18_2 = {
 (jh17, jv17) = JR.call_static($h, "NullGameCanvas", "createNull_0", [])
@@ -150,7 +150,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN83678 = {
+jrN83756 = {
 (jh19, jv19) = JR.get_static($h, "NullGameCanvas", "instance")
 $h = jh19
 jv19
@@ -158,7 +158,7 @@ jv19
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN83678)
+return ($h, jrN83756)
     }
 
     jm_NullGameCanvas_createCanvas_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -222,7 +222,7 @@ return ($h, JNull)
     jm_NullGameCanvas_isRunning_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullGameCanvas_isRunning_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN84302 = {
+jrN84380 = {
 (jh25, jv25) = JR.get_field($h, this, "runningNull")
 $h = jh25
 jv25
@@ -230,7 +230,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN84302)
+return ($h, jrN84380)
     }
 
     jm_NullGameCanvas_pause_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -370,9 +370,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN84865, jxN84865) = JR.take_exc($h)
-$h = jhN84865
-var $l_e = jxN84865
+(jhN84943, jxN84943) = JR.take_exc($h)
+$h = jhN84943
+var $l_e = jxN84943
 _ = {
 ja47_0 = {
 (jh42, jv42) = JR.get_inherited($h, this, "NullGameCanvas", "logUtil")
@@ -415,7 +415,7 @@ return ($h, JNull)
     jm_NullGameCanvas_getType_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NullGameCanvas_getType_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN85044 = JR.as_i({
+jrN85122 = JR.as_i({
 (jh48, jv48) = JR.get_static($h, "NullGameCanvas", "TYPE")
 $h = jh48
 jv48
@@ -423,7 +423,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN85044)
+return ($h, jrN85122)
     }
 
     jinit_NullGameCanvas_1 : Heap, JV, List(JV) -> (Heap, JV)

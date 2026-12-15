@@ -176,7 +176,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_imageCanBeNull, JNull)) {
-jrN75218 = {
+jrN75288 = {
 (jh25, jv25) = JR.get_static($h, "NullImage", "NULL_IMAGE")
 $h = jh25
 jv25
@@ -184,7 +184,7 @@ jv25
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75218)
+return ($h, jrN75288)
 }
 return ($h, $l_imageCanBeNull)
     }
@@ -259,7 +259,7 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 3630 {
+if $jj == 3658 {
 $jj = 0
 }
 {}
@@ -331,7 +331,7 @@ while Bool.True {
 if !JR.truth(JR.lt($l_index, $l_size)) {
 break
 }
-jcN75709 = (if JR.truth(JR.eq({
+jcN75779 = (if JR.truth(JR.eq({
 ja46_0 = {
 (jh45, jv45) = JR.get_field($h, this, "widths")
 $h = jh45
@@ -357,13 +357,13 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75709) {
+if JR.truth(jcN75779) {
 $l_foundIndex = JR.as_i($l_index)
 return ($h, JR.as_i($l_foundIndex))
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 3828 {
+if $jj == 3856 {
 $jj = 0
 }
 {}
@@ -378,7 +378,7 @@ var $l_foundIndex = JR.as_i(JR.arg(jargs, 0))
 var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
 if JR.truth(JR.ne($l_foundIndex, JI(-1))) {
-jcN76011 = JR.gt({
+jcN76081 = JR.gt({
 ja51_0 = {
 ja50_0 = {
 (jh49, jv49) = JR.get_field($h, this, "availableListOfList")
@@ -396,7 +396,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76011) {
+if JR.truth(jcN76081) {
 var $l_list = {
 ja53_0 = {
 (jh52, jv52) = JR.get_field($h, this, "availableListOfList")
@@ -410,7 +410,7 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN76113 = {
+jrN76183 = {
 ja55_0 = $l_list
 ja55_2 = [JR.sub({
 (jh54, jv54) = JR.call($h, $l_list, "size_0", [])
@@ -424,10 +424,10 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76113)
+return ($h, jrN76183)
 }
 }
-jrN76179 = {
+jrN76249 = {
 (jh56, jv56) = JR.get_static($h, "NullImage", "NULL_IMAGE")
 $h = jh56
 jv56
@@ -435,7 +435,7 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76179)
+return ($h, jrN76249)
     }
 
     jm_ImageCacheBase_get_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -444,12 +444,12 @@ var $h = jh0
 var $l_caller = JR.arg(jargs, 0)
 var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
-jtN76292 = {
+jtN76362 = {
 (jh57, jv57) = JR.new($h, "RuntimeException", [])
 $h = jh57
 jv57
 }
-$h = JR.throw($h, jtN76292)
+$h = JR.throw($h, jtN76362)
 return ($h, JNull)
     }
 
@@ -457,12 +457,12 @@ return ($h, JNull)
     jm_ImageCacheBase_getWithKey_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_key = JR.arg(jargs, 0)
-jtN76420 = {
+jtN76490 = {
 (jh58, jv58) = JR.new($h, "RuntimeException", [])
 $h = jh58
 jv58
 }
-$h = JR.throw($h, jtN76420)
+$h = JR.throw($h, jtN76490)
 return ($h, JNull)
     }
 
@@ -472,7 +472,7 @@ var $h = jh0
 var $l_caller = JR.arg(jargs, 0)
 var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
-jrN76504 = {
+jrN76574 = {
 ja60_0 = {
 (jh59, jv59) = JR.get_field($h, this, "imageFactory")
 $h = jh59
@@ -485,7 +485,7 @@ jv60
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76504)
+return ($h, jrN76574)
     }
 
     jm_ImageCacheBase_createImageFromInputStream_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -493,7 +493,7 @@ return ($h, jrN76504)
 var $h = jh0
 var $l_key = JR.arg(jargs, 0)
 var $l_inputStream = JR.arg(jargs, 1)
-jrN76662 = {
+jrN76732 = {
 ja62_0 = {
 (jh61, jv61) = JR.get_field($h, this, "imageFactory")
 $h = jh61
@@ -506,7 +506,7 @@ jv62
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN76662)
+return ($h, jrN76732)
     }
 
     jm_ImageCacheBase_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -692,12 +692,12 @@ return ($h, JNull)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 4414 {
+if $jj == 4442 {
 $jj = 0
 }
 {}
 }
-jrN77455 = {
+jrN77525 = {
 (jh88, jv88) = JR.call($h, $l_stringBuffer, "toString_0", [])
 $h = jh88
 jv88
@@ -705,13 +705,13 @@ jv88
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77455)
+return ($h, jrN77525)
     }
 
     jm_ImageCacheBase_getHashtableP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageCacheBase_getHashtableP_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN77505 = {
+jrN77575 = {
 (jh89, jv89) = JR.get_field($h, this, "hashtable")
 $h = jh89
 jv89
@@ -719,7 +719,7 @@ jv89
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN77505)
+return ($h, jrN77575)
     }
 
     jm_ImageCacheBase_init_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -794,7 +794,7 @@ return ($h, this)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 3374 {
+if $jj == 3402 {
 $jj = 0
 }
 {}
@@ -838,7 +838,7 @@ return ($h, this)
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 3446 {
+if $jj == 3474 {
 $jj = 0
 }
 {}

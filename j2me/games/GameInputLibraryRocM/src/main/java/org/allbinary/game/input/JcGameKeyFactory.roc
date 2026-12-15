@@ -611,7 +611,7 @@ return ($h, JNull)
     jm_GameKeyFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN73457 = JR.eq({
+jcN73535 = JR.eq({
 (jh107, jv107) = JR.get_static($h, "GameKeyFactory", "instance")
 $h = jh107
 jv107
@@ -628,7 +628,7 @@ jv109
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73457) {
+if JR.truth(jcN73535) {
 _ = {
 ja111_2 = {
 (jh110, jv110) = JR.new($h, "GameKeyFactory", [])
@@ -643,7 +643,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN73550 = {
+jrN73628 = {
 (jh112, jv112) = JR.get_static($h, "GameKeyFactory", "instance")
 $h = jh112
 jv112
@@ -651,7 +651,7 @@ jv112
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73550)
+return ($h, jrN73628)
     }
 
     jinit_GameKeyFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

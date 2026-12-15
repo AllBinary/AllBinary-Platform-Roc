@@ -52,7 +52,7 @@ return ($h, JNull)
     jm_GameLimitedCommandTextItemArrayFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameLimitedCommandTextItemArrayFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68497 = {
+jrN68505 = {
 (jh6, jv6) = JR.get_static($h, "GameLimitedCommandTextItemArrayFactory", "instance")
 $h = jh6
 jv6
@@ -60,13 +60,13 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68497)
+return ($h, jrN68505)
     }
 
     jm_GameLimitedCommandTextItemArrayFactory_getCommandTextItemArrayFactory_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameLimitedCommandTextItemArrayFactory_getCommandTextItemArrayFactory_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68551 = {
+jrN68559 = {
 (jh7, jv7) = JR.get_field($h, this, "commandTextItemArrayFactory")
 $h = jh7
 jv7
@@ -74,7 +74,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68551)
+return ($h, jrN68559)
     }
 
     jinit_GameLimitedCommandTextItemArrayFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

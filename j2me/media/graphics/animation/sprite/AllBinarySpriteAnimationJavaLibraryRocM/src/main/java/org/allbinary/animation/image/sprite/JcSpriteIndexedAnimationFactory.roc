@@ -59,7 +59,7 @@ var $l_height = JR.as_i(JR.arg(jargs, 3))
 var $l_dx = JR.as_i(JR.arg(jargs, 4))
 var $l_dy = JR.as_i(JR.arg(jargs, 5))
 var $l_animationBehaviorFactory = JR.arg(jargs, 6)
-jrN73654 = {
+jrN73681 = {
 ja7_1 = [$l_image, $l_basicColorArray, {
 (jh6, jv6) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh6
@@ -72,7 +72,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73654)
+return ($h, jrN73681)
     }
 
     jm_SpriteIndexedAnimationFactory_createCWH_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -114,7 +114,7 @@ var $l_image = JR.arg(jargs, 0)
 var $l_width = JR.as_i(JR.arg(jargs, 1))
 var $l_height = JR.as_i(JR.arg(jargs, 2))
 var $l_animationBehaviorFactory = JR.arg(jargs, 3)
-jrN74260 = {
+jrN74287 = {
 ja14_1 = [$l_image, {
 ja12_0 = {
 (jh11, jv11) = JR.call_static($h, "BasicColorUtil", "getInstance_0", [])
@@ -136,7 +136,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74260)
+return ($h, jrN74287)
     }
 
     jm_SpriteIndexedAnimationFactory_initHWH_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -188,7 +188,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75048 = {
+jcN75075 = {
 (jh23, jv23) = JR.call_static($h, "AndroidUtil", "isAndroid_0", [])
 $h = jh23
 jv23
@@ -196,7 +196,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75048) {
+if JR.truth(jcN75075) {
 _ = {
 ja29_0 = {
 (jh24, jv24) = JR.get_inherited($h, this, "SpriteIndexedAnimationFactory", "animationFactoryInitializationVisitor")
@@ -291,7 +291,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75275 = (if JR.truth(JR.ne({
+jcN75302 = (if JR.truth(JR.ne({
 ja42_0 = {
 (jh41, jv41) = JR.get_inherited($h, this, "SpriteIndexedAnimationFactory", "animationFactoryInitializationVisitor")
 $h = jh41
@@ -317,8 +317,8 @@ jv44
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75275) {
-jrN75419 = {
+if JR.truth(jcN75302) {
+jrN75446 = {
 ja53_1 = [$l_sprite, {
 (jh45, jv45) = JR.call_inherited($h, this, "SpriteIndexedAnimationFactory", "getImage_0", [])
 $h = jh45
@@ -362,9 +362,9 @@ jv53
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75419)
+return ($h, jrN75446)
 } else {
-jrN75344 = {
+jrN75371 = {
 ja58_1 = [$l_sprite, {
 (jh54, jv54) = JR.call_inherited($h, this, "SpriteIndexedAnimationFactory", "getImage_0", [])
 $h = jh54
@@ -390,7 +390,7 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75344)
+return ($h, jrN75371)
 }
 ($h, JNull)
     }
@@ -399,7 +399,7 @@ return ($h, jrN75344)
     jm_SpriteIndexedAnimationFactory_getInstanceAnimation_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_animationInterface = JR.arg(jargs, 0)
-jrN75603 = {
+jrN75630 = {
 (jh59, jv59) = JR.call($h, this, "getInstance_1", [JI(0)])
 $h = jh59
 jv59
@@ -407,7 +407,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75603)
+return ($h, jrN75630)
     }
 
     jinit_SpriteIndexedAnimationFactory_8 : Heap, JV, List(JV) -> (Heap, JV)

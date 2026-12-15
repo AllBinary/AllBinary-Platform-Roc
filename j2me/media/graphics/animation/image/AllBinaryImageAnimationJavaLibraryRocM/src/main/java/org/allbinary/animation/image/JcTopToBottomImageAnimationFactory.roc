@@ -76,7 +76,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN72120 = {
+jrN72147 = {
 ja15_1 = [$l_scaledImage, {
 (jh12, jv12) = JR.call_inherited($h, this, "TopToBottomImageAnimationFactory", "getSequenceArray_0", [])
 $h = jh12
@@ -98,7 +98,7 @@ jv15
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72120)
+return ($h, jrN72147)
     }
 
     jinit_TopToBottomImageAnimationFactory_3 : Heap, JV, List(JV) -> (Heap, JV)

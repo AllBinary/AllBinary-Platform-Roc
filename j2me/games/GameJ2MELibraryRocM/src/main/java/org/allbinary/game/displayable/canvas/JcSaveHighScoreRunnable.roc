@@ -44,7 +44,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 while Bool.True {
-jcN82657 = {
+jcN82770 = {
 (jh4, jv4) = JR.get_field($h, this, "isLast")
 $h = jh4
 jv4
@@ -52,7 +52,7 @@ jv4
 if JR.pend($h) {
 break
 }
-if JR.truth(jcN82657) {
+if JR.truth(jcN82770) {
 _ = {
 ja6_0 = {
 (jh5, jv5) = JR.get_field($h, this, "textBox")
@@ -84,9 +84,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN82740, jxN82740) = JR.take_exc($h)
-$h = jhN82740
-var $l_e = jxN82740
+(jhN82853, jxN82853) = JR.take_exc($h)
+$h = jhN82853
+var $l_e = jxN82853
 var $l_commonStrings = {
 (jh9, jv9) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
 $h = jh9

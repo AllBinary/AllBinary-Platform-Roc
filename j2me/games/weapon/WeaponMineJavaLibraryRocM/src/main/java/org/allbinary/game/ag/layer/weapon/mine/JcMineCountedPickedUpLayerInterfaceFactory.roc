@@ -92,7 +92,7 @@ return ($h, JNull)
     jm_MineCountedPickedUpLayerInterfaceFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_MineCountedPickedUpLayerInterfaceFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73157 = {
+jrN73242 = {
 (jh11, jv11) = JR.get_static($h, "MineCountedPickedUpLayerInterfaceFactory", "pickedUpLayerInterfaceFactoryInterface")
 $h = jh11
 jv11
@@ -100,7 +100,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73157)
+return ($h, jrN73242)
     }
 
     jm_MineCountedPickedUpLayerInterfaceFactory_getTotal_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -155,7 +155,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 var $l_scoreableInterface = $l_sourceLayerInterface
-jrN73657 = {
+jrN73742 = {
 ja21_0 = {
 (jh18, jv18) = JR.get_field($h, this, "weaponLayerCircularStaticPool")
 $h = jh18
@@ -177,7 +177,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73657)
+return ($h, jrN73742)
     }
 
     jinit_MineCountedPickedUpLayerInterfaceFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

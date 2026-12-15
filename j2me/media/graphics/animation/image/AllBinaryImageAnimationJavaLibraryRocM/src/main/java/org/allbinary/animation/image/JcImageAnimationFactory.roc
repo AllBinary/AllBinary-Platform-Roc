@@ -22,7 +22,7 @@ var $h = jh0
     jm_ImageAnimationFactory_createFactory_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_image = JR.arg(jargs, 0)
-jrN72403 = {
+jrN72430 = {
 ja4_1 = [$l_image, {
 (jh1, jv1) = JR.call($h, $l_image, "getWidth_0", [])
 $h = jh1
@@ -43,7 +43,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72403)
+return ($h, jrN72430)
     }
 
     jm_ImageAnimationFactory_getInstance_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -120,7 +120,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73032 = (if JR.truth(JR.ne({
+jcN73059 = (if JR.truth(JR.ne({
 ja19_0 = {
 (jh18, jv18) = JR.get_inherited($h, this, "ImageAnimationFactory", "animationFactoryInitializationVisitor")
 $h = jh18
@@ -146,7 +146,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73032) {
+if JR.truth(jcN73059) {
 _ = {
 ja23_0 = {
 (jh22, jv22) = JR.get_inherited($h, this, "ImageAnimationFactory", "animationFactoryImageScaleUtil")
@@ -160,7 +160,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN73183 = {
+jrN73210 = {
 ja30_1 = [$l_scaledImage, {
 ja25_0 = {
 (jh24, jv24) = JR.get_inherited($h, this, "ImageAnimationFactory", "animationFactoryInitializationVisitor")
@@ -196,9 +196,9 @@ jv30
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73183)
+return ($h, jrN73210)
 } else {
-jrN73101 = {
+jrN73128 = {
 ja33_1 = [$l_scaledImage, {
 ja32_0 = {
 (jh31, jv31) = JR.get_inherited($h, this, "ImageAnimationFactory", "animationBehaviorFactory")
@@ -216,7 +216,7 @@ jv33
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73101)
+return ($h, jrN73128)
 }
 ($h, JNull)
     }

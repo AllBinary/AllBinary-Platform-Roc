@@ -120,7 +120,7 @@ return ($h, JNull)
     jm_ImageCopyUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageCopyUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72860 = {
+jrN72887 = {
 (jh16, jv16) = JR.get_static($h, "ImageCopyUtil", "instance")
 $h = jh16
 jv16
@@ -128,14 +128,14 @@ jv16
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72860)
+return ($h, jrN72887)
     }
 
     jm_ImageCopyUtil_createImageForRotation_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageCopyUtil_createImageForRotation_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_originalImage = JR.arg(jargs, 0)
-jrN73216 = {
+jrN73243 = {
 (jh17, jv17) = JR.call($h, this, "createImage_1", [$l_originalImage])
 $h = jh17
 jv17
@@ -143,14 +143,14 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73216)
+return ($h, jrN73243)
     }
 
     jm_ImageCopyUtil_createImage_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ImageCopyUtil_createImage_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_originalImage = JR.arg(jargs, 0)
-jcN73310 = JR.not({
+jcN73337 = JR.not({
 ja21_0 = {
 (jh18, jv18) = JR.get_field($h, this, "features")
 $h = jh18
@@ -173,7 +173,7 @@ jv21
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73310) {
+if JR.truth(jcN73337) {
 _ = {
 ja27_0 = {
 (jh22, jv22) = JR.get_field($h, this, "logUtil")
@@ -229,7 +229,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73538 = {
+jcN73565 = {
 (jh32, jv32) = JR.call($h, $l_image, "isMutable_0", [])
 $h = jh32
 jv32
@@ -237,7 +237,7 @@ jv32
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73538) {
+if JR.truth(jcN73565) {
 _ = {
 ja35_0 = {
 (jh33, jv33) = JR.call($h, $l_image, "getGraphics_0", [])
@@ -258,12 +258,12 @@ return ($h, JNull)
 }
 return ($h, $l_image)
 } else {
-jtN73562 = {
+jtN73589 = {
 (jh36, jv36) = JR.new($h, "Exception", [JR.s("Not Mutable")])
 $h = jh36
 jv36
 }
-$h = JR.throw($h, jtN73562)
+$h = JR.throw($h, jtN73589)
 return ($h, JNull)
 }
 ($h, JNull)
@@ -275,7 +275,7 @@ var $h = jh0
 var $l_originalImage = JR.arg(jargs, 0)
 var $l_canvasScale = JR.as_f(JR.arg(jargs, 1))
 var $l_resize = JR.arg(jargs, 2)
-jcN73737 = JR.not({
+jcN73764 = JR.not({
 ja40_0 = {
 (jh37, jv37) = JR.get_field($h, this, "features")
 $h = jh37
@@ -298,7 +298,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73737) {
+if JR.truth(jcN73764) {
 _ = {
 ja46_0 = {
 (jh41, jv41) = JR.get_field($h, this, "logUtil")
@@ -369,7 +369,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN74218 = {
+jcN74245 = {
 (jh51, jv51) = JR.call($h, $l_image, "isMutable_0", [])
 $h = jh51
 jv51
@@ -377,7 +377,7 @@ jv51
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74218) {
+if JR.truth(jcN74245) {
 var $l_halfWidthDelta = JR.as_i({
 ja53_0 = (JR.sub($l_newWidth, {
 (jh52, jv52) = JR.call($h, $l_originalImage, "getWidth_0", [])
@@ -428,12 +428,12 @@ return ($h, JNull)
 }
 return ($h, $l_image)
 } else {
-jtN74242 = {
+jtN74269 = {
 (jh59, jv59) = JR.new($h, "Exception", [JR.s("Not Mutable")])
 $h = jh59
 jv59
 }
-$h = JR.throw($h, jtN74242)
+$h = JR.throw($h, jtN74269)
 return ($h, JNull)
 }
 ($h, JNull)

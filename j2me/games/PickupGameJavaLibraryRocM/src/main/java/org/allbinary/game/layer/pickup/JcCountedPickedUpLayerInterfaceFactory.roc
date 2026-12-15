@@ -61,7 +61,7 @@ var $l_hashtable = JR.arg(jargs, 0)
 var $l_x = JR.as_i(JR.arg(jargs, 1))
 var $l_y = JR.as_i(JR.arg(jargs, 2))
 var $l_z = JR.as_i(JR.arg(jargs, 3))
-jtN70823 = {
+jtN70881 = {
 ja10_1 = [{
 ja9_0 = {
 (jh8, jv8) = JR.call_static($h, "CommonStrings", "getInstance_0", [])
@@ -76,7 +76,7 @@ jv9
 $h = jh10
 jv10
 }
-$h = JR.throw($h, jtN70823)
+$h = JR.throw($h, jtN70881)
 return ($h, JNull)
     }
 
@@ -89,7 +89,7 @@ return ($h, JR.as_i(JI(-1)))
     jm_CountedPickedUpLayerInterfaceFactory_getId_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CountedPickedUpLayerInterfaceFactory_getId_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71074 = JR.as_i({
+jrN71132 = JR.as_i({
 (jh11, jv11) = JR.get_field($h, this, "id")
 $h = jh11
 jv11
@@ -97,7 +97,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71074)
+return ($h, jrN71132)
     }
 
     jinit_CountedPickedUpLayerInterfaceFactory_3 : Heap, JV, List(JV) -> (Heap, JV)

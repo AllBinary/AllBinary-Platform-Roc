@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_AllBinaryCollisionManager_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryCollisionManager_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN69870 = {
+jrN69885 = {
 (jh3, jv3) = JR.get_static($h, "AllBinaryCollisionManager", "allBinaryCollisionManager")
 $h = jh3
 jv3
@@ -42,7 +42,7 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69870)
+return ($h, jrN69885)
     }
 
     jm_AllBinaryCollisionManager_process_3 : Heap, JV, List(JV) -> (Heap, JV)
@@ -84,7 +84,7 @@ return ($h, JNull)
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 1616 {
+if $jj == 1622 {
 $jj = 0
 }
 {}
@@ -114,7 +114,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70338 = {
+jcN70353 = {
 (jh9, jv9) = JR.call($h, $l_collidableBase2, "isCollidable_1", [$l_collidableInterfaceCompositeInterface])
 $h = jh9
 jv9
@@ -122,8 +122,8 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70338) {
-jcN70385 = {
+if JR.truth(jcN70353) {
+jcN70400 = {
 (jh10, jv10) = JR.call($h, $l_collidableBase, "isCollisionInterface_2", [$l_collidableInterfaceCompositeInterface, $l_collidableInterfaceCompositeInterface2])
 $h = jh10
 jv10
@@ -131,7 +131,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70385) {
+if JR.truth(jcN70400) {
 _ = {
 (jh11, jv11) = JR.call($h, $l_collidableBase, "collideInterface_2", [$l_collidableInterfaceCompositeInterface, $l_collidableInterfaceCompositeInterface2])
 $h = jh11

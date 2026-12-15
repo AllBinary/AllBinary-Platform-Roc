@@ -21,7 +21,7 @@ var $h = jh0
     jm_ScrollSelectionFormNoneFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ScrollSelectionFormNoneFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN70131 = {
+jrN70166 = {
 (jh1, jv1) = JR.call_static($h, "ScrollSelectionForm", "getNullScrollSelectionFormHorizontal_0", [])
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN70131)
+return ($h, jrN70166)
     }
 
     jinit_ScrollSelectionFormNoneFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

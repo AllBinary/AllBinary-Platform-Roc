@@ -57,7 +57,7 @@ break
 }
 if JR.truth(JR.not($l_isHTML)) {
 while Bool.True {
-jcN78898 = JR.not({
+jcN79003 = JR.not({
 (jh5, jv5) = JR.get_field($h, $l_highScoresCanvas, "hasPainted")
 $h = jh5
 jv5
@@ -65,11 +65,11 @@ jv5
 if JR.pend($h) {
 break
 }
-if !JR.truth(jcN78898) {
+if !JR.truth(jcN79003) {
 break
 }
 }
-if $jj == 4846 {
+if $jj == 4886 {
 $jj = 0
 }
 if $jj != 0 {
@@ -154,7 +154,7 @@ break
 }
 if JR.truth(JR.not($l_isHTML)) {
 while Bool.True {
-jcN79252 = JR.not({
+jcN79357 = JR.not({
 (jh17, jv17) = JR.get_field($h, $l_highScoresCanvas, "hasPainted")
 $h = jh17
 jv17
@@ -162,11 +162,11 @@ jv17
 if JR.pend($h) {
 break
 }
-if !JR.truth(jcN79252) {
+if !JR.truth(jcN79357) {
 break
 }
 }
-if $jj == 5028 {
+if $jj == 5068 {
 $jj = 0
 }
 if $jj != 0 {
@@ -229,9 +229,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN79436, jxN79436) = JR.take_exc($h)
-$h = jhN79436
-var $l_e = jxN79436
+(jhN79541, jxN79541) = JR.take_exc($h)
+$h = jhN79541
+var $l_e = jxN79541
 _ = {
 ja28_0 = $l_logUtil
 ja28_2 = [{

@@ -47,7 +47,7 @@ var $h = jh0
     jm_ABCustomForm_getAllitems_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABCustomForm_getAllitems_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73406 = {
+jrN73414 = {
 (jh5, jv5) = JR.new_array($h, "L", 1, [JI(0)])
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73406)
+return ($h, jrN73414)
     }
 
     jm_ABCustomForm_size_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -117,7 +117,7 @@ var $l_item = JR.arg(jargs, 1)
     jm_ABCustomForm_get_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_itemNum = JR.as_i(JR.arg(jargs, 0))
-jrN73798 = {
+jrN73806 = {
 (jh6, jv6) = JR.call_static($h, "ABCustomItem", "getNullInstance_0", [])
 $h = jh6
 jv6
@@ -125,18 +125,18 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73798)
+return ($h, jrN73806)
     }
 
     jm_ABCustomForm_getWidth_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABCustomForm_getWidth_0 = |jh0, this, jargs| {
 var $h = jh0
-jtN73864 = {
+jtN73872 = {
 (jh7, jv7) = JR.new($h, "RuntimeException", [])
 $h = jh7
 jv7
 }
-$h = JR.throw($h, jtN73864)
+$h = JR.throw($h, jtN73872)
 return ($h, JNull)
     }
 
@@ -150,7 +150,7 @@ var $l_graphics = JR.arg(jargs, 0)
     jm_ABCustomForm_getTitle_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_ABCustomForm_getTitle_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73947 = {
+jrN73955 = {
 ja9_0 = {
 (jh8, jv8) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh8
@@ -163,7 +163,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73947)
+return ($h, jrN73955)
     }
 
     jinit_ABCustomForm_4 : Heap, JV, List(JV) -> (Heap, JV)

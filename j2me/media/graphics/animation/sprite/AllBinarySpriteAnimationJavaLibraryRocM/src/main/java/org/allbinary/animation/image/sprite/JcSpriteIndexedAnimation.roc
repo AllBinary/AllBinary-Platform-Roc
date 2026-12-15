@@ -21,7 +21,7 @@ var $h = jh0
     jm_SpriteIndexedAnimation_getAnimationSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SpriteIndexedAnimation_getAnimationSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73695 = JR.as_i({
+jrN73722 = JR.as_i({
 (jh1, jv1) = JR.call($h, this, "getSize_0", [])
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73695)
+return ($h, jrN73722)
     }
 
     jm_SpriteIndexedAnimation_setBasicColorP_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -40,7 +40,7 @@ var $l_basicColor = JR.arg(jargs, 0)
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN73852 = JR.lt($l_index, {
+jcN73879 = JR.lt($l_index, {
 ja3_0 = {
 (jh2, jv2) = JR.get_field($h, this, "basicColorArray")
 $h = jh2
@@ -53,10 +53,10 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN73852) {
+if !JR.truth(jcN73879) {
 break
 }
-jcN73770 = JR.eq($l_basicColor, {
+jcN73797 = JR.eq($l_basicColor, {
 ja5_0 = {
 (jh4, jv4) = JR.get_field($h, this, "basicColorArray")
 $h = jh4
@@ -69,7 +69,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73770) {
+if JR.truth(jcN73797) {
 _ = {
 (jh6, jv6) = JR.call($h, this, "setFrame_1", [$l_index])
 $h = jh6
@@ -82,7 +82,7 @@ break
 }
 $l_index = JR.inc($l_index)
 }
-if $jj == 3078 {
+if $jj == 3088 {
 $jj = 0
 }
 {}
@@ -93,7 +93,7 @@ $jj = 0
     jm_SpriteIndexedAnimation_getBasicColorP_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SpriteIndexedAnimation_getBasicColorP_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN73990 = JR.lt({
+jcN74017 = JR.lt({
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, this, "basicColorArray")
 $h = jh7
@@ -110,8 +110,8 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73990) {
-jrN74068 = {
+if JR.truth(jcN74017) {
+jrN74095 = {
 ja12_0 = {
 (jh10, jv10) = JR.get_field($h, this, "basicColorArray")
 $h = jh10
@@ -129,9 +129,9 @@ jv12
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74068)
+return ($h, jrN74095)
 } else {
-jrN74033 = {
+jrN74060 = {
 ja14_0 = {
 (jh13, jv13) = JR.call_static($h, "BasicColorFactory", "getInstance_0", [])
 $h = jh13
@@ -144,7 +144,7 @@ jv14
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74033)
+return ($h, jrN74060)
 }
 ($h, JNull)
     }
@@ -289,7 +289,7 @@ return ($h, JNull)
     jm_SpriteIndexedAnimation_getSize_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SpriteIndexedAnimation_getSize_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74743 = JR.as_i({
+jrN74770 = JR.as_i({
 ja31_0 = {
 (jh30, jv30) = JR.get_field($h, this, "sprite")
 $h = jh30
@@ -302,7 +302,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74743)
+return ($h, jrN74770)
     }
 
     jm_SpriteIndexedAnimation_setFrame_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -328,7 +328,7 @@ return ($h, JNull)
     jm_SpriteIndexedAnimation_getFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SpriteIndexedAnimation_getFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN74900 = JR.as_i({
+jrN74927 = JR.as_i({
 ja35_0 = {
 (jh34, jv34) = JR.get_field($h, this, "sprite")
 $h = jh34
@@ -341,13 +341,13 @@ jv35
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74900)
+return ($h, jrN74927)
     }
 
     jm_SpriteIndexedAnimation_isLastFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SpriteIndexedAnimation_isLastFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN74960 = JR.eq({
+jcN74987 = JR.eq({
 ja37_0 = {
 (jh36, jv36) = JR.get_field($h, this, "sprite")
 $h = jh36
@@ -364,7 +364,7 @@ jv38
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74960) {
+if JR.truth(jcN74987) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -375,7 +375,7 @@ return ($h, JZ(Bool.False))
     jm_SpriteIndexedAnimation_getLastFrame_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SpriteIndexedAnimation_getLastFrame_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN75075 = JR.as_i({
+jrN75102 = JR.as_i({
 (jh39, jv39) = JR.call($h, this, "getSize_0", [])
 $h = jh39
 jv39
@@ -383,7 +383,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75075)
+return ($h, jrN75102)
     }
 
     jm_SpriteIndexedAnimation_setSequence_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -396,7 +396,7 @@ var $l_sequence = JR.arg(jargs, 0)
     jm_SpriteIndexedAnimation_getSequence_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_SpriteIndexedAnimation_getSequence_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN75180 = {
+jrN75207 = {
 (jh40, jv40) = JR.call_static($h, "PrimitiveIntUtil", "getArrayInstance_0", [])
 $h = jh40
 jv40
@@ -404,7 +404,7 @@ jv40
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN75180)
+return ($h, jrN75207)
     }
 
     jm_SpriteIndexedAnimation_close_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -466,7 +466,7 @@ jv45
 if JR.pend($h) {
 return ($h, this)
 }
-jcN73338 = (if JR.truth(JR.ne({
+jcN73365 = (if JR.truth(JR.ne({
 ja47_0 = {
 (jh46, jv46) = JR.get_field($h, this, "basicColorArray")
 $h = jh46
@@ -496,8 +496,8 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN73338) {
-jtN73414 = {
+if JR.truth(jcN73365) {
+jtN73441 = {
 ja62_1 = [{
 ja61_0 = {
 ja60_0 = {
@@ -557,7 +557,7 @@ jv61
 $h = jh62
 jv62
 }
-$h = JR.throw($h, jtN73414)
+$h = JR.throw($h, jtN73441)
 return ($h, this)
 }
 ($h, this)

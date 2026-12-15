@@ -127,7 +127,7 @@ jv13
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN84026 = (if JR.truth({
+jcN84104 = (if JR.truth({
 ja15_0 = $l_features
 ja15_2 = [{
 (jh14, jv14) = JR.get_field($h, $l_gameFeatureFactory, "DROPPED_ITEMS")
@@ -155,7 +155,7 @@ JZ(Bool.False)
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN84026) {
+if JR.truth(jcN84104) {
 _ = {
 ja19_2 = {
 (jh18, jv18) = JR.new_array($h, "L", 1, [JI(2)])
@@ -301,7 +301,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-if $jj == 6908 {
+if $jj == 6938 {
 $jj = 0
 }
 {}
@@ -366,7 +366,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-if $jj == 7010 {
+if $jj == 7040 {
 $jj = 0
 }
 {}

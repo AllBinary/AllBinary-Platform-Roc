@@ -47,7 +47,7 @@ var $h = jh0
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_getName_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_getName_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN71378 = {
+jrN71511 = {
 (jh5, jv5) = JR.get_field($h, this, "name")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN71378)
+return ($h, jrN71511)
     }
 
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_init_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -141,7 +141,7 @@ var $l_level = JR.as_i(JR.arg(jargs, 1))
 var $h = jh0
 var $l_resource = JR.arg(jargs, 0)
 var $l_animationInterfaceFactoryInterface = JR.arg(jargs, 1)
-jcN71754 = {
+jcN71887 = {
 ja18_0 = {
 (jh17, jv17) = JR.get_field($h, this, "hashtable")
 $h = jh17
@@ -154,8 +154,8 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71754) {
-jtN71804 = {
+if JR.truth(jcN71887) {
+jtN71937 = {
 ja23_1 = [{
 ja22_0 = {
 ja21_0 = {
@@ -180,7 +180,7 @@ jv22
 $h = jh23
 jv23
 }
-$h = JR.throw($h, jtN71804)
+$h = JR.throw($h, jtN71937)
 return ($h, JNull)
 }
 _ = {
@@ -217,7 +217,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_basicAnimationInterfaceFactoryInterfaceCanBeNull, JNull)) {
-jrN72101 = {
+jrN72234 = {
 (jh28, jv28) = JR.get_static($h, "NullAnimationFactory", "NULL_NOT_FOR_USE_ANIMATION_FACTORY")
 $h = jh28
 jv28
@@ -225,7 +225,7 @@ jv28
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72101)
+return ($h, jrN72234)
 }
 return ($h, $l_basicAnimationInterfaceFactoryInterfaceCanBeNull)
     }
@@ -248,7 +248,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(JR.eq($l_rectangleCanBeNull, JNull)) {
-jrN72319 = {
+jrN72452 = {
 (jh31, jv31) = JR.get_static($h, "RectangleFactory", "SINGLETON")
 $h = jh31
 jv31
@@ -256,7 +256,7 @@ jv31
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72319)
+return ($h, jrN72452)
 }
 return ($h, $l_rectangleCanBeNull)
     }
@@ -303,7 +303,7 @@ if JR.truth(JR.ne($l_valueCanBeNull, JNull)) {
 var $l_rectangleArrayOfArrays = $l_valueCanBeNull
 return ($h, $l_rectangleArrayOfArrays)
 } else {
-jrN72655 = {
+jrN72788 = {
 (jh36, jv36) = JR.get_static($h, "RectangleFactory", "ARRAY_OF_ARRAYS")
 $h = jh36
 jv36
@@ -311,7 +311,7 @@ jv36
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72655)
+return ($h, jrN72788)
 }
 ($h, JNull)
     }
@@ -355,7 +355,7 @@ jv39
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN73094 = JR.eq($l_level, {
+jcN73227 = JR.eq($l_level, {
 ja41_0 = {
 (jh40, jv40) = JR.get_field($h, $l_resourceLoadingLevelFactory, "LOAD_ALL")
 $h = jh40
@@ -368,7 +368,7 @@ jv41
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN73094) {
+if JR.truth(jcN73227) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -379,7 +379,7 @@ return ($h, JZ(Bool.False))
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_toString_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73225 = {
+jrN73358 = {
 ja54_0 = {
 ja53_0 = {
 ja51_0 = {
@@ -447,13 +447,13 @@ jv54
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73225)
+return ($h, jrN73358)
     }
 
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_getHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_getHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73401 = {
+jrN73534 = {
 (jh55, jv55) = JR.get_field($h, this, "hashtable")
 $h = jh55
 jv55
@@ -461,13 +461,13 @@ jv55
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73401)
+return ($h, jrN73534)
     }
 
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_getRectangleHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_getRectangleHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73476 = {
+jrN73609 = {
 (jh56, jv56) = JR.get_field($h, this, "rectangleHashtable")
 $h = jh56
 jv56
@@ -475,13 +475,13 @@ jv56
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73476)
+return ($h, jrN73609)
     }
 
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_getRectangleArrayOfArraysHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_getRectangleArrayOfArraysHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73540 = {
+jrN73673 = {
 (jh57, jv57) = JR.get_field($h, this, "rectangleArrayOfArraysHashtable")
 $h = jh57
 jv57
@@ -489,7 +489,7 @@ jv57
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73540)
+return ($h, jrN73673)
     }
 
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_setInitialized_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -510,7 +510,7 @@ return ($h, JNull)
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_isInitialized_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_BaseResourceAnimationInterfaceFactoryInterfaceFactory_isInitialized_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73673 = {
+jrN73806 = {
 (jh59, jv59) = JR.get_field($h, this, "initialized")
 $h = jh59
 jv59
@@ -518,7 +518,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73673)
+return ($h, jrN73806)
     }
 
     jinit_BaseResourceAnimationInterfaceFactoryInterfaceFactory_4 : Heap, JV, List(JV) -> (Heap, JV)

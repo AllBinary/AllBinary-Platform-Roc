@@ -21,7 +21,7 @@ var $h = jh0
     jm_GameFeatureImageCacheFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameFeatureImageCacheFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN68473 = {
+jrN68551 = {
 (jh1, jv1) = JR.call_static($h, "ImageCacheFactory", "getInstance_0", [])
 $h = jh1
 jv1
@@ -29,7 +29,7 @@ jv1
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN68473)
+return ($h, jrN68551)
     }
 
     jm_GameFeatureImageCacheFactory_init_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -52,7 +52,7 @@ return ($h, JNull)
     jm_KeyValueFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_KeyValueFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67344 = {
+jrN67387 = {
 (jh6, jv6) = JR.get_static($h, "KeyValueFactory", "instance")
 $h = jh6
 jv6
@@ -60,14 +60,14 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67344)
+return ($h, jrN67387)
     }
 
     jm_KeyValueFactory_get_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_KeyValueFactory_get_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_key = JR.arg(jargs, 0)
-jcN67479 = JR.not({
+jcN67522 = JR.not({
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, this, "MAP")
 $h = jh7
@@ -80,10 +80,10 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN67479) {
+if JR.truth(jcN67522) {
 return ($h, $l_key)
 }
-jrN67553 = {
+jrN67596 = {
 ja10_0 = {
 (jh9, jv9) = JR.get_field($h, this, "MAP")
 $h = jh9
@@ -96,7 +96,7 @@ jv10
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67553)
+return ($h, jrN67596)
     }
 
     jinit_KeyValueFactory_0 : Heap, JV, List(JV) -> (Heap, JV)

@@ -24,7 +24,7 @@ var $h = jh0
 var $l_anyType = JR.arg(jargs, 0)
 var $l_animationBehavior = JR.arg(jargs, 1)
 var $l_imageRotationAnimationInfo = $l_anyType
-jrN72552 = {
+jrN72579 = {
 ja6_1 = [{
 (jh1, jv1) = JR.call($h, $l_imageRotationAnimationInfo, "getImageArray_0", [])
 $h = jh1
@@ -53,7 +53,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72552)
+return ($h, jrN72579)
     }
 
     jm_AdjustedImageArrayRotationAnimation_createAnimation_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -63,7 +63,7 @@ var $l_imageArray = JR.arg(jargs, 0)
 var $l_angleInfo = JR.arg(jargs, 1)
 var $l_totalAngle = JR.as_i(JR.arg(jargs, 2))
 var $l_animationBehavior = JR.arg(jargs, 3)
-jrN72759 = {
+jrN72786 = {
 ja11_1 = [$l_imageArray, $l_angleInfo, $l_totalAngle, JR.neg((JR.shr({
 ja8_0 = {
 (jh7, jv7) = JR.aget($h, $l_imageArray, JI(0))
@@ -90,7 +90,7 @@ jv11
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72759)
+return ($h, jrN72786)
     }
 
     jm_AdjustedImageArrayRotationAnimation_init_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -161,7 +161,7 @@ return ($h, JNull)
     jm_AdjustedImageArrayRotationAnimation_getDx_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdjustedImageArrayRotationAnimation_getDx_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73745 = JR.as_i({
+jrN73772 = JR.as_i({
 (jh18, jv18) = JR.get_field($h, this, "dx")
 $h = jh18
 jv18
@@ -169,7 +169,7 @@ jv18
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73745)
+return ($h, jrN73772)
     }
 
     jm_AdjustedImageArrayRotationAnimation_setDy_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -190,7 +190,7 @@ return ($h, JNull)
     jm_AdjustedImageArrayRotationAnimation_getDy_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AdjustedImageArrayRotationAnimation_getDy_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN73884 = JR.as_i({
+jrN73911 = JR.as_i({
 (jh20, jv20) = JR.get_field($h, this, "dy")
 $h = jh20
 jv20
@@ -198,7 +198,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN73884)
+return ($h, jrN73911)
     }
 
     jinit_AdjustedImageArrayRotationAnimation_6 : Heap, JV, List(JV) -> (Heap, JV)

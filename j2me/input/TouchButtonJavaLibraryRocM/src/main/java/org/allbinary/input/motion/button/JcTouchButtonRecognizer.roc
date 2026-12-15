@@ -189,7 +189,7 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70632 = {
+jcN70644 = {
 ja26_0 = {
 (jh25, jv25) = JR.get_field($h, this, "currentlyPressedTouchButtonSingleton")
 $h = jh25
@@ -202,7 +202,7 @@ jv26
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70632) {
+if JR.truth(jcN70644) {
 _ = {
 ja29_2 = {
 ja28_0 = {
@@ -289,7 +289,7 @@ jv37
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70944 = {
+jcN70956 = {
 ja43_0 = {
 (jh38, jv38) = JR.get_field($h, this, "rectangleCollisionUtil")
 $h = jh38
@@ -319,7 +319,7 @@ jv43
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70944) {
+if JR.truth(jcN70956) {
 $l_touchButtonInput = {
 (jh44, jv44) = JR.call($h, $l_touchButton, "getTouchButtonInput_0", [])
 $h = jh44
@@ -340,7 +340,7 @@ return ($h, JZ(Bool.True))
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 2076 {
+if $jj == 2080 {
 $jj = 0
 }
 {}
@@ -416,7 +416,7 @@ jv52
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71742 = {
+jcN71754 = {
 ja58_0 = {
 (jh53, jv53) = JR.get_field($h, this, "rectangleCollisionUtil")
 $h = jh53
@@ -446,7 +446,7 @@ jv58
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71742) {
+if JR.truth(jcN71754) {
 $l_touchButtonInput = {
 (jh59, jv59) = JR.call($h, $l_touchButton, "getTouchButtonInput_0", [])
 $h = jh59
@@ -455,7 +455,7 @@ jv59
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN71885 = JR.not({
+jcN71897 = JR.not({
 ja61_0 = {
 (jh60, jv60) = JR.get_field($h, this, "currentlyPressedTouchButtonSingleton")
 $h = jh60
@@ -468,7 +468,7 @@ jv61
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN71885) {
+if JR.truth(jcN71897) {
 _ = {
 ja63_0 = {
 (jh62, jv62) = JR.get_field($h, this, "releaseHelper")
@@ -547,7 +547,7 @@ return ($h, JZ(Bool.True))
 }
 $l_index = JR.dec($l_index)
 }
-if $jj == 2480 {
+if $jj == 2484 {
 $jj = 0
 }
 {}
@@ -574,7 +574,7 @@ jv74
 if JR.pend($h) {
 return ($h, this)
 }
-jcN70141 = {
+jcN70153 = {
 ja76_0 = {
 (jh75, jv75) = JR.call_static($h, "TouchScreenFactory", "getInstance_0", [])
 $h = jh75
@@ -587,7 +587,7 @@ jv76
 if JR.pend($h) {
 return ($h, this)
 }
-if JR.truth(jcN70141) {
+if JR.truth(jcN70153) {
 _ = {
 ja78_2 = {
 (jh77, jv77) = JR.new($h, "MultitouchReleaseHelper", [this])

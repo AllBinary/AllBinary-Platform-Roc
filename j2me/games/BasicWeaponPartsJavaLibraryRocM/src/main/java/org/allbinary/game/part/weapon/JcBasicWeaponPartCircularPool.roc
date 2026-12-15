@@ -84,7 +84,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN69474 = {
+jrN69489 = {
 (jh9, jv9) = JR.get_field($h, this, "basicWeaponPart")
 $h = jh9
 jv9
@@ -92,7 +92,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN69474)
+return ($h, jrN69489)
     }
 
     jinit_BasicWeaponPartCircularPool_0 : Heap, JV, List(JV) -> (Heap, JV)

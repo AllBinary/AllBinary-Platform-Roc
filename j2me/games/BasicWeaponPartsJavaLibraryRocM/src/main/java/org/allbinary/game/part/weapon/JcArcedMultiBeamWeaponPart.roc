@@ -76,7 +76,7 @@ var $l_weaponLayer = JNull
 _ = {
 var $l_index = JR.as_i(JI(0))
 while Bool.True {
-jcN74070 = JR.lt($l_index, {
+jcN74085 = JR.lt($l_index, {
 (jh8, jv8) = JR.get_field($h, this, "total")
 $h = jh8
 jv8
@@ -84,7 +84,7 @@ jv8
 if JR.pend($h) {
 return ($h, JNull)
 }
-if !JR.truth(jcN74070) {
+if !JR.truth(jcN74085) {
 break
 }
 $l_weaponLayer = {
@@ -134,7 +134,7 @@ return ($h, JNull)
 $l_next = JR.cast_like($l_next, JR.add($l_next, JR.to_i($l_increment)))
 $l_index = JR.inc($l_index)
 }
-if $jj == 3058 {
+if $jj == 3064 {
 $jj = 0
 }
 {}

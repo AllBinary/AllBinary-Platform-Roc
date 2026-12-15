@@ -38,7 +38,7 @@ jv2
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70563 = JR.gt({
+jcN70578 = JR.gt({
 ja4_0 = {
 (jh3, jv3) = JR.get_field($h, this, "numberOnSameTeam")
 $h = jh3
@@ -51,7 +51,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70563) {
+if JR.truth(jcN70578) {
 var $l_size = JR.as_i({
 ja6_0 = {
 (jh5, jv5) = JR.call_static($h, "GroupLayerManagerListener", "getInstance_0", [])
@@ -65,7 +65,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN70668 = JR.gt({
+jcN70683 = JR.gt({
 ja9_0 = {
 ja8_0 = {
 (jh7, jv7) = JR.get_field($h, this, "numberOnSameTeam")
@@ -83,7 +83,7 @@ jv9
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN70668) {
+if JR.truth(jcN70683) {
 _ = {
 (jh10, jv10) = JR.call_inherited($h, this, "NumberOnOwnGroupSequenceAI", "next_0", [])
 $h = jh10

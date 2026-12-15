@@ -34,7 +34,7 @@ return ($h, JNull)
     jm_NoHardware_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoHardware_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN67551 = {
+jrN67594 = {
 (jh3, jv3) = JR.get_static($h, "NoHardware", "instance")
 $h = jh3
 jv3
@@ -42,14 +42,14 @@ jv3
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67551)
+return ($h, jrN67594)
     }
 
     jm_NoHardware_getComponent_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_NoHardware_getComponent_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
-jrN67609 = {
+jrN67652 = {
 (jh4, jv4) = JR.call_static($h, "NoHardwareComponent", "getInstance_0", [])
 $h = jh4
 jv4
@@ -57,7 +57,7 @@ jv4
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67609)
+return ($h, jrN67652)
     }
 
     jm_NoHardware_toString_0 : Heap, JV, List(JV) -> (Heap, JV)
@@ -77,7 +77,7 @@ return ($h, JZ(Bool.True))
     jm_NoHardware_difference_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_hardwareInterface = JR.arg(jargs, 0)
-jrN67789 = {
+jrN67832 = {
 ja6_0 = {
 (jh5, jv5) = JR.call_static($h, "StdUtil", "getInstance_0", [])
 $h = jh5
@@ -90,7 +90,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN67789)
+return ($h, jrN67832)
     }
 
     jinit_NoHardware_0 : Heap, JV, List(JV) -> (Heap, JV)

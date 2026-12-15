@@ -35,7 +35,7 @@ return ($h, JNull)
     jm_GameKeyUtil_isDirectionKey_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_key = JR.as_i(JR.arg(jargs, 0))
-jcN72430 = (if JR.truth((if JR.truth((if JR.truth(JR.eq($l_key, {
+jcN72508 = (if JR.truth((if JR.truth((if JR.truth(JR.eq($l_key, {
 (jh3, jv3) = JR.get_static($h, "Canvas", "UP")
 $h = jh3
 jv3
@@ -67,7 +67,7 @@ jv6
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN72430) {
+if JR.truth(jcN72508) {
 return ($h, JZ(Bool.True))
 } else {
 return ($h, JZ(Bool.False))
@@ -78,7 +78,7 @@ return ($h, JZ(Bool.False))
     jm_GameKeyUtil_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_GameKeyUtil_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN72641 = {
+jrN72719 = {
 (jh7, jv7) = JR.get_static($h, "GameKeyUtil", "instance")
 $h = jh7
 jv7
@@ -86,7 +86,7 @@ jv7
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN72641)
+return ($h, jrN72719)
     }
 
     jinit_GameKeyUtil_0 : Heap, JV, List(JV) -> (Heap, JV)
