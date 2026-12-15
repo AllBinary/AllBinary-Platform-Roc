@@ -16,24 +16,19 @@ var $h = jh0
     jc_NullAudioFormat = |jh0, _jthis| {
 var $h = jh0
 _ = {
-ja4_2 = {
-ja3_1 = [{
-ja2_0 = {
-(jh1, jv1) = JR.get_static($h, "AudioFormat", "Encoding")
+ja3_2 = {
+ja2_1 = [{
+(jh1, jv1) = JR.get_static($h, "AudioFormat_Encoding", "PCM_UNSIGNED")
 $h = jh1
 jv1
-}
-(jh2, jv2) = JR.get_field($h, ja2_0, "PCM_UNSIGNED")
+}, JF(0.0), JI(0), JI(0), JI(0), JF(0.0), JZ(Bool.False)]
+(jh2, jv2) = JR.new($h, "AudioFormat", ja2_1)
 $h = jh2
 jv2
-}, JF(0.0), JI(0), JI(0), JI(0), JF(0.0), JZ(Bool.False)]
-(jh3, jv3) = JR.new($h, "AudioFormat", ja3_1)
+}
+(jh3, jv3) = JR.set_static($h, "NullAudioFormat", "NULL_AUDIO_FORMAT", ja3_2)
 $h = jh3
 jv3
-}
-(jh4, jv4) = JR.set_static($h, "NullAudioFormat", "NULL_AUDIO_FORMAT", ja4_2)
-$h = jh4
-jv4
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -45,17 +40,17 @@ return ($h, JNull)
     jinit_NullAudioFormat_0 = |jh0, this, _jargs| {
 var $h = jh0
 _ = {
-(jh5, jv5) = JR.super_init($h, "Object", this, [])
-$h = jh5
-jv5
+(jh4, jv4) = JR.super_init($h, "Object", this, [])
+$h = jh4
+jv4
 }
 if JR.pend($h) {
 return ($h, this)
 }
 _ = {
-(jh6, jv6) = jf_NullAudioFormat($h, this)
-$h = jh6
-jv6
+(jh5, jv5) = jf_NullAudioFormat($h, this)
+$h = jh5
+jv5
 }
 ($h, this)
     }

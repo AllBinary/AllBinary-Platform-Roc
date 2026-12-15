@@ -340,42 +340,37 @@ return ($h, JNull)
     jm_PCClipWavPlayer_getVolume_0 = |jh0, this, jargs| {
 var $h = jh0
 var $l_masterGainFloatControl = {
-ja41_0 = {
+ja40_0 = {
 (jh38, jv38) = JR.get_field($h, this, "clip")
 $h = jh38
 jv38
 }
-ja41_2 = [{
-ja40_0 = {
-(jh39, jv39) = JR.get_static($h, "FloatControl", "Type")
+ja40_2 = [{
+(jh39, jv39) = JR.get_static($h, "FloatControl_Type", "MASTER_GAIN")
 $h = jh39
 jv39
-}
-(jh40, jv40) = JR.get_field($h, ja40_0, "MASTER_GAIN")
+}]
+(jh40, jv40) = JR.call($h, ja40_0, "getControl_1", ja40_2)
 $h = jh40
 jv40
-}]
-(jh41, jv41) = JR.call($h, ja41_0, "getControl_1", ja41_2)
-$h = jh41
-jv41
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 jrN85212 = JR.as_f(JR.to_f({
-ja44_2 = [JF(10.0), {
-ja43_0 = {
-(jh42, jv42) = JR.call($h, $l_masterGainFloatControl, "getValue_0", [])
+ja43_2 = [JF(10.0), {
+ja42_0 = {
+(jh41, jv41) = JR.call($h, $l_masterGainFloatControl, "getValue_0", [])
+$h = jh41
+jv41
+}
+(jh42, jv42) = JR.div($h, ja42_0, JF(20.0))
 $h = jh42
 jv42
-}
-(jh43, jv43) = JR.div($h, ja43_0, JF(20.0))
+}]
+(jh43, jv43) = JR.call_static($h, "Math", "pow_2", ja43_2)
 $h = jh43
 jv43
-}]
-(jh44, jv44) = JR.call_static($h, "Math", "pow_2", ja44_2)
-$h = jh44
-jv44
 }))
 if JR.pend($h) {
 return ($h, JNull)
@@ -393,51 +388,46 @@ JZ(Bool.True)
 JR.gt($l_volume, JF(1.0))
 })) {
 jtN85345 = {
-ja46_1 = [{
-(jh45, jv45) = JR.concat($h, JR.s("Volume: "), $l_volume)
+ja45_1 = [{
+(jh44, jv44) = JR.concat($h, JR.s("Volume: "), $l_volume)
+$h = jh44
+jv44
+}]
+(jh45, jv45) = JR.new($h, "IllegalArgumentException", ja45_1)
 $h = jh45
 jv45
-}]
-(jh46, jv46) = JR.new($h, "IllegalArgumentException", ja46_1)
-$h = jh46
-jv46
 }
 $h = JR.throw($h, jtN85345)
 return ($h, JNull)
 }
 var $l_masterGainFloatControl = {
-ja50_0 = {
-(jh47, jv47) = JR.get_field($h, this, "clip")
+ja48_0 = {
+(jh46, jv46) = JR.get_field($h, this, "clip")
+$h = jh46
+jv46
+}
+ja48_2 = [{
+(jh47, jv47) = JR.get_static($h, "FloatControl_Type", "MASTER_GAIN")
 $h = jh47
 jv47
-}
-ja50_2 = [{
-ja49_0 = {
-(jh48, jv48) = JR.get_static($h, "FloatControl", "Type")
+}]
+(jh48, jv48) = JR.call($h, ja48_0, "getControl_1", ja48_2)
 $h = jh48
 jv48
-}
-(jh49, jv49) = JR.get_field($h, ja49_0, "MASTER_GAIN")
-$h = jh49
-jv49
-}]
-(jh50, jv50) = JR.call($h, ja50_0, "getControl_1", ja50_2)
-$h = jh50
-jv50
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-ja52_0 = $l_masterGainFloatControl
-ja52_2 = [JR.mul(JF(20.0), JR.to_f({
-(jh51, jv51) = JR.call_static($h, "Math", "log10_1", [$l_volume])
-$h = jh51
-jv51
+ja50_0 = $l_masterGainFloatControl
+ja50_2 = [JR.mul(JF(20.0), JR.to_f({
+(jh49, jv49) = JR.call_static($h, "Math", "log10_1", [$l_volume])
+$h = jh49
+jv49
 }))]
-(jh52, jv52) = JR.call($h, ja52_0, "setValue_1", ja52_2)
-$h = jh52
-jv52
+(jh50, jv50) = JR.call($h, ja50_0, "setValue_1", ja50_2)
+$h = jh50
+jv50
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -449,19 +439,19 @@ return ($h, JNull)
     jm_PCClipWavPlayer_getDuration_0 = |jh0, this, jargs| {
 var $h = jh0
 jrN85591 = JR.as_j({
-ja55_0 = {
-ja54_0 = {
-(jh53, jv53) = JR.get_field($h, this, "clip")
+ja53_0 = {
+ja52_0 = {
+(jh51, jv51) = JR.get_field($h, this, "clip")
+$h = jh51
+jv51
+}
+(jh52, jv52) = JR.call($h, ja52_0, "getMicrosecondLength_0", [])
+$h = jh52
+jv52
+}
+(jh53, jv53) = JR.div($h, ja53_0, JJ(1000))
 $h = jh53
 jv53
-}
-(jh54, jv54) = JR.call($h, ja54_0, "getMicrosecondLength_0", [])
-$h = jh54
-jv54
-}
-(jh55, jv55) = JR.div($h, ja55_0, JJ(1000))
-$h = jh55
-jv55
 })
 if JR.pend($h) {
 return ($h, JNull)
@@ -475,38 +465,33 @@ var $h = jh0
 var $jj = 0
 var $l_event = JR.arg(jargs, 0)
 jcN85660 = {
-ja59_0 = {
-(jh56, jv56) = JR.call($h, $l_event, "getType_0", [])
+ja56_0 = {
+(jh54, jv54) = JR.call($h, $l_event, "getType_0", [])
+$h = jh54
+jv54
+}
+ja56_2 = [{
+(jh55, jv55) = JR.get_static($h, "LineEvent_Type", "STOP")
+$h = jh55
+jv55
+}]
+(jh56, jv56) = JR.call($h, ja56_0, "equals_1", ja56_2)
 $h = jh56
 jv56
-}
-ja59_2 = [{
-ja58_0 = {
-(jh57, jv57) = JR.get_static($h, "LineEvent", "Type")
-$h = jh57
-jv57
-}
-(jh58, jv58) = JR.get_field($h, ja58_0, "STOP")
-$h = jh58
-jv58
-}]
-(jh59, jv59) = JR.call($h, ja59_0, "equals_1", ja59_2)
-$h = jh59
-jv59
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 if JR.truth(jcN85660) {
 var $l_size = JR.as_i({
-ja61_0 = {
-(jh60, jv60) = JR.get_inherited($h, this, "PCClipWavPlayer", "listenersList")
-$h = jh60
-jv60
+ja58_0 = {
+(jh57, jv57) = JR.get_inherited($h, this, "PCClipWavPlayer", "listenersList")
+$h = jh57
+jv57
 }
-(jh61, jv61) = JR.call($h, ja61_0, "size_0", [])
-$h = jh61
-jv61
+(jh58, jv58) = JR.call($h, ja58_0, "size_0", [])
+$h = jh58
+jv58
 })
 if JR.pend($h) {
 return ($h, JNull)
@@ -518,28 +503,28 @@ if !JR.truth(JR.lt($l_index, $l_size)) {
 break
 }
 var $l_listener = {
-ja63_0 = {
-(jh62, jv62) = JR.get_inherited($h, this, "PCClipWavPlayer", "listenersList")
-$h = jh62
-jv62
+ja60_0 = {
+(jh59, jv59) = JR.get_inherited($h, this, "PCClipWavPlayer", "listenersList")
+$h = jh59
+jv59
 }
-(jh63, jv63) = JR.call($h, ja63_0, "get_1", [$l_size])
-$h = jh63
-jv63
+(jh60, jv60) = JR.call($h, ja60_0, "get_1", [$l_size])
+$h = jh60
+jv60
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-ja65_0 = $l_listener
-ja65_2 = [this, {
-(jh64, jv64) = JR.get_static($h, "PlayerListener", "END_OF_MEDIA")
-$h = jh64
-jv64
+ja62_0 = $l_listener
+ja62_2 = [this, {
+(jh61, jv61) = JR.get_static($h, "PlayerListener", "END_OF_MEDIA")
+$h = jh61
+jv61
 }, JNull]
-(jh65, jv65) = JR.call($h, ja65_0, "playerUpdate_3", ja65_2)
-$h = jh65
-jv65
+(jh62, jv62) = JR.call($h, ja62_0, "playerUpdate_3", ja62_2)
+$h = jh62
+jv62
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -561,105 +546,105 @@ var $h = jh0
 var $jj = 0
 var $l_inputStream = JR.arg(jargs, 0)
 _ = {
-(jh66, jv66) = JR.super_init($h, "BasicPlayer", this, [])
-$h = jh66
-jv66
+(jh63, jv63) = JR.super_init($h, "BasicPlayer", this, [])
+$h = jh63
+jv63
 }
 if JR.pend($h) {
 return ($h, this)
 }
 _ = {
-(jh67, jv67) = jf_PCClipWavPlayer($h, this)
-$h = jh67
-jv67
+(jh64, jv64) = jf_PCClipWavPlayer($h, this)
+$h = jh64
+jv64
 }
 if JR.pend($h) {
 return ($h, this)
 }
 var $l_audioInputStream = {
-ja72_1 = [{
-ja70_1 = [{
-ja69_0 = {
-(jh68, jv68) = JR.call_static($h, "NullUtil", "getInstance_0", [])
+ja69_1 = [{
+ja67_1 = [{
+ja66_0 = {
+(jh65, jv65) = JR.call_static($h, "NullUtil", "getInstance_0", [])
+$h = jh65
+jv65
+}
+(jh66, jv66) = JR.get_field($h, ja66_0, "NULL_BYTE_ARRAY")
+$h = jh66
+jv66
+}]
+(jh67, jv67) = JR.new($h, "ByteArrayInputStream", ja67_1)
+$h = jh67
+jv67
+}, {
+(jh68, jv68) = JR.get_static($h, "NullAudioFormat", "NULL_AUDIO_FORMAT")
 $h = jh68
 jv68
-}
-(jh69, jv69) = JR.get_field($h, ja69_0, "NULL_BYTE_ARRAY")
+}, JI(0)]
+(jh69, jv69) = JR.new($h, "AudioInputStream", ja69_1)
 $h = jh69
 jv69
-}]
-(jh70, jv70) = JR.new($h, "ByteArrayInputStream", ja70_1)
-$h = jh70
-jv70
-}, {
-(jh71, jv71) = JR.get_static($h, "NullAudioFormat", "NULL_AUDIO_FORMAT")
-$h = jh71
-jv71
-}, JI(0)]
-(jh72, jv72) = JR.new($h, "AudioInputStream", ja72_1)
-$h = jh72
-jv72
 }
 if JR.pend($h) {
 return ($h, this)
 }
 var $l_clip = {
-(jh73, jv73) = JR.new($h, "NullClip", [])
-$h = jh73
-jv73
+(jh70, jv70) = JR.new($h, "NullClip", [])
+$h = jh70
+jv70
 }
 if JR.pend($h) {
 return ($h, this)
 }
 while Bool.True {
 $l_audioInputStream = {
-(jh74, jv74) = JR.call_static($h, "AudioSystem", "getAudioInputStream_1", [$l_inputStream])
-$h = jh74
-jv74
+(jh71, jv71) = JR.call_static($h, "AudioSystem", "getAudioInputStream_1", [$l_inputStream])
+$h = jh71
+jv71
 }
 if JR.pend($h) {
 break
 }
 $l_clip = {
-(jh75, jv75) = JR.call($h, this, "create_1", [$l_audioInputStream])
-$h = jh75
-jv75
+(jh72, jv72) = JR.call($h, this, "create_1", [$l_audioInputStream])
+$h = jh72
+jv72
 }
 if JR.pend($h) {
 break
 }
 if JR.truth(JR.eq($l_clip, JNull)) {
 _ = {
-ja80_0 = {
-(jh76, jv76) = JR.get_field($h, this, "logUtil")
+ja77_0 = {
+(jh73, jv73) = JR.get_field($h, this, "logUtil")
+$h = jh73
+jv73
+}
+ja77_2 = [JR.s("Clip was null"), this, {
+ja75_0 = {
+(jh74, jv74) = JR.get_inherited($h, this, "PCClipWavPlayer", "commonStrings")
+$h = jh74
+jv74
+}
+(jh75, jv75) = JR.get_field($h, ja75_0, "CONSTRUCTOR")
+$h = jh75
+jv75
+}, {
+(jh76, jv76) = JR.new($h, "Exception", [])
 $h = jh76
 jv76
-}
-ja80_2 = [JR.s("Clip was null"), this, {
-ja78_0 = {
-(jh77, jv77) = JR.get_inherited($h, this, "PCClipWavPlayer", "commonStrings")
+}]
+(jh77, jv77) = JR.call($h, ja77_0, "put_4", ja77_2)
 $h = jh77
 jv77
-}
-(jh78, jv78) = JR.get_field($h, ja78_0, "CONSTRUCTOR")
-$h = jh78
-jv78
-}, {
-(jh79, jv79) = JR.new($h, "Exception", [])
-$h = jh79
-jv79
-}]
-(jh80, jv80) = JR.call($h, ja80_0, "put_4", ja80_2)
-$h = jh80
-jv80
 }
 if JR.pend($h) {
 break
 }
 jtN83292 = {
-(jh81, jv81) = JR.new($h, "RuntimeException", [])
-$h = jh81
-jv81
+(jh78, jv78) = JR.new($h, "RuntimeException", [])
+$h = jh78
+jv78
 }
 $h = JR.throw($h, jtN83292)
 break
@@ -671,53 +656,53 @@ if JR.catches($h, ["Exception"]) {
 $h = jhN83315
 var $l_e = jxN83315
 _ = {
-ja87_0 = {
-(jh82, jv82) = JR.get_field($h, this, "logUtil")
+ja84_0 = {
+(jh79, jv79) = JR.get_field($h, this, "logUtil")
+$h = jh79
+jv79
+}
+ja84_2 = [{
+ja81_0 = {
+(jh80, jv80) = JR.get_inherited($h, this, "PCClipWavPlayer", "commonStrings")
+$h = jh80
+jv80
+}
+(jh81, jv81) = JR.get_field($h, ja81_0, "EXCEPTION")
+$h = jh81
+jv81
+}, this, {
+ja83_0 = {
+(jh82, jv82) = JR.get_inherited($h, this, "PCClipWavPlayer", "commonStrings")
 $h = jh82
 jv82
 }
-ja87_2 = [{
-ja84_0 = {
-(jh83, jv83) = JR.get_inherited($h, this, "PCClipWavPlayer", "commonStrings")
+(jh83, jv83) = JR.get_field($h, ja83_0, "CONSTRUCTOR")
 $h = jh83
 jv83
-}
-(jh84, jv84) = JR.get_field($h, ja84_0, "EXCEPTION")
+}, $l_e]
+(jh84, jv84) = JR.call($h, ja84_0, "put_4", ja84_2)
 $h = jh84
 jv84
-}, this, {
-ja86_0 = {
-(jh85, jv85) = JR.get_inherited($h, this, "PCClipWavPlayer", "commonStrings")
+}
+if JR.pend($h) {
+return ($h, this)
+}
+}
+if JR.pend($h) {
+return ($h, this)
+}
+_ = {
+(jh85, jv85) = JR.set_field($h, this, "audioInputStream", $l_audioInputStream)
 $h = jh85
 jv85
 }
-(jh86, jv86) = JR.get_field($h, ja86_0, "CONSTRUCTOR")
+if JR.pend($h) {
+return ($h, this)
+}
+_ = {
+(jh86, jv86) = JR.set_field($h, this, "clip", $l_clip)
 $h = jh86
 jv86
-}, $l_e]
-(jh87, jv87) = JR.call($h, ja87_0, "put_4", ja87_2)
-$h = jh87
-jv87
-}
-if JR.pend($h) {
-return ($h, this)
-}
-}
-if JR.pend($h) {
-return ($h, this)
-}
-_ = {
-(jh88, jv88) = JR.set_field($h, this, "audioInputStream", $l_audioInputStream)
-$h = jh88
-jv88
-}
-if JR.pend($h) {
-return ($h, this)
-}
-_ = {
-(jh89, jv89) = JR.set_field($h, this, "clip", $l_clip)
-$h = jh89
-jv89
 }
 if JR.pend($h) {
 return ($h, this)
@@ -745,14 +730,14 @@ var $h = jh0
 var $jj = 0
 while Bool.True {
 _ = {
-ja91_0 = {
-(jh90, jv90) = JR.outer($h, this, 1)
-$h = jh90
-jv90
+ja88_0 = {
+(jh87, jv87) = JR.outer($h, this, 1)
+$h = jh87
+jv87
 }
-(jh91, jv91) = JR.call($h, ja91_0, "close2_0", [])
-$h = jh91
-jv91
+(jh88, jv88) = JR.call($h, ja88_0, "close2_0", [])
+$h = jh88
+jv88
 }
 if JR.pend($h) {
 break
@@ -764,28 +749,28 @@ if JR.catches($h, ["Exception"]) {
 $h = jhN83591
 var $l_e = jxN83591
 _ = {
-ja96_2 = [{
-ja93_0 = {
-(jh92, jv92) = JR.get_inherited($h, this, "PCClipWavPlayer_jAnon1", "commonStrings")
+ja93_2 = [{
+ja90_0 = {
+(jh89, jv89) = JR.get_inherited($h, this, "PCClipWavPlayer_jAnon1", "commonStrings")
+$h = jh89
+jv89
+}
+(jh90, jv90) = JR.get_field($h, ja90_0, "EXCEPTION")
+$h = jh90
+jv90
+}, this, {
+ja92_0 = {
+(jh91, jv91) = JR.get_inherited($h, this, "PCClipWavPlayer_jAnon1", "commonStrings")
+$h = jh91
+jv91
+}
+(jh92, jv92) = JR.get_field($h, ja92_0, "PROCESS")
 $h = jh92
 jv92
-}
-(jh93, jv93) = JR.get_field($h, ja93_0, "EXCEPTION")
+}, $l_e]
+(jh93, jv93) = JR.call_static($h, "PreLogUtil", "putOE_4", ja93_2)
 $h = jh93
 jv93
-}, this, {
-ja95_0 = {
-(jh94, jv94) = JR.get_inherited($h, this, "PCClipWavPlayer_jAnon1", "commonStrings")
-$h = jh94
-jv94
-}
-(jh95, jv95) = JR.get_field($h, ja95_0, "PROCESS")
-$h = jh95
-jv95
-}, $l_e]
-(jh96, jv96) = JR.call_static($h, "PreLogUtil", "putOE_4", ja96_2)
-$h = jh96
-jv96
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -801,17 +786,17 @@ return ($h, JNull)
     jinit_PCClipWavPlayer_jAnon1_0 = |jh0, this, jargs| {
 var $h = jh0
 _ = {
-(jh97, jv97) = JR.super_init($h, "ARunnable", this, jargs)
-$h = jh97
-jv97
+(jh94, jv94) = JR.super_init($h, "ARunnable", this, jargs)
+$h = jh94
+jv94
 }
 if JR.pend($h) {
 return ($h, this)
 }
 _ = {
-(jh98, jv98) = jf_PCClipWavPlayer_jAnon1($h, this)
-$h = jh98
-jv98
+(jh95, jv95) = jf_PCClipWavPlayer_jAnon1($h, this)
+$h = jh95
+jv95
 }
 ($h, this)
     }
@@ -836,14 +821,14 @@ var $h = jh0
 var $jj = 0
 while Bool.True {
 _ = {
-ja100_0 = {
-(jh99, jv99) = JR.outer($h, this, 1)
-$h = jh99
-jv99
+ja97_0 = {
+(jh96, jv96) = JR.outer($h, this, 1)
+$h = jh96
+jv96
 }
-(jh100, jv100) = JR.call($h, ja100_0, "start2_0", [])
-$h = jh100
-jv100
+(jh97, jv97) = JR.call($h, ja97_0, "start2_0", [])
+$h = jh97
+jv97
 }
 if JR.pend($h) {
 break
@@ -855,28 +840,28 @@ if JR.catches($h, ["Exception"]) {
 $h = jhN84003
 var $l_e = jxN84003
 _ = {
-ja105_2 = [{
-ja102_0 = {
-(jh101, jv101) = JR.get_inherited($h, this, "PCClipWavPlayer_jAnon2", "commonStrings")
+ja102_2 = [{
+ja99_0 = {
+(jh98, jv98) = JR.get_inherited($h, this, "PCClipWavPlayer_jAnon2", "commonStrings")
+$h = jh98
+jv98
+}
+(jh99, jv99) = JR.get_field($h, ja99_0, "EXCEPTION")
+$h = jh99
+jv99
+}, this, {
+ja101_0 = {
+(jh100, jv100) = JR.get_inherited($h, this, "PCClipWavPlayer_jAnon2", "commonStrings")
+$h = jh100
+jv100
+}
+(jh101, jv101) = JR.get_field($h, ja101_0, "PROCESS")
 $h = jh101
 jv101
-}
-(jh102, jv102) = JR.get_field($h, ja102_0, "EXCEPTION")
+}, $l_e]
+(jh102, jv102) = JR.call_static($h, "PreLogUtil", "putOE_4", ja102_2)
 $h = jh102
 jv102
-}, this, {
-ja104_0 = {
-(jh103, jv103) = JR.get_inherited($h, this, "PCClipWavPlayer_jAnon2", "commonStrings")
-$h = jh103
-jv103
-}
-(jh104, jv104) = JR.get_field($h, ja104_0, "PROCESS")
-$h = jh104
-jv104
-}, $l_e]
-(jh105, jv105) = JR.call_static($h, "PreLogUtil", "putOE_4", ja105_2)
-$h = jh105
-jv105
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -892,17 +877,17 @@ return ($h, JNull)
     jinit_PCClipWavPlayer_jAnon2_0 = |jh0, this, jargs| {
 var $h = jh0
 _ = {
-(jh106, jv106) = JR.super_init($h, "ARunnable", this, jargs)
-$h = jh106
-jv106
+(jh103, jv103) = JR.super_init($h, "ARunnable", this, jargs)
+$h = jh103
+jv103
 }
 if JR.pend($h) {
 return ($h, this)
 }
 _ = {
-(jh107, jv107) = jf_PCClipWavPlayer_jAnon2($h, this)
-$h = jh107
-jv107
+(jh104, jv104) = jf_PCClipWavPlayer_jAnon2($h, this)
+$h = jh104
+jv104
 }
 ($h, this)
     }
@@ -927,14 +912,14 @@ var $h = jh0
 var $jj = 0
 while Bool.True {
 _ = {
-ja109_0 = {
-(jh108, jv108) = JR.outer($h, this, 1)
-$h = jh108
-jv108
+ja106_0 = {
+(jh105, jv105) = JR.outer($h, this, 1)
+$h = jh105
+jv105
 }
-(jh109, jv109) = JR.call($h, ja109_0, "stop2_0", [])
-$h = jh109
-jv109
+(jh106, jv106) = JR.call($h, ja106_0, "stop2_0", [])
+$h = jh106
+jv106
 }
 if JR.pend($h) {
 break
@@ -946,28 +931,28 @@ if JR.catches($h, ["Exception"]) {
 $h = jhN84585
 var $l_e = jxN84585
 _ = {
-ja114_2 = [{
-ja111_0 = {
-(jh110, jv110) = JR.get_inherited($h, this, "PCClipWavPlayer_jAnon3", "commonStrings")
+ja111_2 = [{
+ja108_0 = {
+(jh107, jv107) = JR.get_inherited($h, this, "PCClipWavPlayer_jAnon3", "commonStrings")
+$h = jh107
+jv107
+}
+(jh108, jv108) = JR.get_field($h, ja108_0, "EXCEPTION")
+$h = jh108
+jv108
+}, this, {
+ja110_0 = {
+(jh109, jv109) = JR.get_inherited($h, this, "PCClipWavPlayer_jAnon3", "commonStrings")
+$h = jh109
+jv109
+}
+(jh110, jv110) = JR.get_field($h, ja110_0, "PROCESS")
 $h = jh110
 jv110
-}
-(jh111, jv111) = JR.get_field($h, ja111_0, "EXCEPTION")
+}, $l_e]
+(jh111, jv111) = JR.call_static($h, "PreLogUtil", "putOE_4", ja111_2)
 $h = jh111
 jv111
-}, this, {
-ja113_0 = {
-(jh112, jv112) = JR.get_inherited($h, this, "PCClipWavPlayer_jAnon3", "commonStrings")
-$h = jh112
-jv112
-}
-(jh113, jv113) = JR.get_field($h, ja113_0, "PROCESS")
-$h = jh113
-jv113
-}, $l_e]
-(jh114, jv114) = JR.call_static($h, "PreLogUtil", "putOE_4", ja114_2)
-$h = jh114
-jv114
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -983,17 +968,17 @@ return ($h, JNull)
     jinit_PCClipWavPlayer_jAnon3_0 = |jh0, this, jargs| {
 var $h = jh0
 _ = {
-(jh115, jv115) = JR.super_init($h, "ARunnable", this, jargs)
-$h = jh115
-jv115
+(jh112, jv112) = JR.super_init($h, "ARunnable", this, jargs)
+$h = jh112
+jv112
 }
 if JR.pend($h) {
 return ($h, this)
 }
 _ = {
-(jh116, jv116) = jf_PCClipWavPlayer_jAnon3($h, this)
-$h = jh116
-jv116
+(jh113, jv113) = jf_PCClipWavPlayer_jAnon3($h, this)
+$h = jh113
+jv113
 }
 ($h, this)
     }

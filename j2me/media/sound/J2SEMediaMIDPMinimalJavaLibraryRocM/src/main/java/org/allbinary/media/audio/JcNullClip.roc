@@ -16,24 +16,19 @@ var $h = jh0
     jc_NullClip = |jh0, _jthis| {
 var $h = jh0
 _ = {
-ja4_2 = {
-ja3_1 = [{
-ja2_0 = {
-(jh1, jv1) = JR.get_static($h, "BooleanControl", "Type")
+ja3_2 = {
+ja2_1 = [{
+(jh1, jv1) = JR.get_static($h, "BooleanControl_Type", "MUTE")
 $h = jh1
 jv1
-}
-(jh2, jv2) = JR.get_field($h, ja2_0, "MUTE")
+}]
+(jh2, jv2) = JR.new($h, "NullJ2SEControl", ja2_1)
 $h = jh2
 jv2
-}]
-(jh3, jv3) = JR.new($h, "NullJ2SEControl", ja3_1)
+}
+(jh3, jv3) = JR.set_static($h, "NullClip", "NULL_CONTROL", ja3_2)
 $h = jh3
 jv3
-}
-(jh4, jv4) = JR.set_static($h, "NullClip", "NULL_CONTROL", ja4_2)
-$h = jh4
-jv4
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -139,9 +134,9 @@ return ($h, JZ(Bool.False))
     jm_NullClip_getFormat_0 = |jh0, this, jargs| {
 var $h = jh0
 jrN81109 = {
-(jh5, jv5) = JR.get_static($h, "NullAudioFormat", "NULL_AUDIO_FORMAT")
-$h = jh5
-jv5
+(jh4, jv4) = JR.get_static($h, "NullAudioFormat", "NULL_AUDIO_FORMAT")
+$h = jh4
+jv4
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -189,18 +184,18 @@ return ($h, JR.as_f(JF(0.0)))
     jm_NullClip_getLineInfo_0 = |jh0, this, jargs| {
 var $h = jh0
 jrN81440 = {
-ja8_1 = [{
-(jh6, jv6) = JR.call_inherited($h, this, "NullClip", "getClass_0", [])
+ja7_1 = [{
+(jh5, jv5) = JR.call_inherited($h, this, "NullClip", "getClass_0", [])
+$h = jh5
+jv5
+}, {
+(jh6, jv6) = JR.get_static($h, "NullAudioFormat", "NULL_AUDIO_FORMAT")
 $h = jh6
 jv6
-}, {
-(jh7, jv7) = JR.get_static($h, "NullAudioFormat", "NULL_AUDIO_FORMAT")
+}]
+(jh7, jv7) = JR.new($h, "DataLine_Info", ja7_1)
 $h = jh7
 jv7
-}]
-(jh8, jv8) = JR.new($h, "DataLine_Info", ja8_1)
-$h = jh8
-jv8
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -230,9 +225,9 @@ return ($h, JZ(Bool.False))
     jm_NullClip_getControls_0 = |jh0, this, jargs| {
 var $h = jh0
 jrN81647 = {
-(jh9, jv9) = JR.new_array($h, "L", 1, [JI(0)])
-$h = jh9
-jv9
+(jh8, jv8) = JR.new_array($h, "L", 1, [JI(0)])
+$h = jh8
+jv8
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -252,9 +247,9 @@ return ($h, JZ(Bool.False))
 var $h = jh0
 var $l_control = JR.arg(jargs, 0)
 jrN81785 = {
-(jh10, jv10) = JR.get_static($h, "NullClip", "NULL_CONTROL")
-$h = jh10
-jv10
+(jh9, jv9) = JR.get_static($h, "NullClip", "NULL_CONTROL")
+$h = jh9
+jv9
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -280,17 +275,17 @@ var $l_listener = JR.arg(jargs, 0)
     jinit_NullClip_0 = |jh0, this, _jargs| {
 var $h = jh0
 _ = {
-(jh11, jv11) = JR.super_init($h, "Object", this, [])
-$h = jh11
-jv11
+(jh10, jv10) = JR.super_init($h, "Object", this, [])
+$h = jh10
+jv10
 }
 if JR.pend($h) {
 return ($h, this)
 }
 _ = {
-(jh12, jv12) = jf_NullClip($h, this)
-$h = jh12
-jv12
+(jh11, jv11) = jf_NullClip($h, this)
+$h = jh11
+jv11
 }
 ($h, this)
     }

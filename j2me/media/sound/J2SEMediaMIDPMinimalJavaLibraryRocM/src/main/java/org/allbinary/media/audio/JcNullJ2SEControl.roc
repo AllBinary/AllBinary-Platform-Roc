@@ -23,7 +23,7 @@ var $h = jh0
 var $h = jh0
 var $l_type = JR.arg(jargs, 0)
 _ = {
-(jh1, jv1) = JR.super_init($h, "Control", this, [$l_type])
+(jh1, jv1) = JR.super_init($h, "SampledControl", this, [$l_type])
 $h = jh1
 jv1
 }
@@ -46,7 +46,7 @@ return ($h, this)
         JR.class_def({
             name: "NullJ2SEControl",
             java: "org.allbinary.media.audio.NullJ2SEControl",
-            sup: "Control",
+            sup: "SampledControl",
             ifaces: [],
             iface: Bool.False,
             fields: [],
