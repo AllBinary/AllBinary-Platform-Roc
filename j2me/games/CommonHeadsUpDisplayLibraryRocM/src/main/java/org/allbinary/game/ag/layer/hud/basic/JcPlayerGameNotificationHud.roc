@@ -262,9 +262,9 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN74175, jxN74175) = JR.take_exc($h)
-$h = jhN74175
-var $l_e = jxN74175
+(jhN72199, jxN72199) = JR.take_exc($h)
+$h = jhN72199
+var $l_e = jxN72199
 var $l_logUtil = {
 (jh37, jv37) = JR.call_static($h, "LogUtil", "getInstance_0", [])
 $h = jh37
@@ -350,7 +350,7 @@ jv47
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN74549 = {
+jrN72573 = {
 (jh48, jv48) = JR.get_field($h, this, "point")
 $h = jh48
 jv48
@@ -358,7 +358,7 @@ jv48
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN74549)
+return ($h, jrN72573)
     }
 
     jm_PlayerGameNotificationHud_add_4 : Heap, JV, List(JV) -> (Heap, JV)
@@ -368,7 +368,7 @@ var $l_string = JR.arg(jargs, 0)
 var $l_seconds = JR.arg(jargs, 1)
 var $l_basicColor = JR.arg(jargs, 2)
 var $l_permanent = JR.arg(jargs, 3)
-jcN74634 = {
+jcN72658 = {
 (jh49, jv49) = JR.call($h, $l_permanent, "booleanValue_0", [])
 $h = jh49
 jv49
@@ -376,8 +376,8 @@ jv49
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74634) {
-jcN74719 = JR.ne({
+if JR.truth(jcN72658) {
+jcN72743 = JR.ne({
 (jh50, jv50) = JR.get_field($h, this, "lastString")
 $h = jh50
 jv50
@@ -385,7 +385,7 @@ jv50
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN74719) {
+if JR.truth(jcN72743) {
 _ = {
 (jh51, jv51) = JR.set_field($h, this, "lastString", $l_string)
 $h = jh51
@@ -499,7 +499,7 @@ return ($h, JNull)
     jm_PlayerGameNotificationHud_processTick_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_PlayerGameNotificationHud_processTick_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN75128 = {
+jcN73152 = {
 ja72_0 = {
 (jh69, jv69) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh69
@@ -522,7 +522,7 @@ jv72
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75128) {
+if JR.truth(jcN73152) {
 var $l_gameAdState = {
 ja74_0 = {
 (jh73, jv73) = JR.call_static($h, "GameAdStateFactory", "getInstance_0", [])
@@ -536,7 +536,7 @@ jv74
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN75235 = {
+jcN73259 = {
 ja76_0 = $l_gameAdState
 ja76_2 = [{
 (jh75, jv75) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "getLocation_0", [])
@@ -550,7 +550,7 @@ jv76
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75235) {
+if JR.truth(jcN73259) {
 _ = {
 (jh77, jv77) = JR.set_inherited($h, this, "PlayerGameNotificationHud", "offsetY", JI(-54))
 $h = jh77
@@ -569,7 +569,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jcN75340 = JR.gt({
+jcN73364 = JR.gt({
 ja80_0 = {
 (jh79, jv79) = JR.get_field($h, this, "gameNotification")
 $h = jh79
@@ -582,7 +582,7 @@ jv80
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75340) {
+if JR.truth(jcN73364) {
 _ = {
 (jh81, jv81) = JR.call($h, this, "setAndRemove_0", [])
 $h = jh81
@@ -592,7 +592,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
-jcN75371 = JR.gt({
+jcN73395 = JR.gt({
 ja83_0 = {
 (jh82, jv82) = JR.get_field($h, this, "permanentGameNotification")
 $h = jh82
@@ -605,7 +605,7 @@ jv83
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN75371) {
+if JR.truth(jcN73395) {
 _ = {
 (jh84, jv84) = JR.call($h, this, "setNextUnremoveable_0", [])
 $h = jh84
@@ -673,6 +673,19 @@ jv92
 if JR.pend($h) {
 return ($h, JNull)
 }
+_ = {
+ja94_3 = {
+(jh93, jv93) = JR.get_inherited($h, this, "PlayerGameNotificationHud", "updateMyFontProcessor")
+$h = jh93
+jv93
+}
+(jh94, jv94) = JR.set_inherited($h, this, "PlayerGameNotificationHud", "myFontProcessor", ja94_3)
+$h = jh94
+jv94
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
 ($h, JNull)
     }
 
@@ -680,85 +693,85 @@ return ($h, JNull)
     jm_PlayerGameNotificationHud_setAndRemoveProcess_0 = |jh0, this, jargs| {
 var $h = jh0
 _ = {
-ja96_3 = [JR.shr((JR.sub({
-ja94_0 = {
-(jh93, jv93) = JR.get_field($h, this, "displayInfo_PlayerGameNotificationHud")
-$h = jh93
-jv93
-}
-(jh94, jv94) = JR.call($h, ja94_0, "getLastWidth_0", [])
-$h = jh94
-jv94
-}, {
-(jh95, jv95) = JR.get_field($h, this, "width")
+ja98_3 = [JR.shr((JR.sub({
+ja96_0 = {
+(jh95, jv95) = JR.get_field($h, this, "displayInfo_PlayerGameNotificationHud")
 $h = jh95
 jv95
-})), JI(1))]
-(jh96, jv96) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "setX_1", ja96_3)
+}
+(jh96, jv96) = JR.call($h, ja96_0, "getLastWidth_0", [])
 $h = jh96
 jv96
+}, {
+(jh97, jv97) = JR.get_field($h, this, "width")
+$h = jh97
+jv97
+})), JI(1))]
+(jh98, jv98) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "setX_1", ja98_3)
+$h = jh98
+jv98
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-ja99_0 = {
-(jh97, jv97) = JR.get_field($h, this, "point")
-$h = jh97
-jv97
-}
-ja99_2 = [{
-(jh98, jv98) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "getX_0", [])
-$h = jh98
-jv98
-}]
-(jh99, jv99) = JR.call($h, ja99_0, "setX_1", ja99_2)
+ja101_0 = {
+(jh99, jv99) = JR.get_field($h, this, "point")
 $h = jh99
 jv99
 }
+ja101_2 = [{
+(jh100, jv100) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "getX_0", [])
+$h = jh100
+jv100
+}]
+(jh101, jv101) = JR.call($h, ja101_0, "setX_1", ja101_2)
+$h = jh101
+jv101
+}
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-ja102_0 = {
-(jh100, jv100) = JR.get_field($h, this, "point")
-$h = jh100
-jv100
-}
-ja102_2 = [{
-(jh101, jv101) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "getY_0", [])
-$h = jh101
-jv101
-}]
-(jh102, jv102) = JR.call($h, ja102_0, "setY_1", ja102_2)
+ja104_0 = {
+(jh102, jv102) = JR.get_field($h, this, "point")
 $h = jh102
 jv102
+}
+ja104_2 = [{
+(jh103, jv103) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "getY_0", [])
+$h = jh103
+jv103
+}]
+(jh104, jv104) = JR.call($h, ja104_0, "setY_1", ja104_2)
+$h = jh104
+jv104
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 var $l_time = {
-ja105_0 = {
-ja104_0 = {
-(jh103, jv103) = JR.get_field($h, this, "gameNotification")
-$h = jh103
-jv103
-}
-(jh104, jv104) = JR.get_field($h, ja104_0, "timeList")
-$h = jh104
-jv104
-}
-(jh105, jv105) = JR.call($h, ja105_0, "removeAt_1", [JI(0)])
+ja107_0 = {
+ja106_0 = {
+(jh105, jv105) = JR.get_field($h, this, "gameNotification")
 $h = jh105
 jv105
+}
+(jh106, jv106) = JR.get_field($h, ja106_0, "timeList")
+$h = jh106
+jv106
+}
+(jh107, jv107) = JR.call($h, ja107_0, "removeAt_1", [JI(0)])
+$h = jh107
+jv107
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 var $l_iTime = JR.as_i(JR.mul({
-(jh106, jv106) = JR.call($h, $l_time, "intValue_0", [])
-$h = jh106
-jv106
+(jh108, jv108) = JR.call($h, $l_time, "intValue_0", [])
+$h = jh108
+jv108
 }, JI(1000)))
 if JR.pend($h) {
 return ($h, JNull)
@@ -767,37 +780,37 @@ if JR.truth(JR.eq($l_iTime, JI(0))) {
 $l_iTime = JR.as_i(JI(500))
 }
 _ = {
-ja108_0 = {
-(jh107, jv107) = JR.get_field($h, this, "timeDelayHelper")
-$h = jh107
-jv107
+ja110_0 = {
+(jh109, jv109) = JR.get_field($h, this, "timeDelayHelper")
+$h = jh109
+jv109
 }
-(jh108, jv108) = JR.set_field($h, ja108_0, "delay", JR.as_i($l_iTime))
-$h = jh108
-jv108
+(jh110, jv110) = JR.set_field($h, ja110_0, "delay", JR.as_i($l_iTime))
+$h = jh110
+jv110
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-ja112_3 = [{
-ja111_0 = {
-ja110_0 = {
-(jh109, jv109) = JR.get_field($h, this, "gameNotification")
-$h = jh109
-jv109
-}
-(jh110, jv110) = JR.get_field($h, ja110_0, "colorList")
-$h = jh110
-jv110
-}
-(jh111, jv111) = JR.call($h, ja111_0, "removeAt_1", [JI(0)])
+ja114_3 = [{
+ja113_0 = {
+ja112_0 = {
+(jh111, jv111) = JR.get_field($h, this, "gameNotification")
 $h = jh111
 jv111
-}]
-(jh112, jv112) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "setBasicColorP_1", ja112_3)
+}
+(jh112, jv112) = JR.get_field($h, ja112_0, "colorList")
 $h = jh112
 jv112
+}
+(jh113, jv113) = JR.call($h, ja113_0, "removeAt_1", [JI(0)])
+$h = jh113
+jv113
+}]
+(jh114, jv114) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "setBasicColorP_1", ja114_3)
+$h = jh114
+jv114
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -809,55 +822,68 @@ return ($h, JNull)
     jm_PlayerGameNotificationHud_setNextUnremoveable_0 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i({
-ja114_0 = {
-(jh113, jv113) = JR.get_field($h, this, "circularIndexUtil")
-$h = jh113
-jv113
+ja116_0 = {
+(jh115, jv115) = JR.get_field($h, this, "circularIndexUtil")
+$h = jh115
+jv115
 }
-(jh114, jv114) = JR.call($h, ja114_0, "getIndex_0", [])
-$h = jh114
-jv114
+(jh116, jv116) = JR.call($h, ja116_0, "getIndex_0", [])
+$h = jh116
+jv116
 })
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-ja119_2 = {
+ja121_2 = {
+ja120_0 = {
+ja119_0 = {
 ja118_0 = {
-ja117_0 = {
-ja116_0 = {
-(jh115, jv115) = JR.get_field($h, this, "permanentGameNotification")
-$h = jh115
-jv115
-}
-(jh116, jv116) = JR.get_field($h, ja116_0, "stringList")
-$h = jh116
-jv116
-}
-(jh117, jv117) = JR.get_field($h, ja117_0, "objectArray")
+(jh117, jv117) = JR.get_field($h, this, "permanentGameNotification")
 $h = jh117
 jv117
 }
-(jh118, jv118) = JR.aget($h, ja118_0, $l_index)
+(jh118, jv118) = JR.get_field($h, ja118_0, "stringList")
 $h = jh118
 jv118
 }
-(jh119, jv119) = JR.set_field($h, this, "string", ja119_2)
+(jh119, jv119) = JR.get_field($h, ja119_0, "objectArray")
 $h = jh119
 jv119
+}
+(jh120, jv120) = JR.aget($h, ja120_0, $l_index)
+$h = jh120
+jv120
+}
+(jh121, jv121) = JR.set_field($h, this, "string", ja121_2)
+$h = jh121
+jv121
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-ja121_2 = {
-(jh120, jv120) = JR.get_field($h, this, "nextUnremoveableProcessor")
-$h = jh120
-jv120
+ja123_2 = {
+(jh122, jv122) = JR.get_field($h, this, "nextUnremoveableProcessor")
+$h = jh122
+jv122
 }
-(jh121, jv121) = JR.set_field($h, this, "processor", ja121_2)
-$h = jh121
-jv121
+(jh123, jv123) = JR.set_field($h, this, "processor", ja123_2)
+$h = jh123
+jv123
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+ja125_3 = {
+(jh124, jv124) = JR.get_inherited($h, this, "PlayerGameNotificationHud", "updateMyFontProcessor")
+$h = jh124
+jv124
+}
+(jh125, jv125) = JR.set_inherited($h, this, "PlayerGameNotificationHud", "myFontProcessor", ja125_3)
+$h = jh125
+jv125
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -869,154 +895,154 @@ return ($h, JNull)
     jm_PlayerGameNotificationHud_setNextUnremoveableProcess_0 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i({
-ja123_0 = {
-(jh122, jv122) = JR.get_field($h, this, "circularIndexUtil")
-$h = jh122
-jv122
+ja127_0 = {
+(jh126, jv126) = JR.get_field($h, this, "circularIndexUtil")
+$h = jh126
+jv126
 }
-(jh123, jv123) = JR.call($h, ja123_0, "getIndex_0", [])
-$h = jh123
-jv123
+(jh127, jv127) = JR.call($h, ja127_0, "getIndex_0", [])
+$h = jh127
+jv127
 })
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-ja127_3 = [JR.shr((JR.sub({
-ja125_0 = {
-(jh124, jv124) = JR.get_field($h, this, "displayInfo_PlayerGameNotificationHud")
-$h = jh124
-jv124
-}
-(jh125, jv125) = JR.call($h, ja125_0, "getLastWidth_0", [])
-$h = jh125
-jv125
-}, {
-(jh126, jv126) = JR.get_field($h, this, "width")
-$h = jh126
-jv126
-})), JI(1))]
-(jh127, jv127) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "setX_1", ja127_3)
-$h = jh127
-jv127
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-_ = {
-ja130_0 = {
-(jh128, jv128) = JR.get_field($h, this, "point")
+ja131_3 = [JR.shr((JR.sub({
+ja129_0 = {
+(jh128, jv128) = JR.get_field($h, this, "displayInfo_PlayerGameNotificationHud")
 $h = jh128
 jv128
 }
-ja130_2 = [{
-(jh129, jv129) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "getX_0", [])
+(jh129, jv129) = JR.call($h, ja129_0, "getLastWidth_0", [])
 $h = jh129
 jv129
-}]
-(jh130, jv130) = JR.call($h, ja130_0, "setX_1", ja130_2)
+}, {
+(jh130, jv130) = JR.get_field($h, this, "width")
 $h = jh130
 jv130
+})), JI(1))]
+(jh131, jv131) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "setX_1", ja131_3)
+$h = jh131
+jv131
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-ja133_0 = {
-(jh131, jv131) = JR.get_field($h, this, "point")
-$h = jh131
-jv131
-}
-ja133_2 = [{
-(jh132, jv132) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "getY_0", [])
+ja134_0 = {
+(jh132, jv132) = JR.get_field($h, this, "point")
 $h = jh132
 jv132
-}]
-(jh133, jv133) = JR.call($h, ja133_0, "setY_1", ja133_2)
+}
+ja134_2 = [{
+(jh133, jv133) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "getX_0", [])
 $h = jh133
 jv133
+}]
+(jh134, jv134) = JR.call($h, ja134_0, "setX_1", ja134_2)
+$h = jh134
+jv134
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-var $l_time = {
+_ = {
 ja137_0 = {
-ja136_0 = {
-ja135_0 = {
-(jh134, jv134) = JR.get_field($h, this, "permanentGameNotification")
-$h = jh134
-jv134
-}
-(jh135, jv135) = JR.get_field($h, ja135_0, "timeList")
+(jh135, jv135) = JR.get_field($h, this, "point")
 $h = jh135
 jv135
 }
-(jh136, jv136) = JR.get_field($h, ja136_0, "objectArray")
+ja137_2 = [{
+(jh136, jv136) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "getY_0", [])
 $h = jh136
 jv136
-}
-(jh137, jv137) = JR.aget($h, ja137_0, $l_index)
+}]
+(jh137, jv137) = JR.call($h, ja137_0, "setY_1", ja137_2)
 $h = jh137
 jv137
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-_ = {
+var $l_time = {
+ja141_0 = {
 ja140_0 = {
-(jh138, jv138) = JR.get_field($h, this, "timeDelayHelper")
+ja139_0 = {
+(jh138, jv138) = JR.get_field($h, this, "permanentGameNotification")
 $h = jh138
 jv138
 }
-ja140_2 = JR.as_i(JR.mul({
-(jh139, jv139) = JR.call($h, $l_time, "intValue_0", [])
+(jh139, jv139) = JR.get_field($h, ja139_0, "timeList")
 $h = jh139
 jv139
-}, JI(1000)))
-(jh140, jv140) = JR.set_field($h, ja140_0, "delay", ja140_2)
+}
+(jh140, jv140) = JR.get_field($h, ja140_0, "objectArray")
 $h = jh140
 jv140
 }
-if JR.pend($h) {
-return ($h, JNull)
-}
-_ = {
-ja145_3 = [{
-ja144_0 = {
-ja143_0 = {
-ja142_0 = {
-(jh141, jv141) = JR.get_field($h, this, "permanentGameNotification")
+(jh141, jv141) = JR.aget($h, ja141_0, $l_index)
 $h = jh141
 jv141
 }
-(jh142, jv142) = JR.get_field($h, ja142_0, "colorList")
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+ja144_0 = {
+(jh142, jv142) = JR.get_field($h, this, "timeDelayHelper")
 $h = jh142
 jv142
 }
-(jh143, jv143) = JR.get_field($h, ja143_0, "objectArray")
+ja144_2 = JR.as_i(JR.mul({
+(jh143, jv143) = JR.call($h, $l_time, "intValue_0", [])
 $h = jh143
 jv143
-}
-(jh144, jv144) = JR.aget($h, ja144_0, $l_index)
+}, JI(1000)))
+(jh144, jv144) = JR.set_field($h, ja144_0, "delay", ja144_2)
 $h = jh144
 jv144
-}]
-(jh145, jv145) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "setBasicColorP_1", ja145_3)
-$h = jh145
-jv145
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
+ja149_3 = [{
+ja148_0 = {
 ja147_0 = {
-(jh146, jv146) = JR.get_field($h, this, "circularIndexUtil")
+ja146_0 = {
+(jh145, jv145) = JR.get_field($h, this, "permanentGameNotification")
+$h = jh145
+jv145
+}
+(jh146, jv146) = JR.get_field($h, ja146_0, "colorList")
 $h = jh146
 jv146
 }
-(jh147, jv147) = JR.call($h, ja147_0, "next_0", [])
+(jh147, jv147) = JR.get_field($h, ja147_0, "objectArray")
 $h = jh147
 jv147
+}
+(jh148, jv148) = JR.aget($h, ja148_0, $l_index)
+$h = jh148
+jv148
+}]
+(jh149, jv149) = JR.call_inherited($h, this, "PlayerGameNotificationHud", "setBasicColorP_1", ja149_3)
+$h = jh149
+jv149
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+ja151_0 = {
+(jh150, jv150) = JR.get_field($h, this, "circularIndexUtil")
+$h = jh150
+jv150
+}
+(jh151, jv151) = JR.call($h, ja151_0, "next_0", [])
+$h = jh151
+jv151
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -1028,27 +1054,27 @@ return ($h, JNull)
     jm_PlayerGameNotificationHud_clear_0 = |jh0, this, jargs| {
 var $h = jh0
 _ = {
-ja149_0 = {
-(jh148, jv148) = JR.get_field($h, this, "gameNotification")
-$h = jh148
-jv148
+ja153_0 = {
+(jh152, jv152) = JR.get_field($h, this, "gameNotification")
+$h = jh152
+jv152
 }
-(jh149, jv149) = JR.call($h, ja149_0, "clear_0", [])
-$h = jh149
-jv149
+(jh153, jv153) = JR.call($h, ja153_0, "clear_0", [])
+$h = jh153
+jv153
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-ja151_0 = {
-(jh150, jv150) = JR.get_field($h, this, "permanentGameNotification")
-$h = jh150
-jv150
+ja155_0 = {
+(jh154, jv154) = JR.get_field($h, this, "permanentGameNotification")
+$h = jh154
+jv154
 }
-(jh151, jv151) = JR.call($h, ja151_0, "clear_0", [])
-$h = jh151
-jv151
+(jh155, jv155) = JR.call($h, ja155_0, "clear_0", [])
+$h = jh155
+jv155
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -1061,27 +1087,27 @@ return ($h, JNull)
 var $h = jh0
 var $l_graphics = JR.arg(jargs, 0)
 _ = {
-ja153_0 = {
-(jh152, jv152) = JR.get_inherited($h, this, "PlayerGameNotificationHud", "myFontProcessor")
-$h = jh152
-jv152
+ja157_0 = {
+(jh156, jv156) = JR.get_inherited($h, this, "PlayerGameNotificationHud", "myFontProcessor")
+$h = jh156
+jv156
 }
-(jh153, jv153) = JR.call($h, ja153_0, "process_1", [$l_graphics])
-$h = jh153
-jv153
+(jh157, jv157) = JR.call($h, ja157_0, "process_1", [$l_graphics])
+$h = jh157
+jv157
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-ja155_3 = [$l_graphics, {
-(jh154, jv154) = JR.get_field($h, this, "string")
-$h = jh154
-jv154
+ja159_3 = [$l_graphics, {
+(jh158, jv158) = JR.get_field($h, this, "string")
+$h = jh158
+jv158
 }]
-(jh155, jv155) = JR.call_super($h, "GameNotificationHud", this, "paintString_2", ja155_3)
-$h = jh155
-jv155
+(jh159, jv159) = JR.call_super($h, "GameNotificationHud", this, "paintString_2", ja159_3)
+$h = jh159
+jv159
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -1097,36 +1123,7 @@ var $l_direction = JR.as_i(JR.arg(jargs, 1))
 var $l_bufferZone = JR.as_i(JR.arg(jargs, 2))
 var $l_basicColor = JR.arg(jargs, 3)
 _ = {
-(jh156, jv156) = JR.super_init($h, "GameNotificationHud", this, [$l_location, $l_direction, $l_bufferZone, $l_basicColor])
-$h = jh156
-jv156
-}
-if JR.pend($h) {
-return ($h, this)
-}
-_ = {
-(jh157, jv157) = jf_PlayerGameNotificationHud($h, this)
-$h = jh157
-jv157
-}
-if JR.pend($h) {
-return ($h, this)
-}
-_ = {
-ja159_2 = {
-(jh158, jv158) = JR.call_static($h, "CircularIndexUtil", "createInstance_1", [JI(0)])
-$h = jh158
-jv158
-}
-(jh159, jv159) = JR.set_field($h, this, "circularIndexUtil", ja159_2)
-$h = jh159
-jv159
-}
-if JR.pend($h) {
-return ($h, this)
-}
-var $l_gameNotificationEventHandler = {
-(jh160, jv160) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
+(jh160, jv160) = JR.super_init($h, "GameNotificationHud", this, [$l_location, $l_direction, $l_bufferZone, $l_basicColor])
 $h = jh160
 jv160
 }
@@ -1134,7 +1131,7 @@ if JR.pend($h) {
 return ($h, this)
 }
 _ = {
-(jh161, jv161) = JR.call($h, $l_gameNotificationEventHandler, "removeAllListeners_0", [])
+(jh161, jv161) = jf_PlayerGameNotificationHud($h, this)
 $h = jh161
 jv161
 }
@@ -1142,9 +1139,38 @@ if JR.pend($h) {
 return ($h, this)
 }
 _ = {
-(jh162, jv162) = JR.call($h, $l_gameNotificationEventHandler, "addListenerInterface_1", [this])
+ja163_2 = {
+(jh162, jv162) = JR.call_static($h, "CircularIndexUtil", "createInstance_1", [JI(0)])
 $h = jh162
 jv162
+}
+(jh163, jv163) = JR.set_field($h, this, "circularIndexUtil", ja163_2)
+$h = jh163
+jv163
+}
+if JR.pend($h) {
+return ($h, this)
+}
+var $l_gameNotificationEventHandler = {
+(jh164, jv164) = JR.call_static($h, "GameNotificationEventHandler", "getInstance_0", [])
+$h = jh164
+jv164
+}
+if JR.pend($h) {
+return ($h, this)
+}
+_ = {
+(jh165, jv165) = JR.call($h, $l_gameNotificationEventHandler, "removeAllListeners_0", [])
+$h = jh165
+jv165
+}
+if JR.pend($h) {
+return ($h, this)
+}
+_ = {
+(jh166, jv166) = JR.call($h, $l_gameNotificationEventHandler, "addListenerInterface_1", [this])
+$h = jh166
+jv166
 }
 if JR.pend($h) {
 return ($h, this)

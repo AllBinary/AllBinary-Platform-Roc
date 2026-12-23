@@ -115,7 +115,7 @@ return ($h, JNull)
     jm_AllBinaryMidlet_getNullInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryMidlet_getNullInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jcN86759 = JR.eq({
+jcN84261 = JR.eq({
 (jh15, jv15) = JR.get_static($h, "AllBinaryMidlet", "NULL_ALLBINARY_MIDLET")
 $h = jh15
 jv15
@@ -132,7 +132,7 @@ jv17
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN86759) {
+if JR.truth(jcN84261) {
 _ = {
 ja19_2 = {
 (jh18, jv18) = JR.new($h, "AllBinaryMidlet", [])
@@ -147,7 +147,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 }
-jrN86852 = {
+jrN84354 = {
 (jh20, jv20) = JR.get_static($h, "AllBinaryMidlet", "NULL_ALLBINARY_MIDLET")
 $h = jh20
 jv20
@@ -155,7 +155,7 @@ jv20
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN86852)
+return ($h, jrN84354)
     }
 
     jm_AllBinaryMidlet_setDisplay_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -175,7 +175,7 @@ jv22
 if JR.pend($h) {
 return ($h, JNull)
 }
-jcN87394 = JR.ne($l_newDisplay, {
+jcN84896 = JR.ne($l_newDisplay, {
 (jh23, jv23) = JR.get_static($h, "NullCanvas", "NULL_CANVAS")
 $h = jh23
 jv23
@@ -183,7 +183,7 @@ jv23
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN87394) {
+if JR.truth(jcN84896) {
 $l_title = {
 (jh24, jv24) = JR.call($h, $l_newDisplay, "getTitle_0", [])
 $h = jh24
@@ -192,86 +192,101 @@ jv24
 if JR.pend($h) {
 return ($h, JNull)
 }
-_ = {
-ja37_0 = {
-(jh25, jv25) = JR.get_field($h, this, "logUtil")
+if JR.truth(JR.eq($l_title, JNull)) {
+$l_title = {
+ja26_0 = {
+(jh25, jv25) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh25
 jv25
 }
-ja37_2 = [{
-ja35_0 = {
-ja34_0 = {
-ja31_0 = {
-ja29_0 = {
-ja28_0 = {
-(jh26, jv26) = JR.new($h, "StringMaker", [])
+(jh26, jv26) = JR.get_field($h, ja26_0, "EMPTY_STRING")
 $h = jh26
 jv26
 }
-ja28_2 = [{
-(jh27, jv27) = JR.get_field($h, this, "SETTING_")
+if JR.pend($h) {
+return ($h, JNull)
+}
+}
+_ = {
+ja39_0 = {
+(jh27, jv27) = JR.get_field($h, this, "logUtil")
 $h = jh27
 jv27
-}]
-(jh28, jv28) = JR.call($h, ja28_0, "append_1", ja28_2)
+}
+ja39_2 = [{
+ja37_0 = {
+ja36_0 = {
+ja33_0 = {
+ja31_0 = {
+ja30_0 = {
+(jh28, jv28) = JR.new($h, "StringMaker", [])
 $h = jh28
 jv28
 }
-(jh29, jv29) = JR.call($h, ja29_0, "append_1", [$l_title])
+ja30_2 = [{
+(jh29, jv29) = JR.get_field($h, this, "SETTING_")
 $h = jh29
 jv29
-}
-ja31_2 = [{
-(jh30, jv30) = JR.get_field($h, this, "_DISPLAY_")
+}]
+(jh30, jv30) = JR.call($h, ja30_0, "append_1", ja30_2)
 $h = jh30
 jv30
-}]
-(jh31, jv31) = JR.call($h, ja31_0, "append_1", ja31_2)
+}
+(jh31, jv31) = JR.call($h, ja31_0, "append_1", [$l_title])
 $h = jh31
 jv31
 }
-ja34_2 = [{
-ja33_0 = {
-(jh32, jv32) = JR.call_static($h, "StringUtil", "getInstance_0", [])
+ja33_2 = [{
+(jh32, jv32) = JR.get_field($h, this, "_DISPLAY_")
 $h = jh32
 jv32
-}
-(jh33, jv33) = JR.call($h, ja33_0, "toString_1", [$l_newDisplay])
+}]
+(jh33, jv33) = JR.call($h, ja33_0, "append_1", ja33_2)
 $h = jh33
 jv33
-}]
-(jh34, jv34) = JR.call($h, ja34_0, "append_1", ja34_2)
+}
+ja36_2 = [{
+ja35_0 = {
+(jh34, jv34) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh34
 jv34
 }
-(jh35, jv35) = JR.call($h, ja35_0, "toString_0", [])
+(jh35, jv35) = JR.call($h, ja35_0, "toString_1", [$l_newDisplay])
 $h = jh35
 jv35
-}, this, {
-(jh36, jv36) = JR.get_field($h, this, "SET_DISPLAY")
+}]
+(jh36, jv36) = JR.call($h, ja36_0, "append_1", ja36_2)
 $h = jh36
 jv36
-}]
-(jh37, jv37) = JR.call($h, ja37_0, "putF_3", ja37_2)
+}
+(jh37, jv37) = JR.call($h, ja37_0, "toString_0", [])
 $h = jh37
 jv37
+}, this, {
+(jh38, jv38) = JR.get_field($h, this, "SET_DISPLAY")
+$h = jh38
+jv38
+}]
+(jh39, jv39) = JR.call($h, ja39_0, "putF_3", ja39_2)
+$h = jh39
+jv39
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 }
 var $l_display = {
-(jh38, jv38) = JR.call($h, this, "getDisplay_0", [])
-$h = jh38
-jv38
+(jh40, jv40) = JR.call($h, this, "getDisplay_0", [])
+$h = jh40
+jv40
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh39, jv39) = JR.call($h, $l_display, "setCurrent_1", [$l_newDisplay])
-$h = jh39
-jv39
+(jh41, jv41) = JR.call($h, $l_display, "setCurrent_1", [$l_newDisplay])
+$h = jh41
+jv41
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -282,34 +297,34 @@ return ($h, JNull)
     jm_AllBinaryMidlet_getDisplay_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryMidlet_getDisplay_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN87768 = {
-(jh40, jv40) = JR.call_static($h, "Display", "getDisplay_1", [this])
-$h = jh40
-jv40
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-return ($h, jrN87768)
-    }
-
-    jm_AllBinaryMidlet_getCurrentDisplayable_0 : Heap, JV, List(JV) -> (Heap, JV)
-    jm_AllBinaryMidlet_getCurrentDisplayable_0 = |jh0, this, jargs| {
-var $h = jh0
-jrN87824 = {
-ja42_0 = {
-(jh41, jv41) = JR.call_static($h, "Display", "getDisplay_1", [this])
-$h = jh41
-jv41
-}
-(jh42, jv42) = JR.call($h, ja42_0, "getCurrent_0", [])
+jrN85338 = {
+(jh42, jv42) = JR.call_static($h, "Display", "getDisplay_1", [this])
 $h = jh42
 jv42
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN87824)
+return ($h, jrN85338)
+    }
+
+    jm_AllBinaryMidlet_getCurrentDisplayable_0 : Heap, JV, List(JV) -> (Heap, JV)
+    jm_AllBinaryMidlet_getCurrentDisplayable_0 = |jh0, this, jargs| {
+var $h = jh0
+jrN85394 = {
+ja44_0 = {
+(jh43, jv43) = JR.call_static($h, "Display", "getDisplay_1", [this])
+$h = jh43
+jv43
+}
+(jh44, jv44) = JR.call($h, ja44_0, "getCurrent_0", [])
+$h = jh44
+jv44
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN85394)
     }
 
     jm_AllBinaryMidlet_setDestroyed_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -317,9 +332,9 @@ return ($h, jrN87824)
 var $h = jh0
 var $l_destroyed = JR.arg(jargs, 0)
 _ = {
-(jh43, jv43) = JR.set_field($h, this, "midletDestroyed", $l_destroyed)
-$h = jh43
-jv43
+(jh45, jv45) = JR.set_field($h, this, "midletDestroyed", $l_destroyed)
+$h = jh45
+jv45
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -330,34 +345,34 @@ return ($h, JNull)
     jm_AllBinaryMidlet_isDestroyed_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryMidlet_isDestroyed_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN87957 = {
-(jh44, jv44) = JR.get_field($h, this, "midletDestroyed")
-$h = jh44
-jv44
+jrN85527 = {
+(jh46, jv46) = JR.get_field($h, this, "midletDestroyed")
+$h = jh46
+jv46
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN87957)
+return ($h, jrN85527)
     }
 
     jm_AllBinaryMidlet_startApp_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryMidlet_startApp_0 = |jh0, this, jargs| {
 var $h = jh0
 _ = {
-ja47_2 = [{
-ja46_0 = {
-(jh45, jv45) = JR.call_static($h, "EventStrings", "getInstance_0", [])
-$h = jh45
-jv45
-}
-(jh46, jv46) = JR.get_field($h, ja46_0, "PERFORMANCE_MESSAGE")
-$h = jh46
-jv46
-}, this]
-(jh47, jv47) = JR.call_static($h, "ForcedLogUtil", "log_2", ja47_2)
+ja49_2 = [{
+ja48_0 = {
+(jh47, jv47) = JR.call_static($h, "EventStrings", "getInstance_0", [])
 $h = jh47
 jv47
+}
+(jh48, jv48) = JR.get_field($h, ja48_0, "PERFORMANCE_MESSAGE")
+$h = jh48
+jv48
+}, this]
+(jh49, jv49) = JR.call_static($h, "ForcedLogUtil", "log_2", ja49_2)
+$h = jh49
+jv49
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -369,19 +384,19 @@ return ($h, JNull)
     jm_AllBinaryMidlet_pauseApp_0 = |jh0, this, jargs| {
 var $h = jh0
 _ = {
-ja50_2 = [{
-ja49_0 = {
-(jh48, jv48) = JR.call_static($h, "EventStrings", "getInstance_0", [])
-$h = jh48
-jv48
-}
-(jh49, jv49) = JR.get_field($h, ja49_0, "PERFORMANCE_MESSAGE")
-$h = jh49
-jv49
-}, this]
-(jh50, jv50) = JR.call_static($h, "ForcedLogUtil", "log_2", ja50_2)
+ja52_2 = [{
+ja51_0 = {
+(jh50, jv50) = JR.call_static($h, "EventStrings", "getInstance_0", [])
 $h = jh50
 jv50
+}
+(jh51, jv51) = JR.get_field($h, ja51_0, "PERFORMANCE_MESSAGE")
+$h = jh51
+jv51
+}, this]
+(jh52, jv52) = JR.call_static($h, "ForcedLogUtil", "log_2", ja52_2)
+$h = jh52
+jv52
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -405,35 +420,22 @@ var $l_unconditional = JR.arg(jargs, 0)
 var $l_METHOD_NAME = JR.s("AllBinaryMidlet::destroyApp")
 while Bool.True {
 _ = {
-ja54_0 = {
-(jh51, jv51) = JR.get_field($h, this, "logUtil")
-$h = jh51
-jv51
-}
-ja54_2 = [{
-ja53_0 = {
-(jh52, jv52) = JR.get_field($h, this, "commonStrings")
-$h = jh52
-jv52
-}
-(jh53, jv53) = JR.get_field($h, ja53_0, "START")
+ja56_0 = {
+(jh53, jv53) = JR.get_field($h, this, "logUtil")
 $h = jh53
 jv53
-}, this, $l_METHOD_NAME]
-(jh54, jv54) = JR.call($h, ja54_0, "putF_3", ja54_2)
+}
+ja56_2 = [{
+ja55_0 = {
+(jh54, jv54) = JR.get_field($h, this, "commonStrings")
 $h = jh54
 jv54
 }
-if JR.pend($h) {
-break
-}
-_ = {
-ja56_2 = [{
-(jh55, jv55) = JR.call_static($h, "Memory", "getInfo_0", [])
+(jh55, jv55) = JR.get_field($h, ja55_0, "START")
 $h = jh55
 jv55
 }, this, $l_METHOD_NAME]
-(jh56, jv56) = JR.call_static($h, "PreLogUtil", "put_3", ja56_2)
+(jh56, jv56) = JR.call($h, ja56_0, "putF_3", ja56_2)
 $h = jh56
 jv56
 }
@@ -441,9 +443,22 @@ if JR.pend($h) {
 break
 }
 _ = {
-(jh57, jv57) = JR.call($h, this, "setDestroyed_1", [JZ(Bool.True)])
+ja58_2 = [{
+(jh57, jv57) = JR.call_static($h, "Memory", "getInfo_0", [])
 $h = jh57
 jv57
+}, this, $l_METHOD_NAME]
+(jh58, jv58) = JR.call_static($h, "PreLogUtil", "put_3", ja58_2)
+$h = jh58
+jv58
+}
+if JR.pend($h) {
+break
+}
+_ = {
+(jh59, jv59) = JR.call($h, this, "setDestroyed_1", [JZ(Bool.True)])
+$h = jh59
+jv59
 }
 if JR.pend($h) {
 break
@@ -451,28 +466,28 @@ break
 break
 }
 if JR.catches($h, ["Exception"]) {
-(jhN88423, jxN88423) = JR.take_exc($h)
-$h = jhN88423
-var $l_e = jxN88423
+(jhN85993, jxN85993) = JR.take_exc($h)
+$h = jhN85993
+var $l_e = jxN85993
 _ = {
-ja61_0 = {
-(jh58, jv58) = JR.get_field($h, this, "logUtil")
-$h = jh58
-jv58
-}
-ja61_2 = [{
-ja60_0 = {
-(jh59, jv59) = JR.get_field($h, this, "commonStrings")
-$h = jh59
-jv59
-}
-(jh60, jv60) = JR.get_field($h, ja60_0, "EXCEPTION")
+ja63_0 = {
+(jh60, jv60) = JR.get_field($h, this, "logUtil")
 $h = jh60
 jv60
-}, this, $l_METHOD_NAME, $l_e]
-(jh61, jv61) = JR.call($h, ja61_0, "put_4", ja61_2)
+}
+ja63_2 = [{
+ja62_0 = {
+(jh61, jv61) = JR.get_field($h, this, "commonStrings")
 $h = jh61
 jv61
+}
+(jh62, jv62) = JR.get_field($h, ja62_0, "EXCEPTION")
+$h = jh62
+jv62
+}, this, $l_METHOD_NAME, $l_e]
+(jh63, jv63) = JR.call($h, ja63_0, "put_4", ja63_2)
+$h = jh63
+jv63
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -489,62 +504,62 @@ return ($h, JNull)
 var $h = jh0
 var $l_hashtable = JR.arg(jargs, 0)
 _ = {
-ja71_0 = {
-(jh62, jv62) = JR.get_field($h, this, "logUtil")
-$h = jh62
-jv62
-}
-ja71_2 = [{
-ja70_0 = {
-ja69_0 = {
-ja66_0 = {
-(jh63, jv63) = JR.new($h, "StringMaker", [])
-$h = jh63
-jv63
-}
-ja66_2 = [{
-ja65_0 = {
-(jh64, jv64) = JR.call_static($h, "CommonLabels", "getInstance_0", [])
+ja73_0 = {
+(jh64, jv64) = JR.get_field($h, this, "logUtil")
 $h = jh64
 jv64
 }
-(jh65, jv65) = JR.get_field($h, ja65_0, "START_LABEL")
+ja73_2 = [{
+ja72_0 = {
+ja71_0 = {
+ja68_0 = {
+(jh65, jv65) = JR.new($h, "StringMaker", [])
 $h = jh65
 jv65
-}]
-(jh66, jv66) = JR.call($h, ja66_0, "append_1", ja66_2)
+}
+ja68_2 = [{
+ja67_0 = {
+(jh66, jv66) = JR.call_static($h, "CommonLabels", "getInstance_0", [])
 $h = jh66
 jv66
 }
-ja69_2 = [{
-ja68_0 = {
-(jh67, jv67) = JR.call_static($h, "StringUtil", "getInstance_0", [])
+(jh67, jv67) = JR.get_field($h, ja67_0, "START_LABEL")
 $h = jh67
 jv67
-}
-(jh68, jv68) = JR.call($h, ja68_0, "toString_1", [$l_hashtable])
+}]
+(jh68, jv68) = JR.call($h, ja68_0, "append_1", ja68_2)
 $h = jh68
 jv68
-}]
-(jh69, jv69) = JR.call($h, ja69_0, "append_1", ja69_2)
+}
+ja71_2 = [{
+ja70_0 = {
+(jh69, jv69) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh69
 jv69
 }
-(jh70, jv70) = JR.call($h, ja70_0, "toString_0", [])
+(jh70, jv70) = JR.call($h, ja70_0, "toString_1", [$l_hashtable])
 $h = jh70
 jv70
-}, this, JR.s("setStartStateHashtable")]
-(jh71, jv71) = JR.call($h, ja71_0, "putF_3", ja71_2)
+}]
+(jh71, jv71) = JR.call($h, ja71_0, "append_1", ja71_2)
 $h = jh71
 jv71
+}
+(jh72, jv72) = JR.call($h, ja72_0, "toString_0", [])
+$h = jh72
+jv72
+}, this, JR.s("setStartStateHashtable")]
+(jh73, jv73) = JR.call($h, ja73_0, "putF_3", ja73_2)
+$h = jh73
+jv73
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh72, jv72) = JR.set_field($h, this, "hashtable", $l_hashtable)
-$h = jh72
-jv72
+(jh74, jv74) = JR.set_field($h, this, "hashtable", $l_hashtable)
+$h = jh74
+jv74
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -556,114 +571,114 @@ return ($h, JNull)
     jm_AllBinaryMidlet_getStartStateHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
 _ = {
-ja83_0 = {
-(jh73, jv73) = JR.get_field($h, this, "logUtil")
-$h = jh73
-jv73
-}
-ja83_2 = [{
-ja82_0 = {
-ja81_0 = {
-ja77_0 = {
-(jh74, jv74) = JR.new($h, "StringMaker", [])
-$h = jh74
-jv74
-}
-ja77_2 = [{
-ja76_0 = {
-(jh75, jv75) = JR.call_static($h, "CommonLabels", "getInstance_0", [])
+ja85_0 = {
+(jh75, jv75) = JR.get_field($h, this, "logUtil")
 $h = jh75
 jv75
 }
-(jh76, jv76) = JR.get_field($h, ja76_0, "START_LABEL")
+ja85_2 = [{
+ja84_0 = {
+ja83_0 = {
+ja79_0 = {
+(jh76, jv76) = JR.new($h, "StringMaker", [])
 $h = jh76
 jv76
-}]
-(jh77, jv77) = JR.call($h, ja77_0, "append_1", ja77_2)
+}
+ja79_2 = [{
+ja78_0 = {
+(jh77, jv77) = JR.call_static($h, "CommonLabels", "getInstance_0", [])
 $h = jh77
 jv77
 }
-ja81_2 = [{
-ja80_0 = {
-(jh78, jv78) = JR.call_static($h, "StringUtil", "getInstance_0", [])
+(jh78, jv78) = JR.get_field($h, ja78_0, "START_LABEL")
 $h = jh78
 jv78
-}
-ja80_2 = [{
-(jh79, jv79) = JR.get_field($h, this, "hashtable")
+}]
+(jh79, jv79) = JR.call($h, ja79_0, "append_1", ja79_2)
 $h = jh79
 jv79
-}]
-(jh80, jv80) = JR.call($h, ja80_0, "toString_1", ja80_2)
+}
+ja83_2 = [{
+ja82_0 = {
+(jh80, jv80) = JR.call_static($h, "StringUtil", "getInstance_0", [])
 $h = jh80
 jv80
-}]
-(jh81, jv81) = JR.call($h, ja81_0, "append_1", ja81_2)
+}
+ja82_2 = [{
+(jh81, jv81) = JR.get_field($h, this, "hashtable")
 $h = jh81
 jv81
-}
-(jh82, jv82) = JR.call($h, ja82_0, "toString_0", [])
+}]
+(jh82, jv82) = JR.call($h, ja82_0, "toString_1", ja82_2)
 $h = jh82
 jv82
-}, this, JR.s("getStartStateHashtable")]
-(jh83, jv83) = JR.call($h, ja83_0, "putF_3", ja83_2)
+}]
+(jh83, jv83) = JR.call($h, ja83_0, "append_1", ja83_2)
 $h = jh83
 jv83
 }
-if JR.pend($h) {
-return ($h, JNull)
-}
-jrN88957 = {
-(jh84, jv84) = JR.get_field($h, this, "hashtable")
+(jh84, jv84) = JR.call($h, ja84_0, "toString_0", [])
 $h = jh84
 jv84
+}, this, JR.s("getStartStateHashtable")]
+(jh85, jv85) = JR.call($h, ja85_0, "putF_3", ja85_2)
+$h = jh85
+jv85
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN88957)
+jrN86527 = {
+(jh86, jv86) = JR.get_field($h, this, "hashtable")
+$h = jh86
+jv86
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN86527)
     }
 
     jm_AllBinaryMidlet_getCurrentStateHashtable_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_AllBinaryMidlet_getCurrentStateHashtable_0 = |jh0, this, jargs| {
 var $h = jh0
 _ = {
-ja88_0 = {
-(jh85, jv85) = JR.get_field($h, this, "logUtil")
-$h = jh85
-jv85
-}
-ja88_2 = [{
-ja87_0 = {
-(jh86, jv86) = JR.get_field($h, this, "commonStrings")
-$h = jh86
-jv86
-}
-(jh87, jv87) = JR.get_field($h, ja87_0, "START")
+ja90_0 = {
+(jh87, jv87) = JR.get_field($h, this, "logUtil")
 $h = jh87
 jv87
-}, this, JR.s("getStateHashtable")]
-(jh88, jv88) = JR.call($h, ja88_0, "putF_3", ja88_2)
+}
+ja90_2 = [{
+ja89_0 = {
+(jh88, jv88) = JR.get_field($h, this, "commonStrings")
 $h = jh88
 jv88
 }
-if JR.pend($h) {
-return ($h, JNull)
-}
-jrN89084 = {
-ja90_0 = {
-(jh89, jv89) = JR.call_static($h, "StdUtil", "getInstance_0", [])
+(jh89, jv89) = JR.get_field($h, ja89_0, "START")
 $h = jh89
 jv89
-}
-(jh90, jv90) = JR.get_field($h, ja90_0, "NULL_TABLE")
+}, this, JR.s("getStateHashtable")]
+(jh90, jv90) = JR.call($h, ja90_0, "putF_3", ja90_2)
 $h = jh90
 jv90
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN89084)
+jrN86654 = {
+ja92_0 = {
+(jh91, jv91) = JR.call_static($h, "StdUtil", "getInstance_0", [])
+$h = jh91
+jv91
+}
+(jh92, jv92) = JR.get_field($h, ja92_0, "NULL_TABLE")
+$h = jh92
+jv92
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN86654)
     }
 
     jm_AllBinaryMidlet_commandAction_2 : Heap, JV, List(JV) -> (Heap, JV)
@@ -678,40 +693,40 @@ var $l_displayable = JR.arg(jargs, 1)
     jinit_AllBinaryMidlet_0 = |jh0, this, jargs| {
 var $h = jh0
 _ = {
-(jh91, jv91) = JR.super_init($h, "MIDlet", this, [])
-$h = jh91
-jv91
-}
-if JR.pend($h) {
-return ($h, this)
-}
-_ = {
-(jh92, jv92) = jf_AllBinaryMidlet($h, this)
-$h = jh92
-jv92
-}
-if JR.pend($h) {
-return ($h, this)
-}
-_ = {
-ja96_0 = {
-(jh93, jv93) = JR.get_field($h, this, "logUtil")
+(jh93, jv93) = JR.super_init($h, "MIDlet", this, [])
 $h = jh93
 jv93
 }
-ja96_2 = [{
-ja95_0 = {
-(jh94, jv94) = JR.get_field($h, this, "commonStrings")
+if JR.pend($h) {
+return ($h, this)
+}
+_ = {
+(jh94, jv94) = jf_AllBinaryMidlet($h, this)
 $h = jh94
 jv94
 }
-(jh95, jv95) = JR.get_field($h, ja95_0, "CONSTRUCTOR")
+if JR.pend($h) {
+return ($h, this)
+}
+_ = {
+ja98_0 = {
+(jh95, jv95) = JR.get_field($h, this, "logUtil")
 $h = jh95
 jv95
-}, this, JR.s("AllBinaryMidlet::AllBinaryMidlet")]
-(jh96, jv96) = JR.call($h, ja96_0, "putF_3", ja96_2)
+}
+ja98_2 = [{
+ja97_0 = {
+(jh96, jv96) = JR.get_field($h, this, "commonStrings")
 $h = jh96
 jv96
+}
+(jh97, jv97) = JR.get_field($h, ja97_0, "CONSTRUCTOR")
+$h = jh97
+jv97
+}, this, JR.s("AllBinaryMidlet::AllBinaryMidlet")]
+(jh98, jv98) = JR.call($h, ja98_0, "putF_3", ja98_2)
+$h = jh98
+jv98
 }
 if JR.pend($h) {
 return ($h, this)

@@ -44,27 +44,121 @@ var $h = jh0
 ($h, JNull)
     }
 
+    jm_CommandCurrentSelectionForm_centeredLeft_1 : Heap, JV, List(JV) -> (Heap, JV)
+    jm_CommandCurrentSelectionForm_centeredLeft_1 = |jh0, this, jargs| {
+var $h = jh0
+var $l_width = JR.as_i(JR.arg(jargs, 0))
+jrN77668 = JR.as_i({
+ja7_0 = (JR.sub({
+ja6_0 = {
+(jh5, jv5) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "rectangle")
+$h = jh5
+jv5
+}
+(jh6, jv6) = JR.call($h, ja6_0, "getMaxX_0", [])
+$h = jh6
+jv6
+}, $l_width))
+(jh7, jv7) = JR.div($h, ja7_0, JI(2))
+$h = jh7
+jv7
+})
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN77668)
+    }
+
+    jm_CommandCurrentSelectionForm_getXVerticalForm_4 : Heap, JV, List(JV) -> (Heap, JV)
+    jm_CommandCurrentSelectionForm_getXVerticalForm_4 = |jh0, this, jargs| {
+var $h = jh0
+var $l_index = JR.as_i(JR.arg(jargs, 0))
+var $l_item = JR.arg(jargs, 1)
+var $l_dx = JR.as_i(JR.arg(jargs, 2))
+var $l_dy = JR.as_i(JR.arg(jargs, 3))
+var $l_buttonWidth = JR.as_i(JR.sub(JR.add({
+(jh8, jv8) = JR.call($h, $l_item, "getMinimumWidth_0", [])
+$h = jh8
+jv8
+}, {
+(jh9, jv9) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "border")
+$h = jh9
+jv9
+}), {
+(jh10, jv10) = JR.get_static($h, "CommandCurrentSelectionForm", "BUTTON_GAP")
+$h = jh10
+jv10
+}))
+if JR.pend($h) {
+return ($h, JNull)
+}
+jrN77853 = JR.as_i(JR.add(JR.add(JR.sub({
+(jh11, jv11) = JR.call($h, this, "centeredLeft_1", [$l_buttonWidth])
+$h = jh11
+jv11
+}, $l_dx), {
+(jh12, jv12) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "halfBorder")
+$h = jh12
+jv12
+}), {
+(jh13, jv13) = JR.get_static($h, "CommandCurrentSelectionForm", "BUTTON_GAP")
+$h = jh13
+jv13
+}))
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN77853)
+    }
+
+    jm_CommandCurrentSelectionForm_getSelectedIndexForPointVerticalDx_4 : Heap, JV, List(JV) -> (Heap, JV)
+    jm_CommandCurrentSelectionForm_getSelectedIndexForPointVerticalDx_4 = |jh0, this, jargs| {
+var $h = jh0
+var $l_index = JR.as_i(JR.arg(jargs, 0))
+var $l_item = JR.arg(jargs, 1)
+var $l_dx = JR.as_i(JR.arg(jargs, 2))
+var $l_dy = JR.as_i(JR.arg(jargs, 3))
+jrN78050 = JR.as_i({
+ja16_2 = [JR.add({
+(jh14, jv14) = JR.call($h, $l_item, "getMinimumWidth_0", [])
+$h = jh14
+jv14
+}, {
+(jh15, jv15) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "border")
+$h = jh15
+jv15
+})]
+(jh16, jv16) = JR.call($h, this, "centeredLeft_1", ja16_2)
+$h = jh16
+jv16
+})
+if JR.pend($h) {
+return ($h, JNull)
+}
+return ($h, jrN78050)
+    }
+
     jm_CommandCurrentSelectionForm_updateMeasurement_1 : Heap, JV, List(JV) -> (Heap, JV)
     jm_CommandCurrentSelectionForm_updateMeasurement_1 = |jh0, this, jargs| {
 var $h = jh0
 var $l_graphics = JR.arg(jargs, 0)
 _ = {
-ja6_2 = [$l_graphics, {
-(jh5, jv5) = JR.call_inherited($h, this, "CommandCurrentSelectionForm", "getAllitems_0", [])
-$h = jh5
-jv5
+ja18_2 = [$l_graphics, {
+(jh17, jv17) = JR.call_inherited($h, this, "CommandCurrentSelectionForm", "getAllitems_0", [])
+$h = jh17
+jv17
 }]
-(jh6, jv6) = JR.call($h, this, "updateAll_2", ja6_2)
-$h = jh6
-jv6
+(jh18, jv18) = JR.call($h, this, "updateAll_2", ja18_2)
+$h = jh18
+jv18
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh7, jv7) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "updateMeasurement_1", [$l_graphics])
-$h = jh7
-jv7
+(jh19, jv19) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "updateMeasurement_1", [$l_graphics])
+$h = jh19
+jv19
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -77,28 +171,28 @@ return ($h, JNull)
 var $h = jh0
 var $jj = 0
 var $l_nullAnimation = {
-ja9_0 = {
-(jh8, jv8) = JR.call_static($h, "NullAnimationFactory", "getFactoryInstance_0", [])
-$h = jh8
-jv8
+ja21_0 = {
+(jh20, jv20) = JR.call_static($h, "NullAnimationFactory", "getFactoryInstance_0", [])
+$h = jh20
+jv20
 }
-(jh9, jv9) = JR.call($h, ja9_0, "getInstance_1", [JI(0)])
-$h = jh9
-jv9
+(jh21, jv21) = JR.call($h, ja21_0, "getInstance_1", [JI(0)])
+$h = jh21
+jv21
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
 var $l_index = JR.as_i({
-ja11_0 = {
-(jh10, jv10) = JR.get_field($h, this, "selectedAnimationArray")
-$h = jh10
-jv10
+ja23_0 = {
+(jh22, jv22) = JR.get_field($h, this, "selectedAnimationArray")
+$h = jh22
+jv22
 }
-(jh11, jv11) = JR.alen($h, ja11_0)
-$h = jh11
-jv11
+(jh23, jv23) = JR.alen($h, ja23_0)
+$h = jh23
+jv23
 })
 if JR.pend($h) {
 return ($h, JNull)
@@ -111,34 +205,34 @@ $l_index
 break
 }
 _ = {
-ja13_0 = {
-(jh12, jv12) = JR.get_field($h, this, "selectedAnimationArray")
-$h = jh12
-jv12
+ja25_0 = {
+(jh24, jv24) = JR.get_field($h, this, "selectedAnimationArray")
+$h = jh24
+jv24
 }
-(jh13, jv13) = JR.aset($h, ja13_0, $l_index, $l_nullAnimation)
-$h = jh13
-jv13
+(jh25, jv25) = JR.aset($h, ja25_0, $l_index, $l_nullAnimation)
+$h = jh25
+jv25
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 }
-if $jj == 3682 {
+if $jj == 4964 {
 $jj = 0
 }
 {}
 }
 _ = {
 var $l_index = JR.as_i({
-ja15_0 = {
-(jh14, jv14) = JR.get_field($h, this, "unSelectedAnimationArray")
-$h = jh14
-jv14
+ja27_0 = {
+(jh26, jv26) = JR.get_field($h, this, "unSelectedAnimationArray")
+$h = jh26
+jv26
 }
-(jh15, jv15) = JR.alen($h, ja15_0)
-$h = jh15
-jv15
+(jh27, jv27) = JR.alen($h, ja27_0)
+$h = jh27
+jv27
 })
 if JR.pend($h) {
 return ($h, JNull)
@@ -151,20 +245,20 @@ $l_index
 break
 }
 _ = {
-ja17_0 = {
-(jh16, jv16) = JR.get_field($h, this, "unSelectedAnimationArray")
-$h = jh16
-jv16
+ja29_0 = {
+(jh28, jv28) = JR.get_field($h, this, "unSelectedAnimationArray")
+$h = jh28
+jv28
 }
-(jh17, jv17) = JR.aset($h, ja17_0, $l_index, $l_nullAnimation)
-$h = jh17
-jv17
+(jh29, jv29) = JR.aset($h, ja29_0, $l_index, $l_nullAnimation)
+$h = jh29
+jv29
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 }
-if $jj == 3740 {
+if $jj == 5022 {
 $jj = 0
 }
 {}
@@ -179,9 +273,9 @@ var $jj = 0
 var $l_items = JR.arg(jargs, 0)
 _ = {
 var $l_index = JR.as_i({
-(jh18, jv18) = JR.alen($h, $l_items)
-$h = jh18
-jv18
+(jh30, jv30) = JR.alen($h, $l_items)
+$h = jh30
+jv30
 })
 if JR.pend($h) {
 return ($h, JNull)
@@ -194,20 +288,20 @@ $l_index
 break
 }
 _ = {
-ja20_2 = [$l_index, {
-(jh19, jv19) = JR.aget($h, $l_items, $l_index)
-$h = jh19
-jv19
+ja32_2 = [$l_index, {
+(jh31, jv31) = JR.aget($h, $l_items, $l_index)
+$h = jh31
+jv31
 }]
-(jh20, jv20) = JR.call($h, this, "addAt_2", ja20_2)
-$h = jh20
-jv20
+(jh32, jv32) = JR.call($h, this, "addAt_2", ja32_2)
+$h = jh32
+jv32
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 }
-if $jj == 3812 {
+if $jj == 5094 {
 $jj = 0
 }
 {}
@@ -221,180 +315,187 @@ var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
 var $l_item = JR.arg(jargs, 1)
 var $l_basicColorFactory = {
-(jh21, jv21) = JR.call_static($h, "BasicColorFactory", "getInstance_0", [])
-$h = jh21
-jv21
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_buttonColor = {
-(jh22, jv22) = JR.get_field($h, $l_basicColorFactory, "TRANSPARENT_GREY")
-$h = jh22
-jv22
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_selectedButtonColor = {
-(jh23, jv23) = JR.get_field($h, $l_basicColorFactory, "TRANSPARENT_RED")
-$h = jh23
-jv23
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_width = JR.as_i({
-(jh24, jv24) = JR.call($h, $l_item, "getMinimumWidth_0", [])
-$h = jh24
-jv24
-})
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_height = JR.as_i({
-(jh25, jv25) = JR.call($h, $l_item, "getMinimumHeight_0", [])
-$h = jh25
-jv25
-})
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_adjustedBorder = JR.as_i(JI(3))
-var $l_offset = JR.as_i(JR.neg((JR.add({
-(jh26, jv26) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "halfBorder")
-$h = jh26
-jv26
-}, $l_adjustedBorder))))
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_rectWidth = JR.as_i(JR.sub(JR.add($l_width, {
-(jh27, jv27) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "border")
-$h = jh27
-jv27
-}), $l_adjustedBorder))
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_rectHeight = JR.as_i(JR.sub(JR.add($l_height, {
-(jh28, jv28) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "border")
-$h = jh28
-jv28
-}), $l_adjustedBorder))
-if JR.pend($h) {
-return ($h, JNull)
-}
-jcN76342 = (if JR.truth({
-(jh29, jv29) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
-$h = jh29
-jv29
-}) {
-JZ(Bool.True)
-} else {
-{
-(jh30, jv30) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
-$h = jh30
-jv30
-}
-})
-if JR.pend($h) {
-return ($h, JNull)
-}
-if JR.truth(jcN76342) {
-_ = {
-ja33_0 = {
-(jh31, jv31) = JR.get_field($h, this, "selectedAnimationArray")
-$h = jh31
-jv31
-}
-ja33_1 = $l_index
-ja33_2 = {
-(jh32, jv32) = JR.new($h, "RectangleAdjustedAnimation", [$l_rectWidth, $l_rectHeight, $l_offset, $l_offset, $l_selectedButtonColor])
-$h = jh32
-jv32
-}
-(jh33, jv33) = JR.aset($h, ja33_0, ja33_1, ja33_2)
+(jh33, jv33) = JR.call_static($h, "BasicColorFactory", "getInstance_0", [])
 $h = jh33
 jv33
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-} else {
-_ = {
-ja36_0 = {
-(jh34, jv34) = JR.get_field($h, this, "selectedAnimationArray")
+var $l_buttonColor = {
+(jh34, jv34) = JR.get_field($h, $l_basicColorFactory, "TRANSPARENT_GREY")
 $h = jh34
 jv34
 }
-ja36_1 = $l_index
-ja36_2 = {
-(jh35, jv35) = JR.new($h, "RectangleFilledAdjustedAnimation", [$l_rectWidth, $l_rectHeight, $l_offset, $l_offset, $l_selectedButtonColor])
+if JR.pend($h) {
+return ($h, JNull)
+}
+var $l_selectedButtonColor = {
+(jh35, jv35) = JR.get_field($h, $l_basicColorFactory, "TRANSPARENT_RED")
 $h = jh35
 jv35
 }
-(jh36, jv36) = JR.aset($h, ja36_0, ja36_1, ja36_2)
+if JR.pend($h) {
+return ($h, JNull)
+}
+var $l_width = JR.as_i({
+(jh36, jv36) = JR.call($h, $l_item, "getMinimumWidth_0", [])
 $h = jh36
 jv36
+})
+if JR.pend($h) {
+return ($h, JNull)
+}
+var $l_height = JR.as_i({
+(jh37, jv37) = JR.call($h, $l_item, "getMinimumHeight_0", [])
+$h = jh37
+jv37
+})
+if JR.pend($h) {
+return ($h, JNull)
+}
+var $l_adjustedBorder = JR.as_i({
+(jh38, jv38) = JR.get_static($h, "CommandCurrentSelectionForm", "BUTTON_GAP")
+$h = jh38
+jv38
+})
+if JR.pend($h) {
+return ($h, JNull)
+}
+var $l_offset = JR.as_i(JR.neg((JR.add({
+(jh39, jv39) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "halfBorder")
+$h = jh39
+jv39
+}, $l_adjustedBorder))))
+if JR.pend($h) {
+return ($h, JNull)
+}
+var $l_rectWidth = JR.as_i(JR.sub(JR.add($l_width, {
+(jh40, jv40) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "border")
+$h = jh40
+jv40
+}), $l_adjustedBorder))
+if JR.pend($h) {
+return ($h, JNull)
+}
+var $l_rectHeight = JR.as_i(JR.sub(JR.add($l_height, {
+(jh41, jv41) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "border")
+$h = jh41
+jv41
+}), $l_adjustedBorder))
+if JR.pend($h) {
+return ($h, JNull)
+}
+jcN79733 = (if JR.truth({
+(jh42, jv42) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
+$h = jh42
+jv42
+}) {
+JZ(Bool.True)
+} else {
+{
+(jh43, jv43) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
+$h = jh43
+jv43
+}
+})
+if JR.pend($h) {
+return ($h, JNull)
+}
+if JR.truth(jcN79733) {
+_ = {
+ja46_0 = {
+(jh44, jv44) = JR.get_field($h, this, "selectedAnimationArray")
+$h = jh44
+jv44
+}
+ja46_1 = $l_index
+ja46_2 = {
+(jh45, jv45) = JR.new($h, "RectangleAdjustedAnimation", [$l_rectWidth, $l_rectHeight, $l_offset, $l_offset, $l_selectedButtonColor])
+$h = jh45
+jv45
+}
+(jh46, jv46) = JR.aset($h, ja46_0, ja46_1, ja46_2)
+$h = jh46
+jv46
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+} else {
+_ = {
+ja49_0 = {
+(jh47, jv47) = JR.get_field($h, this, "selectedAnimationArray")
+$h = jh47
+jv47
+}
+ja49_1 = $l_index
+ja49_2 = {
+(jh48, jv48) = JR.new($h, "RectangleFilledAdjustedAnimation", [$l_rectWidth, $l_rectHeight, $l_offset, $l_offset, $l_selectedButtonColor])
+$h = jh48
+jv48
+}
+(jh49, jv49) = JR.aset($h, ja49_0, ja49_1, ja49_2)
+$h = jh49
+jv49
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 }
 $l_adjustedBorder = JR.as_i(JI(4))
-jcN76596 = (if JR.truth({
-(jh37, jv37) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
-$h = jh37
-jv37
+jcN79987 = (if JR.truth({
+(jh50, jv50) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
+$h = jh50
+jv50
 }) {
 JZ(Bool.True)
 } else {
 {
-(jh38, jv38) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
-$h = jh38
-jv38
+(jh51, jv51) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
+$h = jh51
+jv51
 }
 })
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN76596) {
+if JR.truth(jcN79987) {
 _ = {
-ja41_0 = {
-(jh39, jv39) = JR.get_field($h, this, "unSelectedAnimationArray")
-$h = jh39
-jv39
+ja54_0 = {
+(jh52, jv52) = JR.get_field($h, this, "unSelectedAnimationArray")
+$h = jh52
+jv52
 }
-ja41_1 = $l_index
-ja41_2 = {
-(jh40, jv40) = JR.new($h, "RectangleAdjustedAnimation", [$l_rectWidth, $l_rectHeight, $l_offset, $l_offset, $l_buttonColor])
-$h = jh40
-jv40
+ja54_1 = $l_index
+ja54_2 = {
+(jh53, jv53) = JR.new($h, "RectangleAdjustedAnimation", [$l_rectWidth, $l_rectHeight, $l_offset, $l_offset, $l_buttonColor])
+$h = jh53
+jv53
 }
-(jh41, jv41) = JR.aset($h, ja41_0, ja41_1, ja41_2)
-$h = jh41
-jv41
+(jh54, jv54) = JR.aset($h, ja54_0, ja54_1, ja54_2)
+$h = jh54
+jv54
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 } else {
 _ = {
-ja44_0 = {
-(jh42, jv42) = JR.get_field($h, this, "unSelectedAnimationArray")
-$h = jh42
-jv42
+ja57_0 = {
+(jh55, jv55) = JR.get_field($h, this, "unSelectedAnimationArray")
+$h = jh55
+jv55
 }
-ja44_1 = $l_index
-ja44_2 = {
-(jh43, jv43) = JR.new($h, "RectangleFilledAdjustedAnimation", [$l_rectWidth, $l_rectHeight, $l_offset, $l_offset, $l_buttonColor])
-$h = jh43
-jv43
+ja57_1 = $l_index
+ja57_2 = {
+(jh56, jv56) = JR.new($h, "RectangleFilledAdjustedAnimation", [$l_rectWidth, $l_rectHeight, $l_offset, $l_offset, $l_buttonColor])
+$h = jh56
+jv56
 }
-(jh44, jv44) = JR.aset($h, ja44_0, ja44_1, ja44_2)
-$h = jh44
-jv44
+(jh57, jv57) = JR.aset($h, ja57_0, ja57_1, ja57_2)
+$h = jh57
+jv57
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -411,9 +512,9 @@ var $l_graphics = JR.arg(jargs, 0)
 var $l_items = JR.arg(jargs, 1)
 _ = {
 var $l_index = JR.as_i({
-(jh45, jv45) = JR.alen($h, $l_items)
-$h = jh45
-jv45
+(jh58, jv58) = JR.alen($h, $l_items)
+$h = jh58
+jv58
 })
 if JR.pend($h) {
 return ($h, JNull)
@@ -426,33 +527,33 @@ $l_index
 break
 }
 _ = {
-ja47_0 = {
-(jh46, jv46) = JR.aget($h, $l_items, $l_index)
-$h = jh46
-jv46
+ja60_0 = {
+(jh59, jv59) = JR.aget($h, $l_items, $l_index)
+$h = jh59
+jv59
 }
-(jh47, jv47) = JR.call($h, ja47_0, "preMeasurement_1", [$l_graphics])
-$h = jh47
-jv47
+(jh60, jv60) = JR.call($h, ja60_0, "preMeasurement_1", [$l_graphics])
+$h = jh60
+jv60
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-ja49_2 = [$l_index, {
-(jh48, jv48) = JR.aget($h, $l_items, $l_index)
-$h = jh48
-jv48
+ja62_2 = [$l_index, {
+(jh61, jv61) = JR.aget($h, $l_items, $l_index)
+$h = jh61
+jv61
 }]
-(jh49, jv49) = JR.call($h, this, "updateAt_2", ja49_2)
-$h = jh49
-jv49
+(jh62, jv62) = JR.call($h, this, "updateAt_2", ja62_2)
+$h = jh62
+jv62
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 }
-if $jj == 4418 {
+if $jj == 5706 {
 $jj = 0
 }
 {}
@@ -466,220 +567,117 @@ var $h = jh0
 var $l_index = JR.as_i(JR.arg(jargs, 0))
 var $l_item = JR.arg(jargs, 1)
 var $l_basicColorFactory = {
-(jh50, jv50) = JR.call_static($h, "BasicColorFactory", "getInstance_0", [])
-$h = jh50
-jv50
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_buttonColor = {
-(jh51, jv51) = JR.get_field($h, $l_basicColorFactory, "TRANSPARENT_GREY")
-$h = jh51
-jv51
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_selectedButtonColor = {
-(jh52, jv52) = JR.get_field($h, $l_basicColorFactory, "TRANSPARENT_RED")
-$h = jh52
-jv52
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_width = JR.as_i({
-(jh53, jv53) = JR.call($h, $l_item, "getMinimumWidth_0", [])
-$h = jh53
-jv53
-})
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_height = JR.as_i({
-(jh54, jv54) = JR.call($h, $l_item, "getMinimumHeight_0", [])
-$h = jh54
-jv54
-})
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_adjustedBorder = JR.as_i(JI(3))
-var $l_offset = JR.as_i(JR.neg((JR.add({
-(jh55, jv55) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "halfBorder")
-$h = jh55
-jv55
-}, $l_adjustedBorder))))
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_rectWidth = JR.as_i(JR.sub(JR.add($l_width, {
-(jh56, jv56) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "border")
-$h = jh56
-jv56
-}), $l_adjustedBorder))
-if JR.pend($h) {
-return ($h, JNull)
-}
-var $l_rectHeight = JR.as_i(JR.sub(JR.add($l_height, {
-(jh57, jv57) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "border")
-$h = jh57
-jv57
-}), $l_adjustedBorder))
-if JR.pend($h) {
-return ($h, JNull)
-}
-jcN77608 = (if JR.truth({
-(jh58, jv58) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
-$h = jh58
-jv58
-}) {
-JZ(Bool.True)
-} else {
-{
-(jh59, jv59) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
-$h = jh59
-jv59
-}
-})
-if JR.pend($h) {
-return ($h, JNull)
-}
-if JR.truth(jcN77608) {
-var $l_rectangleAdjustedAnimation = {
-ja61_0 = {
-(jh60, jv60) = JR.get_field($h, this, "selectedAnimationArray")
-$h = jh60
-jv60
-}
-(jh61, jv61) = JR.aget($h, ja61_0, $l_index)
-$h = jh61
-jv61
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-_ = {
-(jh62, jv62) = JR.call($h, $l_rectangleAdjustedAnimation, "setWidth_1", [$l_rectWidth])
-$h = jh62
-jv62
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-_ = {
-(jh63, jv63) = JR.call($h, $l_rectangleAdjustedAnimation, "setHeight_1", [$l_rectHeight])
+(jh63, jv63) = JR.call_static($h, "BasicColorFactory", "getInstance_0", [])
 $h = jh63
 jv63
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-_ = {
-(jh64, jv64) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetX_1", [$l_offset])
+var $l_buttonColor = {
+(jh64, jv64) = JR.get_field($h, $l_basicColorFactory, "TRANSPARENT_GREY")
 $h = jh64
 jv64
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-_ = {
-(jh65, jv65) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetY_1", [$l_offset])
+var $l_selectedButtonColor = {
+(jh65, jv65) = JR.get_field($h, $l_basicColorFactory, "TRANSPARENT_RED")
 $h = jh65
 jv65
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-_ = {
-(jh66, jv66) = JR.call($h, $l_rectangleAdjustedAnimation, "setBasicColorP_1", [$l_selectedButtonColor])
+var $l_width = JR.as_i({
+(jh66, jv66) = JR.call($h, $l_item, "getMinimumWidth_0", [])
 $h = jh66
 jv66
-}
+})
 if JR.pend($h) {
 return ($h, JNull)
 }
-} else {
-var $l_rectangleAdjustedAnimation = {
-ja68_0 = {
-(jh67, jv67) = JR.get_field($h, this, "selectedAnimationArray")
+var $l_height = JR.as_i({
+(jh67, jv67) = JR.call($h, $l_item, "getMinimumHeight_0", [])
 $h = jh67
 jv67
+})
+if JR.pend($h) {
+return ($h, JNull)
 }
-(jh68, jv68) = JR.aget($h, ja68_0, $l_index)
+var $l_adjustedBorder = JR.as_i({
+(jh68, jv68) = JR.get_static($h, "CommandCurrentSelectionForm", "BUTTON_GAP")
 $h = jh68
 jv68
-}
+})
 if JR.pend($h) {
 return ($h, JNull)
 }
-_ = {
-(jh69, jv69) = JR.call($h, $l_rectangleAdjustedAnimation, "setWidth_1", [$l_rectWidth])
+var $l_offset = JR.as_i(JR.neg((JR.add({
+(jh69, jv69) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "halfBorder")
 $h = jh69
 jv69
-}
+}, $l_adjustedBorder))))
 if JR.pend($h) {
 return ($h, JNull)
 }
-_ = {
-(jh70, jv70) = JR.call($h, $l_rectangleAdjustedAnimation, "setHeight_1", [$l_rectHeight])
+var $l_rectWidth = JR.as_i(JR.sub(JR.add($l_width, {
+(jh70, jv70) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "border")
 $h = jh70
 jv70
-}
+}), $l_adjustedBorder))
 if JR.pend($h) {
 return ($h, JNull)
 }
-_ = {
-(jh71, jv71) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetX_1", [$l_offset])
+var $l_rectHeight = JR.as_i(JR.sub(JR.add($l_height, {
+(jh71, jv71) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "border")
 $h = jh71
 jv71
-}
+}), $l_adjustedBorder))
 if JR.pend($h) {
 return ($h, JNull)
 }
-_ = {
-(jh72, jv72) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetY_1", [$l_offset])
+jcN81011 = (if JR.truth({
+(jh72, jv72) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh72
 jv72
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-_ = {
-(jh73, jv73) = JR.call($h, $l_rectangleAdjustedAnimation, "setBasicColorP_1", [$l_selectedButtonColor])
-$h = jh73
-jv73
-}
-if JR.pend($h) {
-return ($h, JNull)
-}
-}
-$l_adjustedBorder = JR.as_i(JI(4))
-jcN78136 = (if JR.truth({
-(jh74, jv74) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
-$h = jh74
-jv74
 }) {
 JZ(Bool.True)
 } else {
 {
-(jh75, jv75) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
-$h = jh75
-jv75
+(jh73, jv73) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
+$h = jh73
+jv73
 }
 })
 if JR.pend($h) {
 return ($h, JNull)
 }
-if JR.truth(jcN78136) {
+if JR.truth(jcN81011) {
 var $l_rectangleAdjustedAnimation = {
-ja77_0 = {
-(jh76, jv76) = JR.get_field($h, this, "unSelectedAnimationArray")
+ja75_0 = {
+(jh74, jv74) = JR.get_field($h, this, "selectedAnimationArray")
+$h = jh74
+jv74
+}
+(jh75, jv75) = JR.aget($h, ja75_0, $l_index)
+$h = jh75
+jv75
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+(jh76, jv76) = JR.call($h, $l_rectangleAdjustedAnimation, "setWidth_1", [$l_rectWidth])
 $h = jh76
 jv76
 }
-(jh77, jv77) = JR.aget($h, ja77_0, $l_index)
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+(jh77, jv77) = JR.call($h, $l_rectangleAdjustedAnimation, "setHeight_1", [$l_rectHeight])
 $h = jh77
 jv77
 }
@@ -687,7 +685,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh78, jv78) = JR.call($h, $l_rectangleAdjustedAnimation, "setWidth_1", [$l_rectWidth])
+(jh78, jv78) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetX_1", [$l_offset])
 $h = jh78
 jv78
 }
@@ -695,7 +693,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh79, jv79) = JR.call($h, $l_rectangleAdjustedAnimation, "setHeight_1", [$l_rectHeight])
+(jh79, jv79) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetY_1", [$l_offset])
 $h = jh79
 jv79
 }
@@ -703,37 +701,37 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh80, jv80) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetX_1", [$l_offset])
+(jh80, jv80) = JR.call($h, $l_rectangleAdjustedAnimation, "setBasicColorP_1", [$l_selectedButtonColor])
 $h = jh80
 jv80
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-_ = {
-(jh81, jv81) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetY_1", [$l_offset])
+} else {
+var $l_rectangleAdjustedAnimation = {
+ja82_0 = {
+(jh81, jv81) = JR.get_field($h, this, "selectedAnimationArray")
 $h = jh81
 jv81
 }
-if JR.pend($h) {
-return ($h, JNull)
-}
-_ = {
-(jh82, jv82) = JR.call($h, $l_rectangleAdjustedAnimation, "setBasicColorP_1", [$l_buttonColor])
+(jh82, jv82) = JR.aget($h, ja82_0, $l_index)
 $h = jh82
 jv82
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-} else {
-var $l_rectangleAdjustedAnimation = {
-ja84_0 = {
-(jh83, jv83) = JR.get_field($h, this, "unSelectedAnimationArray")
+_ = {
+(jh83, jv83) = JR.call($h, $l_rectangleAdjustedAnimation, "setWidth_1", [$l_rectWidth])
 $h = jh83
 jv83
 }
-(jh84, jv84) = JR.aget($h, ja84_0, $l_index)
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+(jh84, jv84) = JR.call($h, $l_rectangleAdjustedAnimation, "setHeight_1", [$l_rectHeight])
 $h = jh84
 jv84
 }
@@ -741,7 +739,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh85, jv85) = JR.call($h, $l_rectangleAdjustedAnimation, "setWidth_1", [$l_rectWidth])
+(jh85, jv85) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetX_1", [$l_offset])
 $h = jh85
 jv85
 }
@@ -749,7 +747,7 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh86, jv86) = JR.call($h, $l_rectangleAdjustedAnimation, "setHeight_1", [$l_rectHeight])
+(jh86, jv86) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetY_1", [$l_offset])
 $h = jh86
 jv86
 }
@@ -757,25 +755,135 @@ if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh87, jv87) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetX_1", [$l_offset])
+(jh87, jv87) = JR.call($h, $l_rectangleAdjustedAnimation, "setBasicColorP_1", [$l_selectedButtonColor])
 $h = jh87
 jv87
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-_ = {
-(jh88, jv88) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetY_1", [$l_offset])
+}
+$l_adjustedBorder = JR.as_i(JI(4))
+jcN81539 = (if JR.truth({
+(jh88, jv88) = JR.call_static($h, "J2MEUtil", "isJ2ME_0", [])
 $h = jh88
 jv88
+}) {
+JZ(Bool.True)
+} else {
+{
+(jh89, jv89) = JR.call_static($h, "J2MEUtil", "isHTML_0", [])
+$h = jh89
+jv89
+}
+})
+if JR.pend($h) {
+return ($h, JNull)
+}
+if JR.truth(jcN81539) {
+var $l_rectangleAdjustedAnimation = {
+ja91_0 = {
+(jh90, jv90) = JR.get_field($h, this, "unSelectedAnimationArray")
+$h = jh90
+jv90
+}
+(jh91, jv91) = JR.aget($h, ja91_0, $l_index)
+$h = jh91
+jv91
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh89, jv89) = JR.call($h, $l_rectangleAdjustedAnimation, "setBasicColorP_1", [$l_buttonColor])
-$h = jh89
-jv89
+(jh92, jv92) = JR.call($h, $l_rectangleAdjustedAnimation, "setWidth_1", [$l_rectWidth])
+$h = jh92
+jv92
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+(jh93, jv93) = JR.call($h, $l_rectangleAdjustedAnimation, "setHeight_1", [$l_rectHeight])
+$h = jh93
+jv93
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+(jh94, jv94) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetX_1", [$l_offset])
+$h = jh94
+jv94
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+(jh95, jv95) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetY_1", [$l_offset])
+$h = jh95
+jv95
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+(jh96, jv96) = JR.call($h, $l_rectangleAdjustedAnimation, "setBasicColorP_1", [$l_buttonColor])
+$h = jh96
+jv96
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+} else {
+var $l_rectangleAdjustedAnimation = {
+ja98_0 = {
+(jh97, jv97) = JR.get_field($h, this, "unSelectedAnimationArray")
+$h = jh97
+jv97
+}
+(jh98, jv98) = JR.aget($h, ja98_0, $l_index)
+$h = jh98
+jv98
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+(jh99, jv99) = JR.call($h, $l_rectangleAdjustedAnimation, "setWidth_1", [$l_rectWidth])
+$h = jh99
+jv99
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+(jh100, jv100) = JR.call($h, $l_rectangleAdjustedAnimation, "setHeight_1", [$l_rectHeight])
+$h = jh100
+jv100
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+(jh101, jv101) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetX_1", [$l_offset])
+$h = jh101
+jv101
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+(jh102, jv102) = JR.call($h, $l_rectangleAdjustedAnimation, "setOffsetY_1", [$l_offset])
+$h = jh102
+jv102
+}
+if JR.pend($h) {
+return ($h, JNull)
+}
+_ = {
+(jh103, jv103) = JR.call($h, $l_rectangleAdjustedAnimation, "setBasicColorP_1", [$l_buttonColor])
+$h = jh103
+jv103
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -788,30 +896,30 @@ return ($h, JNull)
     jm_CommandCurrentSelectionForm_getSelectedCommand_0 = |jh0, this, jargs| {
 var $h = jh0
 var $l_index = JR.as_i({
-(jh90, jv90) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "getSelectedIndex_0", [])
-$h = jh90
-jv90
+(jh104, jv104) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "getSelectedIndex_0", [])
+$h = jh104
+jv104
 })
 if JR.pend($h) {
 return ($h, JNull)
 }
 var $l_commandTextItem = {
-(jh91, jv91) = JR.call_inherited($h, this, "CommandCurrentSelectionForm", "get_1", [$l_index])
-$h = jh91
-jv91
+(jh105, jv105) = JR.call_inherited($h, this, "CommandCurrentSelectionForm", "get_1", [$l_index])
+$h = jh105
+jv105
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN78824 = {
-(jh92, jv92) = JR.call($h, $l_commandTextItem, "getCommand_0", [])
-$h = jh92
-jv92
+jrN82227 = {
+(jh106, jv106) = JR.call($h, $l_commandTextItem, "getCommand_0", [])
+$h = jh106
+jv106
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN78824)
+return ($h, jrN82227)
     }
 
     jm_CommandCurrentSelectionForm_append_1 : Heap, JV, List(JV) -> (Heap, JV)
@@ -819,17 +927,17 @@ return ($h, jrN78824)
 var $h = jh0
 var $l_item = JR.arg(jargs, 0)
 var $l_result = JR.as_i({
-(jh93, jv93) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "append_1", [$l_item])
-$h = jh93
-jv93
+(jh107, jv107) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "append_1", [$l_item])
+$h = jh107
+jv107
 })
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh94, jv94) = JR.call($h, this, "addAt_2", [$l_result, $l_item])
-$h = jh94
-jv94
+(jh108, jv108) = JR.call($h, this, "addAt_2", [$l_result, $l_item])
+$h = jh108
+jv108
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -842,9 +950,9 @@ return ($h, JR.as_i($l_result))
 var $h = jh0
 var $l_itemNum = JR.as_i(JR.arg(jargs, 0))
 _ = {
-(jh95, jv95) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "delete_1", [$l_itemNum])
-$h = jh95
-jv95
+(jh109, jv109) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "delete_1", [$l_itemNum])
+$h = jh109
+jv109
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -856,17 +964,17 @@ return ($h, JNull)
     jm_CommandCurrentSelectionForm_deleteAll_0 = |jh0, this, jargs| {
 var $h = jh0
 _ = {
-(jh96, jv96) = JR.call($h, this, "initAnimations_0", [])
-$h = jh96
-jv96
+(jh110, jv110) = JR.call($h, this, "initAnimations_0", [])
+$h = jh110
+jv110
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh97, jv97) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "deleteAll_0", [])
-$h = jh97
-jv97
+(jh111, jv111) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "deleteAll_0", [])
+$h = jh111
+jv111
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -880,9 +988,9 @@ var $h = jh0
 var $l_itemNum = JR.as_i(JR.arg(jargs, 0))
 var $l_item = JR.arg(jargs, 1)
 _ = {
-(jh98, jv98) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "insert_2", [$l_itemNum, $l_item])
-$h = jh98
-jv98
+(jh112, jv112) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "insert_2", [$l_itemNum, $l_item])
+$h = jh112
+jv112
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -896,9 +1004,9 @@ var $h = jh0
 var $l_itemNum = JR.as_i(JR.arg(jargs, 0))
 var $l_item = JR.arg(jargs, 1)
 _ = {
-(jh99, jv99) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "set_2", [$l_itemNum, $l_item])
-$h = jh99
-jv99
+(jh113, jv113) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "set_2", [$l_itemNum, $l_item])
+$h = jh113
+jv113
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -911,22 +1019,22 @@ return ($h, JNull)
 var $h = jh0
 var $l_graphics = JR.arg(jargs, 0)
 _ = {
-ja101_0 = {
-(jh100, jv100) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "myFontProcessor")
-$h = jh100
-jv100
+ja115_0 = {
+(jh114, jv114) = JR.get_inherited($h, this, "CommandCurrentSelectionForm", "myFontProcessor")
+$h = jh114
+jv114
 }
-(jh101, jv101) = JR.call($h, ja101_0, "process_1", [$l_graphics])
-$h = jh101
-jv101
+(jh115, jv115) = JR.call($h, ja115_0, "process_1", [$l_graphics])
+$h = jh115
+jv115
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
 _ = {
-(jh102, jv102) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "paint_1", [$l_graphics])
-$h = jh102
-jv102
+(jh116, jv116) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "paint_1", [$l_graphics])
+$h = jh116
+jv116
 }
 if JR.pend($h) {
 return ($h, JNull)
@@ -943,32 +1051,32 @@ var $l_item = JR.arg(jargs, 2)
 var $l_x = JR.as_i(JR.arg(jargs, 3))
 var $l_y = JR.as_i(JR.arg(jargs, 4))
 _ = {
-ja105_0 = {
-ja104_0 = {
-(jh103, jv103) = JR.get_field($h, this, "selectedAnimationArray")
-$h = jh103
-jv103
+ja119_0 = {
+ja118_0 = {
+(jh117, jv117) = JR.get_field($h, this, "selectedAnimationArray")
+$h = jh117
+jv117
 }
-(jh104, jv104) = JR.aget($h, ja104_0, $l_index)
-$h = jh104
-jv104
+(jh118, jv118) = JR.aget($h, ja118_0, $l_index)
+$h = jh118
+jv118
 }
-(jh105, jv105) = JR.call($h, ja105_0, "paintXY_3", [$l_graphics, $l_x, $l_y])
-$h = jh105
-jv105
+(jh119, jv119) = JR.call($h, ja119_0, "paintXY_3", [$l_graphics, $l_x, $l_y])
+$h = jh119
+jv119
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN79599 = JR.as_i({
-(jh106, jv106) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "paintItem_5", [$l_graphics, $l_index, $l_item, $l_x, $l_y])
-$h = jh106
-jv106
+jrN83002 = JR.as_i({
+(jh120, jv120) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "paintItem_5", [$l_graphics, $l_index, $l_item, $l_x, $l_y])
+$h = jh120
+jv120
 })
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79599)
+return ($h, jrN83002)
     }
 
     jm_CommandCurrentSelectionForm_paintUnselectedItem_5 : Heap, JV, List(JV) -> (Heap, JV)
@@ -980,32 +1088,32 @@ var $l_item = JR.arg(jargs, 2)
 var $l_x = JR.as_i(JR.arg(jargs, 3))
 var $l_y = JR.as_i(JR.arg(jargs, 4))
 _ = {
-ja109_0 = {
-ja108_0 = {
-(jh107, jv107) = JR.get_field($h, this, "unSelectedAnimationArray")
-$h = jh107
-jv107
+ja123_0 = {
+ja122_0 = {
+(jh121, jv121) = JR.get_field($h, this, "unSelectedAnimationArray")
+$h = jh121
+jv121
 }
-(jh108, jv108) = JR.aget($h, ja108_0, $l_index)
-$h = jh108
-jv108
+(jh122, jv122) = JR.aget($h, ja122_0, $l_index)
+$h = jh122
+jv122
 }
-(jh109, jv109) = JR.call($h, ja109_0, "paintXY_3", [$l_graphics, $l_x, $l_y])
-$h = jh109
-jv109
+(jh123, jv123) = JR.call($h, ja123_0, "paintXY_3", [$l_graphics, $l_x, $l_y])
+$h = jh123
+jv123
 }
 if JR.pend($h) {
 return ($h, JNull)
 }
-jrN79878 = JR.as_i({
-(jh110, jv110) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "paintUnselectedItem_5", [$l_graphics, $l_index, $l_item, $l_x, $l_y])
-$h = jh110
-jv110
+jrN83281 = JR.as_i({
+(jh124, jv124) = JR.call_super($h, "ScrollCurrentSelectionForm", this, "paintUnselectedItem_5", [$l_graphics, $l_index, $l_item, $l_x, $l_y])
+$h = jh124
+jv124
 })
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN79878)
+return ($h, jrN83281)
     }
 
     jinit_CommandCurrentSelectionForm_6 : Heap, JV, List(JV) -> (Heap, JV)
@@ -1018,38 +1126,38 @@ var $l_moveForSmallScreen = JR.arg(jargs, 3)
 var $l_backgroundBasicColor = JR.arg(jargs, 4)
 var $l_foregroundBasicColor = JR.arg(jargs, 5)
 _ = {
-ja112_2 = [$l_title, $l_items, {
-(jh111, jv111) = JR.call_static($h, "ItemPaintableFactory", "getInstance_0", [])
-$h = jh111
-jv111
+ja126_2 = [$l_title, $l_items, {
+(jh125, jv125) = JR.call_static($h, "ItemPaintableFactory", "getInstance_0", [])
+$h = jh125
+jv125
 }, $l_border, JI(-3), $l_moveForSmallScreen, $l_backgroundBasicColor, $l_foregroundBasicColor]
-(jh112, jv112) = JR.super_init($h, "ScrollCurrentSelectionForm", this, ja112_2)
-$h = jh112
-jv112
+(jh126, jv126) = JR.super_init($h, "ScrollCurrentSelectionForm", this, ja126_2)
+$h = jh126
+jv126
 }
 if JR.pend($h) {
 return ($h, this)
 }
 _ = {
-(jh113, jv113) = jf_CommandCurrentSelectionForm($h, this)
-$h = jh113
-jv113
+(jh127, jv127) = jf_CommandCurrentSelectionForm($h, this)
+$h = jh127
+jv127
 }
 if JR.pend($h) {
 return ($h, this)
 }
 _ = {
-(jh114, jv114) = JR.call($h, this, "initAnimations_0", [])
-$h = jh114
-jv114
+(jh128, jv128) = JR.call($h, this, "initAnimations_0", [])
+$h = jh128
+jv128
 }
 if JR.pend($h) {
 return ($h, this)
 }
 _ = {
-(jh115, jv115) = JR.call($h, this, "addAll_1", [$l_items])
-$h = jh115
-jv115
+(jh129, jv129) = JR.call($h, this, "addAll_1", [$l_items])
+$h = jh129
+jv129
 }
 if JR.pend($h) {
 return ($h, this)
@@ -1066,8 +1174,11 @@ return ($h, this)
             ifaces: ["UpdateMyFontInterface"],
             iface: Bool.False,
             fields: [("selectedAnimationArray", JNull), ("unSelectedAnimationArray", JNull)],
-            statics: [],
+            statics: [("BUTTON_GAP", JR.as_i(JI(3)))],
             methods: [
+                JR.m("centeredLeft_1", ["int"], Bool.False, jm_CommandCurrentSelectionForm_centeredLeft_1), 
+                JR.m("getXVerticalForm_4", ["int", "ABCustomItem", "int", "int"], Bool.False, jm_CommandCurrentSelectionForm_getXVerticalForm_4), 
+                JR.m("getSelectedIndexForPointVerticalDx_4", ["int", "ABCustomItem", "int", "int"], Bool.False, jm_CommandCurrentSelectionForm_getSelectedIndexForPointVerticalDx_4), 
                 JR.m("updateMeasurement_1", ["Graphics"], Bool.False, jm_CommandCurrentSelectionForm_updateMeasurement_1), 
                 JR.m("initAnimations_0", [], Bool.False, jm_CommandCurrentSelectionForm_initAnimations_0), 
                 JR.m("addAll_1", ["ABCustomItemArr"], Bool.False, jm_CommandCurrentSelectionForm_addAll_1), 

@@ -11,7 +11,7 @@ JcFullScreenPaintableFactory := [].{
 var $h = jh0
 _ = {
 ja2_2 = {
-(jh1, jv1) = JR.call_static($h, "NullPaintable", "getInstance_0", [])
+(jh1, jv1) = JR.call_static($h, "FullScreenPaintable", "getInstance_0", [])
 $h = jh1
 jv1
 }
@@ -47,7 +47,7 @@ return ($h, JNull)
     jm_FullScreenPaintableFactory_getInstance_0 : Heap, JV, List(JV) -> (Heap, JV)
     jm_FullScreenPaintableFactory_getInstance_0 = |jh0, this, jargs| {
 var $h = jh0
-jrN65804 = {
+jrN66302 = {
 (jh5, jv5) = JR.get_static($h, "FullScreenPaintableFactory", "instance")
 $h = jh5
 jv5
@@ -55,7 +55,7 @@ jv5
 if JR.pend($h) {
 return ($h, JNull)
 }
-return ($h, jrN65804)
+return ($h, jrN66302)
     }
 
     jinit_FullScreenPaintableFactory_0 : Heap, JV, List(JV) -> (Heap, JV)
